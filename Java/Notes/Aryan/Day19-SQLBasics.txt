@@ -1,0 +1,160 @@
+Day 19th - SQL Basics
+
+Today we start Database, which is very important for backend development.
+Every backend application stores data in a database.
+
+Example:
+    User Data
+    Orders
+    Products
+    Student records
+
+    Java applications commonly use databases like MySQL, PostgreSQL, or Oracle Database.
+
+What is a Database?
+
+    A Database is a place where data is stored in an organized way.
+
+    Example data:
+
+        ID	Name	Age	Course
+        1	Rahul	21	Java
+        2	Priya	22	Python
+
+    Instead of storing data in files, applications store it in a database.
+
+    Example:
+        Banking systems
+        E-commerce websites
+        School management systems
+        All store data in databases.
+
+2. What is RDBMS?
+
+    RDBMS means:
+        Relational Database Management System
+
+    Examples:
+        MySQL
+        PostgreSQL
+        Oracle Database  
+
+    In RDBMS:
+        Data is stored in tables
+        Tables have rows and columns
+        Tables can be related  
+
+
+    Example tables:
+
+        Students Table
+            id	name	course
+            1	Rahul	Java
+
+        Courses Table
+            course_id	course_name
+            101	Java
+
+        Relationship:
+            Student → Course                            
+
+What is SQL?
+
+    SQL means:
+    Structured Query Language
+    SQL is used to:
+        Create database
+        Create tables
+        Insert data
+        Update data
+        Delete data
+        Fetch data
+
+    Example SQL:
+        SELECT * 
+        FROM student;
+
+    This command retrieves all data from the student table. 
+
+What is a Table?
+    A Table stores data in rows and columns.
+
+    Example Student Table
+        id	name	age
+        1	Rahul	21
+        2	Priya	22
+
+    Columns:
+        id
+        name
+        age
+
+    Rows:
+        Each student record.
+
+Install MySQL            
+    Install:
+        MySQL
+        MySQL Workbench
+
+    Steps:
+        Download MySQL
+        Install server
+        Install Workbench
+        Set root password
+        Open Workbench
+
+
+Step 1
+
+    Create database:
+
+    CREATE DATABASE school;
+
+Step 2
+
+    Use database:
+
+    USE school;
+
+Step 3
+
+    Create table:
+
+    CREATE TABLE students(
+        id INT,
+        name VARCHAR(50),
+        marks INT
+    );
+
+Step 4
+
+    Insert data
+
+    INSERT INTO students VALUES(1,'Rahul',85);
+    INSERT INTO students VALUES(2,'Amit',90);
+    INSERT INTO students VALUES(3,'Neha',88);
+
+Step 5
+
+    Fetch data
+
+    SELECT * FROM students;
+    Assignment (Very Important)
+
+    Create database company
+
+    Create table employee
+
+Columns:
+
+    id
+    name
+    salary
+    department
+
+Then:
+    1 Insert 5 records
+    2 Display all employees
+    3 Update salary
+    4 Delete one employee

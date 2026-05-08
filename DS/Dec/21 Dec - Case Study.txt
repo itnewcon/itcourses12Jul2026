@@ -1,0 +1,83 @@
+Instiute wants to understand whether students average marks are significantly
+different from what they expect.
+
+Instiute claim averge 75  population mean
+Random Samples - 
+
+Dataset - Numeric
+number_courses   numeric count
+time_study       numeric continuous
+marks            numeric  continuous
+
+
+Statistics always starts with a question, not a test
+
+is the average marks of students equal to the institutes claimed average?
+
+Average Marks = 75
+
+Questions:
+    Are we comparing 2 groups ?  No
+    Are we comparing 3 groups ? No
+    Are we comparing One sample to a known value ? Yes
+
+This is a One-Sample comparison
+
+Which Test should we use?
+
+Condition 1 - Data Type
+    Marks = Numeric
+    OK
+
+Condition 2 - Sample Size
+    We have 100+ values
+
+    population std deviation : not known
+
+    Z-test ? reject
+        Z-test needs population SD known
+
+    Chi-Square ? reject
+        Chi-Square is for categorical data
+
+    ANOVA ? reject
+        ANOVA compares 3+ groups
+
+    One Sample T-Test ?
+        one numeric variable - Marks
+        one sample
+        comparing against a known value
+        population SD unknown
+
+
+Why we don't use all data at once?
+    T-test works on samples, not full populations.
+
+    Why sampling ?
+        Faster
+        Realistic scenario
+
+How to select a sample
+    we randomly pick a small group from marks column
+
+    X->Features - Independent variables
+    y->Target  - Dependent variables
+    train_test_split(X,y, 0.2, 42)
+    train_test_split(X, y, test_size=0.2, random_state=42 )
+
+    keep 80% for training 
+    the rest 20% for testing
+
+Write hypothesis H0
+    Null Hypthesis - Claim 75
+    Alternative Hypthesis - not 75
+
+Sample Mean    
+    72, 70, 78, 74, 76, 71, 73, 77, 69, 75
+
+    Sample Mean ? 73.5
+
+    Compare Mean with Claimed Mean : 
+        exactly equal - No
+        
+

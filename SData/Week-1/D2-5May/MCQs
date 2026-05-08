@@ -1,0 +1,222 @@
+Basics
+    1. What is a Virtual Machine?
+        A. Physical computer
+        B. Cloud storage
+        C. Computer inside a computer
+        D. Network device
+
+    2. Azure VM is an example of:
+        A. SaaS
+        B. IaaS
+        C. PaaS
+        D. DaaS
+
+    3. VM stands for:
+        A. Virtual Memory
+        B. Virtual Machine
+        C. Variable Machine
+        D. Visual Model
+
+    4. Azure Virtual Machine provides:
+        A. Only storage
+        B. Only networking
+        C. Virtual computer
+        D. Database
+
+    5. Which OS can run on Azure VM?
+        A. Windows only
+        B. Linux only
+        C. Both Windows and Linux
+        D. None
+
+    6. VM is hosted in:
+        A. Local system
+        B. Cloud
+        C. USB
+        D. Printer
+
+    7. Azure VM is charged based on:
+        A. Time used
+        B. Internet speed
+        C. RAM only
+        D. Storage only
+
+    8. Which of the following is NOT part of VM?
+        A. CPU
+        B. RAM
+        C. Printer
+        D. Disk
+
+    9. A VM behaves like:
+        A. Mobile app
+        B. Real computer
+        C. Router
+        D. Browser
+
+    10. VM is mainly used for:
+        A. Gaming only
+        B. Hosting applications
+        C. Watching videos
+        D. Printing photos
+
+Azure Components
+    11. Resource Group is:
+        A. Network
+        B. Storage
+        C. Container for resources
+        D. VM
+
+    12. Region in Azure means:
+        A. Country name
+        B. Data center location
+        C. Username
+        D. Subscription
+
+    13. VM size defines:
+        A. Username
+        B. CPU and RAM
+        C. Password
+        D. Storage only
+
+    14. Subscription is:
+        A. Payment plan
+        B. Storage device
+        C. Network
+        D. Disk
+
+    15. Azure portal is accessed via:
+        A. Desktop app
+        B. Browser
+        C. Printer
+        D. USB
+
+    16. Default port for RDP is:
+        A. 80
+        B. 443
+        C. 3389
+        D. 21
+
+    17. RDP stands for:
+        A. Remote Data Protocol
+        B. Remote Desktop Protocol
+        C. Resource Data Port
+        D. Remote Device Path
+
+    18. Public IP is used for:
+        A. Internal communication
+        B. External access
+        C. Storage
+        D. Backup
+
+    19. VNet is:
+        A. Storage type
+        B. Virtual network
+        C. VM type
+        D. OS
+
+    20. Without Public IP, VM can be accessed from:
+        A. Internet
+        B. Anywhere
+        C. Inside network only
+        D. Mobile
+
+Networking & Storage
+    21. Port is used for:
+        A. Storage
+        B. Communication channel
+        C. Memory
+        D. CPU
+
+    22. Which port is used for RDP?
+        A. 22
+        B. 80
+        C. 3389
+        D. 443
+
+    23. OS Disk contains:
+        A. Movies
+        B. Operating System
+        C. Logs
+        D. Backup
+
+    24. Data Disk is used for:
+        A. OS installation
+        B. Extra storage
+        C. Network
+        D. Security
+
+    25. VNet is similar to:
+        A. Internet
+        B. Office network
+        C. Printer
+        D. Database
+
+    26. Public IP allows:
+        A. Internal access
+        B. External access
+        C. Storage
+        D. Backup
+
+    27. RDP helps in:
+        A. Printing
+        B. Remote login
+        C. Storage
+        D. Backup
+
+    28. VM creation requires:
+        A. Username & password
+        B. Only disk
+        C. Only network
+        D. Printer
+
+    29. If RDP port is blocked, you:
+        A. Can connect
+        B. Cannot connect
+        C. Can print
+        D. Can delete VM
+
+    30. Azure VM runs on:
+        A. Local PC
+        B. Cloud infrastructure
+        C. Mobile
+        D. USB
+
+
+MCQ Answers
+1-C
+2-B
+3-B
+4-C
+5-C
+6-B
+7-A
+8-C
+9-B
+10-B
+
+11-C
+12-B
+13-B
+14-A
+15-B
+
+16-C
+17-B
+18-B
+19-B
+20-C
+
+21-B
+22-C
+23-B
+24-B
+25-B
+26-B
+27-B
+28-A
+29-B
+30-B
+
+
+
+

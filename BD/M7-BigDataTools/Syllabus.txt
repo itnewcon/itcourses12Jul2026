@@ -1,0 +1,22 @@
+S1 - Introduction to BigData in Cloud
+    What is Cloud Computing
+    Need for Cloud in Big Data
+    Traditional vs Cloud-based Big Data
+    Benefits:
+        Scalability
+        Cost efficiency
+        Flexibility
+
+    Types of Cloud:
+        Public, Private, Hybrid
+    Cloud Service Models:
+        IaaS, PaaS, SaaS
+    Overview of major platforms:
+        Amazon Web Services
+        Google Cloud Platform
+        Microsoft Azure
+
+
+S2 -         
+
+        

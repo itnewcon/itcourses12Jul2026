@@ -1,0 +1,124 @@
+1. What is a feature in machine learning?
+
+A) A machine learning model
+B) A column or variable in a dataset
+C) A programming language
+D) A visualization tool
+
+2. Feature engineering mainly focuses on:
+
+A) Creating and improving input variables
+B) Increasing dataset size
+C) Deleting data
+D) Writing algorithms
+
+3. Which of the following is an example of a feature?
+
+A) Age
+B) Salary
+C) Experience
+D) All of the above
+
+4. Feature extraction means:
+
+A) Removing rows
+B) Creating new features from existing data
+C) Deleting columns
+D) Sorting data
+
+5. Which of the following is an example of feature extraction?
+A) Creating BMI from height and weight
+B) Removing duplicates
+C) Sorting data
+D) Splitting dataset
+
+6. Feature selection is used to:
+A) Increase number of features
+B) Choose the most important features
+C) Delete entire dataset
+D) Create duplicates
+
+7. Too many features in a dataset can lead to:
+A) Faster computation
+B) Overfitting
+C) Less memory usage
+D) Perfect models
+
+8. Which of the following is a feature selection method?
+A) Filter method
+B) Wrapper method
+C) Embedded method
+D) All of the above
+
+9. Filter methods usually use:
+A) Statistical techniques
+B) Neural networks
+C) Databases
+D) Visualization tools
+
+10. Wrapper methods evaluate features using:
+A) Machine learning models
+B) Random numbers
+C) Databases
+D) Hardware
+
+11. Embedded feature selection occurs:
+
+A) Before model training
+B) After model training
+C) During model training
+D) During data collection
+
+12. Which algorithm automatically performs feature selection?
+
+A) Decision Tree
+B) Random Forest
+C) Lasso Regression
+D) All of the above
+
+13. Dimensionality reduction helps to:
+
+A) Increase number of features
+B) Reduce number of features
+C) Duplicate data
+D) Delete datasets
+
+14. PCA stands for:
+
+A) Principal Component Analysis
+B) Program Control Algorithm
+C) Parallel Cluster Analysis
+D) Predictive Component Algorithm
+
+15. PCA transforms original features into:
+
+A) Random numbers
+B) Principal components
+C) Database tables
+D) Graph nodes
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

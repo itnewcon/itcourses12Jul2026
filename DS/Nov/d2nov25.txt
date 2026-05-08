@@ -1,0 +1,178 @@
+Measures of Central Tendency and Dispersion
+ 1. Explain Central Tendency and Dispersion mean in data
+ 2. Mean, Median and Mode
+ 3. When to use each measure - based on data shape, type, and outliers
+ 4. Calculate Range, Variance and STD
+ 5. Interpret central tendancy and dispersion together descibes dataset
+
+
+50, 60 and 70
+
+scores = [5, 7, 8, 10, 10]
+
+Mean - ( 5 + 7 + 8 + 10 + 10 ) / 5 = 8
+Median - Middle value : 8
+Mode - 10
+
+Mean and Median are both 8 - fairly balanced
+Mode 10 is higher - more students scored on the higher end
+
+
+mode is higher than the mean ?
+    +ve most students performed above average
+    -ve most students performed below average
+
+
+
+
+When to use Which Measure ?
+    not all data is the same.
+
+    let's learn how to choose the best measure of central tendency ?
+
+    Symmetrical Data - no outliers
+
+    scores = [ 65, 70, 75, 80, 85, 90, 95, 100]
+    np.mean(scores)  // 82 something
+    np.median(scores) // 82 something
+    np.mode(scores) // 65
+
+    When data is evenly spread ( no extreme values ) - Mean
+
+    Use the Mean when the data is balanced and has no outliers.
+
+
+Outliers Present
+    scores = [ 65, 70, 75, 80, 85, 90, 95, 1000]
+    np.mean(scores)  // 195 something
+
+    did anyone actually scores 195 ? that's not the mean
+
+    the median is ? 82.5  better represents most students scores
+
+    Use the Median when your data has outliers or is skewed.
+
+Categorical Data
+    - data made of categories, not numbers.
+
+    fruits = [ "apple", "banana", "apple", "orange", "apple", "banana" ]
+    mode(fruits)  // apple
+
+    Use the mode for categorical data - shows most frequent category
+
+    Mode - Categorical - most frequent
+    Median - Outliers - ignores extremes
+    Mean - No Outliers - Uses all values
+
+
+So remember, always look at your data before choosing the measure of center,
+    if your data is clean and balanced -> Mean
+    If its words or categories -> Mode
+    If its messy -> Median
+
+
+Part 3 : Dispersion ( The spread of Data )
+         how to measure how much data varies or spreads out
+
+    Central Tendency is not the Whole Story
+
+
+    What Mean, Median and Mode tells us ?
+        where the data is centered.
+        it doesn't tell us how spread out it is.
+
+
+    A and B both average score is 70, do they perform the same way
+
+    dispersion tell us - how much the data varies.
+
+    classA = [ 70, 71, 68, 70, 71 ]
+    classB = [ 40, 90, 50, 80, 60 ]
+
+    np.mean(classA)  70 something
+    np.mean(classB)  67 something  
+
+    means are close,
+    class A perform consistent
+
+
+measure the difference
+
+Step 1 : Range ? difference between the highest and lowest value.
+    the simplest measure of spread is the Range
+    rangeA = max(classA) - min(classA)
+    rangeB = max(classB) - max(classB)
+
+    rangeA : 3
+    rangeB : 50 
+
+    class B's range is much higher - its more spread out.
+    range only looks at two points - it ignores what's happening in between.
+
+    Use range for a quick sense of spread
+
+Step 2 : Variance and SD
+    how spread out the data is we use:
+        Variance: average squared deviation from the mean
+        Standard Deviation: sqaure root of variance - brings back to same unit as data
+
+
+    variance ?
+        classA = [ 70, 71, 68, 70, 71 ]
+        classB = [ 40, 90, 50, 80, 60 ]
+
+        np.var(classA)   0.56     
+        np.var(classB)   300+
+
+        np.std(classA)   0.70+  ( all scores are grouped near 70 )
+        np.std(classB)   16+ ( less consistent )
+
+        standard deviation as how far, on average
+
+
+    Why do we care about spread ? what SD tell you ...
+
+    Investments ? high SD  - risky
+    Manufacturing ? low SD - consistent
+    Scores ? high SD - unstable
+    Surveys ? high SD - opinion vary
+
+    Low SD -> Stable, consistent, predictable
+    High SD -> Variable, inconsistent, risky
+
+
+Conclusion :
+    mean tells you the center
+    but dipsersion tells you the story behind it.
+
+
+
+if SD = 0, what does that mean ?
+    scores = [  ]
+
+two companies same average profit, A has higher SD    
+
+why can't we use Range alone to judge variation ?
+
+REMEMBER : THE CENTER TELLS US THE TYPICAL VALUE
+    THE DISPERSION TELLS US HOW RELIABLE THAT CENTER IS.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,26 @@
+Data is not always in files
+sometimes comes from API
+
+Weather/ Sales/ Payment APIs
+
+Create Linked Service
+    Manage -> Linked Services -> + New
+    Select:
+        REST
+
+    Fill:
+        Base URL -> example API
+        Authentication -> Anonymous (for testing)
+
+    Create Dataset
+        Create REST dataset
+
+    Use Copy Activity
+        Source -> REST API
+        Sink -> Blob Storage
+
+        API data stored in file
+
+        
+
+    

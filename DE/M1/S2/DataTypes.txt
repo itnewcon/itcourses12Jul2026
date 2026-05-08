@@ -1,0 +1,92 @@
+1. CSV (Comma Separated Values)
+    Purpose
+
+    Used for:
+        Excel reports
+        Data exchange
+        Database imports/exports
+    
+    Example
+        emp_id,name,department,salary
+        101,Rahul,IT,65000
+        102,Sneha,HR,55000
+
+2. JSON
+    Using JSON
+
+    Purpose
+        Used in:
+            APIs
+            Web apps
+            Mobile apps
+            Kafka messages
+    Example
+        {
+            "emp_id": 101,
+            "name": "Rahul",
+            "skills": ["Python", "SQL"],
+            "address": {
+                "city": "Pune",
+                "state": "MH"
+            }
+        }        
+
+3. XML
+    Using XML
+
+    Purpose
+        Used in:
+            Banking systems
+            SOAP APIs
+            Enterprise applications
+
+    Example
+        <Employee>
+            <emp_id>101</emp_id>
+            <name>Rahul</name>
+            <department>IT</department>
+        </Employee>
+
+4. Parquet
+    Using Apache Parquet
+
+    Purpose
+        Used for:
+            Big Data analytics
+            Data lakes
+            Spark queries
+        Example Structure
+            Column-wise storage:
+            emp_id → 101,102
+            salary → 65000,55000        
+
+5. Avro
+    Using Apache Avro
+
+    Purpose
+
+        Used in:
+            Kafka streaming
+            Schema evolution
+            Hadoop ecosystem
+    Example
+        {
+        "name": "Rahul",
+        "salary": 65000
+        }
+
+    with schema:
+        {
+        "type":"record",
+        "name":"Employee"
+        }            
+
+
+E-Commerce Company
+    Data	            Format
+    Customer Orders	    CSV
+    Website API	        JSON
+    Analytics Data	    Parquet
+    Streaming Events	Avro
+    Server Logs	        TXT/LOG
+    Product Images	    JPG/PNG

@@ -1,0 +1,76 @@
+Network & Cookies
+    Understand network requests in web pages
+        your html page (webpage), sends request to server and server sends data in response
+        this data then shown on the page
+
+    API Mocking and Intercepting requests to simulate backend responses
+        it will catch your request (server.js)
+        and sends back data
+
+    Handling cookies and sessions ( to test login persistence )
+        cookies - small files - username, email, password
+        session details retriev and show it on alert
+
+Why its useful ?
+    you can test frontend behavior without hiting real APIs
+    You can simulate errors, slow responses, or edge cases.
+    Cookies allow you test login persistence, users sessions and state management
+
+Overall Concept
+    HTML Page   -> Calls an API and shows result  -> Frontend demo for testing network cookies
+
+    Express server  ->  Serves HTML and provides a simple API endpoint  /hello  -> 
+    lets the frontend fetch data as if it were a real backend
+
+    localhost:8080/students [ POST - create a new student ] [ GET - gives all students record]
+    
+
+    Playwright test -> Mocks API, tests buttons, handles cookies -> 
+    Automates network and cookie testing reliably
+
+
+API Mocking & Intercepting Requests
+    Frontend behaves ? 
+        PW can intercept network requests and provide fake responses.
+        Speed up tests
+        Test edge cases (error or slow responses)
+        Avoid hitting real APIs during tests
+
+Handling Cookies & Sessions
+    Cookies store user data like session info or preferences.
+    PW lets you:
+        Read cookies to assert that login saved a session cookie
+        Set cookies to simulate a logged-in user
+        Clear cookies to test logged-out states
+
+Learning Objectives
+    Use fetch() to call APIs in a web page
+    Use Express to serve HTML and create API endpoints
+    Mock API responses using Playwright’s page.route()
+    Read, set, and verify cookies in Playwright.
+    Automate testing for UI updates and login/session persistence
+
+
+
+
+1. API mocking and intercepting requests
+2. Cookies and session handling
+3. Running HTML via Express
+4. PW test
+
+project folder
+    
+In terminal inside your folder
+    npm init -y
+    npm install express
+    npm install cookie-parser
+
+    
+Keep running all time in one terminal
+    Run it:Server
+        PS C:\projnw> node tests/server.js
+        Server running at http://localhost:3000
+
+
+Open new terminal:
+    npx playwright test        

@@ -1,0 +1,258 @@
+Data Analytics Lifecycle & Roles
+
+Learning Objectives
+    Understand the Data Analytics Lifecycle
+    Role of a DA
+    Data Analyst, Data Scientist, and Data Engineer
+    Understand tools used at each stage
+
+Part 1 - Intro 
+    We Understood what Data Analytics is and why it is important
+
+    We will Understand how data actually flows from raw form to final decision.
+
+    It is not like opening excel or writing python code, before tools, there is a process.
+
+    This process is called the Data Analytics Lifecycle.
+
+    Cooking Food:
+        What to Cook ?
+        Buy ingredients
+        Clean them
+        Cook
+        Taste
+        Then serve
+
+    data Analytics works in the same way.
+
+Part 2 - What DA Lifecycle
+    step-by-step process that explains
+    how raw data is converted into meaningful insights for decision-making
+
+
+    Stage 1: Business Problem Understanding
+        Every Analytics project starts with a question, not data.
+
+        Why are sales decreasing?
+        Which students are at risk of failing?
+        Why are employees resigning?
+
+        Wrong question -> wrong analysis -> Wrong decision
+
+        Meetings
+        Requirements documents
+        Domain knowledge
+    
+    Stage 2: Data Collection
+        (Where is the data ?)
+        Once question is clear, we collect data
+
+        Sources:
+            excel files
+            databases
+            company softwares
+            surveys
+            APIs
+        
+        Example:
+            For sales analysis:
+                Product data
+                Customer data
+                Sales transactions
+            
+        More data doesn't mean better data
+
+
+Stage 3: Data Cleaning  
+    (Is the data usable?)
+    
+        in real life, data is messy
+
+    Problems:
+        missing values
+        duplicate records
+        wrong formats
+    
+    Example:
+        Age = 200
+        Salary = text instead of number
+
+    80% of a Data Analysts time is spent cleaning data
+
+    Tools used:
+        Excel
+        SQL
+        Python
+
+Stage 4: Data Analysis
+    (What does the data say?)
+    Now we start analyzing the data.
+
+    Calculating totals
+    Finding averages
+    Identifying trends
+    Comparing values
+
+    Example:
+        Highest selling product
+        Average attendance
+        Monthly sales trend
+
+    This where data starts talking
+
+Stage 5: Data Visualization
+    (How do we show insights)
+    Managers don't want tables; they want visuals
+
+    Bar charts
+    Line charts
+    Dashboards
+
+    Examples:
+        Sales dashboard for management
+        attendance report for HR
+
+    Tools used:
+        Excel
+        Power BI
+        Tableau
+
+    Good visualization = fast decisions
+
+Stage 6: Decision Making
+    (What action should be taken)
+    The final goal of analytics is action.
+
+    Example:
+        Increase marketing budget
+        Provide student support classes
+        Improve employee benefits
+
+    No action -> No value
+
+Summary:
+    Understand the Problem
+    Collect the data
+    Clean the data
+    Analyze the data
+    Visualize insights
+    Take decisions
+
+
+Roles in Data Analytics
+    Data Analyst
+        Analyze data
+        Create reports
+        Build dashboards
+        Support decisions
+
+        Tools:
+            Excel
+            SQL
+            Python
+            PowerBI
+
+    Data Scientist
+        Role:
+            Build prediction models
+            Use Machine Learning
+            Advanced analytics
+
+        Tools:
+            Python
+            ML algorithms
+            Statistics    
+
+            Requires stronger maths & coding
+
+    Data Engineer
+        Role:
+            Build data pipelines
+            Manage databases
+            Handle big data
+
+        Tools:
+            SQL
+            Cloud
+            Big data tools                
+
+    Backend-focused role
+
+Role	        Focus
+Data Analyst	Insights & Reports    
+Data Scientist  Predictions
+Data Engineer   Data Infrastructure
+
+Analytics is the brain, Engineering is the backbone
+
+Tools used at each stage
+
+| Stage           | Tools          |
+| --------------- | -------------- |
+| Data Collection | Excel, SQL     |
+| Data Cleaning   | Excel, Python  |
+| Analysis        | SQL, Python    |
+| Visualization   | Power BI       |
+| Decision        | Business Logic |
+
+Data Analytics is a Structured Process
+
+1. What is the first step in the Data Analytics Lifecycle?
+    A. Data Cleaning
+    B. Data Collection
+    C. Business Problem Understanding
+    D. Data Visualization
+
+2. Which stage focuses on fixing missing values and duplicates?
+    A. Data Collection
+    B. Data Cleaning
+    C. Data Analysis
+    D. Decision Making
+
+3. Which role is mainly responsible for creating dashboards and reports?
+    A. Data Engineer
+    B. Data Scientist
+    C. Data Analyst
+    D. Software Tester
+
+4. Which tool is MOST commonly used for data visualization?
+    A. SQL
+    B. Python
+    C. Power BI
+    D. Git
+
+5. What is the main goal of Data Analytics?
+    A. Store data
+    B. Write code
+    C. Support decision-making
+    D. Create databases
+
+6. Which stage answers the question “What action should be taken?”
+    A. Data Cleaning
+    B. Data Analysis
+    C. Visualization
+    D. Decision Making
+
+7. Who builds data pipelines and manages data infrastructure?
+    A. Data Analyst
+    B. Data Scientist
+    C. Data Engineer
+    D. Business Analyst
+
+8. Which statement is TRUE about data cleaning?
+    A. It is optional
+    B. It is done after visualization
+    C. It consumes major analyst time
+    D. It is done only in Excel
+
+9. Which analytics role focuses on prediction using machine learning?
+    A. Data Analyst
+    B. Data Engineer
+    C. Data Scientist
+    D. Database Admin
+
+10. Why is business understanding important before data analysis?
+    A. To choose programming language
+    B. To avoid wrong analysis
+    C. To store more data
+    D. To design dashboards    

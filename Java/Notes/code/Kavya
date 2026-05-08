@@ -1,0 +1,156 @@
+What is Java Full Stack ?
+    JFS means you can build a complete application from start to end.
+
+    Frontend    ->   What user sees     ->  HTML, CSS, JS  [ paint and design of house ]
+    Backend     ->   Business Logic     ->  Java, Java Spring Boot [ electrical and plumbing ]
+    Database    ->   Data Storage       ->  MySQL, MongoDB, CockroachDB [ storage rooms ]
+    Tools       ->   Development tools  ->  Git, VSCode [ render, aws - few hours free ]
+
+    Full Stack Developer build everything.
+
+    Syllabus
+        Module 1: Frontend Development ( HTML, CSS, JS )
+            HTML5 Structure & Elements
+            Forms and Form Validation
+            Semantic Elements
+            Audio, Video, and SVG
+
+            CSS Selectors & Properties
+            Box Model & Positioning
+            Flexbox and Grid Layout
+            CSS Transitions & Animations
+            Responsive Design (Media Queries)
+            Bootstrap 5 Framework
+
+            JavaScript Basics: Variables, Data Types, Operators
+            Functions, Arrays, Loops, and Conditional Statements 
+            DOM Manipulation
+            Event Handling 
+            Asynchronous JavaScript (Callbacks, Promises, Async/Await)
+            LocalStorage & SessionStorage 
+            Fetch API & Axios for HTTP Requests
+
+        Module 2: Frontend Framework - React.js
+            Introduction to React.js
+            JSX & Virtual DOM
+            Components & Props
+            State & Lifecycle Methods
+            React Hooks (useState, useEffect, useContext)
+            React Router (Navigation & Routing)
+            Redux (State Management)
+            API Integration in React
+            React Testing (Jest, React Testing Library)
+
+        Module 3: Core Java (Object-Oriented Programming)
+            Java Basics: Data Types, Operators, Variables
+            Control Statements (If-Else, Loops, Switch)
+            Arrays & Strings
+            Object-Oriented Programming (OOPs)
+                Classes & Objects
+                Constructors & Methods
+                Inheritance & Polymorphism
+                Abstraction & Encapsulation
+                Interfaces & Abstract Classes
+            Exception Handling
+            Collections Framework (List, Set, Map, Queue)
+            File Handling in Java
+            Multithreading & Concurrency
+            Lambda Expressions & Stream API
+
+        Module 4: Backend Development with Spring Boot
+            4.1 Spring Framework & Spring Boot
+                Introduction to Spring Boot
+                Spring Boot Architecture
+                Dependency Injection & Inversion of Control (IoC)
+                Spring Boot Annotations
+                Spring Boot REST APIs
+                Handling HTTP Requests & Responses
+                Exception Handling in Spring Boot
+
+            4.2 Spring Boot with Database
+                JDBC vs JPA vs Hibernate
+                Spring Data JPA with Hibernate
+                Creating & Managing Entities
+                CRUD Operations with JPA
+                Querying Data with JPQL
+                Using Spring Boot with MySQL/PostgreSQL
+
+            4.3 RESTful Web Services
+                REST API Basics & Principles
+                Building RESTful Services in Spring Boot
+                Consuming REST APIs with Postman
+                Authentication & Authorization in REST APIs
+                Role-Based Access Control (RBAC)
+
+        Module 5: Database Management
+            5.1 SQL & Relational Databases
+                Introduction to Databases
+                SQL Commands (DDL, DML, DCL, TCL)
+                Joins, Group By, Aggregate Functions
+                Stored Procedures & Triggers
+                Indexing & Optimization
+
+            5.2 NoSQL Database (MongoDB)
+                Introduction to NoSQL
+                Installing & Using MongoDB
+                CRUD Operations in MongoDB
+                Querying Data in MongoDB
+                MongoDB with Java Spring Boot
+                
+        Module 6: Security & Authentication
+            Introduction to Web Security
+            User Authentication using Spring Security
+            Role-Based Authorization
+            JWT (JSON Web Tokens) Authentication
+            OAuth2 Implementation
+            Password Hashing with BCrypt
+    
+        Module 7: DevOps & Cloud Deployment
+            7.1 Git & GitHub
+                Version Control Basics
+                Git Commands (Commit, Push, Pull, Merge)
+                GitHub Repositories & Branching
+                CI/CD Pipelines
+            7.2 Docker & Kubernetes
+                Introduction to Docker
+                Dockerizing a Spring Boot App
+                Introduction to Kubernetes
+            7.3 Cloud Deployment (AWS/GCP/Azure)
+                Deploying Spring Boot App on AWS EC2
+                AWS S3 for File Storage
+                Database Deployment on AWS RDS
+        Module 8: Microservices with Spring Boot
+            Introduction to Microservices Architecture
+            Monolithic vs Microservices
+            Spring Cloud & Netflix Eureka
+            API Gateway (Zuul, Spring Cloud Gateway)
+            Inter-Service Communication (Feign Client)
+            Circuit Breaker Pattern (Resilience4j)
+            Event-Driven Architecture (Apache Kafka)
+
+        Module 9: Testing & Debugging
+            Unit Testing with JUnit & Mockito
+            API Testing with Postman
+            Integration Testing in Spring Boot
+            Performance Testing with JMeter
+
+        Module 10: Project & Interview Preparation
+            Full-Stack Java Project Implementation
+            Debugging & Code Optimization
+            Best Practices for Java Development
+            Java Full Stack Interview Questions
+
+
+Learning Objectives
+    Build real-world web applications
+    Connect frontend with backend
+    store and fetch data from database
+    crack interviews
+
+Java is stable and powerful
+used in banks, MNCs, product companies
+Massive job market
+Works for web, backend, enterprise apps
+
+Amazon Infosys TCS Accenture Wipro
+

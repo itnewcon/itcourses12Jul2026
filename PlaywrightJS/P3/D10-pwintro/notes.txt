@@ -1,0 +1,280 @@
+Day 10 : Playwright Introduction
+
+Part 1 - Learning Objectives:
+    Introduction to Playwright
+    Playwright Architecture
+    Playwright vs Selenium 
+    First Playwright Test 
+
+
+Part 2 - Playwright Features
+    Supports all modern browsers (Chromium, Firefox, WebKit)
+    Auto-waiting (no need for explicit waits like Selenium)
+    Cross-platform (Windows, Mac, Linux, CI/CD pipelines)
+    Multiple languages (JavaScript, TypeScript, Python, Java, .NET)
+    Browser context & isolated sessions (parallel execution)
+    Powerful debugging tools (Trace Viewer, Codegen)
+
+Part 3 - Introduction to Playwright
+    1. What is Playwright?
+        Playwright is an open-source end-to-end testing framework created by Microsoft
+        It allows you to automate browsers (Chromium, Firefox, WebKit)
+        Built for modern web apps (React, Angular, Vue, etc.).
+        Ideal for UI testing, cross-browser testing, and headless automation
+
+    2. Why Are Companies Moving Toward Playwright?
+        Faster & More Reliable
+            Tests run faster and crash less. No flaky waits.
+
+        Cross-browser Support
+            Chromium, Firefox, and WebKit — all with one API.
+
+        Built-in Test Runner
+            No need for extra frameworks like Mocha or Jest.
+        
+        Auto-wait & Smart Selectors
+            Waits for elements automatically, reducing flakiness.
+
+        Visual + Trace Debugging
+            Supports screenshots, videos, and step tracing.
+        
+        CI/CD Friendly
+            Works well with GitHub Actions, Azure DevOps, Jenkins, etc.
+
+        Network Control
+            Can intercept API calls, mock data, test offline, etc.
+
+    Playwright is built to enable reliable end-to-end testing for modern web apps.
+
+    3. Key Features and Benefits
+       1. Fast Execution
+            Headless mode by default.
+            Native bindings = faster than Selenium in most cases.
+
+       2. Cross-browser Testing
+            Supports Chromium, Firefox, and WebKit with one codebase.
+
+       3. Auto-waiting
+            Automatically waits for elements to appear, be visible, and be actionable.
+            No need to manually add waitFor() or timeouts.
+
+       4. Parallel Testing
+            Run tests in parallel across multiple browsers or environments.
+            Speeds up CI builds.
+
+       5. Playwright Codegen
+            Auto-generates test scripts by recording user actions in the browser.
+            Great for beginners and prototyping tests quickly.
+                        
+       6. Tracing, Videos, and Screenshots
+            Easy debugging via:
+                Screenshots on failure
+                Video of each test
+                Full trace viewer
+
+       7. API Testing Support
+            Can test frontend + backend in the same framework.
+            
+
+Part 4 - Playwright Architecture
+    Test Runner (e.g., Playwright Test or Jest, Mocha)
+    Playwright API Layer → communicates with browser drivers
+    Browser Drivers → Chromium, Firefox, WebKit
+    Browsers → Actual browsers (headless or headed)
+    Flow: Test Script → Playwright API → Browser Driver → Real Browser
+
+
+
+Part 5 - Playwright Architecture  
+    Test Script (your test code)
+            ↓
+    Playwright API Layer (Node.js functions you use)
+            ↓
+    Browser Driver Layer (communicates with browser engines)
+            ↓
+    Real Browser (Chromium, Firefox, WebKit – Headless or Headed)
+
+
+    1. Test Runner (Playwright Test or Alternatives)
+        Playwright comes with a built-in test runner called @playwright/test. 
+        You can also use it with:
+            Jest
+            Mocha
+
+        But using Playwright Test is recommended — fully integrated!
+
+        Features of @playwright/test:
+            Built-in assertions
+            Parallel execution
+            Retries, timeout handling
+            Test configuration (playwright.config.js)
+            CLI commands like npx playwright test, npx playwright codegen
+
+
+    2. Playwright API Layer
+        await page.goto('https://example.com');
+        await page.click('text=Sign In');
+        await expect(page).toHaveTitle(/Example/);
+
+        High-level, readable, and concise
+        Handles auto-waiting, retries
+        Talks to the browser driver behind the scenes
+
+    3. Browser Driver Layer 
+        This is Playwrights core engine. It controls:
+            chromium
+            firefox
+            webkit
+
+        playwright uses protocols cdp for chromium to send commands:
+            navigate to a page
+            click a button
+            get inner text
+
+        each browser has its own driver, managed and bundled by playwright when you run
+            npx playwright install
+
+            Playwright manages drivers automatically.
+
+    4. Real Browsers
+        Playwright automates:
+            Chromium (Chrome, Edge)
+            Firefox
+            WebKit (Safari engine – huge for iOS testing)
+                    
+        can run in:
+            Headless mode (faster, used in CI)
+            Headed mode (good for debugging)
+                const browser = await chromium.launch({headless:false});
+
+    Flow Summary: How it all connects
+        1. Test Script (written in JS using @playwright/test)
+                ↓
+        2. Playwright API Layer (translates test commands)
+                ↓
+        3. Browser Driver (talks to Chromium/Firefox/WebKit engine)
+                ↓
+        4. Real Browser (executes commands, renders pages)
+
+                
+    You can launch multipler browsers and run in parallel :
+        npx playwright test --project=chromium
+                                    =firefox
+                                    =webkit
+
+Part 6 - Manually set up the config and folder structure
+    Step 1: Install Playwright and Browsers
+            In your project folder: npm i , npx p
+                npm init -y
+                npm install -D @playwright/test  [ Installs the Playwright test runner ]
+
+
+                npx playwright install  [ Downloads Chromium, Firefox, and WebKit browsers ]
+                npx playwright test [optional]     [ Run ]         
+    
+    Step 2: Manually Create playwright.config.js
+        Create a file in your root project folder:
+        defineConfig ? a helper that provides validation
+        devices ? predefined list of brwoser/device settings
+        module.exports ? exports configurations so pw can use it.
+                         it will wrap config object with defineConfig for safety
+
+        timeout ? Sets a maximum time (in milliseconds) for each test
+        projects:   defines multiple test projects
+                    pw will run the same test for each project
+
+        // playwright.config.js
+        const { defineConfig, devices } = require('@playwright/test');
+        
+        module.exports = defineConfig({
+        testDir: './tests',      // test folder
+        timeout: 30000,          // max test time
+        retries: 0,              // retry failed tests
+
+        projects: [
+            {
+            name: 'firefox',
+            use: {
+                ...devices['Desktop Firefox'],
+            },
+            },
+            {
+            name: 'chromium',
+            use: {
+                ...devices['Desktop Chrome'],
+            },
+            },
+            {
+            name: 'webkit',
+            use: {
+                ...devices['Desktop Safari'],
+            },
+            },
+        ],
+        });
+
+    What this config does overall
+        Runs all tests in ./tests
+            Executes each test:
+                In Firefox
+                In Chrome (Chromium)
+                In Safari (WebKit)
+            Each test has a 30-second timeout
+            No retries on failure
+
+
+    Step 3: Create a Test File
+        [project folder 
+            npm init -y
+            npm install -D @playwright/test
+            npx playwright install
+        ]
+
+        Create the folder inside the project folder and file:
+            mkdir tests
+            touch tests/google.spec.js
+                const { test, expect } = require('@playwright/test');
+
+                test('Playwright page has expected title', async ({ page }) => {
+                await page.goto('https://google.com');
+                await expect(page).toHaveTitle(/Google/);
+                });
+
+        Run the test in firefox
+            npx playwright test --project=firefox
+
+            npx playwright test   [ run all browser projects ]
+
+Part 7 - Hands On
+    Step 1: Install Playwright
+        # Initialize a new project
+        npm init -y
+
+        # Install Playwright test runner
+        npm install -D @playwright/test
+
+        # Install browsers
+        npx playwright install
+
+    Step 2: Create a Test File (tests/google.spec.js)
+        const { test, expect } = require('@playwright/test');
+
+                test('Playwright page has expected title', async ({ page }) => {
+                await page.goto('https://google.com');
+                await expect(page).toHaveTitle(/Google/);
+                });
+
+    Step 3: Run the Test
+        npx playwright test
+
+        Headed Mode (visible browser):
+            npx playwright test --headed
+
+        Debug Mode:
+            npx playwright test --debug
+
+Part 8 - Summary
+    Playwright = Modern automation tool for browsers
+    Key features: auto-wait, multi-browser, faster than Selenium
+    Compared Playwright with Selenium
+    Wrote and executed the first Playwright test

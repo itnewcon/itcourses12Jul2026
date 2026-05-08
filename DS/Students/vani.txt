@@ -1,0 +1,237 @@
+
+
+
+
+13 Dec - 6pm - Supervised ML
+
+17 Dec - d12 - Sun - 11 am - train test split
+21 Dec - d13 - Sun - 11 am - 
+22 Dec - d14 - Mon - 4pm - Logistic
+26 Dec - d15
+29 Dec - d16
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Full Data Science Professional Course Syllabus 
+(Beginner to Advanced + Research Topics)
+
+Phase 1: Beginner Level – Foundations
+    1. Introduction to Data Science
+        What is Data Science?
+        Data Science vs Data Analytics vs Machine Learning
+        Applications: Healthcare, Finance, E-commerce, etc.
+        Lifecycle of a Data Science Project
+
+    2. Python Programming for Data Science
+        Basics: Variables, Loops, Functions, Conditions
+        Lists, Tuples, Sets, Dictionaries
+        File Handling (CSV, JSON)
+        Exception Handling & Modular Coding
+
+    3. Python Libraries
+        NumPy – Arrays, operations, broadcasting
+        Pandas – Series, DataFrames, filtering, merging
+        Matplotlib & Seaborn – Data visualization
+        Plotly – Interactive visualizations
+
+    4. Statistics & Probability Essentials
+        Mean, Median, Mode, Variance, Std Dev
+        Probability Distributions: Normal, Binomial, Poisson
+        Bayes’ Theorem 20 Sep
+        Hypothesis Testing (Z-test, T-test, Chi-Square)
+
+
+    5. Mini Project 1 – EDA + Visualization on Titanic Dataset
+
+Phase 2: Intermediate Level – Machine Learning & Data Skills
+    6. Data Preprocessing & Feature Engineering
+        Handling nulls, duplicates
+        Categorical encoding: One-hot, Label encoding
+        Scaling: MinMax, StandardScaler
+        Feature selection & transformation
+
+
+    7. Exploratory Data Analysis (EDA)
+        Univariate, Bivariate, Multivariate analysis
+        Correlation matrix, pair plots, box plots
+        Domain-based insights from visualizations
+
+
+    8. SQL for Data Science
+        Joins, Subqueries, Aggregation
+        Window functions
+        Real-life SQL case study with dataset
+        Connecting SQL with Python (via sqlite3 or SQLAlchemy)
+
+
+    9. Supervised Machine Learning
+        Linear & Logistic Regression - D22
+        Decision Trees 
+        Random Forest 
+        K-Nearest Neighbors (KNN)
+        Support Vector Machine (SVM) 
+
+
+    10. Unsupervised Machine Learning
+        K-Means Clustering - 14 Oct
+        Hierarchical Clustering - 15 Oct
+        DBSCAN - 17 Oct
+        Dimensionality Reduction (PCA, t-SNE) 26 Oct 2025
+
+
+    11. Model Evaluation & Tuning
+        Confusion Matrix, ROC, AUC, Precision/Recall, F1-score 29 Oct
+        Cross-validation (K-Fold, Stratified) 30 Oct
+        Grid Search & Random Search (Hyperparameter Tuning) 4 Nov
+
+    12. Mini Project 2 – Loan Prediction or Credit Risk Classification
+
+Phase 3: Advanced Level – Deep Learning, NLP, Big Data
+ 13. Time Series Forecasting 6 Nov
+    Components of Time Series (Trend, Seasonality)
+    ARIMA, SARIMA
+    Prophet Model (Facebook)
+    Forecasting Sales or Stock Prices
+
+
+ 14. Natural Language Processing (NLP)
+Text Preprocessing (Tokenization, Lemmatization, Stopwords) 14 Nov
+
+
+TF-IDF, Bag of Words 18 Nov
+
+
+Text Classification 19 Nov
+
+
+Sentiment Analysis using Python 20 Nov
+
+
+Word Embeddings: Word2Vec, GloVe 21 Nov
+
+
+ 15. Deep Learning with TensorFlow & Keras
+Artificial Neural Networks (ANNs) 3 Dec
+
+
+CNN for image classification 9 Dec
+
+
+RNN, LSTM for time series and sequences 12 Dec
+
+
+Transfer Learning (VGG16, MobileNet) 23 Dec
+
+
+ 16. Model Deployment & Web App 24 Dec
+Exporting ML models (Pickle, Joblib)
+
+
+Building a web app using Flask / Streamlit
+
+
+Deploy to cloud (Render, Heroku, AWS)
+
+
+API development for ML
+
+
+ 17. Big Data & Cloud (Introductory)
+Hadoop & Spark Concepts
+
+
+PySpark for big data analytics
+
+
+Google Colab, AWS S3, EC2 Basics
+
+
+Data pipelines with Airflow (intro)
+
+
+
+Phase 4: Advanced Topics & Research-Level Additions
+18. Advanced Deep Learning & Transformers
+Autoencoders
+
+
+GANs (Generative Adversarial Networks)
+
+
+Introduction to Attention Mechanism
+
+
+Transformers (BERT, GPT – conceptual understanding)
+
+
+19. Reinforcement Learning (RL)
+RL Fundamentals: Agent, Environment, Rewards
+
+
+Q-learning, Deep Q-Networks (DQN)
+
+
+Use-cases: Gaming, Robotics
+
+
+20. MLOps & Model Monitoring
+Model lifecycle in production
+
+
+CI/CD pipelines for ML
+
+
+ML model versioning
+
+
+Monitoring model drift
+
+
+21. Explainable AI (XAI)
+    Need for Interpretability
+    LIME, SHAP
+    Ethical AI considerations
+
+
+
+
+
+
+Capstone Projects (Choose 2–3)
+    Healthcare: Diabetes or Heart Disease Prediction
+    Finance: Credit Risk or Fraud Detection
+    Retail: Market Basket Analysis or Product Recommendation
+    HR: Employee Attrition Prediction
+    Vision: Face Mask Detection or Image Classification App
+    NLP: Chatbot or Sentiment Classifier
+
+
+
+
+
+

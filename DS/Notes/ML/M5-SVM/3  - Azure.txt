@@ -1,0 +1,125 @@
+End-to-End Deployment Project on Microsoft Azure
+
+Learning Objectives
+    Understand end-to-end ML workflow
+    Train and Save ML model (model.pkl)
+    Build a Flask Web Application
+    Upload code to GitHub
+    Deploy the app on MAzure
+
+ML Model - Pass/Fail, Heart Disease or Loan Approval
+how will users use this model ?
+
+We need to-
+    put the model on a server
+    create a web interface
+    make it accessible via a URL
+
+That is called ML Deployment
+
+What is FULL ML Deployment ?
+    Dataset -> Train ML Model -> Save Model (model.pkl) -> Flask Web App -> GitHub -> Azure Cloud -> Live Web App
+
+    Python -> Pandas -> Scikit-learn -> Flask -> GitHub ->  Azure App Service (Hosting)
+
+
+Project Structure
+    flask-azure
+        model.py
+        app.py
+        model.pkl
+        requirements.txt
+        startup.txt
+        templates/
+            index.html
+        static/
+
+    model.py
+        import pandas as pd
+        from sklearn.linear_model import LogisticRegression
+        import pickle
+
+        data = {
+            'StudyHours': [1, 2, 3, 4, 5],
+            'Attendance': [60, 65, 70, 80, 90],
+            'Result': [0, 0, 0, 1, 1]
+        }
+
+        df = pd.DataFrame(data)
+
+        X = df[['StudyHours', 'Attendance']]
+        y = df['Result']
+
+        model = LogisticRegression()
+        model.fit(X, y)
+
+        pickle.dump(model, open("model.pkl", "wb"))
+        print("Model trained and saved!")                 
+
+        # This file run once only
+
+    app.py
+        from flask import Flask, render_template, request
+        import pickle
+        import pandas as pd
+
+        app = Flask(__name__)
+        model = pickle.load(open("model.pkl", "rb"))
+
+        @app.route("/", methods=["GET", "POST"])
+        def index():
+            prediction = None
+
+            if request.method == "POST":
+                study_hours = int(request.form["study_hours"])
+                attendance = int(request.form["attendance"])
+
+                input_df = pd.DataFrame({
+                    'StudyHours': [study_hours],
+                    'Attendance': [attendance]
+                })
+
+                 result = model.predict(input_df)[0]
+                 prediction = "PASS" if result == 1 else "FAIL"
+
+            return render_template("index.html", prediction=prediction)
+        
+        if __name__ = "__main__":
+            app.run(debug=True)
+        
+    templates/index.html
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Student Result Prediction</title>
+        </head>
+        <body>
+            <h2>Student Result Predictor</h2>
+
+            <form method="POST">
+                Study Hours: <input type="number" name="study_hours"><br><br>
+                Attendance: <input type="number" name="attendance"><br><br>
+                <button type="submit">Predict</button>
+            </form>
+
+            {% if prediction %}
+                <h3>Result: {{ prediction }}</h3>
+            {% endif %}
+        </body>
+        </html>
+
+
+    Part - Push to GitHub
+        git init
+        git add .
+        git commit -m "ML FALSK AZURE APP"
+        git branch -M main
+        git remote add origin https://github.com/USERNAME/ml-flask-azure.git
+        git push -u origin main
+    
+    Azure Development
+    
+
+
+
+

@@ -1,0 +1,121 @@
+AD Backup and Restore
+
+Learning Objectives
+    Understand why AD backup is critical
+    Understand System state Backup
+    Learn different restore types
+    Perform backup step-by-step
+    Perform restore
+    Understand disaster recovery
+
+If Domain Controller crashes
+Users can not login...
+What will you do ?
+
+Restore backup.
+
+What is AD Backup ?
+    AD database file NTDS.dit
+
+    it stores:
+        Users
+        Groups
+        Computers
+        Password hashes
+        Policies
+
+        If corrupted - entire domain affected
+
+    What is System State Backup ?
+        System State includes?
+
+        AD database
+        SYSVOL folder
+        Registry
+        Boot files
+        COM+
+
+    You do NOT backup only NTDS.dit manually
+    You backup System State
+
+Types of Restore
+    Non-Authoritative Restore
+        Used when one DC failed others are healthy
+    
+    After restore: it updates automatically from other DCs
+
+
+Authoritative Restore
+    used when you accidently delete object (OU, user, group)
+    Restore and mark as Authoritative
+    It overwrites other DC  copies
+
+Full Server Restore
+    Entire server crashed
+    You reinstall windows->Restore system state
+
+
+
+Install Windows Server Backup Feature
+    Open Server Manager
+    Add Roles and Features
+    Features
+    Select: Windows Server backup
+    Click Install
+
+Take System State Backup (GUI Method)    
+    Open: windows server backup
+    Local Backup
+    Backup Once
+    Choose: different options -> Next
+    Select Custom - Add items
+    Select: System State -> OK
+    Choose: Backup to Local Driver NOT C:
+        Drive D:
+
+    Click Backup
+
+    Wait for completion
+
+
+Go to Backup location
+    Backup folder
+
+
+Backup using powershell
+    Open powershell as Administrator
+        Install-WindowsFeature Windows-Server-Backup
+
+    Then:
+        wbadmin start systemstatebackup -backuptarget:D:
+
+
+Non-Authoritative Restore
+    in Directory Services Restore Mode (DSRM)
+
+    Restart Server
+    Press F8
+    Choose: Directory Services Restore Mode
+    Login using DSRM password
+    Open CMD    : wbadmin start systemstaterecovery
+
+    After restore: Reboot normally
+    Server will sync from other DC.
+
+Authoritative Restore
+    After restoring in DSRM:
+
+    Open:
+        ntdsutil
+
+    Then:
+        activate instance ntds
+        authoritative restore
+        restore object "CN=HR,OU=Departments,DC=company,DC=com"
+
+    This marks object authoritative.
+
+Install Windows Server Backup
+Take System State backup
+Note backup location
+Explain difference between authoritative & non-authoritative restore

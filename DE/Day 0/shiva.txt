@@ -1,0 +1,32 @@
+PySpark, Databricks, Python, Azure, Kafka, Docker, Kubernetes and PowerBi
+
+Learning Objectives
+    Big Data and Data Engineering
+    PySpark and Databricks
+    Azure cloud
+    Power BI
+
+Python is the base programming language
+PySpark helps process huge data fast
+Databricks makes Spark easy to use
+Azure provides cloud infrastructure
+Kafka handles real-time streaming data
+Docker & Kubernetes manage deployments
+Power BI turns data into insights
+
+Module 1: Python for Data
+Module 2: PySpark
+Module 3: Databricks
+Module 4: Azure Cloud
+Module 5: Kafka
+Module 6: Docker & Kubernetes
+Module 7: Power BI
+
+
+
+
+
+
+
+
+

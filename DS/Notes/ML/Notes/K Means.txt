@@ -1,0 +1,70 @@
+K-Means Clustering
+
+Learning Objectives
+    Understand what clustering is
+    What K-Means algorithm does
+    Where K-Means is used in real-life
+    Implement K-Means model
+
+e-commerce website, thousands of customers visit,
+    who is average spender
+    who is premium customer
+    who is budget buyer
+
+    No label's are given
+
+    You want to group similar customers together automatically
+
+    This is where K-Means clustering is used.
+
+What is K-Means?
+    K-Means is an unsupervised learning algorithm that groups similar data points.
+
+    No output column
+    No pass/fail
+    Model finds patterns by itself
+
+    K -> Number of groups
+    Cluster -> Group of similar data
+    Centroid -> Center of a cluster
+    Iteration -> Repeating steps until stable
+
+    Choose number of clusters (K)
+    Randomly place K centroids
+    Assign each point to nearest centroid
+    Move centroids to center
+    Repeat until centroids don't move
+
+ Group Customers based on Annual Income, Spending Score
+
+ Import Libraries
+    import pandas as pd
+    import matplotlib.pyplot as plt
+    from sklearn.cluster import KMeans
+
+    data = {
+        'AnnualIncome':[15,16, 17, 18, 19, 30, 35, 40, 45, 50 ],
+        'SpendingScore':[39, 81, 6, 77, 40, 60, 65, 70, 20, 90 ]
+    }       
+
+    df = pd.DataFrame(data)
+    print(df)
+
+    kmeans = KMeans(n_clusters=3, random_state=42)
+
+    # create 3 groups
+
+    kmeans.fit(df)
+
+    df['Cluster'] = kmeans.labels_
+    print(df)
+
+    # c=df['Cluster'] ? colors points based on their cluster number
+    plt.scatter(df['AnnualIncome'], df['SpendingScore'], c=df['Cluster'])
+    plt.xlabel("Annual Income")
+    plt.ylabel("Spending Score")
+    plt.title("Customer Segmentation using K-Means")
+    plt.show()
+
+    # different colors = different clusters
+

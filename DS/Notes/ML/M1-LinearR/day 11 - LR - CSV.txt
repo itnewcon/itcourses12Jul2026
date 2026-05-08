@@ -1,0 +1,113 @@
+Single input LR - CSV DataFrame
+    we load existing data from a CSV file
+    convert it into pandas DataFrame
+    train a single Input LR model
+
+    data usually comes from files.
+
+Learning Objectives
+    Load Data from a CSV file.
+    Convert CSV data into a pandas DF  
+        
+    Indentify features and target columns
+    Train a single input LR model
+    predict house price for a new input value
+
+Create a file - CSV
+    Area,Price
+    500,30
+    800,50
+    1000,65
+    1200,80
+    1500,100
+
+Create a file - CSV
+    Area,Bedrooms,Age,Price
+    800,2,10,50
+    1000,2,8,65
+    1200,3,5,80
+    1500,3,3,100
+    1800,4,1,130        
+
+Example:
+
+    import pandas as pd
+    from sklearn.linear_model import LinearRegression
+
+    df = pd.read_csv("single_input_hourse_price.csv")
+
+    print("Dataset from CSV file.")
+    print(df)
+
+    X = df[["Area"]]
+    y = df["Price"]  # Output Target
+
+    model = LinearRegression()
+    model.fit(X,y)
+
+    print(X, y)
+
+    print("\n Model training completed")
+
+    print("\n Predict price fornew House")
+    new_area = [[1100]]
+    prediction = model.predict(new_area)
+
+    print("\nPrediction Result")
+    print("Predicted house price for 1100 sqft",prediction[0]," $")
+
+Summary:
+    Data is loaded from a CSV file
+    One input feature -> Simple LinearRegression
+    Pandas makes file handling easy
+    Model learns from past data and predicts new values.
+    This is the firstreal ML workflow
+
+
+
+Visualize
+    import matplotlib.pyplot as plt
+
+    plt.scatter(df[],df[])
+    plt.xlabel("")
+    plt.ylabel("")
+    plt.title("House ...")
+    plt.show()
+
+
+
+features = ["Area", "Bedrooms", "Age"]
+
+for x in features:
+    plt.scatter(df[x], y)
+
+    plt.title(f"{x} vs Price")
+
+
+
+Problem Statement
+    A company wants to predict an employee’s annual salary based on:
+        Years of Experience
+        Education Level
+        Age
+
+
+    Your task is to:
+        Load the dataset
+        Visualize the relationship between each feature and salary
+        Train a Multiple Linear Regression model
+        Predict the salary for a new employee
+
+employee_salary_dataset.csv
+Experience,Education_Level,Age,Salary
+1,1,22,30000
+2,1,24,35000
+3,2,26,42000
+4,2,28,50000
+5,3,30,60000
+6,3,32,68000
+7,3,34,75000
+8,4,36,85000
+9,4,38,95000
+10,4,40,110000
+

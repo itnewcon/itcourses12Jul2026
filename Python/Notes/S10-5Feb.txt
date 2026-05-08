@@ -1,0 +1,28 @@
+a function is defined using the def keyword followed by a function name and parentheses
+
+myfun.py
+def my_function():
+    print("Hello")
+
+my_function()
+my_function()
+my_function()
+
+
+python myfun.py
+
+it creates a function named my_function,
+
+def add():
+    a = int ( input("Enter number1: ") )
+    b = int ( input("Enter number1: ") )
+    print(f" Addition of {a} and {b} is {a+b} ")
+
+
+def sub():
+    a = int ( input("Enter number1: ") )
+    b = int ( input("Enter number1: ") )
+    print(f" Subtractuib of {a} and {b} is {a-b} ")
+
+add()
+sub()

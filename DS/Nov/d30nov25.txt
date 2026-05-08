@@ -1,0 +1,305 @@
+Chi-Square Test
+ANOVA (Analysis of Variance)
+Confidence Intervals 
+Confidence Levels
+
+Part 1:
+    we explored Z-test and t-test - used numerical data
+
+    not all data in real life is numerical,
+
+    sometimes we deal with:
+        Categories
+        groups
+        Brands
+        Colors
+        Yes/No
+        Male/Female
+
+        we want to compare 3 or more groups means we use ANOVA
+
+        when we want to estimate a population witha a range - we use Confidence Intervals
+
+
+    Chi-Square Test
+        categorical data, not numbers
+
+        is there a relationship between two categories ?
+        are two things Independent or connected ?
+        do observed counts match expected counts ?
+
+        Chi-square tells us whether categories are dependent or Independent
+
+    Shopping mall wants to know:
+
+    does gender influence product choice ?
+
+    gender      shoes           watches
+    Male        40              60
+    Female      70              30
+
+    chi square helps answers:
+        is gender related to product preference?
+        is it just random ?
+
+
+
+When to use Chi-Square ?
+    Data is categorical - gender, yes/no, action/comedy/drama
+    you have frequencies (counts) - Apple: 150
+    you want to test independence - is smoker relates to lung disease
+    sample size is reasonably large. 
+
+
+is Chi-square used for numerica data?
+    No
+
+if we want to check if students prefere Android / iPhone based on gender, which test ?
+    Chi-square test
+
+Chi-Square = Categorical data
+it tests relationships between categories
+it tells us 2 things are independent or connected
+
+
+
+1. What is the Chi-square test used for ?
+2. When shoud you not use the Chi-square test ?
+3. What are the 2 maiin types of Chi-square tests ?
+    Chi-square test of independence
+    chi-square goodness of fit test 
+4. What does "significant" chi-square result mean ?
+    the categories are NOT independent
+    there is a relationship or assication between them
+
+    if gender and product preference are significant, it means preference depends on gender.
+
+5. Why do we need expected frequencies in the Chi-square test ?
+    what we observed vs we expected
+
+    difference helps determine if the relationship is real or just random.
+
+ANOVA (Analysis of Variance)
+    helps compare more than two groups.
+
+    if Z-test compares one group
+    t-test compares two groups,
+    ANOVA compares 3+ grouops.
+
+    do these groups have different means ?
+
+    3 different average marks ?
+    3 brands of soap last the same number days ?
+    do 3 ads generate different sales ?
+
+    Example:
+        principal wants to check:
+
+        3 teachers teach differently ?
+
+        A = 75
+        B = 82
+        C = 60
+
+        are these differences real ?
+        are they due to random chance ?       
+
+When do we use ANOVA ?
+    comparing 3+ group means
+    Data is numerical
+    groups are independent
+    variances are roughly equal
+
+    ANOVA is like a master tool for multi-group comparison.
+
+    3 chefs cooking hakka noodles.
+        whose tastes significantly different ?
+        you can't compare chef 1 and 2, then 2 and 3 separately
+
+        ANOVA handles all 3 chefs at once.
+
+
+    compare avg salary of IT, Non-IT and Govt. employees, which test ?
+    ANOVA
+
+    Can ANOVA compare two groups ?
+    Yes, but t-test is simpler for 2 groups.
+
+
+    1. What is the main purpose of ANOVA?
+    2. Why do we use ANOVA instead of multiple t-tests 
+        when comparing more than two groups?
+    3. When should ANOVA not be used ?
+        not numerical data
+        groups are dependent
+        variances across groups are highly unequal
+        sample sizes are extremely small
+
+    4. What does a significant ANOVA result tell you?
+        at least one group mean is different from the others.
+
+    5. Give a real-life example where ANOVA is the correct test.
+
+
+
+1. Chi-square test is primarily used for which type of data?
+    A. Numerical (continuous)
+    B. Categorical
+    C. Time series
+    D. Ratio data
+
+2. Which Chi-square test checks if two categorical variables are related?
+    A. Goodness-of-fit test
+    B. Test of independence
+    C. t-test
+    D. ANOVA
+
+3. When should the Chi-square test NOT be used?
+    A. When data is categorical
+    B. When sample size is large
+    C. When expected cell count is less than 5
+    D. When comparing two groups
+
+4. ANOVA is used to compare:
+    A. One group mean
+    B. Two group means
+    C. Three or more group means
+    D. Variances only
+
+5. ANOVA assumes that the data is:
+    A. Categorical
+    B. Numerical and normally distributed
+    C. Time-based
+    D. Ordinal
+
+6. If ANOVA gives a significant p-value, what does it mean?
+A. All group means are equal
+B. At least one group mean is different
+C. Groups are perfectly correlated
+D. Data is categorical
+
+7. Why not use multiple t-tests instead of ANOVA?
+A. t-tests are too easy
+B. t-tests require more assumptions
+C. Multiple t-tests increase Type I error
+D. ANOVA is always better
+
+8. Which of the following is a correct real-life example for Chi-square?
+A. Comparing the average salary between 3 departments
+B. Checking if age affects voting preference
+C. Comparing the mean height of 4 athletes
+D. Testing if three fertilizers give different crop yields
+
+9. Which test compares observed vs. expected frequencies?
+A. ANOVA
+B. t-test
+C. Chi-square goodness-of-fit
+D. Regression analysis
+
+10. ANOVA requires which of the following conditions?
+A. Data must be categorical
+B. Groups must be independent
+C. Groups must be paired
+D. Expected frequencies must be ≥ 5
+
+
+
+
+
+
+Confidence Intervals ? CI
+a range where the true population is expected to lie.
+with a certain Confidence level
+
+survey says:
+
+avg height = 165 cm
+confidence interval = 165 +- 3
+confidence level = 95%
+
+we are 95% confident the true avg height is between 162 and 168
+
+CI is probability that our interval contains the true population value.
+
+90% 
+95%
+99%
+
+Higher confidence = wider interval
+
+
+Shootin arrows at a target.
+
+each arrow = an interval
+center of target = true mean
+
+if you shoot many arrows:
+    95% of them will hit the region containing true target.
+    5% will miss.
+
+    this is the meaning of 95% CI.
+
+
+Why confidence interval matter ?
+    they give more information than a single number
+
+    avg salary = 35000
+
+    avg salary is between 33,000 and 37000 at confidence 95%
+
+    accuracy
+    reliability
+    margin of error
+
+    if CI is 60 +- 10 , what is the interval ?
+    ans: 50 to 70
+
+    which is wider: 95% confidence or 99% confidence ?
+    ans: 99%
+
+
+Confidence Level 
+
+  if we repeat this study 100 times, how many times will the interval capture
+  the true mean.
+
+  95% CI  95 out of 100 intervals capture true value.
+  99% CI  99 out of 100 intervals capture true value
+
+  HC = safer but wider.
+
+  240+-5
+  95% confidence
+
+  true value likely lies between 235 and 245
+
+
+Chi-square test
+    used for categorical data - checks dependency.
+
+ANOVA 
+    compares 3+ groups
+
+CI 
+    gives a range for the population mean.
+
+CL 
+    probability that the interval captures the true value.
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,62 @@
+We will create a simple dataset using Pandas and then split it into training and 
+testing data
+
+install venv
+activate
+pip install pandas scikit-learn
+
+
+Step 1: Import libraries
+    import pandas as pd
+    from sklearn.model_selection import train_test_split
+
+Step 2: Crate Simple DataFrame
+    data = {
+        "StudyHours": [1, 2, 3, 4, 5],
+        "Marks": [50, 55, 65, 70, 80]
+    }
+    
+    df = pd.DataFrame(data)
+    print(df)
+
+    Explanation:
+        StudyHours = Input (X)
+        Marks = Output (y)
+
+Step 3: Split input & output
+    X = df[["StudyHours"]]
+    y = df["Marks"]
+
+Step 4: Train-Test Split
+    X_train, X_test, y_train, y_test  = train_test_split( X, y, test_size=0.2, random_state=42)
+
+Step 5: Print Results
+    print("Training Data: ")
+    print(X_train)
+
+    print("Testing Data:")
+    print(X_test)
+
+    Explanation:
+
+        80% data → Training
+        20% data → Testing
+
+        Training data is used to teach the model
+        Testing data is used to check performance
+
+        You study using 8 questions (training)
+        Exam comes from 2 new questions (testing)
+
+        That is exactly how ML works
+
+Step 6: Predict
+    from sklearn.linear_model import LinearRegression
+
+    model = LinearRegression()
+    model.fit(X_train, y_train)
+
+    prediction = model.predict(X_test)
+    print("Predicted:",prediction)
+
+    print("Real answer: ", y_test)

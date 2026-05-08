@@ -1,0 +1,4 @@
+npx init -y
+npx install -D @playwright/test
+npx playwright install
+npx playwright test

@@ -1,0 +1,121 @@
+Primitive Data Types in JS
+    number
+    string
+    boolean
+    null      - empty, unknown value
+    undefined - no value 
+
+Type Coercion Basics
+    loosely typed, converts types automatically in many cases:
+
+    5   +  3.2 => 
+    int    float
+    5.0 +  3.2 => 8.2 float
+
+    "5" - 3 
+    5 - 3 => 2
+
+    "5" + 3 
+    "5" + "3" => 53
+
+    true + 1
+    boolean  number
+    1  +  1 => 2
+
+    false + 5
+    0   + 5 => 5
+
+    "3" - true
+     3  -  1 => 2
+
+     "3" + true
+     "3" + "true" => 3true
+
+    console.log("5" - 3 ); //  2 
+    console.log("5" + 3 ); //  53 ,    strings + joining values
+
+    console.log(true + 1); // 2  true means 1  false means 0
+    console.log(false + 5); // 5
+    console.log("3" - true); // 2 
+    console.log("3" + true); // 3true
+
+
+Lets declare variables and check their types using typeof
+
+    let age = 30;
+    console.log(typeof age);   // number
+
+    const name = "Harendra";
+    console.log(typeof name);  // string
+
+"5" + 3  -> try to make sense of it     53
+"5" - 2  -> try to make sense of it     5-2 => 3
+JS converts values automatically - loosely typed means
+
+3 + 2.1 
+float ans = 3.0 + 2.1 => 5.1 float
+
+
++    add
++    join
+
+
+
+What is JavaScript, and where is it commonly used?
+    client side to make web page interactive
+    node.js -> used on the server side
+
+What is the difference between var, let, and const?
+
+
+What is the difference == and === ?
+    "5" == 5     true   
+    "5" === 5    false 
+
+    Knowledge:
+        if("5" === 5)
+        {
+            console.log("Values match");
+        }else{
+            console.log("Values match but not type");
+        }
+
+Write a simple JS program using Conditionals print grade based on the score
+
+    >  greater sign
+    <  smaller sign
+
+    Example 1: Find Greater
+        let x = 10;
+        let y = 50;
+
+        if( x > y )
+        {
+            console.log("X is Greater");
+        }else{
+            Console.log("Y is Greater");
+        }
+
+   > 90  excellent
+   > 60  good
+   rest  needs improvement
+
+    Example 2:
+        let marks = 55;
+
+        if(marks > 90)
+        {
+            console.log("Excellent")
+        }else if( marks>60)
+        {
+            console.log("Good")
+        }else
+        {
+            console.log("Needs improvement")
+        }
+
+
+
+
+
+

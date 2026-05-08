@@ -1,0 +1,133 @@
+Weak Learner is a model that performs just slightly better than random guessing
+
+Small Decision Trees (depth=1)
+
+if random guessing accuracy is 50%
+a weak leraner may achieve 60%
+
+
+Sequential Learning
+    models are trained independently, boosting trains models one after another
+
+    Model 1 -> Makes predictions
+        Find Errors
+
+    Model 2 focusses on those errors
+
+    Model 3 focusses on remaining errors
+
+    Combine all models
+
+    Each model learns from previous mistakes
+
+AdaBoost algorithm
+    AdaBoost stands for Adaptive Boosting
+
+    Give higher importance to misclassified samples
+
+    Start with equal weights for all samples
+        Data points -> Equal importance
+
+    Train first weak learner
+
+    Identify misclassified points from first weak learner
+
+    Increase their weights
+    
+    Train next learner focussing on those difficult samples
+
+    repeat
+    
+    Combine all learners with weighted voting
+
+    Final model = weighted sum of weak learners
+
+AdaBoost Learning
+    Sample
+    A           1       Correct
+    B           1       Correct
+    C           0       Wrong
+
+    C was misclassified
+
+    Next model:
+        Weight(C)
+
+    Next learner focusses more on C
+
+
+Learning Rate Concept
+    learning rate controls how much each new learner contributes
+        learning_rate
+
+    1.0     strong influence
+    0.5     moderate
+    0.1     slow learning
+
+    Lower learning rate:
+        more stable
+        requires more learners
+
+
+data = load_iris()
+X = data.data
+y = data.target
+
+X_train,X_test,y_train,y_test = train_test_split(X,y,test_size=0.2)
+
+base_model = DecisionTreeClassifier(max_depth=1)
+
+ada = AdaBoostClassifier(
+    estimator=base_model,  # Weak learner
+    n_estimators=50,       # number of learners
+    learning_rate=1.0      # influence of each learner
+)
+
+ada.fit(X_train, y_train)
+print("AdaBoost Accuracy:", ada.score(X_test, y_test))
+
+Random Fores vs AdaBoost
+                    RF      AdaBoost
+Learning types    Parallel  Sequential
+focusses        Reduce Variance Reduce bias
+Data sampling   Boostrap sampling   weighted samples
+Error Handling  independent trees   Focus on misclassified samples
+Overfitting     Lower       Can overfit if too many estimators
+
+
+from sklearn.ensemble import RandomForestClassifier
+
+rf = RandomForestClassifier(n_estimators=100)
+rf.fit(X_train,y_train)
+
+print("Random Forest Accuracy:", rf.score(X_test,y_test))
+print("AdaBoost Accuracy:", ada.score(X_test,y_test))
+
+Typical result:
+
+Model	Accuracy
+Decision Tree	90%
+Random Forest	96%
+AdaBoost	95–97%
+
+Visualization:
+
+Boosting Concept:
+Dataset
+   ↓
+Weak Learner 1
+   ↓
+Increase weights of mistakes
+   ↓
+Weak Learner 2
+   ↓
+Increase weights again
+   ↓
+Weak Learner 3
+   ↓
+Combine predictions
+
+Advantages:
+    Improves weak models
+    Good for classification problems
+    Works well with simple learners

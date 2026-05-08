@@ -1,0 +1,143 @@
+STEP 1 – Load Data into Power BI
+    * Open Power BI Desktop
+    * Click Home → Get Data → Excel
+    * Select sales_practice.xlsx
+    * Click Load
+
+STEP 2 – Create KPI Measures
+    Go to Modeling → New Measure
+
+    1. Total Sales
+        Total Sales = SUM(sales_data[Sales])
+    2. Total Profit
+        Total Profit = SUM(sales_data[Profit])
+    3. Total Orders
+        Total Orders = COUNT(sales_data[Order_ID])
+
+STEP 3 – Create KPI Cards
+    Click Card Visual
+    Drag:
+        Total Sales
+
+    > Repeat for:
+        Total Profit
+        Total Orders
+
+    Now you have 3 KPI Cards
+
+STEP 4 – Create Charts
+    1 Bar Chart – Sales by City
+        Insert → Bar Chart
+        Drag:
+            City → Axis
+            Sales → Values
+
+        > Shows: Which city performs best
+
+    2 Pie Chart – Sales by Category
+        Insert → Pie Chart
+        Drag:
+            Category → Legend
+            Sales → Values
+
+        > Shows: Electronics vs Furniture contribution
+
+    3 Line Chart – Sales Trend
+        Insert → Line Chart
+        Drag:
+            Date → Axis
+            Sales → Values
+
+        > Shows: Growth over time
+
+STEP 5 – Add Slicers (Filters)
+    City Slicer
+        Insert → Slicer
+        Drag:
+            City
+    Date Slicer
+        Insert → Slicer
+        Drag:
+            Date
+
+        Now test:
+            Click Pune
+            Entire dashboard updates
+
+STEP 6 – Professional Layout
+    Arrange like this:
+        ------------------------------------------------
+        |  Total Sales | Total Profit | Total Orders    |
+        ------------------------------------------------
+        |   Bar Chart          |     Pie Chart         |
+        ------------------------------------------------
+        |            Line Chart (Trend)                |
+        ------------------------------------------------
+        |  Slicers (Left Side)                         |
+        ------------------------------------------------
+
+STEP 7 – Make it LOOK PROFESSIONAL
+    Formatting Tips (Real Company Level)
+        1. Colors
+        Sales → Blue
+        Profit → Green
+        Loss → Red (if any)
+
+        2. Titles
+            Rename visuals:
+                “Sales by City”
+                “Category Distribution”
+                “Sales Trend Over Time”
+
+        3. Background
+            Light grey or white
+            Avoid too many colors 
+
+        4. Alignment
+            Select visuals → Format → Align → Make equal spacing
+
+STEP 8 – Add Business Thinking
+
+    Now think like a manager
+        Ask questions:
+            Which city gives highest sales?
+            Which category is most profitable?
+            Are sales increasing or decreasing?
+
+    Your dashboard should answer in 10 seconds
+
+
+STEP 9 – Add Advanced Touch
+    Profit Margin Measure
+        Profit Margin = DIVIDE([Total Profit], [Total Sales])
+        Add Card → Show %
+
+FINAL OUTPUT (What You Built)
+
+    > KPI Cards
+    > Interactive Charts
+    > Filters (Slicers)
+    > Business Insights
+    > Clean Layout
+
+ 
+Assignment (Real Practice)
+    Do this yourself:
+        * Task 1
+            Add new column in Excel: Region (West, North)
+
+        * Task 2
+            Add: Region Slicer
+
+        * Task 3
+            Create: Sales by Product Chart
+
+
+Real Job Insight
+    In companies, dashboards are used for:
+
+    Daily review meetings
+    CEO decision-making
+    Sales performance tracking
+
+    What you built = Entry-level Data Analyst Project

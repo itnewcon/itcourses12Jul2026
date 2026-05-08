@@ -1,0 +1,149 @@
+Learning Objectives
+    How to handle tasks that take time (like loading data).
+    How to catch and fix errors like a pro
+
+you are building an app that fetches weather data.
+it takes 2 seconds. we don't want app to freeze
+
+Callbacks
+    you order pizza. you give your number and ask them to call back when it ready.
+
+    What is a Callback?  
+        A callback is a function passed into another function 
+        to run after something else finishes.
+
+        //callme.js
+        // node callme.js
+        
+        function pizza(name,  callback)
+        {
+            console.log("Your pizza is ready ", name);
+            callback();
+        }
+
+        function callMe()
+        {
+            console.log("Thanks for calling...");
+        }
+
+        function dontcallMe()
+        {
+            console.log("Delivery at door step...");
+        }
+
+        pizza("Medium", callMe )
+        pizza("Large", dontcallMe )
+
+        /*
+        PS C:\vat\StudentsWorkspace\courses\PlaywrightJS\D4-AdvJS\code> node .\callback.js
+        Your pizza is ready  Medium
+        Thanks for calling...
+        */
+
+        callMe is passes as a callBack to pizza, it runs after the pizza
+
+
+Promises:
+    A promise is like ordering on Amazon
+    it says 'Your item will arrive'. 
+    It may succeed or fail, but you’ll be notified.
+
+    
+    //promise.js
+        let myPromise = new Promise( 
+            (resolve, reject) => {
+                let success = false;
+                if (success) {
+                        resolve("Order delivered!");
+                } else {
+                        reject("Delivery failed.");
+                }
+            }
+        );
+
+        myPromise
+            .then(response => console.log(response))
+            .catch(error => console.log(error))
+
+        /*
+        PS C:\vat\StudentsWorkspace\courses\PlaywrightJS\D4-AdvJS\code> node promise.js
+        Order delivered!
+        */
+
+        resolve() means success.
+        reject() means failure.
+
+        .then() handles success, 
+        .catch() handles errors.
+
+    //promisetimeout.js
+        let myPromise = new Promise( 
+            (resolve, reject)  =>
+            {
+                setTimeout(  
+                        ()=>{ resolve("Task Complete"); } 
+                    , 5000 );
+            }
+        );
+
+        myPromise
+            .then( message => {
+                console.log(message);
+            })
+            .catch(
+                error => {
+                    console.log(error);
+                }
+            );
+        /*
+        PS C:\vat\StudentsWorkspace\courses\PlaywrightJS\D4-AdvJS\code> node .\primisetimeout.js
+        Task Complete
+        */
+
+        setTimeout() is used to simulate a delay.
+        After 3 seconds, the resolve() function is called.
+        then() waits for the promise to be resolved and logs the message.
+
+
+
+async/await
+    You tell your app: 'Wait here until the job is done, then move on.
+    //asyncawait.js
+        function wait(ms)
+        {
+            return new Promise( resolve => setTimeout( resolve , ms )   );
+        }
+
+        async function runTask(){
+            console.log("Starting task...");
+            await wait(3000);
+            console.log("Task finished after 3 seconds...");
+        }
+
+        runTask();
+
+        /*
+            PS C:\vat\StudentsWorkspace\courses\PlaywrightJS\D4-AdvJS\code> node .\ayncwait.js
+            Starting task...
+            Task finished after 3 seconds...
+        */
+    
+
+
+
+
+
+
+
+        async makes a function asynchronous.
+        await pauses execution until the Promise is resolved.
+
+        This creates a promise that waits for ms milliseconds.
+        setTimeout is used to delay for a certain time.
+        resolve tells the promise it’s done waiting.
+
+        async means this function can pause using await.
+        await wait(2000) pauses the function for 3 seconds.
+
+
+

@@ -1,0 +1,31 @@
+forEach()
+      //                             x
+let colors = ["red","green","blue"];
+
+colors.forEach( x => console.log("Color:",x) )
+
+
+Print number 1 to 10 using for and while
+
+for( let x = 1; x < 11; x++ )
+{
+    console.log(x);
+}
+
+ let x = 1;
+ while(x < 11)
+ {
+    console.log(x);
+    x++;
+ }
+
+
+let items = ["pen", "pencil", "eraser"];
+items.forEach(  x => 
+    { 
+        console.log(x)
+    }
+);
+
+forEach() is great for working with arrays—it automatically 
+gives you each item one by one    

@@ -1,0 +1,315 @@
+PHASE 1: Python Foundation - Session 1 to 10
+    Day 1 Introduction to Data Science & Python Setup
+        Theory
+            What is Data Science?
+            DS Lifecycle
+            AI vs ML vs Data Science
+            Installing Python, Anaconda, VS Code
+            Jupyter Notebook basics
+
+        Hands-on
+            Install Python & Anaconda
+            Run first Python program
+            Create Jupyter notebook
+            Print statements & comments
+
+        Assignment
+            Write a short note: AI vs ML vs DS
+            Create 5 basic Python programs
+
+
+
+
+
+    Day 2 Variables & Data Types
+
+        Theory
+
+        int, float, string, bool
+
+        Type conversion
+
+        User input
+
+        🛠 Hands-on
+
+        Create calculator
+
+        Swap two numbers
+
+        Temperature converter
+
+        Assignment
+
+        Build simple student marks program
+
+    Day 3 Operators & Conditional Statements
+
+        Theory
+
+        Arithmetic operators
+
+        Comparison operators
+
+        if, elif, else
+
+        🛠 Hands-on
+
+        Even/Odd checker
+
+        Grade calculator
+
+        Voting eligibility
+
+        Assignment
+
+        ATM mini simulation
+
+    Day 4 Loops
+
+        Theory
+
+        for loop
+
+        while loop
+
+        break & continue
+
+        🛠 Hands-on
+
+        Multiplication table
+
+        Factorial program
+
+        Fibonacci series
+
+        Assignment
+
+        Number guessing game
+
+    Day 5 Data Structures
+
+        Theory
+
+        List
+
+        Tuple
+
+        Set
+
+        Dictionary
+
+        🛠 Hands-on
+
+        Student database using dictionary
+
+        List operations
+
+        Assignment
+
+        Mini contact book
+
+    Day 6 Functions
+
+        Theory
+
+        Function definition
+
+        Parameters
+
+        Return statement
+
+        Lambda
+
+        🛠 Hands-on
+
+        Calculator using functions
+
+        Prime number function
+
+        Assignment
+
+        Library management mini system
+
+    Day 7 File Handling & Exception Handling
+
+        Theory
+
+        Read/write file
+
+        try-except
+
+        finally
+
+        🛠 Hands-on
+
+        Write student data to file
+
+        Handle division errors
+
+        Assignment
+
+        Save & retrieve employee data
+
+    Day 8 OOP Basics
+
+        Theory
+
+        Class & Object
+
+        Constructor
+
+        Inheritance
+
+        🛠 Hands-on
+
+        Create Bank Account class
+
+        Assignment
+
+        Build simple school management class
+
+    Day 9 Mini Project
+
+        🛠 Hands-on
+
+        Student Management System (CLI based)
+
+        Assignment
+
+        Improve project with validation
+
+    Day 10 Python Interview + Revision
+
+        Theory
+
+        Important Python Interview Questions
+
+        🛠 Hands-on
+
+        Debugging practice
+
+        Assignment
+
+        20 MCQs
+
+
+PHASE 2: Data Analysis (Day 11–20)
+    Day 11 – NumPy Basics
+        Theory
+            Arrays
+            Indexing
+            Broadcasting
+
+        🛠 Hands-on
+            Create arrays
+            Mathematical operations
+
+        Assignment
+            Matrix calculations
+
+    Day 12 – Pandas Introduction
+        Theory
+            Series
+            DataFrame
+        🛠 Hands-on
+            Load CSV
+            Head(), Tail()
+            Describe()
+        Assignment
+            Analyze student dataset
+            
+    Day 13 – Data Cleaning
+
+        Theory
+
+        Missing values
+        Drop vs fillna
+        Duplicates
+
+        🛠 Hands-on
+
+        Clean messy dataset
+
+        Assignment
+
+        Clean real-world dataset
+    Day 14 – Data Aggregation
+
+        Theory
+
+        groupby
+        merge
+        join
+
+        🛠 Hands-on
+
+        Sales data analysis
+
+        Assignment
+
+        Regional sales summary
+    Day 15 – Visualization (Matplotlib)
+
+        Theory
+
+        Line chart
+        Bar chart
+        Histogram
+
+        🛠 Hands-on
+
+        Sales visualization
+
+        Assignment
+
+        Build sales report dashboard
+    Day 16 – Seaborn & EDA
+
+        Theory
+
+        Heatmap
+        Correlation
+        Pairplot
+
+        🛠 Hands-on
+
+        Exploratory Data Analysis
+
+        Assignment
+
+        EDA report PDF
+    Day 17 – Mini Data Analysis Project
+
+        🛠 Project:
+
+        Superstore Data Analysis
+
+        Assignment
+
+        Present insights
+    Day 18 – Statistics Basics
+
+        Theory
+
+        Mean, Median
+        Variance
+        Standard deviation
+
+        🛠 Hands-on
+        Calculate using Python
+        Assignment
+        Statistical analysis of dataset
+
+    Day 19 – Probability & Hypothesis Testing
+        Theory
+            Probability basics
+            Normal distribution
+            Hypothesis testing
+
+        🛠 Hands-on
+            A/B testing example
+            Assignment
+            Marketing experiment case study
+
+    Day 20 – Revision + Interview Questions

@@ -1,0 +1,140 @@
+Topic: Jupyter Notebooks for AI Development
+
+We have written Python programs using:
+    Basic scripts
+    Libraries like NumPy, Pandas, Matplotlib
+
+Now today, we are learning where AI developers actually write and experiment with their code.
+    This tool is not just an editor
+    It is a playground for AI experiments
+
+The tool is called Jupyter Notebook.
+
+Jupyter Notebooks for AI Development
+
+Part 1 - Learning Objectives
+
+    By the end of this session, you will:
+        Understand what Jupyter Notebook is
+        Know why AI engineers prefer it
+        Learn how to use cells
+        Write and run AI code interactively
+        Combine code, text, and visuals together
+
+Part 2 - What is Jupyter Notebook?
+    Do scientists write everything at once or experiment step by step? They experiement.
+
+    Jupyter Notebook allows step-by-step execution and experimentation
+
+    Jupyter Notebook is an interactive environment where we can write 
+    code, text, output, and graphs in one place.
+
+Part 3 - Why Jupyter is Perfect for AI
+    AI development is:
+        Experimental
+        Iterative
+        Visual
+        Jupyter supports all of this. 
+
+    Benefits:
+        Run code line by line
+        See output immediately
+        Add explanations using text
+        Visualize graphs inline
+
+    Would you prefer writing 500 lines of code and then running, or running step by step?
+    Step by step.
+
+
+Prerquisites(one time only)
+    Python installed
+    VSCode installed
+    VSCode extensions installed
+        Python
+        Jupyter
+
+VS Code will be installed - OK
+Python will be installed - OK
+Virtual environment (venv) will be created 
+Jupyter will run inside VS Code
+Correct Python interpreter + kernel will be selected
+
+Part 4 - Understanding Cells
+    Jupyter Notebook works with Cells.
+
+    Code Cell
+        Used to write Python code.
+            print("Hello AI")    
+
+        Markdown Cell
+
+            Used to write:
+                Headings
+                Notes
+                Explanations
+
+            Example:
+                ## This is a heading
+
+                This makes notebooks teaching-friendly
+
+
+Part 5 - Running Cells
+    Shift + Enter -> Run cell and move next
+    ctr + Enter -> Run cell only
+
+    Output appears below the cell
+
+Part 6 - AI Style Workflow in Jupyter
+    1. Import libraries
+    2. Load Dataset
+    3. Explore data
+    4. Clean data
+    5. Train Data
+    6. Visualize results
+
+    All inside one notebook.
+
+
+Part 7 - Running Cells
+    Order matters in Jupyter
+
+    if you run :
+        Cell 3 before Cell1 -> error
+        Always run from top to bottom
+
+Part 8 - Why AI Engineers Love Jupyter
+        Easy experimentation
+        Perfect for data analysis
+        Ideal for ML & DL
+        Great for presentations & demos        
+
+Part 9 - Real - World Usage
+    Google Colab [ go to google page -> search for "Google Colab" -> create a notebook ]
+    Kaggle notebooks
+    Research labs
+    Data Science teams
+
+Part 10 - Questions
+    Why do you think most AI developers are using Jupyter Notebook ?
+        clarity, visuals, stepwise execution.
+    
+Part 11 - Summary
+    Jupyter notebook is interactive
+    Combines code, text, and output
+    Ideal for AI experiments
+    Makes learning and debugging easy
+        
+
+    python -m venv venv
+    venv\Scripts\activate
+    pip install ipykernel notebook numpy pandas matplotlib scikit-learn
+    python -m ipykernel install --user --name venv --display-name "Python (venv)"
+
+    Restart VS Code → select kernel again.
+
+    VS Code has three separate things:
+    Python interpreter
+    Jupyter kernel
+    Installed packages
+    They must ALL point to the same venv, or cells won’t run.

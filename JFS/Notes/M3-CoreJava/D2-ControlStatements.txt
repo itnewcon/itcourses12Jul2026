@@ -1,0 +1,215 @@
+Java Control Statements (If-else, Loops, Switch)
+    Control statements in Java allow you to control the flow of execution in your programs. 
+    These statements help you make decisions, repeat actions, 
+    and execute different sections of code based on certain conditions.
+
+Part 1 - if-else statement
+    the if-else statement is used to execute a block of code only if a specified condition is true.
+
+    if(condition)
+    {
+        //
+        // if block / true block
+        //
+    }else
+    {
+        //
+        // else block / false block
+        //
+    }    
+
+    Example:
+        // IfElseDemo.java
+        public class IfElseDemo
+        {
+            public static void main(String[] args) {
+                int number = 0;
+
+                if (number > 0) {
+                    System.out.println("The number is positive.");
+                } else if (number < 0) {
+                    System.out.println("The number is negative.");
+                } else {
+                    System.out.println("The number is zero.");
+                }
+            }
+        }
+        /*
+        javac IfElseDemo.java  -> Compiles your source file and produce Bytecode file IfElseDemo.class
+        java -> Java Runtime (JVM) it will run .class file
+
+        Run:
+        PS C:\code> javac IfElseDemo.java
+        PS C:\code> java IfElseDemo
+        The number is zero.
+        */
+
+Part - 2 Loops in Java
+    Loops are used to repeat a block of code multiple times as long as a condition is satisfied.
+
+    For Loop
+        The for loop is used when the number of iterations is known beforehand.
+
+    x  x<5      x=0;  x < 5; x=x+1            
+    0  T            Do something
+                    Sit in a train, enjoy journey
+    1  T  
+    2  T
+    3  T
+    4  T
+    5  F
+            public class ForDemo {
+                public static void main(String[] args) {
+                    //  initialization;  condition;  increment/decrement
+                    for (int x = 1; x <= 5; x=x+1) {
+                            System.out.println("Iteration: " + x);
+                    }
+                }
+            }
+
+            /*
+            PS C:\code> javac .\ForDemo.java
+            PS C:\code> java ForDemo
+            Iteration: 1
+            Iteration: 2
+            Iteration: 3
+            Iteration: 4
+            Iteration: 5
+            */
+
+            The loop starts with x = 1.
+            It continues to loop as long as x <= 5.
+            After each iteration, x is incremented (x++).
+
+    While Loop
+        The while loop is used when you don't know how many times you'll loop,
+        but you know the condition that needs to be true for the loop to continue.
+
+        initialization;
+        while(condition)
+        {
+            // code to be executed
+            increment/decrement;
+        }
+
+        Example:
+            public class WhileDemo {
+                public static void main(String[] args) {
+                    // initialization; condition; increment/decrement
+                    int x = 1;
+                    while (x <= 5) {
+                        System.out.println("Iteration: " + x);
+                        x = x + 1;
+                    }
+                }
+            }
+            /*
+            PS C:\code> javac WhileDemo.java
+            PS C:\code> java WhileDemo
+            Iteration: 1
+            Iteration: 2
+            Iteration: 3
+            Iteration: 4
+            Iteration: 5
+            */
+
+    Do-While Loop
+        The do-while loop is similar to the while loop, 
+        but it guarantees that the code inside the loop will run at least once, 
+        even if the condition is false.
+
+        initialization
+        do{
+            // code to be executed
+        }while(condition);
+
+        public class DoWhileDemo {
+            public static void main(String[] args) {
+                int x = 1;
+                do{
+                    System.out.println("Iteration: " + x);
+                    x = x + 1;
+                }while(x<=5);
+            }
+        }
+
+        /*
+        PS C:\vat\StudentsWorkspace\courses\JFS\Notes\M3-CoreJava\code> java DoWhileDemo
+        Iteration: 1
+        Iteration: 2
+        Iteration: 3
+        Iteration: 4
+        Iteration: 5
+        */
+
+    Switch Statement
+        The switch statement is a multi-way branch statement.         
+        It's used when you have many possible options to check (like checking the value of an integer or string)
+
+        swithc(variable)
+        {
+            case value1:
+                        // code to execute  value1 == variable
+                        break;
+
+            case value2:
+                        // code to execute  value2 == variable
+                        break;
+
+            //more cases
+
+            default:
+                // code to execute if no case matches
+        }
+
+        public class SwitchDemo {
+            public static void main(String[] args) {
+                int day = 3;
+
+                switch(day)
+                {
+                    case 1:
+                            System.out.println("Monday");
+                            break;
+                    case 2:
+                        System.out.println("Tuesday");
+                        break;
+                    case 3:
+                        System.out.println("Wednesday");
+                        break;
+                    case 4:
+                        System.out.println("Thursday");
+                        break;
+                    case 5:
+                        System.out.println("Friday");
+                        break;
+                    case 6:
+                        System.out.println("Saturday");
+                        break;
+                    case 7:
+                        System.out.println("Sunday");
+                        break;
+                    default:
+                        System.out.println("Invalid day");
+
+                }
+            }
+        }
+
+        /*
+        PS C:\code> javac SwitchDemo.java
+        PS C:\code> java SwitchDemo
+        Wednesday
+
+        */
+
+        The switch statement checks the value of day.
+        Since day = 3, it prints "Wednesday".
+        The break statement ensures that the program doesn't fall through to the next case after finding a match.
+
+Summary:
+    If-Else: Used for evaluating conditions and making decisions. Can handle complex conditions involving &&, ||, etc.
+    Loops: Used for repetitive tasks. There are three types: for, while, and do-while.
+    Switch: Used for selecting one out of many blocks of code based on the value of a variable. It's more efficient when dealing with multiple possible conditions that compare a single variable to multiple values.
+
+    

@@ -1,0 +1,256 @@
+Netflix recommendations
+Google search results
+Fraud detection in banks
+Face recognition in mobile phones
+Self-driving cars
+
+Machine Learning is not just theory - it is real world problem solving using data
+
+Learning Objectives:
+    By the end of this today:
+        You will understand how machines learn from data
+        You will learn two major types of ML
+        You will see a real working ML example in Python
+        You will understand how ML is used in real life
+
+Part 2 - What is Machine Learning ?
+        ML is a method where computers learn patterns from data and make predictions or decisions
+        without being explicitly programmed.
+
+        Traditional Programming
+            Input + Rules => Output
+
+        Machine Learning
+            Input     + Output -> Machine learns Rules (itself) -> Prediction [ accuracy ]
+            Features    Target                                     
+            X           y
+
+            X 100 records -> split into 2 -> X_train, X_test
+
+            100 questions to prepare for the exam
+            20 questions in the live exam -> 100/100
+
+            100 for training
+            train   test
+            80      20 question for the exam
+
+            int the exam you have been given 20 questions [ unseen data to you ]
+            90% accuracy model
+            99% accuracy model
+
+    Where do you think ML is used in daily life ?
+        Netflix
+        Amazon recommendations
+        Email
+        Stock prediction
+        Medical diagnosis
+
+Part 3 - Syllabus
+    Session 1 - ML Foundations + Supervised Learning Basics
+        What is AI, ML, Deep Learning    
+        ML Workflow
+        Types of ML
+        Supervised Learning Introduction
+        Regression vs Classification
+
+        Dataset understanding
+
+    Session 2 - Supervised Learning Algorithms
+        Linear Regression
+        Logistic Regression
+        Model Training
+        Model Testing
+        Accuracy Concept
+
+        Linear Regression using Python
+
+    Session 3 - Unsupervised Learning
+        What is Unsupervised Learning
+        Clustering Concept
+        K-Means Concept
+
+        Customer Segmentation
+
+    Session 4 - Model Evaluation
+        Overfitting / Underfitting
+        Train Test Split
+        Basic Model Evaluation
+
+    
+Part 4 - Supervised vs Unsupervised Learning
+    picture of the cat - CAT
+    picture of the dog - DOG
+
+    Supervised Learning is when a model learns from labeled data
+        you give the model input data
+        and you also give the correct output (label)
+        the model learns the relationship between them.
+
+        Learning with a teacher who gives you answers.
+
+    Example 1: Email Spam Detection
+        You train a model with emails labeled
+            SPAM
+            NOT SPAM
+
+            The model learn patterns and can classify new emails
+
+    Example 2: House Price Prediction
+        Input:
+            Size
+            Location
+            Number of Bedrooms
+
+        Output :
+            Price   
+        
+        The model learns how features relate to price and predicts prices for new houses
+
+
+    Types of Supervised Learning
+        Regression -> Output -> Number
+
+        Classification -> Output -> Category
+
+
+Unsupervised Learning
+    Unsupervised learning is when a model learns from unlabeled data
+
+    That means:
+        you only give input data
+        No correct answers
+        The model finds patterns or groups on its own
+
+    
+    Example 1: Customer Segmentation
+        age
+        spending habits
+        location
+
+        The model groups customers into clusters/ segments
+            Budget buyers
+            Premium buyers
+            Occausional shoppers
+
+    Example 2: Clustering News Articles
+        You give many articles
+        The model groups them into:
+            Sports
+            Politics
+            Technology
+
+
+         
+     Supervised Learning -> A Teacher gives questions + correct answers
+     Unsupervised Learning -> You're given data and asked to find patterns yourself.
+
+
+
+
+What is Supervised Learning ?
+    SL type of ML where ?
+        We train a model using labeled data
+        each input has a correct output (label)
+        the model elarns the relationship between input -> output
+        it predicts outpus for new data
+
+    Types of SL
+
+    1. Classification (Predict Category)
+        Output is a class/ label
+            SPAM vs Not SPAM email
+            Disease: +ve or -ve
+            Loan: Approve or Reject
+            Image: Cat or Dog
+
+    2. Regression (Predict Number)  [ marks 0 - 100]
+        House Prediction
+        Stock Price Prediction
+        Salary Prediction
+        Temperature Forecasting
+
+
+
+House Price Prediction (Regression)
+    Size(sq.ft)     Price($)
+    1000            200000
+    1500            300000
+    2000            400000
+
+    predict price for a 1700 sq ft house.
+        350000
+        340000
+
+Why this is Supervised Learning ?
+    Input -> Size
+    Output -> Price
+    We already know the correct prices (labels)
+    model learns mapping: Size -> Price
+
+Pre-requisite 
+    download VSCode and Python    
+
+1. Create a project folder and open in VSCode
+2. Open terminal - Menu Terminal -> New Terminal
+3. Change directory to project
+    PS C:\vat\SW\CO\DS\Notes\ML> cd .\M1-LinearR\code\
+
+4. Install Python VENV
+    PS C:\vat\SW\CO\DS\Notes\ML\M1-LinearR\code> python -m venv venv
+
+5. Activate Virtual Environment
+    PS C:\vat\SW\CO\DS\Notes\ML\M1-LinearR\code> .\venv\Scripts\activate
+
+6. Install Required Libraries
+    python -m pip install pandas scikit-learn matplotlib
+
+7. Create model.py file in the project folder
+    import pandas as pd
+    from sklearn.linear_model import LinearRegression
+
+    # Create dataset
+    data = {
+        "size_sqft": [1000, 1500, 2000, 2500, 3000],
+        "price": [200000, 300000, 400000, 500000, 600000]
+    }
+
+    df = pd.DataFrame(data)
+    print(df)
+
+    X = df[["size_sqft"]]   # double brackets 2D, X features input
+    y = df["price"]     # Series 1D, y target output
+
+    # Train the Model
+    model = LinearRegression()
+    model.fit(X,y)
+
+    # x ? input
+    # y ? output
+    # m ? slope [ how much y changes when x increases by 1]
+    # m = 200  [ every 1 unit increases in x increase y by 200 ]
+    # b ? intercept [ the starting value of y when x = 0 ]
+    # model has learned price y =  m x + b 
+
+    # make prediction
+    new_size = pd.DataFrame({"size_sqft":[1700]})
+    predicted_price = model.predict(new_size)
+
+    print(f"Predicte Price for the house 1700 sqft is ", predicted_price[0], " $")
+    print("Slope (m) ", model.coef_[0])
+    print("Intercept (b) ", model.intercept_)
+
+    #Slope m meaning -> Each extra 1 sq.ft increases price of house by 200$
+
+8. Run the code
+    python model.py
+
+    (venv) PS C:\vat\SW\CO\DS\Notes\ML\M1-LinearR\code> python model.py
+        size_sqft   price
+        0       1000  200000
+        1       1500  300000
+        2       2000  400000
+        3       2500  500000
+        4       3000  600000
+        Predicte Price for the house 1700 sqft is  340000.0  $
+        Slope (m)  200.0
+        Intercept (b)  0.0

@@ -1,0 +1,158 @@
+Assignment 1 – Identify Data Types
+    Questions
+        Classify the following as:
+            Structured
+            Semi-Structured
+            Unstructured
+    Data	            Type
+    Excel Sheet	        ?
+    JSON API Response	?
+    MP4 Video	        ?
+    SQL Table	        ?
+    XML File	        ?
+    Email Message	    ?
+    CSV File	        ?
+    JPG Image	        ?
+
+
+
+
+
+
+
+
+
+
+
+
+Solution
+Data	Type
+Excel Sheet	Structured
+JSON API Response	Semi-Structured
+MP4 Video	Unstructured
+SQL Table	Structured
+XML File	Semi-Structured
+Email Message	Unstructured
+CSV File	Structured
+JPG Image	Unstructured    
+
+
+
+
+
+Assignment 2 – CSV Practice
+    Given CSV
+        emp_id,name,department,salary
+        101,Rahul,IT,65000
+        102,Sneha,HR,55000
+        103,Amit,Finance,70000
+    Questions
+        How many rows are present?
+        How many columns are present?
+        What is the salary of Amit?
+        Which department does Rahul belong to?
+        Is CSV structured or semi-structured?
+
+Solution
+    3 rows
+    4 columns
+    70000
+    IT
+    Structured
+
+
+Assignment 3 – JSON Practice
+    JSON Data
+        {
+        "emp_id": 101,
+        "name": "Rahul",
+        "department": "IT",
+        "salary": 65000,
+        "address": {
+            "city": "Pune",
+            "state": "Maharashtra"
+        }
+        }
+    Questions
+        What is the value of name?
+        Which key contains nested data?
+        Is JSON structured or semi-structured?
+        What is the city name?
+        What is the salary?
+
+Solution
+Rahul
+address
+Semi-structured
+Pune
+65000
+
+
+Assignment 5 – Match the Format
+    Match the following
+        Format	Purpose
+        CSV	    ?
+        JSON	?
+        Parquet	?
+        Avro	?
+
+    Options:
+        Streaming
+        APIs
+        Analytics
+        Simple tabular data
+
+Solution
+Format	    Purpose
+CSV	        Simple tabular data
+JSON	    APIs
+Parquet	    Analytics
+Avro	    Streaming
+
+
+Assignment 6 – Structured or Not
+    Questions
+        Identify whether the data is:
+            Structured
+            Semi-Structured
+            Unstructured
+
+        ? Bank transaction table
+        ? YouTube video
+        ? XML file
+        ? WhatsApp image
+        ? Customer API response
+        ? Excel sales report
+
+
+Solution
+    Structured
+    Unstructured
+    Semi-Structured
+    Unstructured
+    Semi-Structured
+    Structured
+
+
+Assignment 7 – SQL Practice
+
+Using SQL
+
+    SQL Table
+    CREATE TABLE employees(
+        emp_id INT PRIMARY KEY AUTO_INCREMENT,
+        name VARCHAR(20),
+        salary INT
+    );
+Questions
+    Table name?
+    Primary key column?
+    Which column stores text?
+    Which column stores numeric data?
+
+
+Solution
+    employees
+    emp_id
+    name
+    salary

@@ -1,0 +1,79 @@
+In this session we will understand.
+    What Gen AI and LLMs are 
+    How modern systems use RAG pipelines
+    How AI agents collaborate using MCP and A2A protocols
+    How companies build multi-agent AI systems
+    How we fine-tune smaller language models for real applications
+    and we will do a small hans-on practical
+
+Write code
+Generate reports
+Create marketing content
+Analyze documents
+Assist decision-making
+
+Modern companies need something more powerful than just chatbots
+
+They need AI systems that can reason, collaborate, and perform tasks automatically
+
+That is where Agentic AI systems come into play.
+
+What is Agentic AI ?
+    take actions autonomously to complete tasks
+
+    An AI busine assistant could:
+        Analyze documents
+        extract important insights
+        generate reports
+        schedule meetings 
+        send emails
+
+    All automatically
+    LancChain
+    LangGraph
+    AutoGen
+
+    it will help you build intelligent AI workflow and multi-agent systems
+
+    User Request -> AI Agent -> Tool Selection -> Data Retrieval -> Reasoning -> Action -> Response
+
+
+    from langchain.llms import OpenAI
+    from langchain.prompts import PromptTemplate
+    from lanchain.chains import LLMChain
+
+    llm = OpenAI(api_key="")
+
+    prompt = PromptTemplate(
+        input_variables=["topic"],
+        template=""
+    )
+
+    chain = LLMChain(llm = llm, prompt = prompt)
+    result = chain.run("Agentic AI")
+    print(result)
+
+
+    Plan tasks
+    Use tools
+    Collaborate with other agents
+    execute workflows automatically
+
+    crew = Crew(
+        agents = [ui_agent, db_agent, backend_agent]
+        tasks=[ui_task, db_task, backend_taks]
+    )
+
+    crew.kickoff()
+
+    python agents.py
+
+    # Create tasks for each agent
+    
+
+
+Multi-Agent Systems, MCP and A2A Protocols
+    multiple agents
+
+
+    Research Agent - 

@@ -1,0 +1,135 @@
+DT is a popular SLA used for classification and regression tasks.
+it mimics human decision-making by splitting data into branches based on feature values.
+leading to a final decision at the leaves.
+
+In a flowchart
+    node represents a feature
+    each branch represents a decision rule
+    each leaf represents an outcome or prediction.
+
+
+          Age < 30
+
+   Yes                    No
+income>70k         Don't Buy
+
+Yes     No
+Buy     Don't Buy
+
+
+Terms:
+    Gini Impurity  -   Measures how mixed the classes are. Lower is better
+    Entropy         -  Measures disorder. used to compute information gain
+    Information Gain - Reduction in entropy after a split. Higher is better.
+    Overfitting  - When the tree is too deep and fits noise in the data
+    Pruning   - Cutting back branches to prevent Overfitting.
+
+Advantage:
+    Easy to understand and interpret
+    No need for data normalization
+    Works for both classification and regression
+
+Disadvantage:
+    Can create very complex trees
+    Small changes in data can lead to different trees
+    Not as accurate as methods like Random Forest
+
+
+Use Cases:
+    Medical diagnosis
+    Fraud detection
+    Credit risk evaluation
+
+
+    Converting Data Dictionary to DF
+    Encoding Categorical variables.
+    Training the model
+    Making a prediction
+
+
+
+
+Topic Introduction
+    Shop owner selling computers
+        what is your age ?
+        what is your income ?
+        are you a student ?
+
+        based on these answers you decide:
+            will the customer buy a computer or not ?
+        
+    This is exactly how a decision tree works.
+
+    It asks questions
+    it follows branches
+    it reaches a final decision (yes/no)
+
+    DT are easiest ML models to understand.
+
+    Each node is question
+    Each branch is an answer
+    Each leaf is a final decision
+
+
+from sklearn.tree import DecisionTreeClassifier
+from sklearn.preprocessing import LabelEncoder
+import pandas as pd
+
+# all values are categorical (text)
+data = {
+    'Age':['<=30','<=30','31-40','>40','>40'],
+    'Income':['High','High','Medium','Low','Low'],
+    'Student':['No','Yes','No','Yes','No'],
+    'Buys_Computer':['No','No','Yes','Yes','No']
+}
+
+df = pd.DataFrame(data)
+print("Original Dataset")
+print(df)
+
+# ML models can not understand text, so we must convert it to numbers
+# Label encoding - converts text - numbers
+
+label_encoders = {}
+
+for column in df.columns:
+    le = LabelEncoder()
+    df[column]=le.fit_transform(df[column])
+    label_encoders[column] = le
+
+#<=30 -> 0
+#31-40 -> 1
+#>40  -> 2
+
+print(label_encoders)
+
+
+# Split input and Output
+X = df[['Age','Income','Student']]
+y = df['Buys_Computer']
+
+# Train Decision Tree Model - build a tree structure
+model = DecisionTreeClassifier()
+model.fit(X,y)
+
+# New customer prediction
+input_data = { 'Age':['31-40'], 'Income':['Medium'], 'Student':['Yes']}
+
+# Encode input data
+input_df = pd.DataFrame(input_data)
+
+for column in input_df.columns:
+    le = label_encoders[column]
+    input_df[column]=le.transform(input_df[column])
+    
+print(input_df)
+
+prediction = model.prediction(input_df)
+predicted_label = label_encoders['Buys_Computer].inverse_transform(prediction)
+print("prediction:",predicted_label[0])
+
+
+When to use ?
+    Categorical data
+    Rule based decisions
+    

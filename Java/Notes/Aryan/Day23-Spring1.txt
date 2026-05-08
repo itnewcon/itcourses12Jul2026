@@ -1,0 +1,57 @@
+Spring Fundamentals
+    Spring is a Java framework used to build:
+        Backend applications - CRUD
+        REST APIs
+        Enterprise systems
+
+        Spring manages your objects for you.
+
+    Problem without spring
+        Traditional Java (Tight Coupling)
+            class Engine {
+                void start() {
+                    System.out.println("Engine started");
+                }
+            }
+
+            class Car {
+                Engine engine = new Engine();  // tightly coupled
+
+                void drive() {
+                    engine.start();
+                    System.out.println("Car running");
+                }
+            }
+
+        Problem:
+            Car is dependent on Engine
+            You cannot easily replace Engine
+            Hard to test
+            Not flexible
+
+
+    Dependency Injection:
+        Instead of creating object inside class, we inject it from outside 
+            Loose Coupling (Using DI)
+                class Car {
+                    Engine engine;
+
+                    Car(Engine engine) {   // injected
+                        this.engine = engine;
+                    }
+
+                    void drive() {
+                        engine.start();
+                        System.out.println("Car running");
+                    }
+                }
+        Benefits:
+            Loose coupling
+            Easy testing
+            Flexible design
+
+4. Types of Dependency Injection
+    1. Constructor Injection (Most Used)
+        Car(Engine engine)
+    2. Setter Injection
+        void setEngine(Engine engine)

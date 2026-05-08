@@ -1,0 +1,63 @@
+Sorting, Ranking and Window Functions
+
+    Sort data properly
+    Rank records within groups
+    Use window Functions
+
+Step 0:
+    activate venv
+
+    create file window_functions.py
+
+Step 1: Create spark session
+        from pyspark.sql import SparkSession
+        from pyspark.sql.functions import col, row_number, rank, dense_rank
+        from pyspark.sql.window import Window
+
+        spark = SparkSession.builder \
+            .appName("Day4 PySpark Window Functions") \
+            .getOrCreate()
+
+
+Step 2: Create Orders Dataset
+    data = [
+        (1, "Pune", "Rahul", 5000),
+        (2, "Pune", "Amit", 3000),
+        (3, "Pune", "Neha", 7000),
+        (4, "Mumbai", "Suresh", 8000),
+        (5, "Mumbai", "Anita", 4000),
+        (6, "Delhi", "Ravi", 6000),
+        (7, "Delhi", "Pooja", 6000)
+    ]
+
+    cols = ['order_id','city','customer','amount']
+    df = spark.createDataFrame(data,cols)
+    df.show()
+
+Step 3: Sorting Data
+    Sort by Amount ASC
+
+        df.orderBy("amount").show()
+        df.oderBy(col("amount").asc()).show()
+    Sort by Amount DESC
+        df.orderBy(col("amount").desc()).show()
+
+What is Windows Function
+    Window functions work on a group of rows
+
+Step 4: Define Window Function
+    Rank customers by amount within each city
+        windows_spec = Window.partitionBy("city").orderBy(col("amount").desc())  
+
+        partitionBy ? splits data into independent groups based on city  
+
+Step 5: row_number()
+    df.withColumn(
+        "row_number",
+        row_number().over(window_spec)
+        // will assign sequential integers 1,2,3
+        // rows are partitioned city, ordered by amount desc
+    ).show()
+
+
+  

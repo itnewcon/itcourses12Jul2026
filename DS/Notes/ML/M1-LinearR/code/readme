@@ -1,0 +1,5 @@
+PS C:\vat\SW\CO\DS\Notes\ML> cd .\M1-LinearR\code\
+PS C:\vat\SW\CO\DS\Notes\ML\M1-LinearR\code> python -m venv venv
+PS C:\vat\SW\CO\DS\Notes\ML\M1-LinearR\code> .\venv\Scripts\activate
+
+

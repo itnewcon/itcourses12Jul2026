@@ -1,0 +1,48 @@
+REST API Development
+
+    REST = Representational State Transfer
+    REST API allows frontend (UI) to communicate with backend (server)
+
+    Mobile app -> requests data
+    Backend -> sends JSON
+
+    APP -> GET / students -> server -> JSON response.
+
+
+HTTP Methods (Very Important)
+    Method	    Use
+    GET	        Fetch data
+    POST	    Create data
+    PUT	        Update data
+    DELETE	    Delete data
+
+
+    Example:
+    GET /students        → Get all students
+    POST /students       → Add student
+    PUT /students/1      → Update student
+    DELETE /students/1   → Delete student
+
+Project Setup (Spring Boot)
+
+    Use Spring Initializr
+    Create Project (Spring Initializr inside VS Code)
+        Press:
+            Ctrl + Shift + P
+
+        Type:
+            Spring Initializr: Create a Maven Project
+            4.0.5
+            Java
+            com.example {enter key press}
+            demo  {press enter key again}
+            input package name: com.example.demo
+            Jar
+            17
+            Spring Web [ select this press enter]
+
+            Select location
+
+    Add Dependencies:
+        Spring Web
+        (Later: Spring Data JPA)

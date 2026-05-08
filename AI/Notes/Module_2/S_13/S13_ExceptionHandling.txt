@@ -1,0 +1,170 @@
+Module 2 — Video 7: Exception Handling & Debugging
+
+So far in Module 2, we have learned how to:
+    Write Python programs
+    Make decisions and loops
+    Use functions and OOP
+    Work with data, strings, and files
+
+Now today, we are learning something every programmer must master.
+    What happens when a program crashes?
+    How does AI handle unexpected situations?
+
+    The answer is — Exception Handling & Debugging.
+
+Learning Objectives
+
+    By the end of this session, you will:
+        Understand what errors and exceptions are
+        Learn how to handle exceptions
+        Prevent program crashes
+        Debug Python programs confidently
+        See how AI systems stay stable
+
+Part 1 - What is an Error ?
+    Have you ever typed a wrong number in a calculator?
+
+    In programming errors are called exceptions.
+
+    An exception is an error that occurs during program execution, stopping the normal flow.
+
+Part 2 - Common Python Errors    
+    Division by Zero
+        10 / 0 -> Infinity
+
+        print( 10/0 )  ZeroDivisionError
+    
+    Wrong Type
+        print("10" + 5)
+
+        TypeError
+
+    File Not Found
+        open("data.txt","r")
+
+        FileNotFoundError
+
+    “Should our AI program stop working because of one small error?"
+
+Part 3 - What is Exceptional Handling ?
+    Exception Handling means catching errors and handling them gracefull.
+
+    Instead of crashing
+    Show a proper message
+
+    x = 10
+    y = 0
+
+    z = x / y
+
+Part 4 - try - except block
+    try:
+        risky code
+    except:
+        handle error
+
+    continue the rest of the program down here    
+
+    Example:
+        try:
+            print(10/0)
+        except:
+            print("Cannot divide by zero")
+
+        print("This is the end of the program")
+
+    AI Example:
+        try:
+            accuracy = int("ninety")
+        except:
+            accuracy = 0
+
+        print(accuracy)
+    
+    AI keeps running safely.
+
+Part 5 - Handling Specific Exceptions
+    try:
+        num = int("abc")
+    except ValueError:
+        print("Invalid number entered")
+
+    
+    Example AI: File Handling
+        try:
+            file = open("data.txt","r")
+        except FileNotFoundError:
+            print("Dataset not found")
+
+Part 6 - Finally Block
+    try:
+        file=open("data.txt","r")
+    except:
+        print("Error")
+    finally:
+        print("Process completed")
+
+    Used for:
+        Closing files
+        Cleaning resources
+
+Part 7 - Why Exception Handling is Important in AI
+    Dataset missing
+    Model input incorrect
+    Network failure
+
+    Without exception handling -> Ai crashes
+
+    With Exception Handling:
+        AI recovers
+        User sees meaningful message
+        System stays stable
+
+Part 8 - What is Debugging?
+    If your program gives wrong output, what do you do?
+    You debug it
+
+    Debugging is the process of finding and fixing errors in a program
+
+Part 9 - Simple Debugging Techniques
+    Print Debugging
+       print("Value of x:", x) 
+
+    Check:
+        Variables
+        Conditions
+        Loop logic
+
+Part 10 - AI Use Case
+    Safe Student Evaluation System
+        def evaluate(marks):
+            try:
+                marks = int(marks)   # 50
+                if marks >= 40:
+                    return "Pass"
+                else:
+                    return "Fail"
+            except:
+                return "Invalid input"
+
+        data = ["50", "abc", "70"]         # 50, "50",  "abc" letters can not be converted to number   
+        #                    m
+        for m in data:
+            print(evaluate(m))    # evaluate("50")    evaluate("abc")      evaluate("70")
+
+
+        Explain:
+            Invalid data handled
+            Program continues
+            AI-style robustness
+
+    Where do you think exception handling is used in real AI systems?
+        file-handling, API calls, user input
+
+Part 11 - Summary
+    Errors are unavoidable
+    Exception handling prevents crashes
+    Debugging helps fix logic
+    Stable AI systems depend on both                
+
+    

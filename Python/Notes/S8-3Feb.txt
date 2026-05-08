@@ -1,0 +1,32 @@
+While Loop
+    iteration
+
+    print "Hello" as long as i < 6
+
+        i=1
+        while i<6:
+            print("Hello ",i)
+            i = i + 1
+        
+        print("Outside while now...")
+
+
+
+
+
+i = 0
+while i < 6:
+    i = i + 1
+
+    if i == 3:
+        break
+    
+    print("Hello ",i)
+
+i   i<6
+0   True   Hello 1
+1    True  Hello 2
+2   True
+3
+
+

@@ -1,0 +1,213 @@
+Phase 3 – Database (Day 19–22)
+Day 19 – SQL Basics
+
+    Theory
+        What is Database
+        RDBMS
+        Tables
+
+    Practical
+        Install MySQL
+        Install WorkBench
+
+    Queries:
+        CREATE TABLE student
+        INSERT
+        SELECT
+        UPDATE
+        DELETE
+
+Day 20 – JDBC
+    Theory
+        What is JDBC
+        JDBC Architecture
+
+    Practical
+        Connection con = DriverManager.getConnection();
+
+Day 21 – CRUD using JDBC
+
+Build:
+
+Insert student
+
+Read student
+
+Update student
+
+Delete student
+
+Day 22 – Mini Project
+
+Create Student Management System
+
+Features
+
+Add student
+
+Update student
+
+Delete student
+
+View students
+
+Phase 4 – Web Development Basics (Day 23–28)
+Day 23 – HTTP Basics
+
+Theory
+
+HTTP methods
+
+Request Response
+
+REST API
+
+Day 24 – Servlets
+
+Theory
+
+Servlet lifecycle
+
+Practical
+Create servlet
+
+Day 25 – JSP
+
+Theory
+
+JSP tags
+
+JSP directives
+
+Day 26 – MVC Architecture
+Day 27 – Build Web Application
+
+Student CRUD Web App
+
+Day 28 – Deploy on Server
+
+Install
+
+Apache Tomcat
+
+Deploy project.
+
+Phase 5 – Spring Framework (Day 29–36)
+Day 29 – Spring Introduction
+
+Theory
+
+Dependency Injection
+
+IoC container
+
+Day 30 – Spring Core
+
+Practical
+
+Create Spring project
+
+Using
+
+Spring Framework
+
+Day 31 – Spring Boot
+
+Theory
+
+Why Spring Boot
+
+Install
+
+Spring Boot
+
+Create project.
+
+Day 32 – REST API Development
+
+Create APIs
+
+GET /students
+POST /students
+PUT /students
+DELETE /students
+Day 33 – Spring Data JPA
+
+Theory
+
+ORM
+
+Repository
+
+Day 34 – Connect Spring Boot + MySQL
+Day 35 – Validation & Exception Handling
+Day 36 – Build REST API Project
+
+Student Management API
+
+Phase 6 – Advanced Backend (Day 37–45)
+Day 37 – Authentication
+
+Concepts
+
+Login
+
+JWT
+
+Day 38 – Spring Security
+
+Using
+
+Spring Security
+
+Day 39 – JWT Authentication
+Day 40 – API Testing
+
+Use
+
+Postman
+
+Day 41 – Logging
+
+Use
+
+Log4j
+
+Day 42 – Docker Basics
+Day 43 – Deploy Backend
+
+Deploy on
+
+Amazon Web Services
+
+Day 44 – Final Project
+
+Build E-Commerce Backend
+
+Features:
+
+User login
+
+Product CRUD
+
+Order API
+
+Payment API
+
+Day 45 – Git & Portfolio
+
+Use
+
+GitHub
+
+Push all projects.
+
+Final Projects for Portfolio
+
+Student Management System
+
+Task Manager API
+
+Authentication System
+
+E-commerce Backend

@@ -1,0 +1,161 @@
+Most interesting part of ML
+
+what happens when the world changes... but your model doesn'test
+    model will be predicting wrong with confidence.
+
+    and this is Data Drift
+
+Data Drift means production data is different from training data
+
+if you trained ML model before COVID
+it learned:
+    people travel often
+    people shop in malls
+    spending patterns are stable
+
+then, covid happens
+    travel stops
+    online shopping explodes
+    customer behavior changes completely
+
+your model living in 2019
+    model FAILS
+    bad predictions
+    lost money
+    angry business teams
+
+    This is data drift in real life.
+
+Data Drift (input changes)
+    The data value change
+
+    same model, different inputs.
+
+Concept Drift ? (Meaning Changes)
+    The relationship changes:
+    Before COVID:
+        Travel=high spending
+    During COVID:
+        Travel=zero spending
+    
+    same data, different meaning
+
+    Data Drift changes the data.
+    Concept Drift changes the truth.
+
+
+Drift check
+    train_mean= train["age"].mean()
+    live_mean = live["age"].mean()
+
+    print(train_mean, live_mean)
+
+    if the difference is big
+    something has changed
+    Big difference = drift warning
+
+    Drift detection is your warning system
+
+Should we retrain the model if drift is detected ?
+    Yes
+
+    Drift detected = Retraining required
+
+Production systems:
+    Drift detected
+    alert triggered
+    pipeline starts
+    model retrains automatically
+    new model deployed
+
+    This is real mlops in action.        
+
+    models don't fail because they are bad
+    they fail because the world changes
+
+    Data Drift is how we catch that changes.
+
+    if drift is so dangerous, why companies still ignore it ?
+
+What is DD ?
+
+How is DD different from Concept Drift ?
+    DD: when input data distribution changes
+    CD: relationship between input features and target variable changes
+         changes what is true
+
+Why is DD dangerous in production systems ?
+    they don't raise errors, silent failures
+
+Can you give any example of DD ?
+
+How do you detect DD in practice ?
+    comparing statistical properties of training and live data
+    mean, variance or distribution
+
+What metrics or techniques are used to monitor DD ?
+    monitoring feature-level statistics such as mean, std deviation, and percentiles.
+
+What should you do when DD is detected ?
+    evaluated model, retrained model using recent data.
+    this process is automated through retraining pipelines
+
+How does DD fit into MLOps ?
+    it helps model remain reliable after deployment by triggering alerts
+    retraining pipelines, and
+    redeployment when data changes over time.
+
+Can a model perform well even when DD exists ?
+
+If drift is so dangerous why do companies still ignore it ?
+
+model is not a one time delivery-its a living system that must evolve with the data.
+
+1. What is Data Drift?
+A. When a model overfits the training data
+B. When production data differs from training data
+C. When model accuracy increases over time
+D. When labels are missing in the dataset
+
+2. Which real-world event best represents Data Drift?
+A. Adding more features to a model
+B. Deploying a model trained before COVID during COVID
+C. Increasing training data size
+D. Using cross-validation
+
+3. What usually makes Data Drift hard to detect?
+A. The model stops running
+B. The system crashes immediately
+C. The model keeps predicting but becomes silently inaccurate
+D. The code throws an error
+
+4. Which of the following is an example of Data Drift?
+A. Relationship between features and target changes
+B. Model architecture changes
+C. Input feature distributions change
+D. Loss function changes
+
+5. What is Concept Drift?
+A. Change in input data format
+B. Change in feature scaling
+C. Change in relationship between inputs and outputs
+D. Change in model hyperparameters
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

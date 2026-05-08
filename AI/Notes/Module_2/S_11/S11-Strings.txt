@@ -1,0 +1,169 @@
+Topic: Working with Strings & Files
+
+Till now, we have learned:
+    Python basics
+    Control flow & loops
+    Functions
+    Data structures
+
+ Today, we move to something very practical and very powerful.
+    How does AI understand text?
+    How does AI read data from files?
+
+    The answer lies in Strings and Files.
+
+
+Learning Objectives
+    Understand strings in Python
+    Learn common string operations
+    Read from and write to files
+    See how AI uses text and files in real projects
+
+Part 1 - What is a String?
+    What is text?
+        your name
+        email
+        chat messages
+        reviews on Amazon
+    
+    In python, text is called String
+
+    A string is a squence of character enclosed in quotes
+    "John"
+    "john@gmail.com"
+
+    Creating a String:
+        name = "Rahul"
+        message = 'Welcom to AI'
+
+        Strings can use single or double quotes
+
+    AI Example:
+        review = "This prodcut is excellent"
+        AI uses strings to:
+            Analyze reviews
+            Understand messages
+            Build chatbots
+
+
+
+
+2. String Operations
+    Length of a String
+        text = "Artificial Intelligence"
+        print(len(text))
+
+        len ? returns count of character
+
+        AI checks length of text frequently
+
+    Convert Case
+        text = "AI Learning"
+        print( text.upper() )  # AI LEARNING
+        print( text.lower() )  # ai learning
+
+        useful in text normalization
+
+    Splitting text
+        sentence = "AI is the future"
+        words = sentence.split()
+        print(words)   # ["AI","is", "the", "future"]
+
+        NLP uses this a lot
+
+    Replace Text
+        msg = "I love Java"
+        print(msg.replace("Java","Python"))
+    
+    Why do you think converting to lowercase is important in AI ?
+        consistency in text processing
+
+3. String Indexing & Slicing
+        # 012345
+    text="Python"
+    print(text[0])  # P
+    print(text[1])  # y
+
+    print(text[1:4]) # yth
+
+    slicing extracts part of string.
+
+
+4. What is a File?
+    Where do we store data permanently ?
+    excel
+    text
+    csv 
+
+    Python uses files to store and read data
+
+    File Types Used in AI
+        .txt
+        .csv
+        .json
+        .log
+
+
+5. Reading from a File
+    file = open("data.txt","r")   # r meaning read mode
+    content = file.read()
+    print(content)
+    file.close()
+
+    AI Example:
+        reviews = open("reviews.txt","r").read()
+
+    AI reads:
+        Customer reviews
+        Logs
+        Training data
+
+
+6. Writing to a File
+    file = open("output.txt","w")  # w ? write mode
+    file.write("AI learning is amazing")
+    file.close()
+
+    AI Example:
+        file.write("Model accuracy: 92%")
+    AI stores:
+        Results
+        Predictions
+        Logs
+
+7. Append Mode
+    file = open("log.txt", "a")  # a ? append without deleting old data
+    file.write("\nTraining completed")
+    file.close()
+
+8. Best Practice: Using with Statement
+    with open("data.txt","r") as file:
+        print(file.read())
+
+    Automatically closes file
+    Professional coding style
+
+9. Mini AI Use Case
+    Sentiment Data Reader
+        with open("reviews.txt","r") as file:
+            reviews = file.readlines()
+
+        for r in reviews:
+            if "good" in r.lower():
+                print("Positive Reviews")
+            else:
+                print("Needs Analysis")
+        
+        File → list of strings
+        Text cleaned
+        AI-style decision making
+
+    Where else do you think AI reads text from?
+    emails, chats, social media, logs
+    
+
+10 - Summary
+    Strings represent text
+    AI works heavily with text
+    Files store real-world data
+    Python makes file handling simple

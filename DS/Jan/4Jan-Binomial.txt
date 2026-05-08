@@ -1,0 +1,201 @@
+Part 1 - Binomial Distributions
+
+    We learned probability and conditional probability
+    Now we move to a very powerful idea:
+        Can we predict how many times something will happen ?
+    
+    Examples:
+        How many students will pass ?
+        How many customers will buy ?
+        How many defects will occur ?
+
+    To answer all these, we use probability Distributions.
+
+    Today we learn 2 very imprortant discrete distributions
+    1. Binomial Distribution
+    2. Poisson Distribution
+
+    What does discrete mean ?
+        Countable values (0,1,2,3...)
+
+    How many students will pass the exam ?
+    How many customers will buya a product ?
+    How many machines will be defect free ?
+
+    The outcome we are interested in - success
+
+When do we use Binomial ?
+    BD is used when all 4 conditions are satisfied,
+    1. Fixed number of trials (n)
+        The number of experiments must be fixed
+        5 students
+        10 tosses
+        20 products
+
+    2. Only two outcomes -> Success/Failure
+        Each trial must have only two outcomes
+        pass/fail
+        yes/no
+        defective/not defective
+
+    3. probability of success is same every time (p)
+        Probability must not change
+        Each student has 0.6 chance to pass
+
+    4. Trials are independent
+        one trial should not affect another
+        does one student passing affect another.
+
+        if one condition fails,
+        Binomial is NOT ALLOWED.
+
+    If even one condition fails, Binomial is NOT allowed
+
+    Problem Statement:
+        A teacher knows that the probability of a student passing an exam is 0.6
+        randomly selects 5 students
+
+        What is the probability that exactly 3 students pass ?
+
+    Step 1 - Identify Binomial Elements
+        Number of trials -> n = 5
+        Success -> Student passess
+        Probability of success -> p = 0.6
+        Fail probability -> q = 1 - p = 0.4
+        required successes -> x = 3
+
+        Are all 4 Binomial Conditions satisfied ?
+
+
+    Step 2 - Binomial Formula
+            P(X = x) = |n|   p^(x)  q^(n-x)
+                       |x|
+                       There are 10 different ways 3 students can pass.
+
+                  = 5
+                        0.6^3  0.4^2
+                    3 
+
+                  = 10  .  0.216  .   0.16
+                  = 0.3456
+
+                  is this high or low ?
+               
+        there is a 34.56% chance that exactly 3 out of 5 students will pass.
+
+        Total students = 5
+        we want exactly 3 to pass
+        Remaining 2 will fail
+
+        A, B, C, D, E
+
+        which 3 students passed ?
+        ABC
+        ABD
+        ABE
+        ACD
+        ACE
+        ADE
+        BCD
+        BDE
+        BCE
+        CDE
+
+
+
+    A product has 10% defect rate.
+    You inspect 10 products
+    What is the probability exactly 1 is defective
+
+    We are checking 10 products
+    for each product, 2 outcomes,
+    Defective
+    Not Defective
+
+    Chance of Defect is always 10%
+
+    number of trials ?
+    n = 10
+
+    What is success?
+    product is defective
+
+    probability of success (p)
+    0.1
+
+    probability of failure (q)
+    1-0.1 = 0.9
+
+    Required successes
+    exactly 1 is defective
+
+
+Count the number of possible ways
+    there are 10 different ways exactly 1 product can be defective
+
+Probability of one specific way
+    product 1 is defective
+    remaining 9 are good
+
+        0.1^1   x    0.9^9
+
+
+Combine all possibilities
+    P(X=1) = 10 x 0.1^1 x 0.9^9
+            = 10 x 0.1 x 0.9^9
+            = 1 * 0.9^9
+            = 0.9^9
+            = 0.387
+
+        There is approximately a 38.7% chance that exactly 1 out of 10 products is defective.
+
+Binomial distribution counts how many ways an outcome can happen and multiplies it by the 
+probability of one such way.
+
+1. What is Binomial Distribution ?
+    calculate the probability of getting a fixed number of successes in a fixed number of independent trials
+2. What are the conditions required to apply Binomial Distribution ?
+3. Why do we use combinations in Binomial Distribution ?
+    Because the order of successes does not matter.
+    We only care about how many successes occur, not when they occur.
+4. In a quality check, why might “defective” be considered a success ?
+5. Can Binomial Distribution be used for marks scored by students (0–100)? Why or why not?
+
+
+Q1. Binomial distribution is used when:
+A. Outcomes are continuous
+B. Trials are dependent
+C. Number of trials is fixed
+D. Probability changes every trial
+
+Q2. Which of the following is NOT a condition for binomial distribution?
+A. Fixed number of trials
+B. Two outcomes per trial
+C. Independent trials
+D. Large sample size
+
+Q3. What does “success” mean in binomial distribution?
+A. A positive outcome
+B. A desired outcome
+C. A rare outcome
+D. A good outcome
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

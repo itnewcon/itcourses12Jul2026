@@ -1,0 +1,180 @@
+What is Linear Regression ?
+    LR = Drawing a best-fit straight line
+    it finds relationship like
+        price = m * area + b
+    
+Learning Goals:
+    You will train ML Model
+    You will predict house prices
+    You will understand single input vs multiple inputs
+
+House Price Prediction (Single input)
+        Input: House Area
+        Output: House Price
+
+
+    Step 1: Data [ Dictionary, CSV ]
+        import numpy as np
+        import pandas as pd
+
+    Step 2: Data
+        data = {
+            "area":[500, 700, 800, 1000, 1200, 1500],
+            "price":[30, 60, 65, 80, 100, 120]
+        }    
+
+        df = pd.DataFrame(data)
+        df.head()
+        print(df)
+
+    Step 3: Separate Input(X) and Output (y)
+        X = df[["Area"]]  
+        y = df['Price']
+
+    Step 4: Train the Model
+        model = LinearRegression()
+        model.fit()
+
+        You have succesfully traine ML model.
+
+    Step 5: Predict House Price
+        prediction = model.predict([[1000]])
+        print("Predicted house price:", prediction[0], " dollars")
+
+    One input -> Simple Linear Regression
+    Pandas makes data easy
+    Clean and readable    
+
+
+House Price Prediction (Multiple inputs)
+    Inputs:
+        Area
+        Bedrooms
+        Age
+
+    data = {
+        "Area":[800, 1000, 1200, 1500, 1800 ],
+        "Bedrooms":[2, 2, 3, 3, 4],
+        "Age": [10, 8, 5, 3, 1 ],
+        "Price": [50, 65, 80, 100, 130]
+    }
+
+    df = pd.DataFrame(data)
+    print(df)
+
+    X =  df.drop(columns=["Price"])  
+        or 
+    X =  df.drop("Price",axis=1)   
+    y = df["Price"]
+
+    X_train, X_test, y_train, y_test = train_test_split(X,y, test_size=0.2, random_state=42)
+
+    print(X_train.shape)
+    print(X_test.shape)
+
+    model = LinearRegression()
+    model.fit(X_train, y_train)
+
+    newhousedata = {
+
+    }
+    new_house = pd.DataFrame(dictionarydata)
+
+
+
+
+
+
+
+Part 1: Supervised ML
+    The model is trained on labeled data, meaning the input and the correct output are
+    both provided.
+
+    X input
+    y output
+
+    train_x, train_y
+    test_x, test_y
+
+    Predict house price 
+        input ? area, location, rooms
+        output ? price
+
+    Emai Spam Detection 
+        input ? email text
+        output ? spam / not spam (0, 1)
+    
+    Disease Prediction
+        input ? symptoms, age, test_results
+        output ? has disease or not (yes/no)
+
+    Loan approval
+        input ? income, credit score, job type
+        output ? approve or reject
+
+    Supervised Learning Process
+        1. Collect labeled data ( input output pairs )
+        2. Train a model using that data
+        3. Model learns patterns (math functions)
+        4. Test the model on new data
+        5. Use the model to predict outputs 
+
+Part 2: Linear Regression
+    X -> Independent Variables (input)
+    Y -> Dependent Variable (output)
+
+    We need areas and prices of some house...
+
+    area     price
+    500      150000
+    700      200000
+    900      250000
+    1100     300000
+    1300     350000
+
+    price = m * area + b
+
+    m is the slope ? this tells us how much price changes when area increases by sq ft.
+    b intercept ? price when area is 0
+
+    # used to store and manipulate tabular data
+    import pandas as pd
+    from sklearn.linear_model import LinearRegression
+    import matplotlib.pyplot as plt   # used to plot graphs to visualize data and predictions.
+
+    Create Data using a Dictionary
+        data = {
+            'Area':[500,700,900,1100,1300],
+            'Price':[150000,200000,250000,300000,350000]
+        }
+
+    Convert Dictionary to DataFrame
+        df = pd.DataFrame(data)
+
+        print(df.head())
+
+    Features and Target
+        X = df[['Area']]   // must be 2D
+        y = df['Price']  // we want to predict, 1D is fine
+
+    Create model and Train the Model
+        model = LinearRegression()
+        model.fit(X,y)  // finds slope(m) intercept (b)
+    
+    Make predictions   
+        new_area = pd.DataFrame({'Area':[1000]})
+        predicted_price = model.predict(new_area)
+        print(f"Predicted price for 1000 sq ft : ${predicted_price[0]}")
+        
+
+
+
+
+
+
+
+
+
+
+
+

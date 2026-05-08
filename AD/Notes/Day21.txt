@@ -1,0 +1,137 @@
+Learning Objectives for todays session:
+    Apply AD concepts in real company scenario
+    Design an AD structure for a company
+    Practice real admin tasks
+    Prepare for interviews
+    Solve scenario-based questions
+
+If you join a company as a System Administrator, what will be your first tasks?
+    Create Users
+    Create Groups
+    Organize departments
+    Apply policies
+    Manage permissions
+
+    Today we will simulate that real company environment
+
+MINI PROJECT – Company Active Directory Setup
+    You are hired as a System administrator
+
+    Company Name:   TechSolutions
+    Departments:
+        HR
+        IT
+        Finance
+        Sales
+
+    Employees join daily and must get proper access.
+
+
+    Step 1 – Design Organizational Units
+
+        Create OU structure:
+
+        TechSolutions
+        ├── HR
+        ├── IT
+        ├── Finance
+        └── Sales
+
+    Sales_Grouptep 2 – Create Users
+
+        Example employees:
+
+        HR Department
+
+        hr_user1
+        hr_user2
+
+        IT Department
+
+        it_admin1
+        it_admin2
+
+        Finance Department
+
+        finance_user1
+        finance_user2
+
+    Step 3 – Create Security Groups
+
+        Example groups:
+
+        HR_Group
+        IT_Group
+        Finance_Group
+        Sales_Group
+
+    Step 4 – Add Users to Groups
+
+        Example:
+
+        HR users → HR_Group
+        IT users → IT_Group
+
+        This follows least privilege principle.        
+
+
+    Step 5 – Create Shared Folders
+
+        Example:
+
+        HR_Shared
+        Finance_Data
+        Sales_Reports
+
+        Assign permissions:
+
+        HR_Group → HR folder
+        Finance_Group → Finance folder    
+
+    Step 6 - Apply Group Policy
+        Disable Control Panel for HR
+        Enforce strong passwords
+        Set desktop wallpaper
+
+    Step 7 - Test User Login
+        Login as:
+            hr_user1
+
+        Check:
+            Folder access
+            Group policy applied
+        
+    Step 8 - Security Check
+        Strong passwords
+        Account lockout policy
+        Audit logs
+
+    
+This mini project covers:
+    OU design
+    User management
+    Group management
+    Permissions
+    Group Policy
+    Security practices
+
+    Exactly what real administrators do
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

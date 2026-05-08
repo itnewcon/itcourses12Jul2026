@@ -1,0 +1,275 @@
+Topic: Distributed Storage Internals
+readme-Distributed
+Learning Objectives
+    Understand what ranges are
+    Understand Replication and Leaseholders
+    See data rebalancing when nodes are added or removed
+
+    CockroachDB stores data internally.
+        Splits data into small chunks
+        Copies them across multiple nodes
+        Automatically balances load or heals failures
+
+        Ranges, Replication, Leaseholders...
+
+
+CockroachDB has TWO DIFFERENT MODES:
+
+    Mode 1: start-single-node
+        For learning
+        For beginners
+        No cluster joining needed
+        Works immediately
+
+    Mode 2: start
+        For multi-node cluster
+        Needs JOIN information
+        Needs initialization
+        More steps
+
+        You accidentally used Mode 2 without completing its required steps.
+
+
+
+PS C:\Users\kccvi> $env:ZONEINFO="C:\Go\lib\time\zoneinfo.zip"
+
+CORRECT WAY 1 (BEST FOR BEGINNERS – USE THIS NOW)
+    Use start-single-node
+    This is 100% correct for:
+        Learning
+        Teaching
+        SQL practice
+        Transactions
+        DBeaver
+        Labs till Day 4–5 (initial)
+
+    Run THIS command (copy–paste exactly)
+    cockroach start-single-node --insecure --http-addr=localhost:8081
+
+    What happens
+        Cluster created
+        Node started
+        Auto initialized
+        No join needed
+
+    No error
+
+    Open Admin UI
+    http://localhost:8081
+
+
+    DONE.
+    This is the safest and easiest mode.
+
+
+
+    Why your command keeps failing
+    Because you are running this:
+    cockroach start ...
+
+    Without:
+    --join
+
+    CockroachDB protects itself from forming a broken cluster.
+
+CORRECT WAY 2 (MULTI-NODE – ONLY IF YOU WANT CLUSTER LAB)
+    STEP 1 — Node 1 (WITH JOIN)
+        cockroach start --insecure `
+        --store=node1 `
+        --listen-addr=localhost:26257 `
+        --http-addr=localhost:8081 `
+        --join=localhost:26257
+
+
+    STEP 2 — Node 2 (New PowerShell)
+        cockroach start --insecure `
+        --store=node2 `
+        --listen-addr=localhost:26258 `
+        --http-addr=localhost:8082 `
+        --join=localhost:26257
+
+    STEP 3 — Initialize Cluster (MANDATORY)
+        cockroach init --insecure --host=localhost:26257
+
+
+    Now it works.
+
+
+    Decision Table (Very Important for Students)
+    What you want	                Command
+    Learning / SQL / DBeaver	    start-single-node 
+    Distributed internals	        start + join + init
+    Production	                    Secure cluster
+
+    Example 1:
+        PowerShell 1:
+            PS C:\Users\kccvi> $env:ZONEINFO="C:\Go\lib\time\zoneinfo.zip"
+            PS C:\Users\kccvi> cockroach start --insecure --store=node1 --listen-addr=localhost:26257 --http-addr=localhost:8081 --join=localhost:26257
+
+        PowerShell 2:
+            PS C:\Users\kccvi> $env:ZONEINFO="C:\Go\lib\time\zoneinfo.zip"
+            PS C:\Users\kccvi> cockroach start --insecure --store=node2 --listen-addr=localhost:26258 --http-addr=localhost:8082 --join=localhost:26257
+
+        PowerShell 3:
+            PS C:\Users\kccvi> cockroach init --insecure --host=localhost:26257
+            Cluster successfully initialized
+            PS C:\Users\kccvi>
+
+
+        if you get already been initialized
+            cockroach init is a one-time operation
+            Once a cluster is initialized, running it again will always return:
+            ERROR: cluster has already been initialized
+
+            Make sure the node is running
+                Check that CockroachDB is up:
+                    cockroach node status --insecure --host=localhost:26257
+
+            Example:
+
+            PS C:\Users\kccvi> cockroach node status --insecure --host=localhost:26257
+            id |     address     |   sql_address   |  build  |            started_at            |            updated_at            | locality | is_available | is_live
+            -----+-----------------+-----------------+---------+----------------------------------+----------------------------------+----------+--------------+----------
+            1 | localhost:26257 | localhost:26257 | v20.2.3 | 2026-01-07 12:05:03.542265+00:00 | 2026-01-07 12:08:08.507838+00:00 |          | true         | true
+            2 | localhost:26258 | localhost:26258 | v20.2.3 | 2026-01-07 12:05:24.345532+00:00 | 2026-01-07 12:08:06.377391+00:00 |          | true         | true
+            (2 rows)
+
+        Connect to the database
+            Open the SQL shell:
+                cockroach sql --insecure --host=localhost:26257
+
+                You should see:
+                root@localhost:26257/defaultdb>
+
+                Example:
+                    PS C:\Users\kccvi> cockroach sql --insecure --host=localhost:26257
+                    #
+                    # Welcome to the CockroachDB SQL shell.
+                    # All statements must be terminated by a semicolon.
+                    # To exit, type: \q.
+                    #
+                    # Server version: CockroachDB CCL v20.2.3 (x86_64-w64-mingw32, built 2020/12/14 18:43:04, go1.13.14) (same version as client)
+                    # Cluster ID: 88ea2569-6a7c-4055-8afb-b4ac00d1d0b5
+                    #
+                    # Enter \? for a brief introduction.
+                    #
+                    root@localhost:26257/defaultdb>
+                    root@localhost:26257/defaultdb> show databases;
+                    database_name | owner
+                    ----------------+--------
+                    defaultdb     | root
+                    postgres      | root
+                    system        | node
+                    (3 rows)
+
+                    Time: 10ms total (execution 9ms / network 1ms)
+
+            If want to REMOVE ?
+            When would you need to run init again?
+                Only if you completely wipe the cluster data directory, for example:
+                Delete the cockroach-data folder
+                Start a brand-new node with an empty data directory
+                Warning: This destroys all data.
+
+                If you want to reset the cluster (optional)
+                Stop CockroachDB, then:
+
+                Remove-Item -Recurse -Force cockroach-data
+                cockroach start --insecure --listen-addr=localhost:26257
+                cockroach init --insecure --host=localhost:26257
+
+
+Connect to DBeaver:
+    Prerequisites
+        CockroachDB is running
+        Cluster is already initialized (yours is Okay)
+        DBeaver installed
+        
+        Create New Database Connection
+            Step-by-Step: DBeaver → CockroachDB
+                1 Open DBeaver
+                    Launch DBeaver.
+
+                2️  Create a New Connection
+                    Click Database → New Database Connection
+                    Or click the plug (+) icon
+
+                3️ Select the Driver
+                    In the database list:
+                        Choose PostgreSQL
+                        Click Next
+                        CockroachDB is PostgreSQL-compatible, so PostgreSQL driver is correct.
+
+                4️ Connection Settings
+                    Fill in exactly these values:
+
+                    Field	Value
+                    Host	localhost
+                    Port	26257
+                    Database	defaultdb
+                    Username	root
+                    Authentication : Database Native
+                    Password	(leave empty)
+
+                5️ SSL Settings (Important )
+
+                    Click the SSL tab:
+                        Use SSL: Unchecked
+                        OR SSL Mode: disable
+                        Since you are using --insecure, SSL must be disabled.
+
+                6️ Driver Properties (If needed)
+                    If connection fails:
+                        Go to Driver Properties
+
+                    Ensure:
+                        sslmode = disable
+
+                7️ Test Connection
+                    Click Test Connection
+                    Accept driver download if prompted
+
+                    You should see:
+                        Connected
+
+                8️ Finish
+
+                Click Finish
+
+                You’ll now see CockroachDB in the Database Navigator 
+
+                Verify Connection
+
+                    Open a SQL Editor in DBeaver and run:
+
+                    SHOW DATABASES;
+
+    Method 1 (Best & Easiest)
+        STEP 5 — Open SQL Editor
+            1️ Expand your connection
+            2️ Expand Databases → defaultdb
+            3️ Right-click → SQL Editor → New SQL Script
+
+        Now we are READY for hands-on SQL.
+
+        STEP 6 — First SQL Test
+            SELECT version();
+            Click Execute (▶)
+
+            You should see:
+                CockroachDB CCL v...
+            
+            Connection confirmed!
+
+        What does this command prove?
+            Database is connected
+            SQL is working
+            Tool is configured correctly
+
+
+
+
+        Select ALL lines → Click Execute
+            Works perfectly
+            No auto-commit issue
+            No partial execution

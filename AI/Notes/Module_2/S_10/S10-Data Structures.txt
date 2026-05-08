@@ -1,0 +1,168 @@
+Topic: Data Structures (List, Tuple, Dictionary)
+
+we learned about Functions and Modular Programming, which help us organize our code.
+
+Today, we are learning something extremely important for AI.
+    How does AI store data?
+    How does Python handle multiple values efficiently?
+
+    Data Structures - List, Tuple, Dictionary
+
+Learning Objectives
+    Understand what data structures are
+    Learn Lists, Tuples, and Dictionaries
+    Know when to use which structure
+    See how AI projects use them daily
+
+Part 1 - What is a Data Structure?
+    Where do we store things in real life?
+        Books -> bookshelf
+        Clothes -> wardrobe
+        Contacts -> phonebook
+
+    Data Structures are containers to store and manage data efficiently.
+
+    A data structure is a way of storing, organizing, and accessing data in a program.
+
+Part 2 - List
+    What is a List?
+    A list stores multiple values in a single variable.
+        Ordered
+        Changeable
+        Allows duplicate values
+
+    Creating a list
+        #         0   1   2   3
+        marks = [ 45, 78, 60, 30]
+
+        one variable, many values
+    
+    AI Example:
+        images = ["img1.jpg","img2.jpg", "img3.jpg"]
+
+    Accessing List Values
+        print(marks[0])  # output: 45
+
+        if i want second element which index do i use ? 1
+
+    Modify a List
+        marks[1] = 70   [ Lists are mutable ]
+
+    Loop with List (AI Style)
+        for m in marks:
+            print(m)
+
+        AI loops through dataset like this.
+
+
+
+Part 3 - Tuple
+    What is a Tuple?
+        A tuple is similar to a list but cannot be changed.
+
+        Ordered
+        Immutable [ can not change once created]
+        Faster and safer
+
+    Creating a Tuple
+        coordinates = (10, 20)
+
+    Example:
+        GPS locattion
+        Days in a week
+        RGB color values
+
+        days = ("Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday","Sunday")
+        days[0] = "Sunday"
+
+        Error
+        Because tuples are immutable
+
+    AI Example:
+        image_size = (224, 224, 3)
+        image dimenstions never change.
+
+    
+Part 4 - Dictionary
+    What is a Dictionary?
+        A dictionary stores data in key : value format.
+
+        Name: vishal
+        Age: 40
+
+        Unordered
+        Fast access
+        Very powerful for AI
+
+    Creating dictionary
+        student = {
+            "name": "john",
+            "age":30,
+            "marks":85
+        }
+
+    Phonebook:
+        contacts={
+            "mom": 892839834,
+            "dad": 2389438923
+        }
+
+    AI Example:
+        prediction = {
+            "label": "Spam",
+            "confidence": 0.92
+        }
+
+    Accessing Dictionary Values
+        print(student["name"])  # john
+
+    Modifying Dictionary
+        stuent["marks"] = 90
+
+    Dictionaries are mutable
+
+Part 5 - List vs Tuple vs Dictionary
+    Feature	        List	        Tuple	    Dictionary
+    Order	        Yes	            Yes	        No
+    Mutable	        Yes	            No	        Yes
+    Use case	    Data collection	Fixed data	Key-value info
+
+    Which structure is best for student details?
+        Dictionary
+    
+Part 6 - Mini AI Use Case
+    students = [
+        {"name": "Amit", "marks": 65},
+        {"name": "Neha", "marks": 30},
+        {"name": "Raj", "marks": 80}
+    ]
+
+    for s in students:
+        print(s)
+
+    # print students who scored more than 40
+    for s in students:
+        if s["marks"] > 40:
+            print(s["name"]) 
+        
+    # print pass or fail
+    #     
+    for s in students:
+        if s["marks"] > 40:
+            print(f"{s["name"]} passed ") 
+        else:
+            print(f"{s["name"]} failed") 
+
+
+    Explain:
+        List stores multiple students
+        Dictionary stores student data
+        Loop + condition gives AI-like logic
+
+    Which data structure do you think AI uses the most? List and Dictionary
+
+Part 7 - Summary
+    Lists → flexible data storage
+    Tuples → fixed and safe data
+    Dictionaries → structured information
+    AI works heavily with these structures    

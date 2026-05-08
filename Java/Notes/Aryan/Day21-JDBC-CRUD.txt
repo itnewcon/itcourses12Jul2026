@@ -1,0 +1,89 @@
+Make sure:
+    MySQL running
+    Database created: college
+    Table created:
+        CREATE TABLE student (
+            id INT PRIMARY KEY AUTO_INCREMENT,
+            name VARCHAR(50),
+            age INT
+        );
+
+    Instead of Statement, we use:
+        PreparedStatement (VERY IMPORTANT)
+
+        Why?
+            Prevents SQL Injection
+            Faster
+            Used in real projects
+
+Part 1 - INSERT (Create Student)
+    import java.sql.*;
+
+    public class InsertStudent {
+        public static void main(String[] args) {
+            try {
+                Class.forName("com.mysql.cj.jdbc.Driver");
+
+                Connection con = DriverManager.getConnection(
+                    "jdbc:mysql://localhost:3306/college",
+                    "root",
+                    "root"
+                );
+
+                String query = "INSERT INTO student(name, age) VALUES(?, ?)";
+                
+                PreparedStatement ps = con.prepareStatement(query);
+                ps.setString(1, "Rahul");
+                ps.setInt(2, 22);
+
+                int rows = ps.executeUpdate();
+
+                System.out.println(rows + " record inserted");                    
+                 con.close();
+
+            } catch (Exception e) {
+                System.out.println(e);
+            }
+        }
+    }
+
+
+Part 2 - READ (Fetch Students)
+import java.sql.*;
+
+public class ReadStudent {
+    public static void main(String[] args) {
+
+        try {
+                Class.forName("com.mysql.cj.jdbc.Driver");
+
+                Connection con = DriverManager.getConnection(
+                    "jdbc:mysql://localhost:3306/college",
+                    "root",
+                    "root"
+                );
+
+            String query = "SELECT * FROM student";
+
+            PreparedStatement ps = con.prepareStatement(query);
+            ResultSet rs = ps.executeQuery();
+
+            while (rs.next()) {
+                System.out.println(
+                    rs.getInt("id") + " " +
+                    rs.getString("name") + " " +
+                    rs.getInt("age")
+                );
+            }
+
+            con.close();
+
+        } catch (Exception e) {
+            System.out.println(e);
+        }
+    }
+}
+
+
+    PS C:\vat\SW\CO\Java\Notes\Aryan\code> java -cp ".;mysql-connector-j-9.5.0.jar" ReadStudent      
+    1 Rahul 22

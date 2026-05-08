@@ -1,0 +1,70 @@
+1. What is Virtual Printing?
+2. What is Microsoft Print to PDF?
+3. What are advantages of Virtual Printing?
+4. Does Virtual Printing use Print Spooler?
+5. What is the role of Print Spooler?
+6. Difference between Physical Printer and Virtual Printer?
+7. Why do enterprises use PDF printing?
+8. How do you enable Microsoft Print to PDF?
+9. Which tool is used to manage printers in Windows Server?
+10. What file extension is generated using Print to PDF?
+
+
+1. What is Virtual Printing?
+Answer:
+
+Virtual printing is a method where documents are printed into digital formats like PDF instead of physical paper.
+
+2. What is Microsoft Print to PDF?
+Answer:
+
+It is a built-in Windows virtual printer that converts printable documents into PDF files.
+
+3. What are advantages of Virtual Printing?
+Answer:
+Saves paper
+Reduces printing cost
+Easy digital sharing
+Better document storage
+Useful in cloud environments
+4. Does Virtual Printing use Print Spooler?
+Answer:
+
+Yes. Virtual printing also uses the Print Spooler service to process print jobs.
+
+5. What is the role of Print Spooler?
+Answer:
+
+It stores print jobs temporarily in queue and sends them to printer or virtual printer.
+
+6. Difference between Physical Printer and Virtual Printer?
+Answer:
+Physical Printer	Virtual Printer
+Prints on paper	Saves digital file
+Needs hardware	Software-based
+Uses toner/paper	No physical resources
+7. Why do enterprises use PDF printing?
+Answer:
+
+Because it supports:
+
+Digital workflows
+Compliance
+Easy sharing
+Reduced operational cost
+8. How do you enable Microsoft Print to PDF?
+Answer:
+
+Go to:
+
+Turn Windows features on or off
+Enable “Microsoft Print to PDF”
+9. Which tool is used to manage printers in Windows Server?
+Answer:
+
+Print Management Console.
+
+10. What file extension is generated using Print to PDF?
+Answer:
+
+.pdf

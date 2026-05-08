@@ -1,0 +1,219 @@
+Interview Questions (Based on Login Script)
+
+
+Basic Level
+
+    What is the purpose of `test()` in Playwright?
+    Defines a test case.
+
+    What does `{ page }` represent?
+    A browser tab provided by Playwright fixture.
+
+    What is the use of `await` in this script?
+    Waits for async operations (like navigation, click, fill).
+
+    What is `getByPlaceholder()`?
+    Locates input field using placeholder text.
+
+    What is `getByRole()`?
+    Locates element based on accessibility role (like button).
+
+
+Intermediate Level
+    Why is `await` mandatory in Playwright actions?
+        Without `await`, execution continues before action completes → test failure.
+
+    Difference between `page.locator()` and `getByRole()`?
+        * `locator()` → generic selector
+        * `getByRole()` → user-centric, more stable
+
+    What is assertion in this script?
+        await expect(page).toHaveURL(/dashboard/)
+        Verifies expected result.
+
+    Why use regex `/dashboard/` instead of full URL?
+        Flexible matching → avoids failure due to minor URL changes.
+
+    What happens if assertion fails?
+        Test fails and execution stops.
+
+
+
+Advanced Level
+    How does Playwright handle waiting here?
+    Auto-wait mechanism waits for elements before actions.
+
+    What type of locator strategy is used here?
+    User-facing locators (best practice).
+
+    How can you make this script reusable?
+    Use Page Object Model (POM).
+
+
+
+    How will you handle dynamic locators?
+        Use:
+        * `data-testid`
+        * partial text
+        * role-based locators
+
+
+    What is the difference between:
+        toHaveURL()
+        vs
+        toHaveText()
+
+        * `toHaveURL()` → validates navigation
+        * `toHaveText()` → validates content
+
+
+Scenario-Based Questions (Very Important)
+
+    What if login button is not clickable?
+        Possible reasons:
+            * Element not visible
+            * Disabled
+            * Overlay present
+
+        Solution:
+            * Wait for element
+            * Use `waitForSelector()`
+            * Debug with `--headed`
+
+
+    What if test passes locally but fails in CI?
+        Reasons:
+            * Timing issue
+            * Headless differences
+            * Environment mismatch
+
+        Solution:
+            * Add proper waits
+            * Use stable locators
+
+
+
+    What if URL does not change after login?
+        Check:
+            * Login failed
+            * Wrong credentials
+            * Assertion incorrect
+
+
+
+    How will you test invalid login?
+        Add negative test case (as we created earlier).
+
+
+
+    How will you test multiple users?
+        Use multiple browser contexts.
+
+
+
+Code Improvement Questions
+
+
+
+ How will you improve this script?
+
+
+✔ Use Page Object Model
+✔ Move test data to separate file
+✔ Use fixtures
+✔ Add logging
+
+
+
+How to make test data dynamic?
+
+Use:
+
+* JSON file
+* environment variables
+
+
+How will you run this test in multiple browsers?
+
+    Update config:
+    projects: [
+        { name: 'chromium' },
+        { name: 'firefox' },
+        { name: 'webkit' }
+    ]
+
+
+
+
+How to debug this test?
+    Run:
+    npx playwright test --debug
+
+
+
+
+How to capture screenshot on failure?
+
+    Configure in `playwright.config.ts`:
+        use: {
+        screenshot: 'only-on-failure'
+        }
+
+
+
+
+ HR + Concept Mix Questions
+
+
+
+Why did you choose Playwright over Selenium?
+
+Faster, auto-wait, modern features.
+
+
+
+ What is a flaky test?
+
+Test that fails randomly.
+
+
+
+How do you ensure test stability?
+
+
+✔ Good locators
+✔ Proper waits
+✔ Independent tests
+
+
+
+What is end-to-end testing?
+
+Testing full user flow (login → dashboard).
+
+
+
+What is your approach to automation?
+
+
+Understand → Design → Implement → Validate → Maintain
+
+
+
+Quick Revision Line
+
+> “This script demonstrates navigation, element interaction, and validation using Playwright best practices.”
+
+
+
+Trainer Tip
+
+Ask students LIVE:
+
+“What happens if I remove `await`?”
+“What if locator changes?”
+“How will you debug failure?”
+
+This improves real understanding.
+
+

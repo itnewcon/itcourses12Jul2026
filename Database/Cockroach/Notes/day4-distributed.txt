@@ -1,0 +1,70 @@
+
+cockroach version
+
+create working folder
+    c:\cockroach-data
+
+Open browser
+    http://localhost:8081/
+
+Open Powershell 1
+    PS C:\Users\kccvi> $env:ZONEINFO="C:\Go\lib\time\zoneinfo.zip"
+    PS C:\Users\kccvi> cockroach start-single-node --insecure --store=c:\cockroach-data --http-addr=localhost:8081
+
+    open http://localhost:8081/
+
+Open SQL Shell (New Terminal)    
+    
+    PS C:\Users\kccvi> cockroach sql --insecure --host=localhost:26257
+
+    defaultdb>
+
+
+Distributed Transactions
+
+    Learning Objectives
+        Understand what a transaction is
+        ACIT properties
+        Distributed transactions
+        Use Begin, Commit, Rollback
+        transaction retries
+
+    Money must be deducted
+    MOney must be added
+    if anything fails - nothing should change
+
+    This is called a Transaction.
+
+    Transaction is a group of operations
+        All succeed
+        All fail
+
+ACID Properties
+    Atomicity   All or nothing
+    Consistency Rules are followed
+    Isolation   Transactions don't clash
+    Durability  Once saved, stays saved
+
+
+USE bank_db;
+
+create table accounts(acc_id, name, balance);
+
+insert records
+
+select * from accounts;
+
+
+Transfer 2000 from ravi to shyam
+
+BEGIN;
+    UPDATE accounts
+    SET balance = balance - 2000
+    where acc_id = 1;
+
+    for shyam - depositing
+
+COMMIT;
+
+select * from accounts
+

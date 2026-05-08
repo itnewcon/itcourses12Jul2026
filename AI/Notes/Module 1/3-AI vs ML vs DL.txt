@@ -1,0 +1,130 @@
+Topic : AI vs Machine Learning vs Deep Learning
+
+Part 1 - Introduction
+    Are AI, Machine Learning, and Deep Learning the same thing?
+
+
+    Artificial Intelligence  ( AI is the big umbrella )
+    └── Machine Learning      ( Machine Learning is a subset of AI )
+            └── Deep Learning  ( Deep Learning is a subset of Machine Learning )
+
+    Example:
+        AI -> All vehicles
+        ML -> Cars
+        DL -> Electrical Cars
+
+    All are vehicles but not the same.
+
+Part 2 - What is Artificial Intelligence?    
+
+    AI is the ability of a machine to act intelligently.
+
+    AI may or may not learn.
+
+    Example:
+        Chess-playing program
+        Rule-based chatbot
+        Automatic traffic lights
+
+    Does AI always learn by itself ?
+    No. Some AI systems follow fixed rules.
+
+    if there's heavy traffix => signal turns green
+
+    That's AI, but not ML
+
+Part 3 - What is Machine Learning?
+    Machine learning allows systems to learn from data instead of rules.
+
+    AI => Follow rules
+    ML => Learn rules from data 
+
+    Example:
+        Spam Detection
+        Not hard-coded rules
+        learns from thousands of spam emails.
+
+    How did Gmail become better at spam detection over time ?
+        More data
+        More learning 
+
+    ML is like student learning from practice exams.
+
+Part 4 - What is Deep Learning ?
+    DL is ML inspired by the human brains
+    Uses Neural Networks with many layers
+
+    Input -> Hidden Layers -> Output
+
+    Examples:
+        Face Recognition
+        Speech Recognition
+        Self-driving cars
+
+    Can a normal ML algorithm recognize faces easily? 
+    No. Deep Learning is required.
+
+    ML=Bycycle
+    DL=Airplane
+
+Part 5 - Comparison
+
+    AI
+        Smart Behavior
+        Learning is Optional
+        Data needed Low
+        Complexity Low-Medium
+        Example: Rule-based bot
+
+    ML
+        Learns from Data
+        Learning is Required
+        Data needed Medium
+        Complexity Medium
+        Example: Price Prediction
+
+    DL
+        Learns using Neural Networks   
+        Learning is Required
+        Data needed Huge
+        Complexity High
+        Image Recognition
+
+    Which one do you think needs the MOST data?
+    Deep Learning
+
+Part 6 - Real-World Scenario
+    Self-Driving Car
+        AI -> Decides when to stop or move
+        ML -> Predicts traffic patterns
+        DL -> Recognizes pedestrians, signs, lanes
+    
+    Conclusion:
+        All three work together
+
+Part 7 - When to Use What?
+    Use AI rules -> Simple logic problems
+    Use ML -> Predictions and patterns
+    Use DL -> Images, voice, complex data
+
+    Face unlock uses which one ?
+        Deep Learning
+
+Part 8 - Summary
+    AI = Intelligence
+    ML = Learning from data
+    DL = Brain-inspired learning
+
+All deep learning is Machine Learning, all Machine Learning AI - but not the other way around.
+
+
+
+
+
+
+
+
+
+
+
+

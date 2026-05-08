@@ -1,0 +1,339 @@
+Measures of Central Tendancy: Mean, Median and Mode
+
+3 students 60, 70 and 80 in math.
+
+average performance ?
+70 thats the Mean
+
+
+Learning Objective,
+    What central Tendancy means
+    How to calculate Mean, Median and Mode
+    What Dispersion means 
+
+
+
+Part 1: What is central Tendancy ?
+    test scores, salaries or even temperatures
+    whats the typical value you'd use to describe them all ?
+
+    Center point gives us a sense of whats normal or typical in that data
+
+    Central Tendancy - the tendancy of data to center around a particular value.
+
+    There are 3 main ways to describe this center:
+        1. Mean - arithmetica average
+        2. Median - the middle value
+        3. Mode - the most frequent value
+
+    Scores: 5, 7, 8, 10, 10
+        Lets explore what the center looks like using each measure
+        1. Mean:
+            ( 5 + 7 + 8 + 10 + 10 ) / 5 = 40 / 5 = 8
+            So, the meain score is 8
+
+            the averate student scored about 8 marks
+        
+        2. Median ( the middle value )
+            the value that sits in the middle when the numbers are sorted in order.
+
+            5, 7, 8, 10, 20
+
+            So, the median is 8
+        
+            
+        3. Mode ( The most frequent value )
+            in our scores: 5, 7, 8, 10, 10
+            The number 10 appears twice
+
+            So the mode is 10
+
+            Tells us most students tended to score 10.
+
+30k, 32k, 35k, 38k, 100k
+
+    1. Mean : ( 30 + 32 + 35 + 38 + 100 ) / 5 = 235 / 5 = 47 k
+       one big salary 100k makes the mean look much higher than what most people Learning
+
+    2. Median : 35 k
+        income data the median often gives a better picture of a typical salary
+
+    3. Mode : None ( all values are unique )
+
+    Central tendancy helps us describe a dataset with one representative value - the
+    "center" where most data points gather.
+
+
+
+When is the mean most useful ?
+    - good for data without outliers
+
+When would you prefere the median or mode ?
+    - Median ? for skewed data
+    - Mode ? best for categorical / repeated values
+
+
+scores = [65, 70, 75, 80, 85, 90, 95, 100]
+
+
+
+Part 3 : Dispersion - how data spreads
+
+    So far we have learned how to find the center of our data 
+    Mean, Meadian and Mode,
+
+    is knowing center enough to describe data completely.
+
+    2 groups can have same mean but be totally different  in how their score are spread out.
+
+    That spread - how far the data values are from the center - is called Dispersion
+    "how scattered" ? or "how consistent" your data is
+
+
+    Class A: [ 70, 71, 68, 70, 71 ]
+    Class B:  [ 40, 90, 50, 80, 60 ]
+
+
+
+Variance and Standard Deviation
+    2 key measures that tell us more about how far each score is from the mean.
+
+1. Variance -> average of the squared distances from the mean
+2. Standard Deviation -> square root of variance ( its in the same unit as your data)
+
+
+1. What does the range tell us ?  gives us extremes
+    spread between max and min  ;  max - min 
+
+2. What do variance and standard deviation add beyond that ? how consistent ?
+    average of squared distances from mean  ; large = high variability
+    SD : average distance from mean the mean; large = data spread spread out
+
+3. Why might we care about dispersion in real life ? stability, predictibility and fairness in our data
+
+Mean tells us where the data sits
+Dispersion tells us how tightly it sits around the mean
+
+
+
+
+
+
+
+GOOGLE COLAB FILE:
+
+# 26 Oct 2025
+
+
+scores = [65, 70, 75, 80, 85, 90, 95, 100]
+scores
+
+mean_score = sum(scores) / len(scores)
+mean_score
+
+
+```
+When might the mean not represent the data well ?
+
+super high or super low - we call them outliers - that can totally distort the mean.
+```
+
+
+
+scores_with_outliers = [65, 70, 75, 80, 85, 90, 95, 100, 1000]
+sum(scores_with_outliers) / len(scores_with_outliers)
+
+
+the data's center got pulled by the outlier, thats why we sometimes prefer toher measures, Median or Mode
+
+# Find the Median middle value
+import numpy as np
+scores = [65, 70, 75, 80, 85, 90, 95, 100]
+
+np.median(scores)
+
+scores_with_outliers = [65, 70, 75, 80, 85, 90, 95, 100, 1000]
+np.median(scores_with_outliers)
+
+it stayed near the center of the main data - its robust when outliers are present
+
+Calculate Mode
+
+from statistics import mode
+mode(scores)
+
+fruits = [ "apple", "banana", "apple", "orange", "apple", "banana" ]
+mode(fruits)
+
+
+
+```
+When is each measure most useful ?
+ Mean - datas nice and balanced
+ Median - there are outliers or data's skewed,
+ Mode - when we have categories or repeated items
+
+```
+
+
+
+
+```
+Skewed ?
+  data isn't balanced - its pulled more to one side
+  that's the called skewed data
+
+  Right Skewed ?
+    the tail is on the right side
+    most values are small, but a few are much larger
+    income
+
+  Left skewed ?
+    the tail is on the left side
+    most values are high, but a few are very low
+    retirement age
+
+
+```
+
+
+
+
+
+```
+Mean ?
+  Best for: symmetrical data
+  Weakness: distorted by extremes
+
+Meadian ?
+  Best for: Skewed data
+  Weakness: ignores how far values are apart
+
+Mode ?
+  Besf for: Categorical, repeated data
+  Weakness: might not exist, might be multiple
+  shoe size
+  
+    
+```
+
+
+
+
+
+```
+Central Tendancy isn't about numbers - its about telling the story of your data in the most accurate way possible.
+
+Sometimes, the average tells the story
+Sometimes, the middle does
+Sometimes, the most common that matters most.
+```
+
+
+
+Sonam ?
+  we have the values 5, 7, 8, 8, 9, 10, 10 and what is the mode in this case
+
+  it has 2 modes: 8 and 10
+
+from statistics import mode
+scores = [5, 7, 8, 8, 9, 10, 10]
+mode(scores)
+
+from statistics import multimode
+scores = [5, 7, 8, 8, 9, 10, 10]
+multimode(scores)
+
+Part 4: Dispersion
+
+import numpy as np
+classA = [70, 71, 69, 70, 71 ]
+classB = [40, 90, 50, 80, 60 ]
+
+print("Mean A: ",np.mean(classA))
+print("Mean B: ",np.mean(classB))
+
+
+
+```
+Class A's scores are all near 70 - pretty consistent
+Class B's scores bounce all over the place from 40 to 90
+
+Conclusion :
+  both classes perform around the same level,
+  class B is way more inconsistent
+
+  Dispersion helps answer ?
+    how consistent or varied is the data ?
+    
+```
+
+
+
+
+
+```
+ the easiest way to measure dispersion - the Range
+ simply maximum minus the minimum
+
+ rangeA = max(classA) - min(classA)
+ rangeB = max(classB) - min(classB)
+ rangeA, rangeB
+```
+
+
+
+rangeA = max(classA) - min(classA)
+rangeB = max(classB) - min(classB)
+rangeA, rangeB
+
+Class B's results are way more spread out - more variability, less consistency
+
+The smaller the range, the more consistent the data
+
+
+The range only looks at two values - highest and lowest
+What about all the scores in between ?
+
+
+
+import numpy as np
+classA = [70, 71, 69, 70, 71 ]
+classB = [40, 90, 50, 80, 60 ]
+
+np.var(classA), np.var(classB)
+
+
+
+
+```
+The variance for class A is 0.56 but for class B its 344 - huge difference,
+Now, let's take the square root to get the standard deviation (SD)
+
+```
+
+
+
+
+np.std(classA), np.std(classB)
+
+
+
+```
+Class A's SD = 0.75
+Class B's SD = 18.55
+
+
+That means,
+  Class A's scores are all close to the mean ( very stable )
+  Class B's scores are far from the mean ( more spread out )
+
+  higher SD means more variability - less consistency
+
+
+  Teacher, low SD , students perform similarly
+  investor, high SD, means stock prices unpredictable (risky)
+  manufacturer, lowSD,  means your products are uniform in quality
+  
+```
+

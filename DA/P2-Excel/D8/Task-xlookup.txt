@@ -1,0 +1,175 @@
+Sheet 1: Employees
+EmpID	Name	Department	Location
+E101	Rahul	IT	Pune
+E102	Sneha	HR	Mumbai
+E103	Amit	Finance	Delhi
+E104	Priya	IT	Pune
+E105	Karan	Sales	Bangalore
+
+Sheet 2: Salaries
+EmpID	Salary
+E101	50000
+E102	45000
+E103	60000
+E104	52000
+E105	48000
+
+TASK: Fetch Salary in Employees Sheet
+Goal: Add Salary column in Employees sheet
+
+Step 1: Add New Column
+    In Employees sheet, add:
+    | Salary |
+
+Step 2: Write Formula
+    In cell E2, write:
+    =XLOOKUP(A2, Salaries!A:A, Salaries!B:B)
+
+Step 3: Press Enter
+    You will get salary for E101 → 50000
+
+Step 4: Drag Formula
+    Drag down to apply to all rows.    
+
+FINAL OUTPUT
+EmpID	Name	Department	Location	Salary
+E101	Rahul	IT	        Pune	    50000
+E102	Sneha	HR	        Mumbai	    45000
+E103	Amit	Finance	    Delhi	    60000
+E104	Priya	IT	        Pune	    52000
+E105	Karan	Sales	    Bangalore	48000    
+
+
+
+ADVANCED XLOOKUP
+    Handle Missing Values
+        =XLOOKUP(A2, Salaries!A:A, Salaries!B:B, "Not Found")
+    
+    Search from Bottom
+        =XLOOKUP(A2, Salaries!A:A, Salaries!B:B, , , -1)
+    
+    Exact Match Only (Default Safe)
+        No need to worry — XLOOKUP is exact by default 
+
+PRACTICE TASKS (DO YOURSELF)
+    Task 1
+        Add new sheet Departments
+
+        Department	Manager
+        IT	        Suresh
+        HR	        Meena
+        Finance	    Rajesh
+        Sales	    Kavita
+
+        Use XLOOKUP to fetch Manager in Employees sheet
+
+
+
+        TASK 1: Solution - Fetch Manager using XLOOKUP
+        Step 1: Create Departments Sheet
+            Department	Manager
+            IT	Suresh
+            HR	Meena
+            Finance	Rajesh
+            Sales	Kavita
+        Step 2: Go to Employees Sheet
+            Add new column → Manager
+
+        Step 3: Apply Formula
+            In cell F2:
+            =XLOOKUP(C2, Departments!A:A, Departments!B:B)
+        
+        Explanation
+            C2 → Department in Employees sheet
+            Departments!A:A → Lookup column
+            Departments!B:B → Return column
+        
+        Output
+            Name	Department	Manager
+            Rahul	IT	        Suresh
+            Sneha	HR	        Meena
+
+
+
+
+
+
+
+
+
+
+    Task 2
+        Find Location of employee using EmpID input cell
+            Input EmpID in G2
+            Output Location in H2
+
+            TASK 2: Find Location using EmpID Input
+                Step 1: Setup Input Area
+                Cell	Value
+                G2	    E103 (input)
+                H2	    (result)
+
+            Step 2: Formula in H2
+                =XLOOKUP(G2, A:A, D:D, "Not Found")
+                Explanation
+                G2 → Input EmpID
+                A:A → EmpID column
+                D:D → Location column
+            
+            Output
+                If G2 = E103 → Delhi
+
+
+
+
+
+
+
+
+
+
+    Task 3
+        Find highest salary employee
+        (Hint: use MAX + XLOOKUP)        
+
+
+        Solution: Find Highest Salary Employee
+        Step 1: Find Maximum Salary
+            =MAX(Salaries!B:B)
+
+            Output → 60000
+
+        Step 2: Find Employee ID using XLOOKUP
+            =XLOOKUP(MAX(Salaries!B:B), Salaries!B:B, Salaries!A:A)
+
+            Output → E103
+
+        Step 3: Get Employee Name
+            =XLOOKUP(
+                XLOOKUP(MAX(Salaries!B:B), Salaries!B:B, Salaries!A:A),
+                Employees!A:A,
+                Employees!B:B
+            )
+
+        Final Result
+            Highest Salary → 60000
+            EmpID → E103
+            Name → Amit
+
+
+
+Summary
+    VLOOKUP vs XLOOKUP (VERY IMPORTANT FOR INTERVIEW)
+    Feature	            VLOOKUP                     XLOOKUP
+    Direction	        Left → Right only 	        Any direction 
+    Column Index	    Required (numbers) 	        Not needed 
+    Error Handling	    Manual (IFERROR) 	        Built-in 
+    Default Match	    Approximate 	            Exact 
+    Column Insert Safe	No 	                        Yes 
+    Ease of Use	        Medium	                    Easy 
+
+    XLOOKUP is more powerful than VLOOKUP because it allows lookup in any direction, does not require column index numbers, 
+    and has built-in error handling
+
+    =VLOOKUP(A2, Salaries!A:B, 2, FALSE)
+    =XLOOKUP(A2, Salaries!A:A, Salaries!B:B)

@@ -1,0 +1,122 @@
+Task 1 - Install Active Directory Domain Services role on Windows Server.
+
+Learning Objectives:
+    Create Azure Account
+    Create a Windows Server Virtual Machine
+    Connect to the Server
+    Install AD DS role
+    Promote server to Domain Controller
+
+Step 1 - Create Azure Account
+    Open Browser : https://portal.azure.com [ Free ]
+    Email, Phone Verfication, Credit Card (for free trial)
+
+    Azure provides free credits for testing.
+
+Step 2 - Login to Azure Portal
+    Login using Azure Account -> Azure Dashboard
+
+Step 3 - Create VM (WS)
+    Create Resource -> Virtual Machine
+
+Step 4 - Configure VM
+    Resource Group -> Create New [ AD-Lab-RG ]
+
+    Virtual Machine Name:
+        Example: AD-Server-01
+
+    Region
+        Choose nearest location
+            central india
+
+    Image
+        Windows Server 2022 Datacenter
+
+    Size
+        B2s
+
+    Username:
+        azureadmin
+    
+    Password:
+        Admin@123456
+
+    Inbound Ports:
+        Enable:
+            RDP 3389
+        
+    Click: REVIEW + CREATE
+
+Step 5 - Connect to VM
+    After VM is created:
+
+    Open VM page
+    Click - Connect
+    Select - RDP [ Download the RDP file ]
+
+
+    Login using:
+        username: azureadmin
+        password: yourpassword
+
+    Now you are inside your cloud windows server.
+
+
+Step 6 - Open Server manager
+    Inside Server - Click Start Menu
+    Open: Server Manager
+
+    Server Manager manages Windows Server Roles
+
+Step 7 - Install Active Directory Domain Services
+    Inside Server Manager
+    Click - Add Roles and Features
+    Click - Next 
+    Choose - Role-based Installation
+    Click Next
+    Select server: AD-Server-01
+    Click - Next
+
+Step 8 - Select AD DS Role
+    Now you will see roles list
+    Find: Active Directory Domain Services
+    Check the box
+    Click: Add Features
+    Click Next NExt Install
+
+Step 9 - Promote Server to Domain Controller
+    Installation -> Promote this server to a domain controller
+    Click it.
+
+Step 10 - Create New Domain
+    Select: Add new forest
+    Enter domain name: company.local
+    Click Next
+
+Step 11 - Set DSRM Password
+    Enter password for Directory Services Restore Mode
+    Example:
+        Restore@123
+
+    Next Next INstall
+
+Step 12 - Server Restart
+    Login Again
+    Now your server is a Domain Controller
+
+Step 13 - Verify AD
+    Open Run (Win + R)
+    dsa.msc
+
+    This opens: AD users and computers
+    
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,78 @@
+Active Directory Backup and Restore
+
+If AD fails, login fails, email fails, access fails.
+
+We will learn how to protect AD usign backup and restore.
+
+Learning Objectives:
+    Understand why AD backup is mandatory
+    Perfrom System State Backup
+    Restore AD in case of failure
+    Understand authoritative vs non-authoritative restore
+
+Why backup is important.
+    we can not recreate users manually if AD db is deleted or accidentally
+
+    Without Backup:
+        Users disappear
+        Passwords lost
+        GPOs deleted
+
+    With Backup:
+        Fast recovery
+        Business continuity
+
+
+What is System State Backup
+    includes everything active directory needs
+
+    SYSTEM STATE CONTAINS
+    Component	            Purpose
+    NTDS.dit	            AD database
+    SYSVOL	                GPOs & scripts
+    Registry	            System settings
+    Boot files	            Startup
+    Certificate services	(If installed)
+
+    To backup AD, we take a System State Backup
+
+
+Goal: Take AD backup on Azure Windows Server
+
+Install Windows Server Backup Feature
+On Domain Controller:
+    1. Open Server Manager
+    2. Click : Add roles and features
+
+    3. Features -> Select : Windows Server Backup
+
+    4. Install
+
+Open Windows Server Backup
+    Start -> Search:
+        Windows Server Backup
+
+    Open it.
+
+Take System State Backup
+    Click: Local Backup
+
+    Click: Backup Once
+
+    Select: Different Options
+
+    Click Next
+
+    Backup Configuration:   Custom
+    Click: Add Items -> System State
+    Destination: Local Drive (E:\ or D:\)
+
+    Click Backup
+        Takes few minutes
+
+
+
+
+
+
+

@@ -1,0 +1,190 @@
+Testing Concepts in Automation
+
+Before writing automation scripts, you must understand testing itself
+
+Automation without testing knowledge is just scripting
+
+Today we understand:
+    What is testing ?
+    Manual vs Automation
+    Types of Testing
+    Automation Pyramid
+
+    This is foundational knowledge for every QA engineer
+
+What is Testing ?
+    The process of verifying and validating that a software application works as expected.
+
+    Two main goals:
+        1. Verify functionality (Are we building the product right)
+        2. Validate requirements (Are we building the right product)
+
+    Example:
+        if a login button does not work -> defect
+        Testing finds defects before users do.
+
+Why Testing is important ?
+        Prevent production failures
+        Ensure quality
+        Improve user trust
+        Reduce business loss
+
+    A payment gateway bug can cause huge revenue loss.
+
+
+Manual vs Automation Testing
+    Manual Testing
+        Testing performed by a human without tools
+
+        Example:
+            Clicking buttons
+            Filling forms
+            Verifying UI
+
+        No coding required
+        Good for exploratory testing
+
+        Disadvantage:
+            Time consuming
+            Not scalable
+            Human errors possible
+
+
+    Automation Testing
+        Testing performed using tools and scripts
+
+        Example tools:
+            Playwright
+            Selenium
+            Cypress
+
+        Adv:
+            Faster execution
+            Reusable scripts
+            Parallel execution
+            CI/CD integration
+
+        Dis:
+            Initial Setup Cost
+            Requires coding skills
+
+
+    When to use What ?
+        New feature exploration     Manual Yes      NO   
+        Regression testing          NO              Automation   Yes                        
+        Repetitive tasks            NO          Automation YES
+        UI look and feel check      Manual YES  NO
+
+    
+Types of Testing
+    Unit Testing
+        Tests smallest piece of code
+    
+        Testing a single function
+        Developers mostly write unit tests
+
+        Tools:
+            Jest
+            JUnit
+    
+    2. Integration Testing
+        Tests interaction between modules
+
+        Example:
+            Login API + Database interaction
+
+    3. System Testing
+        Tests complete application
+
+        Example
+            Full login + dashboard flow
+
+    4. Acceptance Testing 
+        Validates business requirements
+
+        Performed by:
+            Client 
+            Business team
+
+    Regression Testing
+        Ensures new change don't break old features
+        very common for automation
+
+    Smoke Testing
+        Basic check to ensure build is stable
+
+        Example:
+            App launches
+            Login works
+
+    Sanity Testing
+        Quick verfication of specific functionality after bug fix
+
+    Performance Testing 
+        Check speed and stability under load
+
+        Tools:
+            JMeter
+
+    Security Testing
+        Checks vulnerabilities
+        Example:
+            SQL injection
+            XSS
+
+    Automation Pyramid
+        Create by Mike Cohn
+
+        Pyramid Structure
+
+        Top -> UI Tests (few)
+        Middle -> API Tests (more)
+        Bottom -> UNIT tests (Maximum)
+
+
+
+        Bottom Layer: Unit Tests (70%)
+        Fast
+        Cheap
+        Stable
+
+        Middle Layer: API Tests (20%)
+        Moderate speed
+        Good coverage
+
+        Top Layer: UI Tests (10%)
+        Slow
+        Expensive
+        Flaky
+
+    Why Pyramid Matters ?
+        Bad approach:
+            Too many UI tests -> Slow execution -> Maintenance headeache
+
+        Good approach:
+            More unit + API tests, fewer UI tests
+
+    Real Project Strategy Example
+
+        Suppose login feature:
+            Unit test → Validate password function
+            API test → Test login API
+            UI test → Test end-to-end login flow
+
+    What is difference between verification and validation?
+    What is regression testing?
+    What is automation pyramid?
+    Why fewer UI tests?
+    When should we automate?            
+
+To become strong automation engineer:    
+    Understand testing concepts
+    Understand SDLC & STLC
+    Know where automation fits
+    Think like a tester, not just coder
+
+Today you learned the foundation of testing.
+Automation is not about tools — it’s about strategy
+
+Tools change.
+Testing principles remain constant.

@@ -1,0 +1,94 @@
+
+    What happens if your dataset is 200 GB ?
+    Can Pandas handle it ?
+        No
+
+    That's where PySpark comes in
+
+
+What is PySpark ?
+    Python API for Apache Spark
+    it allows us to write spark programs using python.
+
+    Spark is a distributed data processing engine
+    PySpark allows us to use Spark using Python
+
+    Pandas = one student doing all work
+    PySpark = 50 students working together
+
+    More students = faster work = large data handling
+
+    This is called distributed computing
+
+    Why can't Pandas handle large data ?
+        Because pandas works on single machine memory (RAM)
+
+    PySpark?
+        splits data across machines
+        each machine handles a small part
+
+    DE don't work with GBs, TBs, PBs (1024 TB)
+
+    Companies using PySpark?
+        Neflix
+        Amazon
+        Uber
+        Flipkart
+        Swiggy
+            Why?
+                Millions of users
+                Millions of transactions per second
+                Real-time + batch processing
+
+        PySpark is used to:
+            Clean data
+            Transform data
+            Aggregate data
+            Load data into:
+                Snowflake
+                Data lake
+                Data Warehouse
+            
+            This process is called ETL/ELT
+
+    Spark Architecture
+        Spark has only 3 parts
+            Driver           Brain  -> your pyspark code runs here, controls the job
+            Executors        Workers -> do actual data processing
+            Cluster Manager  BOSS    -> allocates CPU and memory
+
+
+
+    Spark Data Structures
+        Spark has 3 core data structures
+            1. RDD
+            2. DataFrame
+            3. Dataset
+
+            1. RDD ? resilient distributed dataset
+               old spark structure
+               low-level
+               too much coding
+
+               mostly avoided today
+
+            2. DataFrame
+                DataFrame = Pandas DataFrame + Distributed Power
+
+                Distributed
+                Optimized
+                SQL support
+                Easy syntax
+
+                90% of PySpark work uses DataFrames
+
+
+    Hands On:
+        Databricks Community Edition
+            Create Free Account
+                Signup using Google
+                Free
+                No credit card required
+            
+
+

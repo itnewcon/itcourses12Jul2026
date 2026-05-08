@@ -1,0 +1,202 @@
+Systematic Sampling.
+    Systematic Sampling means selecting every k-th item from a list.
+
+    if you pick every 10th student from a list of 1000, thats systematic sampling (SS)
+
+    Population - 1 to 1001
+    1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
+
+    Sample:
+    1 SKIP 2to10 11 21 31 41... 5 students
+
+When should you use it ?
+- your data is organized/ordered
+- you need something easy and quick - no random numbers or shuffling required.
+- you want a fair spread across the entire dataset.
+
+Example -
+   list of 500 students in school district
+   survey 50 students about their opinions on school lunches.
+
+   - order the list by studentID
+   - then you select every 10th student - start 5th next 15th, 25th ...
+                                          start from 6th Student, next 16th  Student
+
+
+    Note: SS only works well when your data list doesn't have a hidden pattern.
+    if the list is sorted by things like age, scores, height ? it may introduce bias.
+
+    Random - equal chance for all  - df.sample()
+    Stratified - Sample from subgroups - groupby() + sample()
+    Cluster - pick whole groups  -  df[ df['group].isin(selected) ]
+    Systematic - choose k-th item in order -  df.iloc[ : : k]
+
+SS when you need something fast, and easy
+you need make sure it doesnt hide any patterns.
+
+
+When should i use SS instead of random sampling ?
+ - when you need a quick, evenly spaced sample and your data has no hidden pattern.
+
+is it okay to usee ss if the data is sorted ?
+ -  only if the sorting will not introduce bias.
+    sort by ID is fine.
+    sorted by income, grade, performance there coulde be a problem.
+
+what if the total numberof items isn't divisible by k ?
+ -  that is okay, just take as many as fit. every 7th item until the end.
+    the last few items may not be included.
+
+how do i choose a good starting point ?
+ -  between 1 and k,  1, 3, 6, 8  between 1 to 10
+
+can SS be used for interviews or surveys ?
+ - yes, great for street interviews, in-store feedback, factory quality checks  
+
+
+ You are working at a university admissions office.
+ 10000 applicants
+ need to do quality check on 500 applications to ensure forms are filled correctly.
+
+ why use SS ?      
+    - don't want to pick random numbers
+    - sorted by application ID
+    - you want to evenly review applications 
+
+    set interval: 10000 / 500 = every 20th application
+    start at a random position ( 5th, 7th, 15th )
+    select every 20th applicatio from there
+
+Problems ?
+1. if the application list is sorted (by region) you might oversample one group and miss
+diversity
+
+2. Manual Errors ?
+    lose count or skip rows
+
+3. Duplicates ?
+    if someone appears more than once in the list, they could unfairly increse their chances.
+
+check for : randomness or neutrality
+            possible sorting biases
+            duplicates before sampling
+
+
+You are hired by a retail company to evaluate customer feedback.
+
+database of 50000 reviews
+analyze 1000 reviews 
+you don't have much time, and they want the result in 1 day or 2 days.
+
+how would you use SS ?
+ - what is your sampling interval ?  50 
+ - Random startin point :
+    between 1 and 50 (17)
+
+  - Select Reviews    
+    start at review 17 then 67
+
+  - Check for Bias:
+    if the reviews are sorted by date
+    early reviews more negative.
+
+
+1. What could go wrong if the reviews are sorted by rating ?
+    - mostly negative or mostly positive
+    - miss out on other rating levels
+
+        sorted by date,
+    sample older or newer reviews
+
+    no underlying pattern.
+
+    if there is pattern (like sorting), do shuffling 
+
+2. Would SS still work if reviews from one regions dominate the list ?
+   SS could give a false sense of overall satisfaction/dissatifaction because it is biased
+
+3. How could you make your sampling method more reliable in thise case ?
+   shuffling the data randomly first
+   df.sample(frac=1)  this removes ordering bias
+
+   using random starting point.
+
+   stratifying the data beofre applying SS.
+    split reviews by region -> apply SS within each region
+    split by time periods ( month or quarter ) -> sample
+
+    these steps ensure diversity, 
+
+
+which other method might work better and why ( stratified, random )
+
+  stratified ?
+    - like region, rating or time periods
+    - want to ensure each group is represented fairly
+    - 10 regions, take 100 reviews from each region
+
+  random sampling ?
+    - dataset is well-mixed (not sorted or biased)
+
+    in cases where data is ordered or unbalanced, stratified sampling is often more reliable
+
+
+SS is quick but sensitive to patterns in data
+if your data is sorted or imbalanced, consider randomizing or switching to stratified sampling
+always analyze your dataset first to pick the right method - the sampling technique shoudl fit the structure of your data
+
+
+
+
+What do you notice about the sampled students?
+Do the sampled students come from all grades?
+Would results be different if the list was sorted by grade or rating?
+What happens if you change the interval to 5 or 20?
+
+
+
+
+
+
+
+Generates 1000 students with random grades and ratings
+Applies SS by picking every 10th student
+Starts at a random position ro reduce bias
+
+
+import pandas as pd
+import random
+
+num_students = 1000
+data = {
+    'StudentID': list(range(1, num_students + 1)),
+    'Name': [f"Student_{i}" for i in range(1, num_students + 1)], 
+    'Grade': [random.choice(['Grade 6', 'Grade 7', 'Grade 8', 'Grade 9', 'Grade 10']) for _ in range(num_students)],
+    'Canteen_Rating': [random.randint(1,5) for _ in range(num_students)]
+    }
+
+df = pd.DataFrame(data)
+print(df.head(10))
+
+
+# Set up systematic sampling
+sample_size = 10
+interval = num_students // sample_size  # 1000 / 100 = 10
+random_start = random.randint(0, interval - 1)  # 0 - 9
+
+# Perform SS
+systematic_sample = df.iloc[random_start::interval]
+
+# show some sampled data
+print(f"\n SS of {sample_size} students (every {interval} th student from {random_start}):");
+print(systematic_sample.head(20))  # show first 10 sampled students
+
+
+
+
+
+
+
+
+
+

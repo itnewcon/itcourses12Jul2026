@@ -1,0 +1,40 @@
+WEEK 2 — Network Printing & Client Setup
+    Session 6 – TCP/IP Printing
+        Theory
+            RAW, LPR, IPP
+
+        Hands-on
+            Create TCP/IP port
+            Add IP printer
+    
+    Session 7 – Print Queue Management
+        Theory
+            Queue handling
+            Print jobs
+
+        Hands-on
+            Monitor queue
+            Pause/resume jobs
+    
+    Session 8 – Troubleshooting Printing
+        Theory
+            Common issues
+
+        Hands-on
+            Restart spooler
+            Fix stuck jobs
+    
+    Session 9 – Windows 11 Client Setup
+        Theory
+            Client-server printing
+
+        Hands-on
+            Create Windows 11 VM
+            Connect to print server
+    
+    Session 10 – Direct IP Printing
+        Theory
+            Serverless printing
+
+        Hands-on
+            Configure direct IP printing

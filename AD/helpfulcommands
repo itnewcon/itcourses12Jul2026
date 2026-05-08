@@ -1,0 +1,9 @@
+Your Laptop (Windows)
+        ↓
+VMware Workstation
+        ↓
+Windows Server (Virtual Machine)
+        ↓
+Install Active Directory (AD DS)
+        ↓
+Practice all commands properly

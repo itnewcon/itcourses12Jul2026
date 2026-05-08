@@ -1,0 +1,91 @@
+Functions, Arrays, and Objects
+Learning Objectives
+    1. write reusable functions
+    2. store multiple values in arrays
+    3. organize data in objects
+
+Functions help us write clean, reusable and maintainable code.
+
+1. Regular Function
+    Example 1:
+        function greet(x)
+        {
+            console.log(x);
+            console.log("Bye from function");
+        }
+
+        greet("Radha");
+        greet("Sujeet");
+
+
+    Example 2:
+        function greet(name)
+        {
+            return "Hello,"+name;
+        }
+
+        let x = greet("Radha");
+        console.log( x )  // Hello,Radha
+
+2. Function Expression
+    we store a function inside a variable   
+    we passing functions around as values
+    
+   
+    
+    Example 1:
+        const add = function(a,b)
+        {
+            return a+b;
+        }        
+        //console.log( add(10,30) )
+
+        const sub = function(a,b)
+        {
+            return a-b;
+        }
+        //console.log(sub(10,5))
+        
+
+        function display(thisisme)
+        {        
+            console.log(thisisme(2,3));           
+        }
+
+        display(sub);
+        display(add);
+
+
+    Example 2:
+
+        const success = function()
+        {
+            console.log("Product Delivered");
+        }
+
+        const rejected = function()
+        {
+            console.log("Product Rejected");
+        }
+
+        function display(report)
+        {
+            report();
+        }
+
+        display(rejected);
+        display(success);
+
+            
+    Example 3: 
+        function delivery(callme)
+        {
+            callme();
+        }
+
+
+        const add = function(x,y){
+            console.log("Addition is ", (x+y));
+        }
+
+        delivery( ()=>add(2,3) )        

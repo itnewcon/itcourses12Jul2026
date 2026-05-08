@@ -1,0 +1,143 @@
+1️ What is Azure Data Factory primarily used for?
+
+A) Web development
+B) Data integration and workflow automation
+C) Graphic design
+D) Operating system management
+
+2️ Azure Data Factory is a service provided by:
+
+A) Google
+B) Amazon
+C) Microsoft
+D) IBM
+
+3️ Azure Data Factory is part of which cloud platform?
+
+A) AWS
+B) Google Cloud
+C) Microsoft Azure
+D) Oracle Cloud
+
+4️ ETL stands for:
+
+A) Extract, Transfer, Load
+B) Extract, Transform, Load
+C) Edit, Transform, Link
+D) Execute, Transfer, Log
+
+5️ In ETL process, data cleaning usually happens in which phase?
+
+A) Extract
+B) Transform
+C) Load
+D) Delete
+
+6️ Which component in ADF represents a workflow?
+
+A) Dataset
+B) Linked Service
+C) Pipeline
+D) Trigger
+
+7️ Which component stores connection details to a data source?
+
+A) Pipeline
+B) Dataset
+C) Linked Service
+D) Trigger
+
+8️ Dataset in Azure Data Factory represents:
+
+A) A connection to database
+B) A workflow
+C) A structure of data
+D) A resource group
+
+9️ Azure Portal is accessed using:
+
+A) portal.aws.com
+B) portal.azure.com
+C) cloud.microsoft.com
+D) adf.azure.net
+
+10 A Resource Group in Azure is used to:
+
+A) Store user passwords
+B) Organize resources
+C) Install software
+D) Monitor internet speed
+
+11 Azure Data Factory mainly supports:
+
+A) Mobile app development
+B) Data movement and transformation
+C) Gaming engines
+D) Video editing
+
+12 Which of the following is NOT a core ADF concept?
+
+A) Pipeline
+B) Dataset
+C) Linked Service
+D) Virtual Machine
+
+13 Azure Data Factory works mainly on:
+
+A) On-premises only
+B) Desktop environment
+C) Cloud environment
+D) Local Excel files only
+
+14 A Linked Service connects ADF to:
+
+A) Email accounts
+B) Data sources
+C) Hardware devices
+D) Printers
+
+15 Which service acts as an orchestrator in Azure ecosystem?
+
+A) Azure SQL
+B) Azure Blob
+C) Azure Data Factory
+D) Azure VM
+
+16 Azure free account provides approximately:
+
+A) $50 credit
+B) $100 credit
+C) $200 credit
+D) $500 credit
+
+17 Which of the following is an example of a data source for ADF?
+
+A) Azure SQL Database
+B) Calculator
+C) Notepad
+D) Paint
+
+18 In ADF architecture:
+
+Linked Service → ?
+
+A) Workflow
+B) Connection
+C) Data format
+D) Scheduling
+
+19 In ADF architecture:
+
+Dataset → ?
+
+A) Connection
+B) Resource group
+C) Specific data structure
+D) Subscription
+
+20 Pipeline in ADF contains:
+
+A) Activities
+B) Passwords
+C) User profiles
+D) Billing reports

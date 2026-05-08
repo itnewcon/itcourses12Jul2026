@@ -1,0 +1,78 @@
+
+Learning Objectives
+    What is AI
+    What is ML
+    What is DL
+    How machines learn from data
+    What tools we use in real industry
+
+    AI making machine think and perform tasks
+    ML is based on the data machine learns the pattern itself
+    Calculator 2 + 3 = 5
+
+    voice assistants
+    self-driving cars
+    face recognition
+    chatbots
+    recommendation systems
+
+    AI - Big Concept
+    ML - Subset of AI
+    DL - Subste ML
+
+
+ML Lifecycle
+    Data Collection
+        collect data from sources databases, APIs, files.
+    
+    Data Cleaning
+        remove missing values, errors, duplicates
+
+    Data Analysis
+        understand patterns in the data
+    
+    Model Training
+        using algorithm to learn patterns
+
+    Model Evaluation
+        Checking accuracy of the model
+    
+    Deployment
+        Using the model in real application
+
+    This entire process is called the ML Pipeline
+
+
+Tools in AI+ML
+    Python - PL
+    VSCode - Editor
+    Google Colab - Cloud [ run your code on cloud machines ]
+
+    Numpy - creating arrays 1D
+    Pandas - handling data
+    flask - websites
+    matplotlib - bar line histogram scatter
+    scikit-learn - algorithm
+    TensonfFlow
+    PyTorch
+
+
+Create a dataset
+    Convert it into a DF
+    Analyze the data
+
+
+    pandas ? data analysis library used to work with dataset in table format
+
+    Module 1 — Python for AI
+    Module 2 — Data Science Foundations
+    Module 3 — Machine Learning
+    Module 4 — Advanced ML
+    Module 5 — Deep Learning
+    Module 6 — Real Projects
+
+    What AI is
+    What ML is
+    How machines learn from data
+    Tools used in AI
+

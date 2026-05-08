@@ -1,0 +1,120 @@
+Advanced Dashboard Design
+
+Till now, we created charts and basic reports
+
+But in companies, dashboards must be:
+    Clean
+    Interactive
+    Decision-focused
+    Easy to understand in 10 seconds
+
+
+we learn how to design Professional Dashboards using Power BI
+Power BI is created by Microsoft, and is used by companies for real-time business monitoring.
+
+Learning Objectives:
+    Design professional layout
+    Add slicers (filters)
+    Add KPI cards
+    Use colors properly
+    Build interactive dashboard
+
+
+Dataset
+Use Sales Dataset with:
+    Date
+    City
+    Product
+    Category
+    Sales
+    Profit
+
+STEP 1 – Open Power BI Report View
+    Left Side - > Click Report Icon
+
+
+STEP 2 – Create KPI Cards
+    Add Total Sales Card
+        Right Side → Visuallizations -> Card -> Drag:
+            Now Right Side → Fields → Drag:
+                Sales → Drop on Card
+                OR 
+                Sales -> Sum
+
+            You made first KPI
+            You should see Total Sales Number.
+    
+    Add Total Profit Card
+        Add another Card → Drag:
+        Profit → Sum
+
+    Add Total Orders Card
+        New Measure Example:
+            Total Orders = COUNT(Orders[order_id])
+
+            Add Card → Drag Total Orders
+
+
+Create Main Charts
+    Chart 1 - Sales by City
+        Insert -> Bar Chart [ Click → Bar Chart Icon ]
+            Drag:
+                City -> Axis
+                Sales -> Values
+            
+    
+    Chart 2 – Sales by Category (Pie Chart)
+
+        Insert → Pie Chart
+
+        Drag:
+            Category → Legend
+            Sales → Values
+
+
+    Chart 3 – Sales Trend (Line Chart)
+
+        Insert → Line Chart
+
+        Drag:
+            Date → Axis
+            Sales → Values
+
+
+
+
+Add Slicers (Filters)
+    Add City Slicer
+        Insert → Slicer
+        Drag:
+            City -> Slicer Field
+
+        Now user can filter dashboard by city
+
+    Add Date Slicer
+        Insert → Slicer
+        Drag:
+            Date    
+
+    Make Dashboard Interactive
+        Click City = Pune
+        All visuals should change
+
+
+Arrange Like Professional Dashboard
+    Move visuals like this:
+        TOP → Sales Card | Profit Card
+        MIDDLE → Bar Chart | Pie Chart
+        BOTTOM → Line Chart
+        LEFT → Slicer
+
+Real Company Thinking
+    Card = Quick KPI Check
+    Bar Chart = Comparison
+    Pie Chart = Distribution
+    Line Chart = Trend
+
+Dashboard = Data + Design + Business Thinking    
+
+Today you moved from report creator to dashboard designer.
+In real jobs, this is what companies expect from data analysts

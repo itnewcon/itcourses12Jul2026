@@ -1,0 +1,247 @@
+Boto3 with Python 
+
+Day 1: Introduction to AWS & Automation
+    Theory
+        What is Cloud Computing?
+        Why AWS?
+        What is Automation in Cloud?
+        Manual vs Automated Cloud Operations
+        Where Python fits in AWS automation
+        What is Boto3?
+    Practical
+        Create AWS Free Tier account
+        AWS Management Console overview
+        Create IAM user (Programmatic Access)
+        Download Access Key & Secret Key
+
+Day 2: Python Setup for AWS Automation
+    Theory
+        Why Python for Cloud?
+        Python versions & virtual environments
+        pip & package management
+    Practical
+        Install Python
+        Create virtual environment
+        Install boto3
+            pip install boto3
+        Verify boto3 installation
+
+Day 3: AWS CLI + Credentials Setup
+    Theory
+        What is AWS CLI?
+        How boto3 uses credentials
+        IAM roles vs IAM users
+    Practical
+        Install AWS CLI
+        Configure AWS credentials
+        aws configure
+        Test with:
+            aws s3 ls
+
+Day 4: First Boto3 Program (Hello AWS)
+    Theory
+        Boto3 architecture
+        Clients vs Resources
+        Regions & endpoints
+    Practical
+        First Python script using boto3
+        import boto3
+        s3 = boto3.client('s3')
+        print(s3.list_buckets())
+
+
+Day 5: Working with AWS S3 – Basics
+    Theory
+        What is S3?
+        Buckets, Objects, Storage Classes
+        Use-cases of S3 automation
+    Practical
+        Create S3 bucket using boto3
+        List buckets
+        Delete bucket
+
+Day 6: S3 File Operations (Real-World)
+    Theory
+        Upload vs Download
+        Security best practices
+    Practical
+        Upload file to S3
+        Download file from S3
+        Delete file from S3
+        s3.upload_file("local.txt", "bucket-name", "file.txt")
+
+
+Day 7: S3 Advanced Operations
+    Theory
+        Prefixes & folders
+        Object metadata
+        Versioning
+    Practical
+        List objects inside folder
+        Enable versioning
+        Read object metadata
+
+Day 8: EC2 Introduction with Boto3
+    Theory
+        What is EC2?
+        AMI, Instance Types, Key Pair
+        Security Groups
+    Practical
+        List EC2 instances
+        Get instance details (ID, state, IP)
+
+Day 9: EC2 Automation – Create & Manage Instances
+    Theory
+        Why automate EC2?
+        Cost & lifecycle management
+    Practical
+        Launch EC2 instance using Python
+        Start / Stop instance
+        Terminate instance
+
+Day 10: Security Groups Automation
+    Theory
+        What is Security Group?
+        Inbound & Outbound rules
+    Practical
+        Create Security Group
+        Add inbound rule (SSH / HTTP)
+        Delete Security Group
+
+Day 11: IAM Automation
+    Theory
+        IAM users, groups, roles
+        Policies (Managed vs Inline)
+    Practical
+        Create IAM user using boto3
+        Attach policy
+        Delete IAM user
+
+Day 12: AWS Lambda with Boto3
+    Theory
+        What is Serverless?
+        Lambda use-cases
+        Lambda + boto3 relationship
+    Practical
+        Create Lambda function
+        Invoke Lambda using boto3
+        Pass payload
+
+Day 13: DynamoDB with Boto3
+    Theory
+        What is DynamoDB?
+        Tables, Items, Partition Key
+        NoSQL basics
+    Practical
+        Create DynamoDB table
+        Insert item
+        Fetch item
+        Delete item
+
+Day 14: SNS – Notification Automation
+    Theory
+        What is SNS?
+        Topics & subscriptions
+    Practical
+        Create SNS topic
+        Subscribe email
+        Publish message using Python
+
+Day 15: SQS – Queue Automation
+    Theory
+        What is SQS?
+        FIFO vs Standard queues
+        Message lifecycle
+    Practical
+        Create queue
+        Send message
+        Receive message
+        Delete message
+
+Day 16: CloudWatch Monitoring with Boto3
+    Theory
+        Why monitoring?
+        Metrics, Logs, Alarms
+    Practical
+        Fetch EC2 CPU metrics
+        Create CloudWatch alarm
+
+Day 17: RDS Automation Basics
+    Theory
+        What is RDS?
+        Supported databases
+        Security & backups
+        
+    Practical
+        List RDS instances
+        Start / Stop RDS instance
+
+Day 18: Tagging & Cost Optimization
+    Theory
+        Importance of tags
+        Cost management via automation
+    Practical
+        Add tags to EC2 / S3
+        List resources by tag
+
+Day 19: Error Handling & Best Practices
+    Theory
+        Common boto3 errors
+        Exceptions
+        AWS throttling
+    Practical
+        Try-except in boto3
+        Handle ClientError
+
+Day 20: Logging & Configuration Management
+    Theory
+        Logging importance
+        Environment variables
+        Config files
+    Practical
+        Add logging to boto3 scripts
+        Read credentials from env variables
+
+Day 21: Mini Project – AWS Resource Manager
+    Project
+        Create a Python CLI tool that:
+        Lists EC2 instances
+        Starts / Stops EC2
+        Uploads files to S3
+        Sends SNS alerts
+
+Day 22: Real-World Automation Scenarios
+    Use-Cases
+        Daily EC2 shutdown script
+        S3 backup automation
+        Cost-saving automation
+
+Day 23: Boto3 + Flask (Optional Advanced)
+    Practical
+        Flask app to:
+        Upload files to S3
+        View EC2 status from browser
+
+Day 24: Interview Preparation
+    Theory
+        Boto3 interview questions
+        IAM & Security questions
+        Scenario-based questions
+
+Day 25: Final Project + Deployment
+    Final Project
+        “AWS Automation Dashboard using Python & Boto3”
+        EC2 management
+        S3 file manager
+        SNS alerts
+        IAM role usage
+        Course Outcomes
+        After this course, students can:
+        Automate AWS using Python
+        Write production-ready boto3 scripts
+        Manage EC2, S3, IAM, Lambda, DynamoDB
+        Build cloud automation projects
+        Crack AWS + Python automation interviews
+
+
+

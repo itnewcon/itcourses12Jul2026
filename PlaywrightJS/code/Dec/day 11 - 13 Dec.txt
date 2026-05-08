@@ -1,0 +1,37 @@
+Fetch API Basics - code/JS/fetchapi.js
+    Fetch is like a asking server, send me this data.
+    It may take a time, and we handle with promise.
+
+    // fetch: built-in js function used to make HTTP request.
+    // it returns Promise that resolves to the Response object represent the response to the request object.
+    // https://jsonplaceholder.typicode.com/users ? fake free REST API for testing 
+
+    fetch("https://jsonplaceholder.typicode.com/users")
+        .then(response => response.json() )     // it will take response object from fetch -> converts to JSON
+        .then(data => console.log(data) )  // data -> array of objects, json data
+        .catch(error => console.error("Error:",error) ) // network error, bad url, it will handle.
+
+    fetch a list of users, then logs the user data to the console.
+
+
+
+With async/await
+
+function getUsers()
+{
+    console.log("Hello..");
+}
+
+getUsers();
+
+
+
+Imagine you're ordering pizza:
+    fetch() = placing the order
+    await = waiting for delivery
+    .json() = opening the box and seeing what’s inside
+    console.log() = showing your friends the pizza
+    catch = if delivery fails, you complain to customer service
+
+
+

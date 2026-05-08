@@ -1,0 +1,137 @@
+Advanced Descriptive Statistics 
+(Quartiles, Percentiles, IQR, Z-score, Outliers, Boxplots)
+
+How to detect outliers, the biggest enemy of data pipelines
+
+Outliers can break,
+    ML models
+    Dashboards
+    ETL pipelines
+    Business Decisions
+
+    afte the session, expert in Outlier Detection.
+
+1. What Are Quartiles?
+
+    Quartiles divide data into 4 equal parts.
+    Pizza 4 slices,
+        Q1 25th Percentile -> First slice
+        Q2 50th Percentile -> Second slice
+        Q3 75 Percentile -> Third slice
+        
+        Quartiles tell us where the bulk of the data lies.
+
+
+    page load times,
+        1, 1.2, 1.5, 2, 2.2, 2.5, 2.7, 3, 3.5, 8
+
+        most values are between 1 and 3 seconds.
+
+        But 8 seconds ?
+        thats where use will leave the website.
+
+        Quartiles help you find the typical user experience.
+
+    What is Q2? Median (50th Percentile)
+
+
+2. What are Percentile
+    Percentile split the data into 100 parts.
+    90th Percentile = value above which only 10% of data exists.
+    95th Percentile = used heavily in system monitoring, latency analysis, SR metrics.
+
+    p95/99 latency show worst-case customer experience.
+
+    p95 = 4 sec what does it mean ?
+    95% of users load the page in less than or equal to 4 seconds.
+
+
+
+3. Interquartile Range (IQR)
+    IQR = Q3 - Q1
+    IQR tell us the middle 50% of the data
+
+    We use IQR to detect outliers,
+        Lower Bound = Q1 - 1.5 * IQR
+        Upper Bound = Q3 + 1.5 * IQR
+
+    data = [45, 47, 50, 52, 53, 55, 58, 60, 62, 65, 90, 120]
+
+    sorted_data = sorted(data)
+
+    STEP 2 — Find Q1 and Q3
+        Lower half:
+            [45, 47, 50, 52, 53, 55]
+        
+        Upper half:
+            [58, 60, 62, 65, 90, 120]
+
+        Q1 = median of lower half
+            Median of [45, 47, 50, 52, 53, 55] = average of 50, 52 = 51
+
+        Q3 = median of upper half
+            [58, 60, 62, 65, 90, 120] = average of 62, 65, => 63.5
+
+        IQR = Q3 - Q1    
+        IQR = 63.5 – 51 = 12.5
+
+        The middle 50% of data spans 12.5°C.
+
+
+    STEP 4 — Compute Outlier Bounds
+
+        Lower Bound = Q1 - 1.5 * IQR
+                      51 – 1.5 × 12.5  = 32.25
+        Upper Bound = Q3 + 1.5 * IQR
+                      63.5 + 1.5 × 12.5 = 82.25
+
+
+        STEP 5 — Identify Outliers
+        [45, 47, 50, 52, 53, 55, 58, 60, 62, 65, 90, 120]
+
+        below 32.5 and above 82.25 are outliers
+        Outliers are  90, 120
+
+    Google Colab:
+        import numpy as np
+
+        data = [45, 47, 50, 52, 53, 55, 58, 60, 62, 65, 90, 120]
+
+        # Compute quartiles
+        Q1 = np.percentile(data, 25)
+        Q3 = np.percentile(data, 75)
+        IQR = Q3 - Q1
+
+        # Calculate bounds
+        lower_bound = Q1 - 1.5 * IQR
+        upper_bound = Q3 + 1.5 * IQR
+
+        # Detect outliers
+        outliers = [x for x in data if x < lower_bound or x > upper_bound]
+
+        print("Q1:", Q1)
+        print("Q3:", Q3)
+        print("IQR:", IQR)
+        print("Lower Bound:", lower_bound)
+        print("Upper Bound:", upper_bound)
+        print("Outliers:", outliers)
+
+
+Suppose these are delivery times in minutes:
+    delivery_times = [25, 27, 28, 30, 32, 33, 35, 36, 40, 42, 45, 120]
+
+Most deliveries seem to be 25–45 minutes, but one value (120 min) looks suspicious.
+
+Maybe:
+    traffic jam
+    stuck order
+    system delay
+    courier forgot to mark delivered
+    We'll use IQR to detect this.
+
+    STEP 1 — Sort the Data
+    STEP 2 — Split into Lower & Upper Halves
+    STEP 3 — Compute Q1 and Q3
+    STEP 4 — Compute IQR
+    STEP 5 — Compute Bounds
+    STEP 6 — Detect Outliers

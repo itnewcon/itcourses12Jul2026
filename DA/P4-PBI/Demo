@@ -1,0 +1,202 @@
+Raw data alone has no value unless we can analyze it, visualize it, and 
+make informed decisions from it.
+
+Power BI helps us:
+    Connect to multiple data sources
+    Transform and clean data
+    Build interactive visualizations
+    Create dashboards
+    Share insights across teams
+    Make smarter business decisions
+
+It turns data into stories.
+
+What is Power BI ?
+    Power BI is a Business Intelligence and Data Visualization tool developed by Microsoft.
+
+    It allows users to:
+        Import data from various sources
+        Clean and transform data
+        Build reports and dashboards
+        Share reports securely
+        Automate data refresh
+
+    Excel helps you analyze data.
+    Power BI helps you present and explore data.
+
+Why Learn Power BI ?
+    High demand in the job market
+    Essential skill for Data Analysts
+    Easy to learn
+    Powerful visualization capabilities
+    Integrates well with Excel, SQL, Python, and cloud services
+    Used by companies worldwide
+
+Learning Objectives
+    Understand Power BI architecture
+    Install and navigate Power BI Desktop
+    Import data from Excel
+    Clean data using Power Query
+    Build relationships between tables
+    Create visualizations
+    Write basic DAX calculations
+    Design interactive dashboards
+    Publish reports to Power BI Service
+
+Course Modules Overview
+    Module 1: Introduction to Power BI
+        Topics Covered
+            What is Business Intelligence?
+            What is Power BI?
+            Power BI Components
+            Power BI Workflow
+            Power BI Use Cases
+        What You'll Learn
+            Understand BI concepts
+            Learn Power BI ecosystem
+            Identify real-world applications
+
+
+    Module 2: Installing Power BI Desktop
+        Topics Covered
+            Download and installation
+            Power BI interface
+            Understanding panes and views
+        What You'll Learn
+            Install Power BI
+            Navigate the workspace confidently
+
+    Module 3: Data Import
+        Topics Covered
+            Importing Excel files
+            Connecting to databases
+            Data source settings
+        What You'll Learn
+            Load data from multiple sources
+
+    Module 4: Power Query
+        Topics Covered
+            Cleaning data
+            Removing duplicates
+            Changing data types
+            Splitting columns
+            Merging tables
+        What You'll Learn
+            Prepare messy data for analysis     
+
+    Module 5: Data Modeling
+        Topics Covered
+            Relationships
+            Cardinality
+            Star Schema
+            Fact and Dimension Tables
+        What You'll Learn
+            Build scalable data models    
+
+    Module 6: DAX Fundamentals
+        Topics Covered
+            Calculated Columns
+            Measures
+            Common Functions
+            Aggregations
+        What You'll Learn
+            Create business calculations
+
+    Module 7: Visualizations
+        Topics Covered
+            Charts
+            Tables
+            Cards
+            Maps
+            Slicers
+        What You'll Learn
+            Design interactive reports  
+
+    Module 8: Dashboard Design
+        Topics Covered
+            Layout best practices
+            Themes
+            Drill-through
+            Tooltips
+        What You'll Learn
+            Build professional dashboards
+
+    Module 9: Publishing and Sharing
+        Topics Covered
+            Publish to Power BI Service
+            Create dashboards
+            Share reports
+            Schedule refresh
+        What You'll Learn
+            eploy reports to stakeholders   
+
+Step 1: Install Power BI Desktop
+Step 2: Launch Power BI
+    Open Power BI Desktop
+    Click "Get Data"                 
+
+Step 3: Import Excel Data
+    Select Excel Workbook
+    Browse to SalesData.xlsx
+    Select the Sales sheet
+    Click Load
+
+Step 4: Explore Data
+    Open Data View
+    Review columns
+    Verify data types
+
+    Check:
+        Date columns
+        Numeric columns
+        Text columns
+
+Step 5: Open Power Query
+    Click Transform Data
+
+Step 6: Data Cleaning
+    Perform the following:
+        Remove blank rows
+        Change data types
+        Rename columns
+        Remove duplicates
+        Trim spaces
+
+    Click:
+        Close & Apply
+
+Step 7: Create Measures
+
+    Go to Modeling → New Measure
+
+    Total Sales
+    Total Sales = SUM(Sales[Sales])
+    Total Profit
+    Total Profit = SUM(Sales[Profit])
+    Total Quantity
+    Total Quantity = SUM(Sales[Quantity])
+    Profit Margin
+    Profit Margin = DIVIDE([Total Profit],[Total Sales],0)
+
+Step 8: Build Visuals
+
+Import dataset
+Clean data
+Create measures
+Design visuals
+Add filters
+Format dashboard
+Publish to cloud
+
+
+Questions ?
+    Difference between Measure and Calculated Column?
+    What is DAX?
+    What is Star Schema?
+    What is Power Query?
+    What is Cardinality?
+
+
+
+
+

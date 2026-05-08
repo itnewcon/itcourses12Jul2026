@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+    <html>
+    <head>
+    <title>Login Test</title>
+    </head>
+    <body>
+            <h1>Login Form</h1>
+            <form>
+                <label>Username:</label>
+                <input type="text" id="username"><br><br>
+                
+                <label>Password:</label>
+                <input type="password" id="password"><br><br>
+                
+                <button id="loginBtn" type="button">Login</button>
+                <p id="message"></p>
+            </form>
+
+            <script>
+                document.getElementById('loginBtn').onclick = function () {
+                const user = document.getElementById('username').value;
+                const pass = document.getElementById('password').value;
+                const message = document.getElementById('message');
+
+                    if (user === 'admin' && pass === 'admin') {
+                        message.innerText = 'Login successful!';
+                    } else {
+                        message.innerText = 'Invalid credentials';
+                    }
+                };
+            </script>
+        </body>
+    </html>

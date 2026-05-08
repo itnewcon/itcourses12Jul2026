@@ -1,0 +1,202 @@
+COMPLETE STATISTICS CASE STUDY
+From Raw Data -> Business Decision
+
+An institute claims that their students score an average of 75 marks in a final exam.
+you are asked to analyze real student performance and verify this claim using statistics.
+
+HOW YOU SHOULD START
+Before applying an test, I will understand:
+    1. Population and Sample
+    2. How data is collected
+    3. Basic data behavior
+    4. Then choose the correct statistical method.
+
+
+Step 1 - Identify Population vs Sample
+    Population (Entire Group)
+        All students of the institute who appeared for the exam
+        Population size could be 1000+ students
+
+    Sample (Subset We analyze)
+        We randomly select 10 students from the instiute.
+
+        we usually cannot collect Population data due to time and cost.
+        so we use sample to infer about the Population.
+
+Step 2 - Sampling Technique
+    How did you select these 10 students ?
+    I used Simple Random Sampling.
+    where every student had an equal chance to be selected.
+
+    Why ?
+        Avoid bias
+        Most basic and accepted sampling method
+
+Step 3 - Understand the Data First (before any test)
+    WHY THIS STEP IS NECESSARY 
+        can we take a decision without understanding the data ?
+        No
+
+        Descriptive statistics is like examining evidence first.
+        Hypothesis testing is like a court decision.
+
+    WHAT IS DESCRIPTIVE STATISTICS?  
+        DS means summarizing the data
+        so we understand what data is saying.
+
+        1. what is the average value ?
+        2. How spread out is the data ?
+        3. is the data balanced or skewed ?
+        4. are there any odd or extreme values ?
+
+        72, 70, 78, 74, 76, 71, 73, 77, 69, 75
+
+        Average: 73.5
+        Measure Dispersion (Spread):
+            standard deviation to see how much scores vary.
+
+            if most marks are close to 73.5 -> data is stable
+            if marks are far apart -> data is inconsistent
+
+            Marks are between 69 and 78
+            Data is reasonably consistent.
+        
+            Look for outliers: No [ mean is trustworthy ]
+
+        Understand Distribution Shape
+           the values are spread evenly around the mean.
+           Looks balanced, not skewed
+
+
+    Why this step matters before testing ?
+         Hypothesis testing make assumptions.
+         if data violates assumptions, results become unreliable.
+
+         t-test assumes normal data
+         Mean should represent data well
+         No extreme outliers
+
+        DS confirms these.
+
+    What happens if we skip this Step ?
+        what if data has extreme values ?
+        72, 70, 78, 74, 200
+
+        Mean becomes misleading
+        t-test result becomes wrong.
+
+        we might need non-parametric tests instread.
+
+
+    DS helps me understand data behavior and decide whether Hypothesis testing is valid.
+
+    before Hypothesis testing, I analyze mean, spread, outliers and distribution shape to 
+    ensure assumptions are satisfied.
+
+
+
+Step 4 - Measure Mean
+    73.5 -> the sample average score
+
+Step 5 - Measure Dispersion (STD)
+    std = 3.0
+
+Step 6 - Check Skewness
+    We can assume normal distribution
+    this justifies further testing.
+
+Step 7 - Formulate Hypothesis
+    How do you frame Hypothesis ?
+        Null Hypothesis Ho
+            institute claim is correct 
+                75
+        alternate Hypothesis
+            institute claim is incorrect
+                Not 75
+
+        This is a 2 tailed test
+
+Step 8 - Which test to use and Why ?
+    which statistical test will you apply ?
+
+    I will use a one sample t-test ?
+        population standart deviation is unknown
+        sample size is small < 30
+        data is normal
+
+    Why not other tests ?
+
+        Z-test      std population unknown
+        Chi-square  Not categorical
+        ANOVA       Only one group 
+        Mann-whitney    Data is normal
+
+
+Step 9 - CLT ?
+    CLT tells us what - 
+        when we take many samples from a population,
+        the distribution of sample means becomes normal
+        even if the original data is not perfectly normal.
+
+    Why CLT matters in our case
+        n=10 (small sample)
+        std population unknown
+
+        t-distribution
+
+        adds extra spread to handle small-sample uncertainty
+
+    What happens when sample size grows ?
+        what if we had 100 students instead of 10
+
+        the difference between t-distribution and normal distribution disappears
+
+        Thats CLT in action.
+
+        small smaple -> wider curve (t-distribution)
+        large sample -> narrower curve (normal distribution)
+
+        Does CLT say data must be normal ?
+        No
+
+        CLT talks about sample means not raw data.
+        as sample size increases it converges to the normal distribution.
+
+        CLT never normalizes the data,
+        it normalizes the behavior of averages.
+
+        Many samples means
+        sample 1 -> 72
+        sample 2 -> 75
+
+        Now plot only means...
+        Sampling distribution of the mean 
+        CLT talks about This distribution not raw marks.
+
+
+Step 10 - Test Statistics
+    t = -1.58
+    The sample mean is 1.58 standard erros below the claimed mean 
+
+Step 11 - p-Value
+    How likely this difference happened by chance
+    p = 0.14
+
+    significance level = 0.05
+
+    p > sl
+
+    I fail to reject the null Hypothesis.
+
+Step 12 - Business Conclusion
+    Based on the sample data,
+    there is no strong statistical evidence to say
+    that the institutes claim of average 75 is false.
+
+Population vs Sample
+Sampling Technique
+Descriptive statistics
+Distribution understanding
+Hypothesis testing
+test selection 
+Interpretation

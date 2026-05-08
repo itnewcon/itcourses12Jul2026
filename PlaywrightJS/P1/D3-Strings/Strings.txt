@@ -1,0 +1,26 @@
+Part 1 - String Intro
+    let message = " Hello World! ";
+    console.log( message.trim() );   // remove spaces before and after
+    console.log(message.toUpperCase());   // "  HELLO WORLD!  "
+    console.log(message.toLowerCase());   // "  hello world!  "
+    console.log(message.length);          // 17
+    console.log(message.includes("World")) // true
+    console.log(message.indexOf("World")); // 8
+    console.log(message.replace("World", "Everyone")); // "  Hello Everyone!  "
+    console.log(message.slice(1, 7));     // "Hello"
+
+    trim() – removes extra spaces (like cleaning up text)
+    toUpperCase() / toLowerCase() – for formatting
+    length – total characters
+    includes() – checks if a word is present
+    slice() – cuts part of the message
+
+
+    Assignment:
+        Write a string let name = " JavaScript Master ".
+        Use methods to:
+            Trim it
+            Convert to lowercase
+            Print first 10 characters
+
+

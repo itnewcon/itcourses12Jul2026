@@ -1,0 +1,153 @@
+
+Part 4 - Variable ?
+    it is a name given to memory locations.
+
+    to store data in a variable
+        number, whole and double
+        string,
+        char 
+        boolean - true / false
+
+        1 byte = 8 bits
+        2 bytes = 2 * 8 = 16 bits = 2 to the power 16 = those many numbers you can put in variable.
+        4 bytes = 4 * 8 = 32 bits = 2 to the power 32 = those many numbers you put in var.
+
+        2 byte  4byte  8byte
+        short   int    long  
+
+        short age - 1000 =>  2 * 8 = 16bits   
+                [ 2 to the power 16 = ?? 2*2*2*2 ...16 times ]
+
+    variable is naming memory location to store values in it.
+
+    var, let and const - Scope and Usage
+        var x = 10;  // function scope
+        let x = 10;  // block scope
+        const x = 10; // value can not be changed
+
+        declare ?  naming the memory location only but not assigning the value
+            int x;
+
+        define ?  storing the values in it.
+            int x = 10;
+
+        IN JS ?
+            let num1 = 100; 
+            num1 = 1000;
+                OR
+            let num1;
+            num1 = 100;
+
+            Scope:
+                {
+                    let num1 = 10;
+                    console.log(num1);  // OK
+                }
+            
+                console.log(num1); // NOT OK
+
+var ?   scope - function,  reassign - yes,   redeclare - yes
+            var x = 100;   // number variable
+            var x = "Hi";  // string variable
+            
+            Primitive types: string, number, boolean, undefined, null
+
+            scope ? the variable is known to only function.
+
+                Example 1 - variable.js
+                    function add()
+                    {
+                        var x = 100;
+                        console.log(x);
+                        x=1000;
+                        console.log(typeof x);  // number
+                        
+                        var x = "Hello...";    // string
+                        console.log(x);
+                        console.log(typeof x);
+                    }
+
+                    add();
+                    add();
+                    // console.log(x); // ReferenceError: x is not defined
+                    
+                    /*
+                        PS C:\code> node .\variable.js
+                        100
+                    */
+
+
+                var x = 100;   // x is created and initialized or given value
+                x=200;   // reassign - give another value
+                x=300;
+
+                var x = "Radha";  // x is recreated, redeclare
+
+                Samsung TV Box - Refrigerators Box
+
+                Example 2 - //create a new file - redeclare.js
+                    var x = 3.147;
+
+                    function add()
+                    {
+                        var x = 100;
+                        console.log(x); 
+                    }
+
+                    add();
+                    console.log(x); 
+                    /*
+                        PS C:\vat\StudentsWorkspace\courses\PlaywrightJS\D1-Module1\code> node .\redeclarevar.js
+                        100
+                        3.147
+                    */
+
+let ?   Block - reassign - yes ;   redeclare - no
+
+            let x = 10;
+            x = 20;
+
+            let x = "abc";  // NO - redeclare
+
+            function display()
+            {
+                var y = 20;
+                if(true)
+                {
+                    let x = 10;                
+                    console.log(x);
+                    console.log(y);
+                }
+                console.log(y);
+                console.log(x);  // no
+            }
+            console.log(y); //no
+            display()
+
+const ?  block  -  reassign - no,  redeclare - no
+
+    In Java there is data type acts like const when declared or defined ?
+    meaning once assigned value it won't let you reassign though we haven't used const.
+
+    const keyword to make the variable constant.
+
+            const pi = 3.147;
+            pi = 5.2; // NOT ACCEPTED, reassign - no
+
+Summary of Variable:
+    let name = "Alice";  // scope - block
+    const pi = 3.14;   // scope - block
+    var age = 30;  // scope - entire function
+
+Examples:
+        String name = "Himanshi";
+        var x = 10;
+        var x = 20;   // redeclare is allowed in var
+                
+                0xffcc5140 -  var total = 100;
+
+
+        let total = 200;
+        total = 400;
+        let total = 300;  // WRONG - redeclared is not allowed in variable
+

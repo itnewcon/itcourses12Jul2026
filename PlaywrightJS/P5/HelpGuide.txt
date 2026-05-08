@@ -1,0 +1,209 @@
+Step 1: Install Node.js
+    Node.js is required to install Playwright, Appium, and other packages.
+    Verify Installation
+        node -v
+        npm -v
+
+Step 2: Install Visual Studio Code
+    Install Recommended Extensions
+        JavaScript (ES6) Code Snippets
+        Prettier
+        Playwright Test for VSCode
+
+Step 3: Create Project Folder
+    mkdir PlaywrightMobile
+    cd PlaywrightMobile        
+
+Step 4: Install Playwright
+    Open Terminal
+
+    $ npm init playwright@latest        
+        Select Options
+            Language: JavaScript
+            Install Browsers: Yes
+            GitHub Actions: No
+            Sample Tests: Yes (optional)
+
+Step 5: Install Appium Globally
+    $ npm install -g appium
+    Verify
+        $ appium -v    
+            3.1.0
+
+Step 6: Install Android Driver for Appium
+    $ appium driver install uiautomator2
+    
+    Verify Installation
+    $ appium driver list
+        ✔ Listing available drivers
+        - uiautomator2@7.1.2 [installed (npm)]
+    You should see:
+        uiautomator2 [installed]        
+
+Step 7: Install WebDriverIO
+    WebDriverIO allows JavaScript to communicate with Appium.
+    $ npm install webdriverio   
+
+Step 8: Install Local Appium Package (optional)        
+    $ npm install appium
+
+Step 9: Install Appium Chrome Plugin
+    Required for automating Chrome on Android.
+    $ appium plugin install --source=npm appium-chromedriver
+    
+    Verify
+    $ appium plugin list    
+
+Step 10: Install Android Studio
+    Install with default settings.
+
+    must be minimum 8GB Ram
+    emulator will run fine on 16 GB Ram
+
+Step 11: Create Android Emulator
+    Open Android Studio
+        Click More Actions
+        Select Virtual Device Manager
+        Click Create Device
+    Choose Device
+        Select Pixel 9
+    Choose Android Version
+        newer
+    Finish
+        Click Finish
+        Click the Play button to start emulator 
+
+Step 12: Set Android Environment Variables
+    Variable Name
+        ANDROID_HOME
+    Variable Value
+        C:\Users\<YourUsername>\AppData\Local\Android\Sdk
+    Add to PATH
+        %ANDROID_HOME%\platform-tools
+        %ANDROID_HOME%\emulator
+
+    Restart terminal after this step.
+    Restart VSCode after this step.
+
+Open VSCode and project and open terminal
+
+Step 13: Verify Emulator Connection
+    Start emulator first, then run:
+    $ adb devices
+    
+    Expected Output
+        List of devices attached
+        emulator-5554   device
+
+Step 14: Update Chrome Inside Emulator
+    Very important.
+        Open Play Store
+        Sign in
+        Search for Chrome
+        Update Chrome
+
+    Keep emulator running.
+
+
+Step 15: Start Appium Server
+    Use this exact command:
+
+    $ appium --allow-insecure=uiautomator2:chromedriver_autodownload
+
+    Keep this terminal open.
+
+Step 16: Verify Device Again
+    Open a new terminal:
+
+    $ adb devices    
+
+Step 17: Create Test Folder [ if it already present ignore ]
+    $ mkdir tests
+    $ cd tests    
+
+Step 18: Create Mobile Test Script inside Tests folder
+    Create mobileTest.js
+        const wdio = require("webdriverio");
+
+        async function runTest() {
+            const caps = {
+                platformName: "Android",
+                "appium:automationName": "UiAutomator2",
+                "appium:deviceName": "emulator-5554",
+                "appium:browserName": "Chrome",
+                "appium:chromedriverAutodownload": true
+            };
+
+            const driver = await wdio.remote({
+                protocol: "http",
+                hostname: "127.0.0.1",
+                port: 4723,
+                path: "/",
+                capabilities: caps
+            });
+
+            await driver.url("https://www.google.com");
+
+            const title = await driver.getTitle();
+            console.log("Page title is:", title);
+
+            await driver.deleteSession();
+        }
+
+        runTest().catch(console.error);
+
+Step 19: Run Your First Mobile Test
+    Open a new terminal
+
+    $ node mobileTest.js
+
+    in the emulator chorme will open and navigate to Google
+
+    Page title is: Google
+
+Final Verification Checklist
+    Run these commands:
+        node -v
+        npm -v
+        appium -v
+        appium driver list
+        appium plugin list
+        adb devices        
+
+Complete Architecture
+    JavaScript Code
+        ↓
+    WebDriverIO
+        ↓
+    Appium Server
+        ↓
+    UiAutomator2 Driver
+        ↓
+    Android Emulator
+        ↓
+    Chrome Browser
+
+Notes
+    Emulator must always be running.
+    Chrome must be updated in the Emulator
+    Appium server must remain open in one Terminal
+    Never close Appium terminal while tests are executing.
+
+If everything is configured properly:
+    Emulator launches
+    Appium starts successfully
+    Chrome opens automatically
+    Google loads
+    Title prints in terminal
+
+You have successfully set up:
+    Node.js
+    VS Code
+    Playwright
+    Appium
+    WebDriverIO
+    Android Studio
+    Android Emulator
+    Mobile Browser Automation
+
+Your first Android mobile automation test is now running successfully.    

@@ -1,0 +1,232 @@
+Hypothesis Testing - Null vs Alternate Hypothesis
+
+Learning Objective
+    Why we perform Hypothesis testing.
+    What is a Null Hypothesis Ho
+    What is an Alternate Hypothesis H1
+    How companies use it in making data-driven decisions
+    How to think like a data scientist
+
+Part 1
+    "i think this new method will work better... but I'm not sure"
+
+    Hypothesis testing is exactly the tool that helps us convert I think -> I know with evidence
+
+    What is Hypothesis Testing ?
+        Whenver we want to prove something, we need evidence.
+
+        You think a new method improves student marks
+
+        Do you immediately conclude it is true?
+        you need data.
+
+        That process of using data to decide whether your belief is correct is called
+        Hypothesis Testing.
+
+        I can do 50 pushups without stopping
+        ans? Prove it   
+
+    Hypothesis Testing is a step-by-step procedure to decide whether your claim is true
+    using sample data.
+
+Part 2: Why Do we need Hypothesis Testing ?
+    Hospital claims that a new medicine reduces fever faster than the old medicine.
+    don't believe ?
+
+    must test it on data.
+
+Part 3: Null Hypothesis (H₀) — The Default Claim
+    Now we enter the heart of Hypothesis testing.
+
+    Whenever you test something, you start with a base assumption called Null Hypothesis
+    Ho - null Hypothesis
+        There is no change
+        Nothing new is happening
+        The new method is NOT better than the old one
+
+        In short, 'Everything is normal'
+
+    1. A new medicine reduces fever faster    
+    Ho -> New medicine is not better
+
+    2. A new app design increases user retention
+    Ho -> new design doesn't improve retention.
+
+Part 4: Alternate Hypothesis (H₁ / Ha)
+    if the null Hypothesis says nothing changed, the alternate hypothesis says the opposite.
+
+    H1 (Alternate hypothesis)
+        There is a change
+        The new method is better
+        something new is happening
+
+    1. New medicine reduces fever faster
+    H1 : The new medicine is better
+
+    2. New app design increases retention  
+    H1 : design does improve retention
+
+
+    I claim that girls score higher than boys in maths.
+
+    Ho and H1
+        H0 - Girls average < Boys average
+        H1 - Girls average > Boys average
+
+Part 5: Putting Ho and H1 together
+
+    Hypothesis testing is basically a courtroom process...
+
+    Ho -> The accused is NOT guilty - true
+    H1 -> We reject Ho if evidence is strong.
+
+    Why do we assume people are ‘not guilty’ first?
+
+
+Part 6: Realistic Business Examples
+    Swiggy Delivery Time
+        New route optimization reduces delivery time.
+        Ho - no improvement
+        H1 - delivery time decreased
+
+
+    Hospital Claim
+        Hospital says:
+        “New injection reduces pain faster.”
+            Ho - No difference
+            H1 - reduces pain faster
+
+    E-Commerce Sale Strategy
+    Flipkart says:
+    “Showing bigger red price tags increases sales.”
+        Ho - No effect
+        H1 - Sales increases
+
+    Think of any advertisement claim. What will be H₀ and H₁?
+        Null Hypothesis : the oil has no effect
+        Alternate Hypothesis : the hair regrows faster
+
+Part 7: How Hypothesis Testing Works
+
+    Make a claim
+    Set H0 and H1
+    Collect sample data
+    Use statistical tests (t-test, chi-square, Z-test)
+    Compare evidence
+    Reject H0
+    Or fail to reject H0
+
+    We never prove H₀.
+    We only reject or fail to reject.
+
+    Just like a court never says:
+        “You are definitely innocent.”    
+
+    They say:
+        “There is not enough evidence to prove you guilty.”
+
+Part 8: Significance Level & p-value
+
+Significance Level (α)
+
+How often you are allowed to be wrong ?
+5% ( 0.05 )
+1% ( 0.01 )
+
+p-value
+    p-value = probability that your results happend by pure chance
+
+    if p-value is small
+        your result is probably real, not luck
+
+    if p-value < 0.05 : Claim is true
+        reject H0
+        accept H1
+
+    You test a new teaching method,
+        p-value = 0.03 ( <0.05 )
+            new method works 
+
+        p-value = 0.12 ( >0.05 )
+            no solid evidence
+
+Summary: 
+    Hypothesis Testing Summary
+    Use data to make decisions
+    Start with Null Hypothesis (H₀): No change
+    Alternate Hypothesis (H₁): There is a change
+    Collect data, analyze
+    If evidence strong → Reject H₀
+    If evidence weak → Fail to reject H₀
+    p-value < 0.05 → reject H₀
+
+What is a Null Hypothesis?
+What is an Alternate Hypothesis?
+Why do we start with H₀?
+What does p-value < 0.05 mean?
+Can we ever prove H₀?
+
+
+
+Null hypothesis assumes:
+A) There is a significant effect
+B) There is no effect
+C) Data is wrong
+D) Test failed
+
+H₁ represents:
+A) The default condition
+B) No change
+C) The claim we want to prove
+D) Always true
+
+p-value < 0.05 means:
+A) Accept H₀
+B) Reject H₀
+C) Test failed
+D) No conclusion
+
+Which analogy fits hypothesis testing?
+A) Cooking food
+B) Courtroom decision
+C) Paying a bill
+D) Watching a movie
+
+If evidence is weak, we:
+A) Reject H₀
+B) Fail to reject H₀
+C) Accept H₁
+D) Cancel the test
+
+
+6. Alternate hypothesis means:
+A) No difference
+B) Difference exists
+C) Data is incomplete
+D) Analysis failed
+
+Which is true?
+A) We prove H₀
+B) We reject or fail to reject H₀
+C) We always reject H₀
+D) H₁ is always correct
+
+Hypothesis testing helps us:
+A) Guess results
+B) Make data-driven decisions
+C) Increase marks
+D) Improve memory
+
+H₀: mean = 50
+H₁: mean ≠ 50 is a:
+A) One-sided test
+B) Two-sided test
+C) No test
+D) Wrong hypothesis
+
+Which is a real-life example of hypothesis testing?
+A) Watching cricket
+B) Testing new medicine
+C) Riding a bike
+D) Sleeping
+

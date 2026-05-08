@@ -1,0 +1,98 @@
+Primitive data types are the basic building blocks of Java. 
+They store simple values directly in memory.
+
+
+Java provides 8 primitive data types:
+
+Data Type	Size	    Default Value	Example
+byte	    1 byte	    0	            100
+short	    2 bytes	    0	            20000
+int	        4 bytes	    0	            500000
+long	    8 bytes	    0L	            9999999999L
+float	    4 bytes	    0.0f	        12.5f
+double	    8 bytes	    0.0d	        123.456
+char	    2 bytes	    '\u0000'	    'A'
+boolean	    JVM dependent	false	    true
+
+byte x;
+System.out.println(x);  // 0
+
+
+Numeric Types
+    byte
+    short
+    int
+    long
+    float
+    double
+
+Non-Numeric Types
+    char
+    boolean    
+
+
+Using All Primitive Types
+    public class PrimitiveDemo {
+        public static void main(String[] args) {
+            byte age = 25;
+            short year = 2026;
+            int salary = 50000;
+            long population = 8000000000L;
+
+            float pi = 3.14f;
+            double price = 999.99;
+
+            char grade = 'A';
+            boolean isJavaFun = true;
+
+            System.out.println(age);
+            System.out.println(year);
+            System.out.println(salary);
+            System.out.println(population);
+            System.out.println(pi);
+            System.out.println(price);
+            System.out.println(grade);
+            System.out.println(isJavaFun);
+        }
+}    
+
+long mobile = 9876543210L;
+
+Without L, Java assumes it's an int.
+
+float percentage = 85.5f;
+
+Otherwise, Java treats decimal numbers as double.
+
+
+
+public class StudentInfo {
+    public static void main(String[] args) {
+        String name = "Rahul"; // not primitive
+        int age = 22;
+        double marks = 88.5;
+        char grade = 'A';
+        boolean passed = true;
+
+        System.out.println("Name: " + name);
+        System.out.println("Age: " + age);
+        System.out.println("Marks: " + marks);
+        System.out.println("Grade: " + grade);
+        System.out.println("Passed: " + passed);
+    }
+}
+
+
+public class Employee {
+    public static void main(String[] args) {
+        int empId = 101;
+        double salary = 75000.50;
+        char department = 'I';
+        boolean active = true;
+
+        System.out.println("Employee ID: " + empId);
+        System.out.println("Salary: " + salary);
+        System.out.println("Department: " + department);
+        System.out.println("Active: " + active);
+    }
+}

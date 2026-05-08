@@ -1,0 +1,192 @@
+Active Directory Architecture & Components
+
+Part 0 - Intro 
+    We have learned yesterday, What AD is and Why Companies need it.
+    We will understand, How AD is structured internally.
+
+    Can a company exist without office structure like manager, Team lead, 
+    employees ?
+
+    AD also has structure.
+
+Part 1 - What is a Domain ?
+    A domain is a logical boundary in AD where users, computers and policies are 
+    managed together.
+
+    A domain is like a company name.
+        ABC Pvt Ltd
+        abc.com
+
+        all employees belong to one company -> one domain
+
+    If i create a user in a domain, can that user be used on all computers in that domain ?
+    yes.
+
+Part 2 - Why Domain concept is needed ?
+    managing 200 computers separately.
+    imagine managing them from one central place.
+
+    Without Domain:
+        Different users on each PC
+        No central control
+        Poor security
+
+    With Domain:
+        Central login system
+        Central password rules
+        Central security
+
+    What happens if an employee leave the company ?
+        Disable user once - access blocked everywhere.
+    
+Part 3 - Domain Controller (DC) Role
+    DC is a server that stores and manages the AD domain.
+    DC responsibilities:
+        Store user accounts
+        Verifies username and password
+        Applies policies
+        Controls security
+
+    Example:
+        Domain Controller = School Principal
+        Users = Students and Teachers
+        Rules = School policies
+    
+    Can AD work without a DC ? No
+
+Part 4 - AD Database (NTDS.dit)
+    All AD data is stored in a special database is called NTDS.dit
+
+    What it stores:
+        User accounts
+        Passwords
+        Groups
+        Computers
+    
+    This file exists only on DC
+    It should never be copied manually.
+
+    Why do you think this file must be protected ? Security
+
+Part 5 - Tree and Forest
+    Domain -> Tree -> Forest
+
+    Domain : One company
+    Tree: Multiple related domains
+    Forest: Collection of trees
+
+    Forest: company.com
+        sales.company.com
+        hr.company.com
+        it.company.com
+
+    Forest = All companies
+    Tree = One company Group
+    Domain = One branch
+
+    Do small companies need multiple domains?
+    No. One domain is enough
+
+Part 6 - Logical vs Physical components
+    Logical Components
+        Domain
+        OU
+        Users
+        Groups
+
+        These are how things are organized
+
+    Physical Components
+        Domain Controllers
+        Sites
+        Servers
+
+        These show where things are located
+
+    Logical: HR Department
+    Physical: Location office server
+
+    Can one domain have multiple domain controllers ? Yes
+
+Part 7 - Trust Relationship
+    A Trust Relationship allows users from one domain to access resources in another domain.
+
+    Example:
+        Company A trusts Company B
+        Employees B can access A's reources
+
+        Trust is like permission between companies.
+
+Part 8 - Single domain vs Multi domain
+    Single domain
+        small to medium companies
+        easy to manage
+        low cost
+
+    Multi-Domain
+        large enterprises
+        different policies
+        higher complexity
+    
+    which setup do startups usually use ? single domain
+
+Part 9 - Hands On
+    PS C:\WINDOWS\system32> hostname
+    yuvan
+    PS C:\WINDOWS\system32> whoami
+    yuvan\kccvi        
+
+Part 10 - Assignment
+    Practical 4 – Map Real Company to AD
+        Example:
+            Company → Domain
+            Departments → OUs
+            Employees → Users
+            Team → Groups
+           Suggest mappings.
+
+        Scenario: ABC Technologies
+        1. Company → Domain
+            Company: ABC Technologies
+            Domain Name:
+            abctech.com
+
+            A domain represents the entire organization and provides centralized authentication.
+
+        2. Departments → Organizational Units (OUs)
+            Department	OU Name
+            IT	        OU=IT
+            HR	        OU=HR
+            Finance	    OU=Finance
+            Sales	    OU=Sales
+                    
+        3. Employees → Users
+            Employee Name	AD User Account
+            John Smith (IT)	jsmith
+            Maria Lee (HR)	mlee
+            Ahmed Khan (Finance)	akhan
+            Sara Paul (Sales)	spaul
+
+            Reason:
+            Each employee gets a unique user account for login and access control.
+
+        4️. Teams → Groups
+            Team	Group Type
+            IT Support Team	IT_Support (Security Group)
+            HR Payroll Team	HR_Payroll
+            Finance Audit Team	Finance_Audit
+            Sales North Team	Sales_North
+
+            Reason:
+                Groups are used to assign permissions to multiple users easily.
+
+        5️. How They Work Together (Simple Flow)
+            User is created inside a Department OU
+            User is added to a Team Group
+            Permissions are assigned to the Group, not individual users
+
+
+        6.  Company = Domain
+            Department = OU
+            Employee = User
+            Team = Group

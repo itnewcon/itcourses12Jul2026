@@ -1,0 +1,64 @@
+What is Java Collections?
+    The Java Collections Framework (JCF) is a set of classes and interfaces 
+    that provide ready-made data structures like lists, sets, and maps
+
+    Instead of creating your own data structures, Java gives you built-in ones.
+
+Why use Collections ?
+    Before Collections:
+        Arrays were used
+        Fixed size
+        Less flexible
+
+    With Collections:
+        Dynamic size
+        Easy to use methods
+        Faster Development
+
+
+Collection Hierarchy
+    Iterable
+
+    Collection (Interface)
+        List
+        Set
+        Queue
+    
+    Map (separate interface)
+
+
+Main Interfaces
+    List (Ordered, Allows Duplicates)
+        Maintains insertion order
+        Allows Duplicates elements
+
+    Common Classes:
+        ArrayList
+        LinkedList
+        Vector
+
+    Example:
+        import java.util.*;
+
+        public class Demo{
+            public static void main(String args[])
+            {
+                List<String> list = new ArrayList<>();
+                list.add("Apple");
+                list.add("Banana");
+                list.add("Apple");
+
+                System.out.println(list);
+            }
+        }
+        [Apple, Banana, Apple]
+
+        
+
+
+
+
+
+
+
+

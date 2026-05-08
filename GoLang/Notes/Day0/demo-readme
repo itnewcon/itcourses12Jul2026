@@ -1,0 +1,62 @@
+Go is open-source programming language Google Engineers
+
+Slow programs
+Complex code
+Poor performance in large systems
+
+Go is:
+    Fast like C
+    Simple like Python
+    Powerful for backend and Cloud systems
+
+Why learn Go ?
+    Used by Google, Uber, Netflix, Docker, Kubernetes
+    Best for:
+        Backend development
+        Microservices
+        Cloud applications
+        DevOps tools
+
+    Very easy syntax
+    Excellent performance
+    Huge demand in prodcut-based companies
+
+Learning Objectives
+    Understand Go fundamentals clearly
+    Write clean and efficient Go programs
+    Build real-world backend applications
+    Work with APIs and databases
+    Understand concurrency using Goroutines
+    Prepare for Go developer interviews
+
+Module 1 - Introduction to Go and Setup
+
+Module 2 - Go Basics
+
+Module 3 - Functions and Packages
+
+Module 4 - Arrays, Slices and Maps
+
+Module 5 - Structs and Pointers
+
+Module 6 - Error Handling 
+
+Module 7 - Concurrency
+
+Module 8 - File Handling and APIs
+
+Module 9 - Project
+
+After Installing Go
+CMD -> go version
+
+Google -> Download Visual Studio Code
+
+
+
+
+Go Developer
+Backend Engineer
+Cloud Engineer
+DevOps Engineer
+Microservices Developer

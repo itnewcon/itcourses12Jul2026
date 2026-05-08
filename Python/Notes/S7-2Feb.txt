@@ -1,0 +1,42 @@
+A dictionary in Python is a collection used to store data in key–value pairs.
+It is unordered, mutable (changeable), and does not allow duplicate keys.
+
+dictionary_name = {
+    key1: value1,
+    key2: value2,
+    key3: value3
+}
+
+
+student = {
+    "name": "Rahul",
+    "age": 20,
+    "course": "Python"
+}
+
+print(student)
+print(student["name"])  # Rahul
+print(student.get("age"))  # 20
+
+# Add / Update
+student["grade"] = "A"
+
+# Loop
+    for k in student.keys():
+        print(k)    # name, age, course
+
+    for v in student.values():
+        print(v)    # Rahul, 20, Python
+
+    for key, value in student.items():
+        print(key, "->", value)     # "name" ->"Rahul"
+
+# Remove
+student.pop("course")
+student.clear()   # empty
+
+Uses curly braces {}
+Keys must be unique & immutable
+Values can be any data type
+
+

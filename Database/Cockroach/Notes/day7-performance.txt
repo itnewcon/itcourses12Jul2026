@@ -1,0 +1,114 @@
+Learning Objective:
+    Why databases become slow
+    Primary, Secondary and Multi-column indexes
+    Create and Drop Indexes Confidently
+    Monitor query performance using DB Console
+
+
+help the database help us
+
+    programming,  computer courses, computer languages, databases, java courses
+
+
+    https://www.mydomain.com  -  101
+    https://www.organization.com - 101
+
+    meta tag - programming,  computer courses, computer languages, databases, java courses
+               online c course
+
+    index is calculated
+  php  html  c  java  mongodb   data science
+
+    An index is like the index page of a book
+
+    Without index -> full table scan
+    With index -> direct lookup
+
+    Create table students(
+        student_id INT PRIMARY KEY,
+        name STRING,
+        department STRING,
+        marks   INT,
+        city STRING
+    );
+
+    INSERT INTO students(name, department, marks, city) VALUES
+    (),
+    ()
+
+    has only one index - PRIMARY KEY
+
+    SELECT * FROM students WHERE student_id=3;
+
+    Why is primary key is indexed ?
+    ids are frequently searched
+
+Secondary Index
+   SELECT * FROM students WHERE department='CS';
+   CockroachDB scans entire table
+
+   CREATE INDEX idx_students_department
+   ON students (department);
+
+   SELECT * FROM students WHERE department='CS';
+   faster, index used
+
+   Secondary indexes speek up non-primary searches
+
+Multi-Column index
+    SELECT * FROM students
+    WHERE department='IT' AND city = 'Delhi';
+
+    create multi-column index
+        CREATE INDEX  idx_students_dept_city
+        ON students (department,city)
+
+        Index works best when where clause follows column order
+        department first,  city second 
+
+        will this index work if I search only by city ?
+        No (order matters)
+
+Verify Index Usage
+    EXPLAIN SELECT * FROM students WHERE department = 'CS';
+
+    EXPLAIN ? tells us how the database thinks
+
+Performance Monitoring
+    HTTP://localhost:8081           
+
+    SQL -> Statements
+    Query execution count
+    Mean latency
+    Slow queries 
+
+Run query WITHOUT index
+Create index
+Run again
+
+
+Index columns used in WHERE
+
+SELECT *  avoid
+
+
+Filter early:
+    CREATE INDEX idx_marks on students(marks);
+
+    SELECT * FROM students WHERE marks > 80;
+
+    SELECT * FROM students ORDER BY marks DESC LIMIT 3;
+
+
+    SELECT * FROM students WHERE city='Mumbai';
+
+    CREATE INDEX idx_students_city ON students(city);
+
+    EXPLAIN SELECT * FROM students WHERE city="Mumbai";
+
+    primary vs secondary
+    primary enforces uniqueness, secondary improves search
+
+    small tables don't use index or frequently writes
+
+    Indexes make reads fast, but used wisely

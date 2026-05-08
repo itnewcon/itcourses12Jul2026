@@ -1,0 +1,144 @@
+Statistics, Probability, and Exploratory Data Analysis
+
+What is Statistics?
+    These tools help us understand data, clean data, and prepare it so data scientists 
+    and analysts can build models and insights.
+
+    Statistics is the science of collecting data, summarizing it, and understanding 
+    what it tells us.
+
+    data, knowledge and intelligence
+
+    As data engineers, we use statistics to check if our data is correct, complete, 
+    and consistent
+
+Types of Data
+    Numerical (Quantitative) : 
+        Continuous: decimals (e.g., temperature, height)
+        Discrete: whole numbers (e.g., number of orders)
+
+    Categorical (Qualitative):
+        Nominal: no order ( colors, gender )
+        Ordinal: ordered classes (e.g. low/medium/high )
+    
+    Date and Time:
+        timestamps, intervals
+
+
+Descriptive Statistics
+    "These describe the basic feature of the data.
+
+    Central Tendency:
+        Mean - Average
+        Median - Middle value
+        Mode - most frequent value
+
+    Spread / Variability
+        Range -> Max Min
+        Variance -> how spread out numbers are
+        Standard Deviation -> square root of variance
+            lower std meaning that all students scored near the average value
+            higher std meaning that few students might have scored extreme low or high
+
+            A 10 students -> 50 to 60 -> 55 avg  -> std is low around 0.0
+            B 10 students -> 10, 20,  70, 90, 50 -> 55 avg -> std is high, outliers present
+            
+Why this matters for Data Engineering:
+    Detect anomalies
+    Validate pipelines
+    monitor data drift
+
+Distribution Shapes
+    “Data can take different shapes. 
+    Normal Distribution -> bell curve
+        most values are grouped, around the middle, and fewer values appear as you move away
+        high peak in the middle
+        symmetrical left and right
+        tails on both sides dropping off smoothly
+
+        many students score around the middle, fewer get extremely high or low scores.
+        
+        height goes from 1.7 m to 170 m -> clearly data entry mistake
+
+    Skewed Distribution -> leaning left or right
+        one side has a long tail - meaning there are lot of extreme values on one side.
+        right -> +ve Skewed many people earn modest incomes, but few extremely high, tail to the right
+
+        left -> -ve Skewed  
+            most students scored high easy test.
+            retirement age around 65, 40 or 45
+
+
+        mean -> misleading ( insight ) - sensitive to outliers
+                    50,60,51, 58, 55, 100  -> 85
+        median becomes more reliable
+
+    Uniform Distribution -> all values equally likely
+        roll a dice - 1 to 6 - 1000 times - 1, 2, 3, 4, 5, 6
+
+    Bimodal -> two picks
+        two high points
+        website - high users in the morning
+                  high users in the evening
+
+    Skewed right means many small values and a few very large ones
+
+
+What is Probability?
+    Probability range → 0 (impossible) to 1 (certain)
+
+    helps us,
+        understand patterns in user behavior,
+        detect anomalies,
+        design reliable data pipelines
+        and validate models and experiments
+
+Types of Probability
+    Theoretical → based on logic (e.g., rolling dice)        
+    Empirical → based on data (e.g., 20% users churned last month)
+    Subjective → based on expert judgment
+        P(A or B) = P(A) + P(B) - P(A and B)
+
+    Multiplication Rule
+        P(A and B) = P(A) x P(B)
+
+    Conditional Probability :
+        P(A|B) -> Probability of A given B happened
+
+Event
+    “An event is something that can happen — a specific outcome.”
+
+Sample Space
+    “A sample space is the set of all possible outcomes.”
+    A/B test groups = {A, B}
+
+Probability Range:
+    0 -> impossible
+    1 -> guarenteed
+    0.5 -> 50/50 chance
+
+3 am everyday -> close to 0
+duplicate UPID -> close to 0
+data pipelines runs tonight at midnight -> 1 
+A/B test -> 0.5    
+
+
+    P(6) = 1/6
+
+Addition Rule
+
+P(A or B) = P(A) + P(B) – P(A and B)
+
+Event A : Monday -> P(A) 0.4
+         Tuesday -> P(B) 0.3
+         both days -> P(A and B) 0.1
+
+    0.6
+
+WHY PROBABILITY MATTERS IN DATA ENGINEERING
+    Randomly selecting 1% of logs for quality checks.
+    Needs fair and unbiased probability.
+
+    Estimating probability that a value is missing based on patterns
+
+

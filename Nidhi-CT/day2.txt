@@ -1,0 +1,118 @@
+Project Explorer:
+    Shows your project structure
+    Contains all test items
+
+Workspace
+    Where you write / edit tests
+    main working area
+
+Object Browser
+    Shows all objects of application
+    Displays hierachy
+
+    Browser -> Page -> Button -> Textbox
+
+Object Spy
+    Identify UI elements
+    Shows properties like: Name, ID, Class
+    Without this: You cannot automate anything
+
+Name Mapping
+    What it does:
+        Stores identifed objects
+        Creates stable references
+
+    Example:
+        Instead of: button_12345
+        You use: LoginButon
+
+    Makes automation stable
+
+Log Panel
+    What it does:
+        shows execution results
+
+    Displays:
+        Pass / Fail
+        Screenshots
+        Steps executed
+
+    Used for dubugging
+
+Keyword Test Editor
+    What it does:
+        No-code automation
+        Add steps like:
+            Click
+            SetText
+            Verify
+
+Script Editor
+    What it does:
+        Write code using python
+            Aliases.browser.page.loginButton.Click()    
+
+        More powerful than keyword testing.
+
+Stores
+    Stores test data
+        images
+        files
+        database values
+
+
+Test Items
+    Controls which tests to run
+    
+    Add test cases
+    Define execution order
+
+
+
+
+Key Features of TC
+    1. Record and Playback
+    2. Keyword-Driven Testing
+    3. Script-Based Testing
+    4. Data-Driven Testing
+        Run test with multiple inputs
+        Excel / CSV support
+    5. Cross-Platform Testing
+        Web / Desktop / mobile
+    
+    6. Checkpoints
+        Validate results
+        Compare expected vs actual
+
+        expect(locator).toHaveText("Submit")
+    
+    7. CI/CD Integration
+        Works with Jenkins
+        Automated execution pipelines
+
+
+
+Step 1: Create Project
+    Open TC
+    Click New Project Suite
+
+Step 2: Create Test
+    Choose: Keyword Test or Script
+
+Step 3: Record Actions
+    Click Record
+    Perform actions
+
+Step 4: Run Test
+    Click Run
+
+Step 5: Add Validation
+    Add Checkpoints
+
+Step 6: Analyze Results
+    Check logs
+
+
+
+
+

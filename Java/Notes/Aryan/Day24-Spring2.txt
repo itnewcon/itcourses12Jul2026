@@ -1,0 +1,112 @@
+Spring Core hands-on
+
+Goal: build a working spring project using @Component and @Autowired
+
+Simple project:
+    Student → uses → Course
+    Spring will create objects
+    Spring will inject dependencies automatically
+
+Project Setup
+    Using Maven (Industry Standard)
+
+        Create project from:
+            IntelliJ → New Project → Maven
+
+    Add Dependency (VERY IMPORTANT)
+
+        Add Spring Core dependency in pom.xml:
+            <dependencies>
+                <dependency>
+                    <groupId>org.springframework</groupId>
+                    <artifactId>spring-context</artifactId>
+                    <version>5.3.30</version>
+                </dependency>
+            </dependencies>
+
+    3. Project Structure
+        src/main/java
+            com.example
+                MainApp.java
+                Student.java
+                Course.java            
+
+    4. Create Classes
+        Course Class
+        package com.example;
+
+        import org.springframework.stereotype.Component;
+
+        @Component
+        public class Course {
+
+            public void showCourse() {
+                System.out.println("Course: Java Backend");
+            }
+        }             
+
+
+        Student Class
+            package com.example;
+
+            import org.springframework.beans.factory.annotation.Autowired;
+            import org.springframework.stereotype.Component;
+
+            @Component
+            public class Student {
+
+                @Autowired
+                private Course course;
+
+                public void showStudent() {
+                    System.out.println("Student Name: Rahul");
+                    course.showCourse();
+                }
+            }           
+
+
+            @Component
+            Tells Spring:
+
+            “Create object of this class”
+
+            @Autowired
+            Tells Spring:
+
+            “Inject dependency automatically”
+
+    5. Main Class (Run Application)
+        package com.example;
+
+        import org.springframework.context.ApplicationContext;
+        import org.springframework.context.annotation.AnnotationConfigApplicationContext;
+
+        public class MainApp {
+
+            public static void main(String[] args) {
+
+                ApplicationContext context =
+                        new AnnotationConfigApplicationContext("com.example");
+
+                Student student = context.getBean(Student.class);
+
+                student.showStudent();
+            }
+        }            
+
+    Run Output
+        Student Name: Rahul
+        Course: Java Backend        
+
+    What Happened Internally
+        Spring Container
+            ↓
+        Finds @Component classes
+            ↓
+        Creates Course object
+            ↓
+        Creates Student object
+            ↓
+        Injects Course into Student (@Autowired)
+            ↓
+        Returns Student bean        

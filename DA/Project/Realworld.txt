@@ -1,0 +1,154 @@
+Amazon-Style Dataset (E-commerce Analytics)
+
+Use Cases
+    Sales Analysis
+    Customer Behavior
+    Product performance
+    Recommendation logic
+    ML (Sales Prediction)
+
+
+Dataset 1: Orders
+    orders.csv
+
+    OrderID,CustomerID,OrderDate,City,ProductID,Quantity,Price
+    1001,C101,2024-01-01,Pune,P1,1,50000
+    1002,C102,2024-01-02,Mumbai,P2,2,20000
+    1003,C103,2024-01-03,Delhi,P3,3,7000
+    1004,C101,2024-01-05,Pune,P2,1,20000
+    1005,C104,2024-01-06,Bangalore,P4,1,15000
+
+Dataset 2: Products
+    products.csv
+
+    ProductID,ProductName,Category
+    P1,Laptop,Electronics
+    P2,Mobile,Electronics
+    P3,Chair,Furniture
+    P4,Table,Furniture
+
+Dataset 3: Customers
+    customers.csv
+
+    CustomerID,Name,Age,Gender
+    C101,Amit,25,M
+    C102,Neha,30,F
+    C103,Rahul,22,M
+    C104,Pooja,35,F
+
+Business Questions
+    Which product sells the most ?
+    Which city generates highest revenue ?
+    Who are top customers ?
+    Which category is most profitable ?
+
+Simple SQL Query
+    SELECT Category, SUM(Quantity * Price) AS Revenue
+    FROM orders o
+    JOIN products p ON o.ProductID = p.ProductID
+    GROUP BY Category
+
+ML Use Case
+    Predict:
+        Customer purchase
+        Sales forecast
+
+
+Netflix-Style Dataset (Streaming Analytics)
+
+Use Cases
+    Content Analysis
+    User Preferences
+    Recommendation Systems
+    Data visualization
+    Clustering (User Segmentation)
+
+Dataset: Netflix Content
+
+    netflix_data.csv
+
+    UserID,Movie,Genre,WatchTime,Rating,Country
+    U1,Inception,Sci-Fi,120,5,India
+    U2,Titanic,Romance,150,4,USA
+    U3,Avengers,Action,180,5,India
+    U4,Interstellar,Sci-Fi,170,5,UK
+    U5,Notebook,Romance,140,3,USA
+    U6,Avengers,Action,160,4,India
+
+Business Questions
+    Most watched genre
+    Average rating per genre
+    Which country watches most content
+    Popular movies
+
+
+Python Example
+    import pandas as pd
+
+    df = pd.read_csv("netflix_data.csv")
+
+    print(df.groupby("Genre")["Rating"].mean())    
+
+visualization   
+    import matplotlib.pyplot as plt
+
+    df["Genre"].value_counts().plot(kind="bar")
+
+    plt.title("Most Watched Genre")
+    plt.show()    
+
+ML Use Case
+    Recommendation System
+    User Segmentation using clustering
+
+
+
+
+Final Project Idea
+    Combine both datasets:
+
+    Amazon:
+        Sales prediction
+    Netflix:
+        Recommendation system
+
+Power BI Dashboard Ideas
+    Amazon Dashboard
+        Sales by Category
+        Revenue by City
+        Top Products
+
+    Netflix Dashboard
+        Most Watched Genre
+        Ratings Analysis
+        Country-wise usage
+
+Assignments
+Task 1 – Amazon Dataset
+
+    > Total Revenue
+    > Top Product
+    > Sales by City
+
+Task 2 – Netflix Dataset
+
+    > Most popular genre
+    > Average rating
+    > Top movie
+
+Task 3 – ML
+
+    > Predict sales (Amazon)
+    > Cluster users (Netflix)
+
+Why These Datasets Are Powerful
+    These simulate companies like:
+        Amazon
+        Netflix
+
+You learn real-world thinking
+
+“If you can solve Amazon & Netflix datasets, 
+you can handle most real-world data problems.”
+
+

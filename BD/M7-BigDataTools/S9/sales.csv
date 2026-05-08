@@ -1,0 +1,10 @@
+Product,Month,Sales,Region
+Laptop,Jan,50000,North
+Mobile,Jan,30000,South
+Tablet,Jan,20000,East
+Laptop,Feb,60000,North
+Mobile,Feb,35000,South
+Tablet,Feb,25000,East
+Laptop,Mar,70000,North
+Mobile,Mar,40000,South
+Tablet,Mar,30000,East

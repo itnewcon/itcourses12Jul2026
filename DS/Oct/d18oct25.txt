@@ -1,0 +1,209 @@
+What is a Variable ?
+    heart of every statistical analysis, every dataset and every scientific study.
+    variable help us make sense of change, patterns, and relationships.
+    They change, they vary, they can be measured and analyzed.
+
+
+Learning Objective
+ Define a variable in statistics
+ Identify variables in real-life and datasets
+ Distinguish between types of variables
+
+
+everything is measurable - age, marks, height
+
+anything that can vary is called a variable.
+
+variable is any characteristic, number or quantity that can be measured or counted.
+
+import pandas as pd
+
+data = {
+    "Student": ["A","B","C"],
+    "Age": [16, 15, 17],
+    "Marks": [85, 92, 78],
+    "Study_Hours": [2, 3.5, 1.5]
+}
+
+df = pd.DataFrame(data)
+print(df)
+
+ Student  Age  Marks  Study_Hours
+0       A   16     85          2.0
+1       B   15     92          3.5
+2       C   17     78          1.5
+
+
+Variables: Age, Marks, Study_Hours
+Student its an identifier
+
+Variables are attributes that can vary from one observation to another
+
+
+> Types of Variable
+    Quantitative
+        Can be measured numerically
+        age marks
+
+    Qualitative 
+        describes qualities, categories, or labels
+        gender, grade
+
+    temperature
+    mobile phone price
+    screen time
+
+1. Can a variable be words and not numbers ?
+Yes. Gender (Male, Female), City or Color
+
+2. What is the difference between an observation and a variable ?
+Variable is what you measure (marks), observation is one row (e.g. full record of students)
+
+3. Can the same data be both qualitative and quantitative ?
+No, each variable is either one or the other.
+Quantitative -> 1
+Qualitative -> 2
+
+Blood Type -> 2
+Height -> 1
+Hair Color -> 2
+Marks -> 1
+ZipCode -> 2
+
+
+Variable is something that can change
+In a datasets, columns are variables, rows are observations
+Variables can be qualitative(categories) or quantitative (numbers)
+
+
+Part 2: Dependent vs Independent Variable
+
+> Learning objective,
+    define and Distinguish between Independent and Dependent variables.
+    identify these variables
+    visualize variable relationships using a scatter plot
+
+    Some variables act as causes. they influence other things. 
+    These are called independent variables.
+
+    other variables are the effects - they change because of something else.
+    these are Dependent variables.
+
+
+    Independent  -> the cause       Study hours
+    Dependent ->    the effect      Marks Scored
+
+    Baking Cake example ?
+        ingredients - flour, sugar, butter independent variables
+        final taste of the cake ? Dependent variable
+
+        change baking time, add more sugar -> taste changes
+
+
+does doses of medicine cure disease ?
+does it make doeses as Dependent or independent.
+
+financial datasets, date-time
+
+server where product running
+add more servers ? date time 
+  diwali, special occasions the management will rent more servers
+  relese the servers when not in use
+
+Can anyone think of a real-life example where one thing causes or influences another?
+  exercise time -> weight loss
+  advertising spend -> increase sales
+
+
+Sleep hours (I) vs Attention (D) in class  [   ]
+Amount of fertilizer (I) vs Plant growth (D) 
+
+
+What is an independent variable ?
+ - what am i changing
+
+
+What is Dependent variable ?
+ - what am i measuring or observing
+
+
+Q1. What is a variable in statistics?
+
+A) A fixed value
+B) A value that does not change
+C) A characteristic that can vary
+D) A number that is always constant
+
+
+Q2. Which of the following is a quantitative variable?
+
+A) Blood type
+B) Eye color
+C) Height in cm
+D) Gender
+
+Q3. Which of these is an example of a qualitative variable?
+
+A) Age
+B) Income
+C) Favorite color
+D) Weight
+
+Q4. What is an independent variable?
+
+A) A variable that depends on the outcome
+B) A result in an experiment
+C) A variable that influences the dependent variable
+D) A random variable
+
+Q5. In the example “Study Hours vs Marks,” what is the dependent variable?
+
+A) Study hours
+B) Subject name
+C) Marks
+D) Student’s name
+
+
+Q6. Which of the following is a correct cause-effect pair?
+
+A) Ice cream sales → Temperature
+B) Temperature → Ice cream sales
+C) Plant height → Amount of water
+D) Marks → Study hours
+
+Q7. Which of these variables is most likely dependent?
+
+A) Distance walked
+B) Calories burned
+C) Time of day
+D) Age
+
+Q8. In a dataset, each column usually represents:
+
+A) A subject
+B) A record
+C) A variable
+D) A function
+
+
+Q9. Which of these would be considered an observation in a dataset?
+
+A) Age
+B) A row of data about one student
+C) A subject column
+D) A graph
+
+
+Q10. Which variable is independent in the scenario: 
+"More exercise leads to more weight loss"?
+
+A) Weight loss
+B) Sleep hours
+C) Exercise time
+D) Fat percentage
+
+
+
+
+
+

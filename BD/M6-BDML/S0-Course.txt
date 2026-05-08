@@ -1,0 +1,13 @@
+Module 6 - Big Data Analytics and ML
+
+S1 - Introduction to Big DA
+S2 - Big Data Tools and Spark Basics
+S3 - Data Preprocessing
+S4 - Feature Engineering
+S5 - Introduction to ML with Spark MLlib
+S6 - Classification - Logistic Regression
+S7 - Classificatio - Decision Trees
+S8 - Clustering - K-Means
+S9 - Recommendation Systems
+S10 - Hands on Project ML on Big Data
+

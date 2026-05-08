@@ -1,0 +1,6 @@
+(venv) PS C:\vat\SW\CO\DE\M3\S14\spark_first_app> where python
+(venv) PS C:\vat\SW\CO\DE\M3\S14\spark_first_app> python --version
+Python 3.11.0
+(venv) PS C:\vat\SW\CO\DE\M3\S14\spark_first_app> $env:PYSPARK_PYTHON="python"
+(venv) PS C:\vat\SW\CO\DE\M3\S14\spark_first_app> $env:PYSPARK_DRIVER_PYTHON="python"
+(venv) PS C:\vat\SW\CO\DE\M3\S14\spark_first_app> python main.py

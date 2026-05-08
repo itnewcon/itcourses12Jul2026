@@ -1,0 +1,14 @@
+const { expect } = require('chai');
+const { add, isEven } = require('../math');
+
+describe('Math Tests', () => {
+
+    it('should add numbers correctly', () => {
+        expect(add(2, 3)).to.equal(5);
+    });
+
+    it('should check even number', () => {
+        expect(isEven(4)).to.equal(true);
+    });
+
+});

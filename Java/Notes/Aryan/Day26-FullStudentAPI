@@ -1,0 +1,165 @@
+Project: Full Student REST API (JSON Based)
+
+1. Project Structure (IMPORTANT)
+    com.example.demo
+    ├── controller
+    │     └── StudentController.java
+    ├── service
+    │     └── StudentService.java
+    ├── model
+    │     └── Student.java
+    └── DemoApplication.java
+
+
+model
+└── Student.java
+
+2. Create Model (Student.java)
+    package com.example.demo.model;
+
+    public class Student {
+
+        private int id;
+        private String name;
+        private int age;
+
+        // Constructor
+        public Student() {}
+
+        public Student(int id, String name, int age) {
+            this.id = id;
+            this.name = name;
+            this.age = age;
+        }
+
+        // Getters & Setters
+        public int getId() { return id; }
+        public void setId(int id) { this.id = id; }
+
+        public String getName() { return name; }
+        public void setName(String name) { this.name = name; }
+
+        public int getAge() { return age; }
+        public void setAge(int age) { this.age = age; }
+    }
+
+
+3. Create Service Layer (StudentService.java)
+    package com.example.demo.service;
+
+    import com.example.demo.model.Student;
+    import org.springframework.stereotype.Service;
+
+    import java.util.*;
+
+    @Service
+    public class StudentService {
+
+        private List<Student> students = new ArrayList<>();
+
+        // CREATE
+        public String addStudent(Student student) {
+            students.add(student);
+            return "Student added";
+        }
+
+        // READ
+        public List<Student> getAllStudents() {
+            return students;
+        }
+
+        // UPDATE
+        public String updateStudent(int id, Student newStudent) {
+            for (Student s : students) {
+                if (s.getId() == id) {
+                    s.setName(newStudent.getName());
+                    s.setAge(newStudent.getAge());
+                    return "Student updated";
+                }
+            }
+            return "Student not found";
+        }
+
+        // DELETE
+        public String deleteStudent(int id) {
+            students.removeIf(s -> s.getId() == id);
+            return "Student deleted";
+        }
+    }    
+
+
+4. Create Controller (StudentController.java)
+package com.example.demo.controller;
+
+import com.example.demo.model.Student;
+import com.example.demo.service.StudentService;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.web.bind.annotation.*;
+
+import java.util.List;
+
+@RestController
+@RequestMapping("/students")
+public class StudentController {
+
+    @Autowired
+    private StudentService service;
+
+    // GET all students
+    @GetMapping
+    public List<Student> getStudents() {
+        return service.getAllStudents();
+    }
+
+    // POST student
+    @PostMapping
+    public String addStudent(@RequestBody Student student) {
+        return service.addStudent(student);
+    }
+
+    // PUT update
+    @PutMapping("/{id}")
+    public String updateStudent(@PathVariable int id,
+                                @RequestBody Student student) {
+        return service.updateStudent(id, student);
+    }
+
+    // DELETE student
+    @DeleteMapping("/{id}")
+    public String deleteStudent(@PathVariable int id) {
+        return service.deleteStudent(id);
+    }
+}    
+
+
+Run your Spring Boot project.
+
+
+6. Test APIs Using Postman
+    1. POST (Add Student)
+
+        URL
+
+        http://localhost:8080/students
+
+        Body (JSON)
+
+        {
+        "id": 1,
+        "name": "Rahul",
+        "age": 22
+        }
+
+    2. GET (View Students)
+        GET http://localhost:8080/students
+
+        Response
+
+        [
+        {
+            "id": 1,
+            "name": "Rahul",
+            "age": 22
+        }
+        ]            

@@ -1,0 +1,110 @@
+Arrow Function
+    const multiply = (a, b) => a * b;
+
+    Regular Function
+        function multiply(a, b)
+        {
+                return a * b;
+        }
+
+
+    const add = (x,y) => x + y;
+
+        Regular Function
+            function add(a, b)
+            {
+                return a + b;
+            }
+
+Arrow Function - Example
+    const multiply = (a, b) => a * b;
+    const add = (x,y) => x + y;
+    const div = (x,y) => x / y;
+
+    console.log( multiply(4, 2) )
+    console.log( add(4, 2) )
+    consol.log( div(10,5) )
+
+    It is short-hand syntax. They are popular in modern JS.
+    multiply is concise arrow function that takes parameters and returns their product.
+
+Arrow Function with Array map()
+    Example 1:
+        const numbers = [1, 2, 3, 4];
+                                
+        const doubled = numbers.map( num => num*2 );
+        console.log(doubled);  // output: [2, 4, 6, 8]
+
+    Example 2:
+        const sayHello = () => console.log("Hello World!");
+        sayHello();
+
+
+"Write a function isEven(number) that returns true if the number is even, 
+false otherwise.
+
+    const isEven = (num) => num%2 == 0 ;
+    console.log(isEven(5))  // False
+    console.log(isEven(4))  // True
+
+    4%2 => 0 EVEN
+    5%3 => 1 ODD
+
+    Convert it into an arrow function.”
+
+
+
+
+    num=4
+    num%2 => 0
+
+
+    numbers= [1,2,3,4,5,6,7,8]
+    const result = numbers.map( num => {
+                    if(num%2 === 0 ){ return num; }
+                 }
+        );
+    console.log(result)
+    using map
+    evenlist= 2,4,6
+
+
+
+
+
+
+
+
+Array ?
+             //  0        1         2
+let fruits = ["apple", "banana", "mango" ]
+
+console.lgo( fruits[0] )
+console.log( fruits[1] )
+
+console.log(fruits[0].toUpperCase());  // APPLE
+console.log(fruits[0].toLowerCase());  // apple
+console.log(fruits.length);   // 3
+
+fruits.push("orange"); // add at last
+console.log(fruits);
+
+fruits.pop();  // remove last
+console.log(fruits);
+
+fruits.shift();  // remove first
+console.log(fruits);
+
+fruits.unshift("kiwi");  // add at start
+console.log(fruits);
+
+
+Arrays hold multiple values in one variable.
+    fruits.forEach( x => console.log(x) )
+
+const numbers = [10,20,30,40]
+numbers.forEach( x => console.log(x) )
+
+const dbl = numbers.map( x => x*2 )
+console.log(dbl)
+

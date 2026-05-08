@@ -1,0 +1,68 @@
+let message = " Hello World! ";
+console.log(message.trim());
+console.log(message.toUpperCase());
+console.log(message.toLowerCase());
+console.log(message.length);
+console.log(message.includes("World"));
+                    .indexOf("World")
+                    .replace("World","Everyone")
+                    .slice(2,7)
+
+
+Write a string let name = " JavaScript Master ".
+Use methods to:
+    Trim it
+    Convert to lowercase
+    Print first 10 characters
+012345
+hello
+
+for( let i = 0; i < message.length; i++ )
+{
+    console.log(message[i]);
+}
+
+i=0;
+while( i < message.length)
+{
+    console.log(message[i])
+    i=i+2;
+}
+
+
+  i       
+  m a d a m
+          j
+
+  i=0;
+  j=msg.length-1;
+
+  while(i<=j)
+  {
+    if( != )
+    {
+        break;
+    }
+
+    i++;
+    j--;
+  }
+
+ i<=j
+
+    
+    {
+        msg[i] != msg[j]
+            break;
+    }
+
+    if( i<j )
+    {
+        Not Palindrom
+    }else{
+        Palindrom
+    }
+
+
+
+

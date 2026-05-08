@@ -1,0 +1,31 @@
+Solution 1:
+    Disable Microsoft Store Python “alias” confusion
+    Windows sometimes routes python to the Microsoft Store instead of your venv. To fix:
+    Open Settings → Apps → Advanced app settings → App execution aliases
+    Turn off python.exe and python3.exe from the Microsoft Store
+
+Solution 2:
+    Search Environment Variables → Edit system environment variables.
+    Add PYSPARK_PYTHON with value:C:\vat\StudentsWorkspace\courses\DE\M3\S14\spark_first_app\venv\Scripts\python.exe
+
+    Restart your terminal and run:
+        python main.py
+        This tells Spark: “Use this Python, not python3.”
+
+We will test in VSCode
+    Open Terminal:
+        mkdir spark_first_app
+        cd spark_first_app
+
+    Create and Activate python venv
+        python -m venv venv
+
+        ./venv/Scripts/activate
+
+        Example:
+            PS C:\DE> cd .\M3\S14\spark_first_app\
+            PS C:\DE\M3\S14\spark_first_app> python -m venv venv
+            PS C:\DE\M3\S14\spark_first_app> .\venv\Scripts\activate
+            (venv) PS C:\DE\M3\S14\spark_first_app> python -m pip install pyspark
+            
+

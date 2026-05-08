@@ -1,0 +1,138 @@
+By the end of this demo session,
+
+    Understand What playwright is
+    Know why TS is used 
+    Run first automation test
+
+Part 1 - Topic Introduction – What is Automation Testing?
+    Using code instead of humans to test applications
+
+    Manual: You open google -> type text -> click -> verify result
+    Automation: code does it for you, faster, repeatable, and accurate
+
+    Why Automation ?
+        Saves time
+        Reduces human error
+        Run tests overnight
+
+    Why playwright ?
+        PW is a modern automation tool developed by Microsoft.
+
+        Works with C,F,W
+        Support UI,API,Mobile, Headless
+        Faster than Selenium
+        Auto-wait -> fewer failures
+        Built in reporting and screenshots
+
+        Supported Languages
+            JS, TS, Python, C#
+
+        Playwright is next-generation Selenium
+
+    Why TypeScript for Automation ?
+        TS is JS with superpowers
+
+        why companies prefer TS ?
+            Type safety -> Fewer runtime errors
+            Auto-suggestions in VSCode
+            Better code structure for large projects
+            Industry standard in automation
+
+        typescript:
+            let age: number = 25
+
+        JavaScript:
+            let age="twenty";
+
+        TS catches errors before execution
+
+Learning Objectives
+    What playwright is
+    Set up playwright with TS
+    Write a simple test
+    Run tests from terminal
+    view test results
+
+Topics:
+    Playwright Introduction
+    TypeScript Basics for Automation
+    Project Setup
+    Browser Launch
+    Locators - flipkart amazon live websites to test test cases
+    Assertions 
+    Running Tests
+    Reports    
+    CI/CD - github
+
+    This is just the starting point, in full course, we go deep.
+
+Job Roles
+    Automation Test Engineer
+    QA Automation Engineer
+    Test Automation Specialist
+
+    Playwright
+
+Hands-on Demo
+
+Step 1 - Install Prequisites
+    PS C:\vat\StudentsWorkspace\courses\PW TS> cd .\Notes\ADemo\
+    PS C:\vat\StudentsWorkspace\courses\PW TS\Notes\ADemo> cd .\code\
+    PS C:\vat\StudentsWorkspace\courses\PW TS\Notes\ADemo\code> node -v
+    v22.16.0
+    PS C:\vat\StudentsWorkspace\courses\PW TS\Notes\ADemo\code> npm -v
+
+Step 2 - Create a project folder
+    mkdir myproject
+    cd myproject
+
+Step 3 - Initialize Playwright
+    npm init playwright@latest
+
+    PS C:\vat\StudentsWorkspace\courses\PW TS\Notes\ADemo\code> npm init playwright@latest
+        > npx
+        > create-playwright
+
+        Getting started with writing end-to-end tests with Playwright:
+        Initializing project in '.'
+        √ Do you want to use TypeScript or JavaScript? · TypeScript
+        √ Where to put your end-to-end tests? · tests
+        √ Add a GitHub Actions workflow? (Y/n) · false
+        √ Install Playwright browsers (can be done manually via 'npx playwright install')? (Y/n) · true
+        Initializing NPM project (npm init -y)…
+
+        Visit https://playwright.dev/docs/intro for more information. ✨
+
+        Happy hacking! 🎭
+
+
+
+project/
+    tests/
+        example.spec.ts
+    playwright.config.ts
+    package.json
+
+import { test, expect } from '@playwright/test';
+/*
+  test -> test case
+  page -> browser page
+  goto -> open URL
+  expect -> validation
+    expect(locator h1 tag).toHaveText("Welcome to Google");
+    <h1>Welcome to Google</h1>
+*/
+test('Open Google and Verify Title', async ({ page }) => {
+  await page.goto('https://www.google.com');
+
+  // Expect a title "to contain" a substring.
+  await expect(page).toHaveTitle(/Google/);
+});
+
+How to run ?
+    PS C:\vat\SW\CO\PwTs\Notes\ADemo\code> npx playwright test 
+
+
+
+
+

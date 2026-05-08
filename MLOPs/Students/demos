@@ -1,0 +1,15 @@
+Just like DevOps is for software engineering → combining development + operations,
+
+MLOps is for machine learning systems → 
+    combining data engineering + ML model development + deployment + monitoring + 
+    automation.
+
+Goal: To make ML models production-ready, automated, reliable, and scalable.
+
+Covers the full cycle: 
+    data → model → deployment → monitoring → retraining → governance.    
+
+Data Science - Finding insights
+ML - building models
+MLOPs - Putting ML models into production    
+

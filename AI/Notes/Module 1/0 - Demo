@@ -1,0 +1,79 @@
+Learning Objectives
+    Understand what AI is
+    Differentiate betweeen HI and AI
+    Identify AI useful
+    Understand types of AI
+    What are myths and facts about AI
+
+
+AI uses data to make decisions
+
+Types of AI
+    Reactive Machines - Chess
+    Limited Memory - AI
+    Theory of Mind - future AI
+
+AI - images  [ rows columns - pixels - numbers RGB - 0 - 255 ]   
+
+
+AI  - Universe
+  ML - Solar System
+     DL - Planets
+
+AI - ML from data.
+    Data Engineers -> Data Scientist -> ML Engineers -> Data Analyst -> MLOPs engineer
+    Chef (organizes ingredients and kitechen)  -> Chef ( Prepares food ) ->  Tests the Food Describes dishes to the users 
+    
+    Data Engineers 
+        Collects daa from different sources
+        App to order food [ App generating data order history ]  
+        Website [ logs on server, who logged in what time, which country, which area, what IP ]
+        Payment [ 3rd party service - databases - payment details ]
+        Delivery Partners [ Order food - delivered/not delivered, time to deliver ]
+        Sensors generating data
+
+        collect all data together
+        process it, clean it and make it useful
+
+    Data -> raw facts, it has no meaningful    
+    Information -> Processed data, clean data [ what is average delivery time ?] 
+    Intelligence -> business decision [ how we can improve the delivery time ? ]
+                   pizza takes 30 mins
+                   40 mins
+
+
+    Collects Data ->
+
+    Summary
+        AI means machines doing smart tasks
+        Its used in many daily tools
+        AI learns from data, not emotions
+
+Q1. What does AI stand for?
+Q2. Which of the following is an example of AI?    
+Q3. Which sense is most related to Face Recognition AI?
+Q4. Can AI have real emotions like humans?
+Q5. Which type of AI only reacts to situations and has no memory?
+    a) Self-aware AI
+    b) Reactive Machines
+    c) Limited Memory
+    d) Smart Machines
+
+Q6. Which of these is a Limited Memory AI?
+    a) Calculator
+    b) Chess-playing computer
+    c) Self-driving car
+    d) Light bulb
+
+Q7. Which future type of AI is expected to understand emotions?
+    a) Reactive AI
+    b) Limited Memory
+    c) Theory of Mind
+
+Q8. Which of these apps uses AI for voice recognition?
+
+Q9. Which of these AI examples recommends videos to you?
+    a) Google Calendar
+    b) YouTube
+
+Q10. AI learns from

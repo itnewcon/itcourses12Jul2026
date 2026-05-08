@@ -1,0 +1,37 @@
+WEEK 3 — Identity & Migration
+    Session 11 – Active Directory Basics
+        Theory
+            AD, LDAP
+
+        Hands-on
+            Install AD DS
+            Promote Domain Controller
+
+    Session 12 – Users & Groups
+        Theory
+            Security groups
+
+        Hands-on
+            Create users/groups
+
+    Session 13 – Printer Authentication
+        Theory
+            AD-based access
+
+        Hands-on
+            Assign printers via groups
+
+    Session 14 – Import MS Printers to Cloud 
+        Theory
+            Migration basics
+
+        Hands-on
+            Export printers
+            Import to Azure print server
+
+    Day 15 – Migration Testing
+        Theory
+            Migration validation
+
+        Hands-on
+            Test migrated printers

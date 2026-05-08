@@ -1,0 +1,61 @@
+Computer and OS Basics
+
+Linux - Beginner
+
+Phase 1 - Networking Fundamental
+    OSI & TCP/IP models, IP addressing, CIDR, Subnetting, DNS, Ports and Protocols, Load Balancers
+
+Phase 2: Programming and Scripting
+    Git and Version Control
+
+    Scripting Language
+        Python
+        Bash Scripting
+    
+Phase 3 - Cloud Computing
+    IaaS, PaaS, SaaS
+
+    AWS Core Services
+        IAM
+        EC2
+        EBS and EFS
+        S3
+        VPC
+
+Phase 4: Web and Application Basics
+    Frontend and Backend
+    Rest APIs
+    Application servers
+    Databases
+    Environment Variables
+    Application configuration
+
+Phase 5: Containers and Containerization
+    Core DevOps skill
+    Docker
+
+Phase 6: Container Orchestration
+    Kubernetes
+    Kafka
+
+Phase 7: CI/CD
+    Build pipelines
+    Test automation
+    Artifact 
+    deployment
+
+    Jenkins
+    GitHub
+    build tools (Maven, Gradle, npm)
+    Artifact repositories (Nexus)
+    Blue-Green & Canary Deployments
+
+Phase 8 - IaC
+    Automate everything
+    Terraform
+    Confiugration Management
+
+Phase 9 - Monitoring, Logging
+
+Phase 10 - Security and DevSecOps
+

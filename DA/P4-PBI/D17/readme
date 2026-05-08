@@ -1,0 +1,109 @@
+Relationships in PowerBI
+
+Till now, we used single table data
+But in real companies, data comes in multiple tables
+    Customer table
+    Orders table
+    Products table
+
+To connect these tables, we create Relationships.
+Power BI, built by Microsoft, allows us to connect tables like database joins — 
+but visually
+
+
+Learning Objectives:
+    Understand why relationships are needed
+    Create relationships manually
+    Understand One-to-Many concept
+    Use multiple tables in one report
+
+Customer Table
+| customer_id | customer_name | city      |
+| ----------- | ------------- | --------- |
+| 1           | Amit          | Pune      |
+| 2           | Sneha         | Mumbai    |
+| 3           | Rahul         | Bangalore |
+
+Orders Table
+| order_id | customer_id | product_id | amount |
+| -------- | ----------- | ---------- | ------ |
+| 101      | 1           | 201        | 80000  |
+| 102      | 2           | 202        | 70000  |
+| 103      | 1           | 203        | 3000   |
+
+Products Table
+| product_id | product_name | category    |
+| ---------- | ------------ | ----------- |
+| 201        | iPhone       | Mobile      |
+| 202        | Samsung      | Mobile      |
+| 203        | Earbuds      | Accessories |
+
+Load All Tables into PowerBI
+    Home -> GetData -> Excel
+
+    Select File → Load
+
+    Now Right Side → You should see: Customers, Orders, Products
+
+Open Relationship View
+    Left Side -> Click
+        Model Icon (Relationship View)
+        Now you see boxes = Tables
+
+Create Relationship (Customer ->ORders)
+    Drag:
+        Customers.customer_id
+            → Drop on
+        Orders.customer_id
+
+    Popup Opens → Check:
+        Cardinality = One to Many
+        Cross Filter = Single
+        Active = Yes
+
+    Ok
+
+Create Relationship (Products → Orders)
+    Drag:
+        Products.product_id   One
+         → Drop on
+        Orders.product_id     Many
+
+        Click OK
+
+Now Power BI understands:
+
+    Customer → Places → Orders
+    Product → Sold In → Orders
+
+Test Relationship
+    Click first icon (Report View) on left sidebar
+
+    Create Table Visual
+        In blank canvas
+        Click Table visual icon
+        
+       Drag these:
+        From Customers table
+            customer_name
+
+        From Orders table
+            amount
+
+        If data shows correctly -> RElationship working
+
+        customer_name comes from Customers table
+        amount comes from Orders table
+        Power BI is combining both → using relationship
+
+    Without Relationship:
+    Orders table doesn’t know customer name
+
+    With Relationship:
+    Orders + Customers + Products work together
+
+    Power BI works like this:
+        Without relationship → tables are separate islands
+        With relationship → tables talk to each other
+
+        

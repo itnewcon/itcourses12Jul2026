@@ -1,0 +1,68 @@
+STEP 1: Your Task
+
+After downloading:
+    Load all 3 tables into Power BI
+    Create relationships:
+        Customers.customer_id → Orders.customer_id
+        Products.product_id → Orders.product_id
+
+
+Task 1: Basic Table 
+    Create a Table Visual:
+    Add:
+        customer_name
+        product_name
+        amount
+
+    Goal: Check if relationships work
+
+Task 2: Total Sales
+    Create a Card Visual
+    Show total amount
+
+    Hint:
+        Drag amount → it will automatically do SUM
+
+Task 3: Sales by City
+    Create a Bar Chart
+        Axis → city
+        Values → amount
+
+    Question:
+        Which city has highest sales?
+
+Task 4: Sales by Product
+    Create another chart:
+        Axis → product_name
+        Values → amount
+
+    Find:
+        Which product sells most?
+
+Task 5: Count Orders per Customer
+    Create table:
+        customer_name
+        order_id (count)
+
+    Hint:
+        Change aggregation → COUNT
+
+Task 6: Add Filter (Slicer)
+    Add Slicer visual
+    Drag:
+        city
+        Now select city → all visuals should change
+
+Task 7: High Value Orders
+    Create table:
+        customer_name
+        amount
+    Apply filter:
+        amount > 50000
+
+Task 8: Advanced (Mini Interview Level)
+    Answer these:
+        Which customer spent the most?
+        Which product generated highest revenue?
+        Which city has lowest sales?
+        Top 3 orders by amount    

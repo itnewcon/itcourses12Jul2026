@@ -1,0 +1,135 @@
+I don't have Data Factory
+
+Got it 👍 — no problem at all. Let’s start from absolute zero and first create Azure Data Factory step-by-step. I’ll guide you like you’ve never done this before.
+
+🚀 Step 1 — What You Need First
+
+To use Azure Data Factory, you must have:
+
+👉 An account on Microsoft Azure by Microsoft
+
+🟢 Step 2 — Create Azure Free Account
+Do this:
+Open browser
+Go to:
+👉 https://azure.microsoft.com/free
+Click Start Free
+You will need:
+Email ID
+Phone number (OTP verification)
+Debit/Credit card (₹2 or small charge for verification, refunded)
+You will get:
+
+✔ Free credits (approx $200)
+✔ Access to all Azure services
+
+🟢 Step 3 — Login to Azure Portal
+
+After signup:
+
+Go to:
+
+👉 https://portal.azure.com
+
+Login with your email.
+
+🎤 You will now see dashboard — this is called Azure Portal
+
+🟢 Step 4 — Create Resource Group (Very Important)
+
+Think of Resource Group like a folder
+
+Steps:
+In search bar → type Resource Groups
+Click it
+Click Create
+Fill:
+Subscription → Default
+Resource Group Name → RG-ADF-Training
+Region → Central India
+
+Click:
+
+👉 Review + Create → Create
+
+🟢 Step 5 — Create Azure Data Factory
+
+Now we create Data Factory.
+
+Steps:
+Click Create a resource
+Search:
+
+👉 Data Factory
+
+Click:
+
+👉 Azure Data Factory
+
+Click Create
+Fill details:
+Subscription → Default
+Resource Group → RG-ADF-Training
+Name → adf-training-yourname (must be unique)
+Region → Same as Resource Group
+
+Click:
+
+👉 Review + Create → Create
+
+⏳ Wait 1–2 minutes
+
+🟢 Step 6 — Open Data Factory
+
+After deployment:
+
+Click:
+
+👉 Go to Resource
+
+Now click:
+
+👉 Launch Studio
+
+🎉 Congratulations!
+
+Now you are inside ADF Studio
+
+This is where we will do Day 6 practice.
+
+🔴 If You Cannot Create Account
+
+If you are stuck due to:
+
+No card
+Verification issue
+Company restrictions
+
+👉 Tell me:
+
+“I cannot create Azure account because ___”
+
+🟢 Alternative (Very Important)
+
+I can teach you Day 6 concepts without Azure using:
+
+✔ Real-life examples
+✔ Simple diagrams
+✔ Code-style explanation
+✔ Offline practice logic
+
+🎯 What You Should Do Now
+
+👉 First try:
+
+Create Azure account
+Create Data Factory
+Tell me “Done”
+
+Then I will guide you:
+
+👉 Step-by-step live practice for Day 6
+(Variables + If + Loop inside your actual ADF)
+
+💬 Don’t worry — I will not move fast.
+We will go slow + practical + beginner friendly.

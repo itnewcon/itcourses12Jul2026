@@ -1,0 +1,81 @@
+VLOOKUP with Another Sheet
+
+Step 1 – Create 2 Sheets
+    Sheet 1: Sales
+    A (OrderID)	B (Product)	C (Price)
+    1001	    Laptop	
+    1002	    Mobile	
+    1003	    Chair	
+    1004	    Table	
+
+    Sheet 2: PriceList
+    A (Product)	    B (Price)
+    Laptop	        50000
+    Mobile	        20000
+    Chair	        7000
+    Table	        10000
+
+Goal
+
+    Fetch Price into Sales sheet using Product
+
+Step 2 – Write Formula
+        Go to Sales sheet → C2
+        =VLOOKUP(B2, PriceList!A2:B5, 2, FALSE)
+
+        Understanding This (Very Important)
+            Part	    Meaning
+            B2	        Product to search
+            PriceList!	Sheet name
+            A2:B5	    Table range in another sheet
+            2	        Return Price column
+            FALSE	    Exact match
+
+        Key Concept
+            SheetName!Range
+
+            Example:
+                PriceList!A2:B5
+
+            means:
+                Go to PriceList sheet → use this table
+
+Step 3 – Drag Formula
+    Drag down → all prices will be filled automatically
+
+    Important Rules
+        Rule 1 – Sheet Name Correct
+
+    If sheet name has space:
+        Example:
+            =VLOOKUP(B2, 'Price List'!A2:B5, 2, FALSE)
+        Use single quotes
+
+
+What is A2:B5 in VLOOKUP ?
+
+    Visual Understanding
+        Sheet: PriceList
+        Cell	Data
+        A1	    Product
+        B1	    Price
+        A2	    Laptop
+        B2	    50000
+        A3	    Mobile
+        B3	    20000
+        A4	    Chair
+        B4	    7000
+        A5	    Table
+        B5	    10000
+
+    So A2:B5 means:
+
+        Start from A2
+        End at B5
+
+    Include all cells inside:
+        Product	    Price
+        Laptop	    50000
+        Mobile	    20000
+        Chair	    7000
+        Table	    10000

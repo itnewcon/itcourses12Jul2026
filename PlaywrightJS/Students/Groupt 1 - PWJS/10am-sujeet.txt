@@ -1,0 +1,14 @@
+Freshers - Vaishali
+
+Day 1 Finished 20Dec 10am Sat
+Day 2 Finished 21Dec 10am Sun - Functions
+Day 3 - 3 Jan - Arrays
+Day 4 - 4 Jan - Strings
+
+Day 5 - 10 Jan - Advance JS - async/await
+
+Day 6 -D2- 24 Jan Sat - Objects
+Day 7 -D3- 25 Jan Sun - Strings
+
+
+

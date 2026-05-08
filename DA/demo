@@ -1,0 +1,82 @@
+Data Analytics
+    Data - raw, unprocessed  [ useless ]
+    Information
+    Intelligence
+
+
+10 students 
+
+ A -  70, 80, 71, 75, 76, 72, 78, 79, 73, 74   = >  75 avg mean
+ B -  10, 80, 41, 75, 76, 72, 78, 79, 299, 90   = >  75 avg mean, middle values
+
+
+Understand what Data Analytics is and why it is important
+ Know the Data Analytics lifecycle
+ Identify tools used by Data Analysts
+
+
+
+DA is the process of answering business questions using data.
+
+Data Collection
+Data Cleaning - missing values, fix errors, standaridize
+
+
+Unlabeled Data - ML models
+
+category 1 - cats images
+category 2 - dogs images
+
+category 1 -> cat image
+
+2 classes
+
+
+AI - universe
+ML - solar system
+Depp Learning - earth
+
+
+
+Data Analytics is not about coding only
+thinking + logic + business understanding
+
+
+Excel / Google Sheets
+SQL
+Python
+Power BI / Tableau
+
+Statistics - 30 sessions
+
+    Introduction to Data Analytics
+
+    Excel for Data Analysis
+
+    SQL for Data Analytics
+
+    Python for Data Analysis
+
+    Pandas
+
+    NumPy
+
+    Matplotlib
+
+    Data Cleaning & Preprocessing
+
+    Exploratory Data Analysis (EDA)
+
+    Power BI / Tableau
+
+    Real-world Case Studies
+
+    Mini Projects
+
+    Resume + Interview Preparation
+
+
+import pandas as pd
+
+
+

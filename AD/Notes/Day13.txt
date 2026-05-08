@@ -1,0 +1,143 @@
+Authentication
+
+Learning Objective
+    Understand what Authentication means
+    Understand difference between Authentication vs Authorization
+    Understand Kerberos
+    Understand LDAP
+    Understand how login works internally
+
+
+Are you real user or not ? this is called Authentication.
+
+Authentication
+    WHO are you ? username + password
+
+Authorization
+    what can you access?
+        can you open HR folder
+        can you install software
+
+
+Employee logs in -> Authentication
+Access HR Salary folder -> Authorization
+
+
+Kerberos Authentication
+
+What is Kerberos ?
+    Kerberos is ticket based Authentication system
+        no password sent again and again
+        uses secure tickets
+    
+    Kerberos login
+    User enters username/ password
+    System checks with DC
+    DC give Ticket
+    User uses ticket to access service
+
+    User -> DC -> Ticket -> Access Resources
+
+    password is not sent everywhere
+    Ticket is used after login
+
+
+    Why is Kerberos more secure ?
+        password not repeatedly sent
+        Ticket expires
+        Encrypted communication
+    
+
+LDAP ?
+    LDAP - Directory Query Protocol
+
+    Search AD
+    Get user details
+    Get group details
+
+    HR Software asks AD:
+        Give me user details of Omar
+        LDAP fetches data
+    
+    LDAP 
+        Application -> LADAP Query -> AD Database -> Response
+    
+    Kerberos = Login Security
+    LDAP = Data Search
+
+Practical 1 - Check Logged in User
+    CMD: whoami [ shows current authenticated user ]
+
+Practical 2 - Check Domain Controller
+    echo %logonserver%
+
+    Shows which DC authenticated you
+
+Practical 3 - Check Domain info
+    set l [ shows domain related environment variables ]    
+
+
+LDAP ?
+    LDAP - Directory Query Protocol
+
+    Search AD
+    Get user details
+    Get group details
+
+    HR Software asks AD:
+        Give me user details of Omar
+        LDAP fetches data
+    
+    LDAP 
+        Application -> LADAP Query -> AD Database -> Response
+    
+    Kerberos = Login Security
+    LDAP = Data Search
+
+Practical 1 - Check Logged in User
+    CMD: whoami [ shows current authenticated user ]
+
+Practical 2 - Check Domain Controller
+    echo %logonserver%
+
+    Shows which DC authenticated you
+
+Practical 3 - Check Domain info
+    set l [ shows domain related environment variables ]    
+
+
+PRACTICAL 4 – Check Kerberos Tickets
+    klist
+
+    If Domain Connected → You Will See
+        Kerberos Tickets
+        Expiry Time
+        Service Tickets
+
+    If You See Tickets → Kerberos is Working
+
+
+PRACTICAL 5 – Basic LDAP Style Check
+    whoami /all
+
+        User SID
+        Groups
+        Security Info
+
+        This info normally comes from Directory lookup
+
+
+PRACTICAL 6 – Network + Name Resolution
+    ipconfig /all
+
+    DNS Server IP
+
+    Authentication depends on DNS
+    if DNS fails -> Login fail
+
+
+
+
+
+
+

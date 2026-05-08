@@ -1,0 +1,49 @@
+Day 4 – Print Server Installation
+1. What is a Print Server?
+Answer:
+
+A Print Server is a centralized server that manages printers, print queues, drivers, and user printing access in an organization.
+
+2. What is Print Spooler?
+Answer:
+
+Print Spooler is a Windows service that stores print jobs temporarily in a queue before sending them to the printer.
+
+3. What happens if Print Spooler service stops?
+Answer:
+
+All printing operations stop, and users cannot print documents until the service starts again.
+
+4. What is a Printer Driver?
+Answer:
+
+A printer driver is software that converts application data into a format the printer can understand.
+
+5. What is the role used for printer management in Windows Server?
+Answer:
+
+Print and Document Services role.
+
+6. What is Print Management Console?
+Answer:
+
+It is a Windows administrative tool used to manage printers, drivers, ports, and print queues centrally.
+
+7. Why do enterprises use Print Servers?
+Answer:
+
+For centralized management, security, monitoring, cost control, and easier printer deployment.
+
+8. Difference between local printer and network printer?
+Answer:
+Local printer → directly connected to computer
+Network printer → connected over network using IP address
+9. What are printer ports?
+Answer:
+
+Printer ports are communication channels used to connect printers, such as TCP/IP ports or USB ports.
+
+10. How do you open Print Management?
+Answer:
+
+Start Menu → Search “Print Management” → Open tool.

@@ -1,0 +1,36 @@
+Create a New Domain - company.local
+
+You already installed AD DS role
+You are inside Windows Server 
+
+Open Server Manager
+    Start -> Open : Server Manager
+
+Start Promotion
+    After installing AD DS,
+    Promote this server to a Domain Controller
+    Click it
+
+Step 3 - Choose Deployment Option
+    Add new Forest
+
+
+Step 4 - Enter Domain Name
+    company.local
+
+    ? .local used for internal network
+
+Step 5 - Set Password DSRM
+    Restore@123
+    [ used for recovery mode]
+
+Step 6 - NExt Settings Keep default
+
+Step 7 - Install
+
+Step 8 - Restart  Server
+
+Step 9 - Login to Domain
+    Login screen wil show
+    company\administrator
+    

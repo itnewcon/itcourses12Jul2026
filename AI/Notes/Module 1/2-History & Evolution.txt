@@ -1,0 +1,102 @@
+Topic: History & Evolution of Artificial Intelligence
+
+Part 1 - Introduction
+    Before we had smartphones…
+    Before Google…
+    Before even computers…
+
+    Humans were already dreaming of thinking machines
+
+    Do you think AI is a recent invention ?
+    AI is more than 70 years old
+
+Part 2 - AI before computers
+   Why do you think humans imagined robots even before electricity?
+   AI began as a dream, not technology.
+
+   Like imagining airplanes before they existed
+
+Part 3 - Alan Turing and Big Question
+    1950, Alan Turing asked a revolutionary question...
+
+    Can machines think ?  
+    He proposed Turing Test,
+        If you chat with a machine,
+        and can't tell if its human
+        the machine is intelligent.
+
+Part 4 - Birth of AI        
+    1956 - a group of scientist officially named their dream...
+    Artificial Intelligence
+    In a few years, machines will think like humans.
+
+Part 5 - Early Success
+    AI made early progress:
+        Solving math problems
+        Playing games like chess
+        Understanding simple language
+
+        Shakey the Robot : first robot that could think and act.
+
+        If AI was so promising, what could go wrong?
+            Computers were slow
+            Data was limited
+            Expectations were too high
+
+        AI was like a child expected to run before learning to walk.
+
+Part 6 - First AI Winter 1980
+    AI failed to meet expectations…
+    Funding stopped…
+    Research slowed...
+
+    This period is called: AI Winter
+
+Part 7 - Comeback with Expert Systems
+    AI returned - stronger.
+    Expert systems:
+        stored expert knowledge
+        gave advice like a professional
+
+        Medical diagnosis systems
+        Bank loan approval systems
+
+    Industries adopted AI again
+
+Part 8 - Second AI Winter Late 1980
+    But again…
+        Systems were expensive
+        Hard to maintain
+        Limited learning  
+
+        Another AI Winter,
+            Does failure mean the end?
+            No - it means learning!
+
+Part 9 - AI Revolution 1990-Present
+    Why AI finally succeeded:
+        Powerful computers
+        Big Data
+        Internet
+        Machine Learning Algorithm
+
+        1997: Deep Blue beats chess champion
+        2011: IBM Watson wins Jeopardy
+        2016: AlphaGo defeats world champion
+
+        Real-life AI today:
+            Self-driving cars
+            Voice assistants             
+            Face recognition
+            Medical AI
+        
+        Which AI system surprised you the most?
+
+Part 10 - Key Learning from History 
+    AI evolution shows us:
+        Dreams come first
+        Failures teach lessons
+        Data + computing power = success
+    AI didn’t fail — technology wasn’t ready yet.
+
+

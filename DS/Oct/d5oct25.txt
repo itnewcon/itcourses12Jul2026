@@ -1,0 +1,72 @@
+population vs sample
+importance of sampling
+types of sampling techniques
+practical
+
+Sampling ?
+    the difference between a population and a sample.
+
+population ? the entire group you want to study or get information about
+
+sample ? smaller part of the population that you actually collect data from  
+
+Example:
+    average study time of students in your country
+
+    population = all college students in the country
+    sample = 500 students from different colleges you actually surveyed
+
+Why use sample ?
+ - impossible or too expensive to study the whole population
+ - sampling saves time and resources
+ - sample can still give us accurate insights about the whole population.
+
+ Instead of asking thousands of people, we study a small group - and if we choose
+ it smartly, it can tell us a lot about the bigger group.
+
+ Why do we use samples ?
+ " know the Favorite food of every student in your country "
+
+ problems ?
+    - too many people
+    - takes too long
+    - costs too much
+
+with a sample:
+    - you save time
+    - save money
+    - reliable results
+
+population is the whole group
+sample is a smallp part of that group
+sampling helps us make smart decisions without asking everyone
+
+
+
+
+Part 2: importance of sampling in real-world scenarios
+
+Why sampling matters - and how it actually helps us make big decisions
+
+1. Elections (Polling)
+2. Helthcare (Clinical Trials)
+3. Marketing (Product Testing)
+4. Manufacturing (Quality Control)
+
+
+Sampling helps us:
+    - make decisions without needing every person
+    - save time, money and effort
+    - still get reliable answers
+
+    "that's why its used everywhere - from medicine to marketing"
+
+
+Part 3: Sampling techniques
+    We know,
+        - what a sample is and why it matters
+    we look at how we actually choose a sample ?
+    
+    depends on you goal and data, you will use different techniques
+
+    

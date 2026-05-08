@@ -1,0 +1,89 @@
+1. What is Machine Learning?
+A) Writing fixed rules
+B) Learning from data without explicit programming
+C) Only data storage
+D) Web development
+
+2. Which type of ML uses labeled data?
+A) Unsupervised Learning
+B) Reinforcement Learning
+C) Supervised Learning
+D) Deep Learning
+
+3. Which is an example of supervised learning?
+A) Clustering
+B) Recommendation system
+C) Predicting house prices
+D) Data cleaning
+
+4. Which ML type works without labels?
+A) Supervised
+B) Unsupervised
+C) Reinforcement
+D) Regression
+
+5. Reinforcement Learning is based on:
+A) Labels
+B) Rewards and penalties
+C) Clustering
+D) Sorting
+
+6. What is the first step in ML workflow?
+A) Train model
+B) Evaluate model
+C) Collect data
+D) Predict
+
+7. What does Train-Test Split do?
+A) Cleans data
+B) Divides data into training and testing sets
+C) Visualizes data
+D) Deletes data
+
+8. What is Overfitting?
+A) Model performs well on new data
+B) Model learns noise from training data
+C) Model is too simple
+D) Model ignores data
+
+9. What is Underfitting?
+A) Model learns too much
+B) Model performs perfectly
+C) Model is too simple to capture patterns
+D) Model overlearns
+
+10. Bias refers to:
+A) Error due to complex model
+B) Error due to assumptions
+C) Error due to data size
+D) Error due to hardware
+
+11. Variance refers to:
+A) Model ignoring data
+B) Model sensitivity to data changes
+C) Data cleaning
+D) Feature selection
+
+12. Which library is used for ML in Python?
+A) NumPy
+B) Pandas
+C) scikit-learn
+D) Matplotlib
+
+13. Linear Regression is used for:
+A) Classification
+B) Clustering
+C) Prediction of continuous values
+D) Data cleaning
+
+14. Which function is used to split data?
+A) split_data()
+B) train_test_split()
+C) divide()
+D) split()
+
+15. What is the goal of ML model?
+A) Store data
+B) Visualize data
+C) Make accurate predictions
+D) Delete data

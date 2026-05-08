@@ -1,0 +1,7 @@
+OrderID,OrderDate,CustomerName,Product,Quantity,Price,TotalAmount,City
+2001,2026-04-05,Arjun Nair,Laptop,1,60000,60000,Kochi
+2002,2026-04-05,Riya Shah,Mobile,1,20000,20000,Surat
+2003,2026-04-06,Manoj Kumar,Tablet,2,22000,44000,Delhi
+2004,2026-04-06,Priya Desai,Headphones,3,2500,7500,Mumbai
+2005,2026-04-07,Rohit Sharma,Monitor,1,15000,15000,Pune
+2006,2026-04-07,Kavita Joshi,Keyboard,2,1800,3600,Jaipur

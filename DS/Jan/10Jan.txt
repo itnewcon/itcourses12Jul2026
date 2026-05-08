@@ -1,0 +1,199 @@
+Continuous Distributions
+
+Normal Distributions
+
+    Part 1 - What is Continuous Data ?
+        160, 150
+
+        160.2 cm
+        150.5 cm
+
+        when values can take any decimal value, we call it Continuous Data.
+
+        Examples:
+            Height
+            Weight
+            Temperature
+            Time
+            Salary
+
+    Part 2 - What is Normal Distribution?
+        it is a pattern, in which:
+            most values are near the average
+            very few values are extremely low or extremely high
+
+            it looks like a bell shape
+            its alos calle a Bell Curve
+
+
+            90-100      -     very few
+            70-89       -     some
+            50-69       -     most students
+            30-49       -     some
+            below       -     very few
+        
+            where are most students?
+            around average marks
+
+            that pattern is normal Distribution.
+
+    Part 3 - Bell Curve Shape
+        middle part is highest -> most values
+        left side goes down slowly
+        right side goes down slowly
+        both sides look mirror images.
+
+        This shape = normal Distribution curve
+
+    Part 4 - 3 most important terms
+        Mean(Average)
+            Center of the data
+            avg marks = 60
+            center of the curve
+
+        Median
+            Middle value
+
+
+        Mode
+            most frequent value
+
+        Normal Distribution - Golden Rule
+            Mean = Median = Mode
+
+        only true for normal Distribution.
+
+    Part 5 - Symmetry
+        if i fold curve from the center
+        left = right
+        balanced data
+        no bias
+
+    Part 6 - Why Normal Distribution is So important ?
+        it helps in:
+            exam result analysis
+            performance evaulation
+            quality control
+            AI and ML
+            predicting outcomes
+            risk analysis
+
+            almost every predcition model assumes normal distribution.
+
+    Part 7 
+        if data is perfectly balanced - which distribution ?
+        normal distribution
+
+        where are most values located?
+        near the mean
+
+        does normal distribution allow negative values?
+        yes depends on data
+
+        normal distribution means:
+            1. most values near average
+            2. bell-shaped curve
+            3. symmetrical on both sides
+            4. mean = median = mode
+            5. Continuous data
+
+Part 2 - CD - Empirical Rule
+    no formulas, no calculations we can estimate probabilites just by looking at the curve.
+    this magical shortcut is called the Empirical Rule
+
+    First Recall
+        Normal Distribution have ? Bell Shape
+
+        Most values located ? near the mean
+
+    What is Empirical Rule                    
+        How much data lies close to the mean
+        How much lies far from the mean
+
+        it works only for normal distributions.
+    
+    Standard Deviation (σ)
+        how far values spread from the average.
+
+        classroom marks:
+            small σ -> students have similar marks
+            large σ -> marks are spread out
+
+    The 68-95-99.7 Rule
+
+    ± 1σ        ->  68%  [ data covered ]
+    ± 2σ        ->  95%  [ data covered ]
+    ± 3σ        ->  99.7% [ data covered ]
+
+    most data lives near the mean.
+
+
+Average score (mean) = 70
+Std                  = 10
+
+1σ = 10 marks/points
+
+Empirical Rule:
+    ± 1σ (68%)
+    scores between 60 and 80
+    most students scored here
+
+    ± 2σ (95%)
+        Scores between 50 and 90
+        amost everyone score here
+    
+    ± 3σ (99.7%)
+        scores between 40 and 100
+        nearly all students scored here
+
+    how many students are OUTSIDE ± 3σ
+    0.3 only
+
+    thats why very hight and very low values are rare
+
+
+Mean height = 170 cm
+σ   = 7 cm
+
+163 - 177       -   68% people
+156 - 184       -   95% people
+149 - 191       -   99.7% people
+
+extremely tall (above 191 and extremely low below 149 are rare)
+
+Empirical Rule work for every dataset ?
+No - only normal distribution
+
+where is maximum data concentrated ?
+near the mean
+
+What does ± 2σ cover ?
+95% of data
+
+Why Empirical Rule is powerful ?
+predict ranges
+identify outliers
+make fast decisions
+analyze exams
+detect abnormal values
+
+used in :
+    data science
+    machine learning
+    quality control
+    finance
+    HR analytics
+
+68 -> Near
+95 -> Almost All
+99.7 -> Nearly everything
+
+We learned,
+    What Empirical Rule is
+    Why it works only for normal distribution
+    How to estimate data without calculations
+
+    Statistics is not difficult -
+    its about understanding patterns.
+
+    

@@ -1,0 +1,88 @@
+
+Web apps, mobile apps, databases, cloud services.
+The big challenge is ? how do these systems communicate with each other?
+
+TIBCO is an integration and middleware tool that helps different systems talk to each other
+smoothly.
+
+Learning Objectives:
+    What TIBCO is
+    Why companies use it
+    How it works ?
+    And how you can build a careen in it
+
+Understand what integration means in real-world systems
+Understand the role of TIBCO
+Learn how APIs, databases, and services connect
+Get clarity on real-time project usage
+Understand career opportunities in TIBCO
+
+You order something from an e-commerce app:
+    Order service processes your request
+    Payment system verifies payment
+    Database stores order
+    Notification service sends message
+
+    Who connects all these systems ? TIBCO
+    act like a bridge.
+
+    In modern architecture:
+        We use APIs
+        Microservices
+        Cloud platforms like AWS - Web Services and Azure
+
+    TIBCO helps integrate everything together.
+
+Syllabus:
+    INtroduction to Integration
+        middleware, integration
+    
+    TIBCO architecture
+        how tibco works internally
+        project structure
+
+    Development Basics
+        TIBCO Project
+        Learn process design
+        Understand activities and flows
+
+    Data Handling
+        XML and JSON
+        Data transformation
+        Mapping
+
+    API and Services
+        Build REST APIs
+        Consume external APIs
+        Understand HTTP communiceation
+
+    Database Integration
+        Connect to databse
+        Insert and fetch data
+
+    Messaging   
+        Queue systems
+        Messaging (JMS)
+        Event-driven architecture
+
+    Containerization
+        Deploy TIBCO using Docker
+        Run applications in containers
+
+    Kubernetes Deployment
+        Deploy apps on Kubernetes
+        Scaling
+        Production setup
+
+    Security and Monitoring
+        Secure, Logging, Monitoring
+
+
+Java, APIs and Cloud 
+
+
+tibco is an integration tool
+connects multiple systems
+used in enterprise applications
+works with APIs, databases, messaging 
+support modern tools like docker and Kubernetes

@@ -1,0 +1,28 @@
+SECTION 4 – Group Policy Tasks
+    Open Group Policy Management Console.
+    Create a new Group Policy Object.
+    Link GPO to HR OU.
+    Disable Control Panel using GPO.
+    Set desktop wallpaper using GPO.
+    Configure password policy.
+    Set account lockout threshold.
+    Block USB storage using GPO.
+    Restrict command prompt access.
+    Create login banner message.
+    Map network drive using login script.
+    Force group policy update using command line.
+    Check applied policies using command.
+    Remove GPO from OU.
+    Backup a GPO.   
+
+SECTION 5 – Security Tasks
+    Implement least privilege principle.
+    Create separate admin account.
+    Enable password complexity.
+    Configure password expiration.
+    Enable account auditing.
+    Check login events in Event Viewer.
+    Identify failed login attempts.
+    Lock user account after multiple failures.
+    Review Domain Admin group members.
+    Remove unnecessary admin privileges.

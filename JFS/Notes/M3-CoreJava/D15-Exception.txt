@@ -1,0 +1,71 @@
+exception handling is a mechanism that helps to manage runtime errors.
+preventing the program from crashing and allowing it to continue execution smoothly. 
+
+What is an Exception?
+    An exception is an unwanted or unexpected event that occurs during the execution of a program, disrupting its normal flow.
+
+    dividing a number by zero 
+    trying to access an array element that doesn't exist causes exceptions.
+
+
+
+Throwable (Base class for all exceptions and errors)
+Exception (Used for handling exceptions)
+    Checked Exceptions (e.g., IOException, SQLException)
+        These exceptions are checked at compile time
+        The programmer must handle these using try-catch blocks
+
+        Example:
+            import java.io.*;  
+            public class CheckedExceptionExample {
+                public static void main(String[] args) {
+                    try {
+                        FileInputStream file = new FileInputStream("nonexistent.txt");
+                    } catch (FileNotFoundException e) {
+                        System.out.println("File not found!");
+                    }
+                }
+            }
+
+            file does not exist, a FileNotFoundException is thrown and caught.
+
+    Unchecked Exceptions (e.g., ArithmeticException, NullPointerException)
+
+Error (Serious issues like JVM errors, e.g., OutOfMemoryError)
+
+try
+    A block of code that contains code that may throw exceptions.
+    If an exception occurs in this block, it is "thrown."
+
+catch
+    A block that handles exceptions thrown by the try block.
+    The catch block can catch specific exceptions or a general Exception class.
+
+
+    public class TryCatchExample {
+        public static void main(String[] args) {
+            try {
+                int num = 10 / 0;  // Code that may throw an exception
+            } catch (ArithmeticException e) {
+                System.out.println("Cannot divide by zero!");
+            }
+        }
+    }
+
+    finally
+        A block of code that always executes, whether an exception is thrown or not.
+        Typically used to close resources like files, database connections, etc.
+
+
+
+        public class FinallyExample {
+            public static void main(String[] args) {
+                try {
+                    int num = 10 / 0;
+                } catch (ArithmeticException e) {
+                    System.out.println("Exception caught!");
+                } finally {
+                    System.out.println("This block will always execute.");
+                }
+            }
+        }

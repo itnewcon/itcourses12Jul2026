@@ -1,0 +1,158 @@
+
+
+marks = [ 10, 20, 20, 30, 40, 50]
+
+  mean = 10+20+30+40+50 / 5 = 30
+
+  median = sort and take mid [ avg of center of 2 values for even number dataset ]
+
+  mode = 20
+
+Variance:
+    Data: 10, 20, 30
+
+    Mean = 20
+
+    Differences:
+
+    (10 - 20)² = 100
+    (20 - 20)² = 0
+    (30 - 20)² = 100
+
+    Variance = (100 + 0 + 100) / 3 = 66.67
+
+
+    Std is Sqrt of Variance = approx 8
+
+std is 8  
+if this value is larger = data is inconsistent
+std is deviation low = data is consistent
+
+    import pandas as pd
+
+    df = pd.read_csv("sales.csv")
+    mean = df["marks"].mean()
+                      .var()
+                      .std()
+
+
+Why Outliers Matter?
+
+  Outliers can:
+    Distort mean and standard deviation
+    Affect scaling
+    Mislead models like Linear Regression
+    Reduce model accuracy
+
+
+Types of Outliers
+  Global Outlier
+    Extreme compared to entire dataset.
+
+  Contextual Outlier
+    Extreme in a specific context (e.g., high winter temperature).
+
+  Collective Outlier
+    A group behaving differently.
+
+
+Detecting Outliers
+
+  We use:
+    Boxplot
+    IQR Method
+    Z-Score Method
+    
+
+Boxplot
+  import seaborn as sns
+  import matplotlib.pyplot as plt
+
+  sns.boxplot(x=df["Age"])
+  plt.show()
+
+  Points outside whiskers = potential outliers
+
+IQR Method
+  2,4,6,8,10,12,14,16
+  Q1 and Q3 are quartiles
+  Q1 - value that represents 25% data lies below this
+  Q2 - 50%   0%    25%    50%      100%
+  Q3 - 75%
+
+Find Q1
+  Take lower half: 2,4, Q1 6,8,  
+                        5
+Find Q2
+    2,4,6,8,  9   10,12,14,16
+              Q2
+              4.5
+    Total: 8
+
+    Median position ? (n+1) / 2 = 4.5
+
+    Q2 = 9
+
+Find Q3
+    Take Upper half:   10,12,14,16
+      12+14 / 2 = 13
+      Q3 = 13
+
+      75% of data lies below Q3  [13]
+
+
+  Q1 = 5
+  Q2 = 9
+  Q3 = 13
+
+  Formula
+
+  IQR = Q3 − Q1 = 13 - 5 = 8
+
+  Lower Bound = Q1 − 1.5 × IQR  =  5 - 1.5*8 = -7  [ we can any value below -7 is outlier ]
+  Upper Bound = Q3 + 1.5 × IQR = 13 + 12 = 25 [ anything above this is outlier]
+
+  Example Code
+
+  Q1 = df["Age"].quantile(0.25)
+  Q3 = df["Age"].quantile(0.75)
+  IQR = Q3 - Q1
+
+  lower = Q1 - 1.5 * IQR
+  upper = Q3 + 1.5 * IQR
+
+  outliers = df[(df["Age"] < lower) | (df["Age"] > upper)]
+  print(outliers)
+  print(outliers.shape)
+
+
+
+  Q1 → “Low typical value”
+  Q3 → “High typical value”
+  IQR → “Spread of normal middle data”
+
+  Anything far outside this middle spread = Outlier.
+
+
+
+
+
+
+
+
+  Z-Score Method
+    use when data is normally distributed
+
+    Z = (X - Mean)/ std
+
+    if |Z| > 3 => outlier
+
+    import numpy as np
+
+    mean = np.mean(df["Age"])
+    std = np.std(df["Age"])
+
+    z_scores = (df["Age"] - mean) / std
+
+    outliers = df[np.abs(z_scores) > 3]
+    print(outliers.shape)

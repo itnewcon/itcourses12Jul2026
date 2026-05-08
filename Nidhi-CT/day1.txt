@@ -1,0 +1,86 @@
+Day 1: Automation Testing Basics
+    What is Automation Testing
+    Manual vs Automation
+    Benefits and Challenges
+    Where TestComplete fits
+
+Tools area easy, but concepts are everything.
+
+Part 2 - What is Automation Testing
+    Automation Testing means using a tool to perform testing instead of doing it manually.
+
+    If you have a login page and you test it manually, you will:
+
+    Open browser
+    Enter username
+    Enter password
+    Click login
+
+    Now imagine doing this 100 times - it becomes repetitive and time-consuming
+
+    We write script or use a tool like TestComplete to do it automatically.
+
+    Automation Testing = Testing using tools and scripts.
+
+Part 3 - Manual vs Automation
+
+    In manual Testing:
+        Human performs testing
+        teakes more time
+        Chances of human error
+
+    In automation testing
+        tool performs testing
+        faster execution
+        more accurate
+
+
+    Automation doesn't replace manual testing
+    it supports amnual testing
+
+    Manual testing is still needed for:
+        exploratory testing
+        UI/UX validation
+
+Part 4 - Benefits of Automation Testing
+    Why companies prefer automation.
+
+    Benefits include:
+        Faster execution
+        Reusability
+        Better accuracy
+        saves time in long run
+
+    If a company runs 500 test cases daily, manual testing is not practical.
+
+Part 5 - Challenges in Automation
+    Initial setup takes time
+    Require technical skills
+    Maintenance is needed when UI changes.
+
+    So automation is powerful, but needs proper planning.
+
+
+Part 6 - Where TestComplete fits
+    TC is an automation tool that helps us:
+        Automate web applications
+        Automate desktop applications
+        Automate mobile applications
+    
+    The best part:
+        it supports both coding and no-coding approach
+
+    So beginners can start with recording, and advanced users can use scripting like python.
+
+    Thats why it is widely used in companies.
+
+
+
+Hands-On
+
+    Download and Install
+
+    Google: testcomplete extension for chrome
+    About SmartBear Test Extension - Install Extension
+
+    https://the-internet.herokuapp.com/

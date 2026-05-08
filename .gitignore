@@ -1,0 +1,6 @@
+venv/
+env/
+.venv/
+node_modules/
+test-results/
+.env

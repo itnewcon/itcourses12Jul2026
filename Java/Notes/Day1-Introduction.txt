@@ -1,0 +1,129 @@
+
+Part 1 - Introduction 
+    Program is written using a programming language.
+
+    Cooking Recipe:
+        Programming is the process of giving instructions to a computer, so that it can do work for us.
+
+        If i want tea, i don't say "make tea?"
+        I give steps:
+            Boil water
+            Add tea powder
+            Add sugar
+            Add milk
+
+        These steps are called a program.
+
+        Computer is same
+            computer understand only instructions
+            These instructions are writtine in programming language.
+
+
+        C, C++, Java or Python  -> convert to Machine Language ( Binary Language 0,1 )
+
+        Can computer think on its own ?
+        No
+
+Part 2 - What is Java ?  
+    Java is high-level, object-oriented programming language developed by Sun Microsystems in 1995
+
+    Where is Java Used ?
+        Banking Systems 
+            Websites - [ html, css, JS ]
+            http://www.google.com/    [ server returns html content ]
+
+            API -> server return data in json format {name:"yuvan",age:10} 
+
+        ATM machines
+        Android apps - Java, Kotlin  
+        E-commerce websites   
+        Railway reservation systems
+
+        Most of these systems are built using Java
+
+Part 3 - Why Java is So Popular ?  
+    Platform Independent
+        Write once, run everywhere
+            Intel Processor - .exe it knows hindi
+            AMD Processor - it knows english
+            Motorola Processor - it knows marathi  
+
+        JVM - Interpreter
+            Program Source -> (Bytecode)  input -> JVM [ Hardware Knowledge ]
+
+            You write Java code on Windows
+            Same code runs on Linux
+            Same code runs on Mac
+
+        is this possible in C or C++ ? .exe [ system specific file ]         
+
+Part 4 - Object-Oritented Language  
+    Java works like the real world
+
+    Object -> Student
+    Properties -> Name, Age
+    Actions -> Study, Write Exam, Find Average         
+
+    Java allows us to model real-life objects.
+
+    That plan for the house -> Drawing is nothing but Class
+
+    Classes doesn't require memory.
+    Objects require memory.
+    
+    Object needs memory [ real house needs plot ]
+    We need to purchase Plot [ memory allocation ]
+
+Part 5 - Secure Language
+    JVM [ Bytecode ]
+    Java - no direct memory access
+
+    In C - direct memory access
+        int x = 10;
+        print("%u",x);  // 0xff001122
+
+        int *px = &x;
+        print("%d",*px);  // 10
+
+Part 6 - Robust and Reliable
+    Java can handle errors and crashes gracefully
+    
+    int x;  // 0 by default
+
+    try
+    {
+        int ans = 10 / 0;
+    }catch(Exception e)
+    {
+        // error handling
+        Please input different number other than 0
+    }
+
+Part 7: High Demand and Career Growth
+    Industry Demand
+        Java Developer
+        Backend Developer
+        Android Developer
+        Full Stack Developer
+
+Part 8: Java Editions   
+    Java SE (Standard Edition)
+        Core Java
+        Used for learning and desktop apps
+
+    Java EE (Enterprise Edition)
+        Web Applications
+        Banking Systems
+        Large-scale apps
+
+    Java ME (Micro Edition)
+        Mobile and Embedded devices
+        
+Summary:
+    What is Programming ?
+    Can computer think ?
+    Why java is PI ?
+    Where is Java Used ?
+    Java Editions.
+
+    

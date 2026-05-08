@@ -1,0 +1,228 @@
+Inheritance & Polymorphism
+    What is Inheritance?
+        Inheritance is a mechanism where a child class (subclass) derives
+        properties and behaviors from a parent class (superclass)
+
+        This promotes code reuse and reduces redundancy.
+
+
+    Features of Inheritance:
+        Enables code reuse
+        Establishes parent-child relationships between classes
+        Supports method overriding for polymorphism
+        Helps achieve hierarchical class structure
+
+    Types of Inheritance in Java
+        Single Inheritance → One class inherits from another.
+        Multilevel Inheritance → A class inherits from a class that already inherits another class.
+        Hierarchical Inheritance → Multiple classes inherit from a single parent class.
+        Multiple Inheritance (through interfaces) → Java does not support multiple inheritance with classes but allows it with interfaces.
+
+
+    Example of Inheritance in Java
+        class Animal
+        {
+            String name = "Animal";
+
+            void makeSound(){
+                System.out.println("Animal makes sound");
+            }
+        }
+
+        // child class - it has got features from parent (Animal) also its own features
+        class Dog extends Animal
+        {
+            void bark()
+            {
+                System.out.println("Dog Barks...");
+            } 
+        }
+
+        public class InheritanceExample
+        {
+            public static void main(String[] args)
+            {
+                Dog ob1 = new Dog();
+                System.out.println(ob1.name);   // Accessing inherited property
+
+                ob1.makeSound();   // Calling inherited method
+                ob1.barnk(); // Calling child class method
+
+            }
+        }
+
+        // Output
+        Animal
+        Animal makes a sound
+        Dog barks!
+
+
+
+
+Design a Java application using inheritance to model different types of vehicles. 
+Create a parent class named Vehicle and 
+two child classes Ship and Aeroplane that inherit from Vehicle. 
+
+Implement fields and methods in the parent class that are common to all vehicles and override or extend them in the child classes where necessary.
+
+
+
+Parent Class (Vehicle):
+    Fields:
+        String name – to store the name of the vehicle.
+        int speed – to store the speed of the vehicle.
+        int capacity – to store the passenger capacity.
+
+    Methods:
+        void displayDetails() – to display the vehicle's details.
+        void start() – prints "The vehicle is starting..." (can be overridden).
+        void stop() – prints "The vehicle is stopping..." (can be overridden).
+
+Child Class 1 (Ship):
+    Additional Field:
+        String type – to store the type of ship (e.g., "Cargo", "Passenger").
+
+    Override start() and stop() to print ship-specific starting and stopping messages.
+    Implement void displayDetails() to include ship-specific details like type.
+
+Child Class 2 (Aeroplane):
+    Additional Field:
+        String airline – to store the airline name (e.g., "Delta Airlines").
+        
+        Override start() and stop() to print aeroplane-specific starting and stopping messages.
+        Implement void displayDetails() to include aeroplane-specific details like airline.
+
+
+
+Ship is starting its engines...  
+Ship Details:  
+Name: Titanic  
+Speed: 30 knots  
+Capacity: 3000 passengers  
+Type: Passenger  
+
+Ship is stopping...
+
+Aeroplane is taking off...  
+Aeroplane Details:  
+Name: Boeing 747  
+Speed: 900 km/h  
+Capacity: 500 passengers  
+Airline: Delta Airlines  
+
+Aeroplane is landing...
+
+
+class Vehicle {
+    String name;
+    int speed;
+    int capacity;
+
+
+     // Constructor
+    public Vehicle(String name, int speed, int capacity) {
+        this.name = name;
+        this.speed = speed;
+        this.capacity = capacity;
+    }
+
+    // Method to display common details
+    public void displayDetails() {
+        System.out.println("Name: " + name);
+        System.out.println("Speed: " + speed + " km/h");
+        System.out.println("Capacity: " + capacity + " passengers");
+    }
+
+    // Methods to be overridden
+    public void start() {
+        System.out.println("The vehicle is starting...");
+    }
+
+    public void stop() {
+        System.out.println("The vehicle is stopping...");
+    }
+
+}
+
+// Child Class: Ship
+class Ship extends Vehicle {
+    String type;  // e.g., Cargo or Passenger Ship
+
+
+     // Constructor
+    public Ship(String name, int speed, int capacity, String type) {
+        super(name, speed, capacity);  // Call to parent constructor
+        this.type = type;
+    }
+
+    // Override displayDetails to include ship-specific details
+    @Override
+    public void displayDetails() {
+        super.displayDetails();  // Display parent class details
+        System.out.println("Type: " + type);
+    }
+
+    @Override
+    public void start() {
+        System.out.println("The ship is starting its engines...");
+    }
+
+    @Override
+    public void stop() {
+        System.out.println("The ship is anchoring...");
+    }
+}
+
+
+// Child Class: Aeroplane
+class Aeroplane extends Vehicle {
+    String airline;  // Airline name
+
+    // Constructor
+    public Aeroplane(String name, int speed, int capacity, String airline) {
+        super(name, speed, capacity);  // Call to parent constructor
+        this.airline = airline;
+    }
+
+    // Override displayDetails to include aeroplane-specific details
+    @Override
+    public void displayDetails() {
+        super.displayDetails();  // Display parent class details
+        System.out.println("Airline: " + airline);
+    }
+
+    @Override
+    public void start() {
+        System.out.println("The aeroplane is taking off...");
+    }
+
+    @Override
+    public void stop() {
+        System.out.println("The aeroplane is landing...");
+    }
+}
+
+
+
+// Main Class: Driver program
+public class Main {
+    public static void main(String[] args) {
+        // Create Ship object
+        Ship titanic = new Ship("Titanic", 30, 3000, "Passenger");
+        System.out.println("=== Ship Details ===");
+        titanic.start();
+        titanic.displayDetails();
+        titanic.stop();
+
+        System.out.println();  // Line break for better output readability
+
+        // Create Aeroplane object
+        Aeroplane boeing747 = new Aeroplane("Boeing 747", 900, 500, "Delta Airlines");
+        System.out.println("=== Aeroplane Details ===");
+        boeing747.start();
+        boeing747.displayDetails();
+        boeing747.stop();
+    }
+}
+
+

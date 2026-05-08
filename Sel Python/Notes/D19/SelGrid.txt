@@ -1,0 +1,194 @@
+What is selenium grid ?
+
+Selenium Grid allows you to run tests on:
+    different machines (nodes)
+    different browsers
+    different operating systems
+
+Instead of running locally, tests run remotely
+
+Selenium Grid is used to execute tests in parallel on multiple browsers 
+and machines from a central hub
+
+Architecture
+    1. Hub 
+        Central server
+        Receives test requests
+
+    2. Node 
+        Machines connected to hub
+        Executes tests
+
+Flow
+    Test script runs
+    Request goes to Hub
+    Hub finds suitable Node
+    Node executes test
+    Result sent back
+
+
+
+
+Step 1: Download Selenium Server
+  Download jar from Selenium official site
+
+ Step 2: Start Grid (Single command)
+    java -jar selenium-server.jar standalone
+    
+    This starts:
+        Hub + Node together
+
+Step 3: Verify Grid
+  Open browser:
+    http://localhost:4444
+
+    You will see Grid UI
+
+
+Create Python Project in VSCode
+    Step 1: Create folder
+            selenium-grid-demo
+    Step 2: Open in VS Code
+    Step 3: Create file
+            test_grid.py
+                from selenium import webdriver
+                from selenium.webdriver.chrome.options import Options
+
+                def test_grid():
+
+                    # Step 1: Define browser
+                    options = Options()
+                    options.browser_name = "chrome"
+
+                    # Step 2: Connect to Grid
+                    driver = webdriver.Remote(
+                        command_executor="http://localhost:4444",
+                        options=options
+                    )
+
+                    # Step 3: Open website
+                    driver.get("https://www.google.com")
+
+                    # Step 4: Print title
+                    print("Title:", driver.title)
+
+                    # Step 5: Close browser
+                    driver.quit()
+
+
+                # Run function
+                test_grid()
+
+
+    Run:
+        python test_grid.py
+        
+
+    Output:
+    Chrome opens (controlled by Grid)
+    Google loads
+    Terminal shows:
+        Title: Google
+
+Verify:
+    Go to:
+        http://localhost:4444    
+    
+    Session created
+    Browser node used
+
+Run on Firefox
+    from selenium.webdriver.firefox.options import Options
+
+    options = Options()
+    options.browser_name = "firefox"
+
+
+Demo Flow:
+    Start Grid
+    Show UI (localhost:4444)
+    Run Python script
+    Show browser opening
+    Show output in terminal
+
+Summary:
+    You did:
+        Installed Selenium
+        Started Grid
+        Wrote Python script
+        Ran test from VS Code
+        Executed test remotely
+
+
+Parallel Execution (Concept)
+
+    You can run same test on:
+        Chrome
+        Firefox
+        Edge
+
+    At same time = Faster execution
+
+
+Parallel using Python threading
+    from selenium import webdriver
+    from selenium.webdriver.chrome.options import Options
+    import threading
+
+    def run_test(test_name):
+
+        options = Options()
+        options.browser_name = "chrome"
+
+        driver = webdriver.Remote(
+            command_executor="http://localhost:4444",
+            options=options
+        )
+
+        driver.get("https://www.google.com")
+        print(f"{test_name} Title:", driver.title)
+
+        driver.quit()
+
+
+    # Create threads
+    t1 = threading.Thread(target=run_test, args=("Test1",))
+    t2 = threading.Thread(target=run_test, args=("Test2",))
+    t3 = threading.Thread(target=run_test, args=("Test3",))
+
+    # Start threads (parallel execution)
+    t1.start()
+    t2.start()
+    t3.start()
+
+    # Wait for completion
+    t1.join()
+    t2.join()
+    t3.join()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Real-Time Use Case
+    Suppose you have:
+        100 test cases
+
+        Without Grid 
+            Runs one by one → slow
+
+        With Grid 
+            Runs parallel → fast    

@@ -1,0 +1,108 @@
+Benefits and Challenges Objects Spy
+
+We understood what automation testing is and explored the TestComplete tool.
+
+Today, we will cover:
+    Benefits of Automation Testing
+    Challenges in Automation Testing
+    and then we will use very important feature - Object Spy
+
+This is where things start becoming pratcical.
+
+Benefits of Automation Testing
+    B1: Speed
+        Automation executes tests much faster than manual testing
+
+        A test that takes 10 minutes manually can run in seconds
+
+    B2: reusability
+        Once you create a test, you can reuse it multiple times without rewriting.
+
+    B3: Accuracy
+        Automation reduces human errors - the same steps are executed consistently
+
+    B4: Saves Time in Long Run
+        Even though initial setup takes time, it save a lot of effort later
+
+    Can you give me an example where automation would be useful ?
+
+Challenges in Automation
+    Challenge 1: Initial Setup Time
+        Creation automation from scratch takes time.
+
+    Challenge 2: Requires Technical Skills
+        You need knowledge of tools and sometimes coding like Python 
+
+    Challenge 3: Maintenance
+        If application UI changes, your test may fail and needs updates
+
+    Challenge 4: Tool Cost
+        Some tools like TestComplete are licensed tools.
+
+
+Hands-On: Object Spy
+    Now we will use Object Spy, which is one of the most important features in TC.
+
+    How does automation know where to click ?
+    It identifies objects like buttons, textboxes etc.
+
+    And object spy helps us inspect those objects.
+
+    Step 1: Open Object Spy
+        Open TC
+        On the toolbar, click on Object Spy.
+
+    Step 2: Select Target application
+        Now open a simple application like Notepad  
+
+    Step 3: Use Spy Tool
+        Click and drag the spy icon to Notepad window
+
+
+    What you will see:
+        Look at the object spy window - you will see:
+            Object Name
+            Properties
+            Values
+
+        Example:
+            Window title
+            Class name
+            Text Content
+
+
+    This information is what TC uses to identify elements during automation.
+    Without object identification:
+        Automation is not possible
+
+    
+    Why do you think properties like 'Name' or 'Class' are important.
+        they uniquely identify elements.
+
+    
+    Now try this on your own:
+        Open Calculator or browser
+        Use Object Spy
+        Identify different elements
+
+    Take 10 minutes and explore.
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,52 @@
+Learning Objectives
+
+    Session 1: Introduction to Data Engineering
+        Role of Data Engineer
+        DE vs DS vs Analyst
+        Data lifecycle
+        Modern data architecture
+        Batch vs Streaming
+        Career roadmap
+
+
+Data ?
+    Raw, unprocessed facts and observations with no inherent meaning or context
+
+    Can be numbers, text, images, audio, sensor readings, logs
+    Often messy, unstructured, and requires cleaning
+    Does not answer any specific question on its own
+
+    CSV file with timestamps and temperatures
+
+Information ?
+    Data that has been processed, orgranized, structured to provide meaning or usefulness.
+
+
+Intelligence ?
+    actionable understanding derived from Information
+    uses ml, statistical modeling, pattern detection, and domain expertise.
+    enables predictions, recommendations, and strategic actions.
+
+    Data Scientists analyze data
+    DE make that data data usable
+
+    websites
+    mobile apps
+    payments systems
+    customer support
+    CRM tools
+    external partners
+
+    
+Data Engineer
+Builds pipelines, databases, warehouses, streaming systems
+
+Data Scientist
+Builds ML models, performs statistical analysis
+
+Data Analyst
+Builds dashboards, reports, insights
+
+Machine Learning Engineer
+Deploys ML models, handles MLOps
+

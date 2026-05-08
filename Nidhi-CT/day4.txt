@@ -1,0 +1,356 @@
+Automation Lifecycle and Exploring Projects
+
+we learned:
+    What automation testing is
+    Manual vs Automation
+    Benefits and Challenges
+    How to inspect objects using Object Spy
+
+    Today, we are moving one step closer to real-world automation.
+
+Our focus will be:
+    Understanding the automation testing lifecycle
+    Exploring sample project in TestComplete
+    Learning how professional automation projects are structured
+
+    by the end of this session, you will understand how an automation project is 
+    built from start to finish.
+
+Part 1: What is Automation Lifecycle ?
+    Automation isn't simply recording and clicking Run
+
+    It follows a structured process, just like software development.
+    Think of it as building a house:
+        First plan
+        Then design
+        Then construct
+        Finally, maintain
+
+    Automation works exactly the same way.
+
+    Stages of Automation Lifecycle
+        Stage 1: Requirement Analysis
+            First, we identify what needs to be automated.
+
+            Questions to ask ?
+                which application are we testing ?
+                which scenarios are repetitive ?
+                which test cases are stable ?
+                
+            For example:
+                Login
+                User Registration
+                Product Search
+                Checkout
+
+            Not every test case should be automated
+
+        Stage 2: Tool Selection
+            Next, we choose the right automation tool.
+            Factors include:
+                Technology support
+                Budget
+                Team skillset
+                Reporting capabilities
+
+            For desktop, web and mobile automation, TestComplete is an excellent choice.
+
+        Stage 3: Framework Design
+            Now we design the Framework structure
+            This includes:
+                Folder organization
+                Reusable functions
+                Naming standards : def login_user():
+                    def log():
+                Reporting strategy
+
+                A good framework saves enormous time later
+
+        Stage 4: Test development
+            This is where we actually create tests.
+
+            Using:
+                Keyword Testing
+                Scripting
+                Checkpoints
+                Name Mapping
+
+        Stage 5: Test Execution
+            Execute the test and monitor behavior
+                Questions to ask:
+                    Did it pass ?
+                    Did it fail ?
+                    Why ?
+
+        Stage 6: Result Analysis
+            Analyze logs carefully
+            A failed test is often more valuable than a passed test.
+
+        Stage 7: Maintenance
+            Applications change constantly
+            your automation must evolve with them.
+
+        Requirement -> Tool -> Framework -> Development -> Execution -> Analysis
+        Maintenance
+
+        This cycle repeats throughout the project
+
+
+Hands-on
+    Step 1: Open Test Complete
+        Launch Test Complete
+
+    Step 2: Open Sample Project
+        File -> Open Sample Project
+
+        TestComplete provides built-in sample projects for learning
+
+    Step 3: Select a Sample
+        Choose a simple project such as :
+            Orders Application
+            Web Testing Sample
+            Desktop Sample
+
+            The orders sample is highly recommended for freshers
+
+    Step 4: Explore Project Structure
+        Look carefully at the project explorer
+            Project Suite
+            Project
+            Keyword Tests
+            Scripts
+            Name Mapping
+            Stores
+            Events
+            Logs
+
+        Keyword Tests:
+            Contains recorded or manually created test cases
+        
+        Scripts
+            Stores Python, JS, or VBScript automation code
+        
+        Name Mapping
+            Maintains stable object references
+
+        Stores  
+            Stores baseline images, files, and checkpoint data
+
+        Events  
+            Handles unexpected situations automatically
+        
+
+    Run Sample Test
+        Run Sample Test
+            Step 1 :
+                Expand: KeywordTests
+
+            Step 2 :
+                Select a test
+            
+            Step 3:
+                Click: Run
+
+            Step 4:
+                Observe execution
+                Watch:
+                    Application launches
+                    Actions perform automatically
+                    Results appear
+
+                This is real automation in action
+
+        Analyze Test Results
+            Open the log panel:
+                check:
+                    Passed steps
+                    Failed steps
+                    screenshots
+                    execution time
+
+        Now it's your turn.
+
+            Tasks:
+                Open a sample project
+                Identify all major components
+                Run one keyword test
+                Review the execution log
+
+
+        Why do we need Name Mapping?
+        What happens if UI changes?
+        Which lifecycle stage is most important?
+
+        In companies, every automation project follows this lifecycle.
+        Skipping any stage usually creates problems later.
+
+        Today we learned:
+            The complete automation lifecycle
+            How real TestComplete projects are organized
+            How to run and analyze sample tests
+
+            You are now starting to think like an automation engineer.
+
+
+After Opening
+
+You will see the familiar structure:
+
+Project Suite
+Project
+KeywordTests
+Scripts
+NameMapping
+Stores
+Events
+Logs
+
+Now you're ready to explore.
+
+
+
+
+
+
+
+Goal
+
+Today, we will:
+
+    Create a new project
+    Record a simple test
+    Execute it
+    Verify the results
+
+We will automate Windows Notepad, which is perfect for beginners.
+
+Step 1: Launch TestComplete
+    Open TestComplete from the Start Menu.
+    Wait until the application fully loads.
+
+    You should see the main TestComplete window.
+
+Step 2: Create a New Project Suite
+    Click File.
+    Select New.
+    Click New Project Suite.
+Step 3: Enter Project Suite Details
+
+    You will see a dialog box.
+
+    Enter:
+    Project Suite Name: NotepadAutomation
+    Choose your preferred save location.
+
+    Click OK.
+
+Step 4: Create a New Project
+
+    Immediately after creating the suite, TestComplete will ask for a project.
+
+    Fill in:
+    Project Name: NotepadProject
+Step 5: Select Application Type
+
+    Choose:
+
+    Generic Windows Application
+
+    This is ideal for Notepad.
+
+    Click Next.
+
+Step 6: Choose Scripting Language
+
+    Select:
+
+    Python
+
+    (Recommended for modern automation.)
+
+    Click Finish.
+
+Step 7: Verify Project Structure
+
+    In Project Explorer, you should see:
+        KeywordTests
+        Scripts
+        NameMapping
+        Stores
+        Logs
+
+    Congratulations—you now have a real automation project.
+
+Step 8: Create a Keyword Test
+    Right-click KeywordTests.
+    Select New Item.
+    Choose Keyword Test.
+    Enter the name:
+    TC_Notepad_BasicTest
+    Click OK.
+Step 9: Start Recording
+    Open the newly created test.
+    Click the Record Test button (red circle).
+
+    TestComplete will minimize.
+
+Step 10: Perform Actions in Notepad
+
+    Execute these exact steps:
+
+    Open Notepad.
+    Type:
+    Hello, TestComplete!
+    This is my first automation test.
+    Close Notepad.
+    When prompted to save, click Don't Save.
+Step 11: Stop Recording
+
+    Return to TestComplete.
+
+    Click the Stop button.
+
+Step 12: Review Recorded Steps
+
+    You will now see automated steps such as:
+
+    Run Application
+    Set Text
+    Close Window
+    Click Button
+
+    These are your automation instructions.
+
+Step 13: Run the Test
+    Click the green Run button.
+    Sit back and watch.
+
+    Notepad will:
+
+    Open automatically
+    Type text
+    Close itself
+    Reject saving
+
+    That's real automation.
+
+Step 14: View Test Results
+
+    After execution completes, the Log panel opens automatically.
+
+    Look for:
+
+    Green check marks
+    Passed steps
+    Execution time
+    Screenshots
+Step 15: Analyze the Log
+
+    Click each step to see:
+
+    Action performed
+    Screenshot captured
+    Execution details
+
+    This helps you understand exactly what happened.
+

@@ -1,0 +1,256 @@
+Introduction:
+    We have learned t-test for comparing two groups.
+
+    But t-test has conditions:
+        Data should be normally distributed
+        No extreme outliers
+        Numeric and symmetric data
+
+    Do we always get clean, perfect, bell-shaped data?
+        No
+    
+    Delivery times
+        App usage time
+        Salary data
+        Waiting time
+        Ratings
+
+        these usually contain outliers and skewness
+
+    That's why we use Non-parametric Tests - tests that do not assume normal distribution.
+
+    
+
+PART 3 — Mann-Whitney U Test
+    it compares 2 independent groups, just like an independent t-test.
+
+    but instead of comparing means,
+        it compares ranks
+    
+    That means:
+        We do not care about exact values.
+        We care about which group generally has smaller or larger values.
+    
+    When to use it ?
+
+        2 independent groups.
+        numeric or ordinal data
+        data is NOT normally distributed
+        presence of outliers
+        small or large sample size
+
+        Examples:
+            Delivery time: Swiggy vs Zomato
+            Salary: Startup vs MNC
+            App usage time: Android vs iOS
+            Customer wait time: Counter A vs B
+
+        Data
+            App A delivery times:
+                20, 22, 25, 28, 100
+
+            App B delivery times:
+                15, 18, 20, 22, 24
+
+            
+            Looking at this small dataset, we say that App B is better
+            But what if the dataset is LARGE ?
+            How do we decide then ?
+
+            for small dataset we can tell, because our eyes can compare values.
+            in LARGE data, our eyes will fail
+
+            That's why Mann-Whitney uses RANKS + p-value, not guesswork.
+
+
+    How MANN-WHITNEY actually decides
+
+        Step 1: Combine both groups
+            15, 18, 20, 20, 22, 22, 24 ,25, 28, 100
+
+        Step 2: Assign ranks
+            smaller value -> smaller rank
+
+        Step 3: Sum ranks of each group
+        Step 4: Calculate U-Statistic
+        Step 5: Look at p-value
+
+        Decision Rule:
+            if p-value < 0.05
+                the difference is statistically significant
+                one app is trully better
+            
+            if p-value >= 0.05
+                difference could be due to chance
+
+            
+    Hands on Python Example
+        from scipy.stats import mannwhitneyu
+
+        app_A=[20,22,25,28,100]
+        app_B=[15,18,20,22,24]
+
+        stat, p_value = mannwhitneyu(app_A, app_B, alternative='two-sided')
+
+        print("U statistics:",stat)
+        print("p-value:",p_value)
+
+    if p-value comes out less than 0.05
+        App B delivers faster than App A - not bu luck, but by data
+
+    is mann-whiteney comparing means ?
+        No, it compares ranks
+    
+    Can Mann-whiteny handle outliers ?
+        Yes
+
+        
+    | Value | Rank |
+    | ----- | ---- |
+    | 15    | 1    |
+    | 18    | 2    |
+    | 20    | 3.5  |
+    | 20    | 3.5  |
+    | 22    | 5.5  |
+    | 22    | 5.5  |
+    | 24    | 7    |
+    | 25    | 8    |
+    | 28    | 9    |
+    | 100   | 10   |
+
+    Group A :  app_A=[20,22,25,28,100]
+               36 =  3.5 + 5.5 + 8 + 9 + 10
+
+
+    Group B :  app_B=[15,18,20,22,24]
+               19 =     1, 2, 3.5, 5.5, 7
+
+
+    Lower ranks = faster delivery
+    This is WHY Mann–Whitney says App B is better,
+    not because of MEAN, because of distribution of values.
+
+    5. WHAT IS U STATISTIC
+        U statistic basically counts:
+            How many times values from App A are slower than values from App B
+            Smaller U = better group
+
+
+        In large dataset, how do we decide which app is better ?
+            1. Median
+                Lower Median -> better ( for delivery )
+            
+            2. Mean Rank
+                Lower mean rank -> Better performance
+
+            3. p-value
+                if p < 0.05, 
+                if p >= 0.05 difference may be due to chance
+
+            Mann-Whitney test gives us U statistic + p-value
+
+        Q: if delivery time is numeric but not normal -> which test ?
+        Q: if App A has many extreme outliers -> t-test / Mann–Whitney ?
+        Q: What does Mann–Whitney ?
+
+
+        Conclusion ?
+            Mann–Whitney U Test decides which group performs better by comparing rank distribution
+            , not averages - making it perfect for small, skewed, or outlier-heavy data.
+
+
+
+        What is U Statistic ?
+            U statistic measures:
+                How much one group dominates the other in ranking
+
+                U = (sum of ranks) - (n*(n+1)) / 2
+
+            App A ? U_A ? 21 
+            App B ? U_B ? 4
+
+            Which U is Used ? U_A or U_B
+                We always take the smaller U
+                    U = min(U_A, U_B)
+                    print(U)
+                Smaller U means stronger difference
+
+            What is p-Value ?
+                if both apps were actually the same, how likely is it to see this rank difference by chance.
+
+
+                sample size is small (<= 20)
+
+                generates ALL possible ways to assign ranks to two groups of size 5
+                for each possible arrangement, it computes U value
+                it creates a distribution of U values.
+                it checks:
+                    How many U values are <= observed U(4)
+                    How many are >= extreme in other direction
+
+                probability =
+                    extreme outcomes / total possible outcomes
+                    that probability is your p-value
+
+
+
+1. What does p-value represent?
+    A. Probability that H₀ is true
+    B. Probability of getting data this extreme assuming H₀ is true
+    C. Probability of accepting H₁
+    D. Difference between means
+
+2. Mann-Whitney U test compares:
+    A. Means
+    B. Variances
+    C. Medians using ranks
+    D. Percentages
+
+3. Which data type is suitable for Mann-Whitney?
+    A. Categorical
+    B. Numerical but not normally distributed
+    C. Binary only
+    D. Time series only
+
+4. Small p-value means:
+    A. Groups are identical
+    B. Difference is likely due to chance
+    C. Difference is unlikely due to chance
+    D. Sample size is small
+
+5. If p-value = 0.03, we should:
+    A. Accept H₀
+    B. Reject H₀
+    C. Ignore result
+    D. Increase alpha
+
+6. In Mann-Whitney, U-statistic is based on:
+    A. Raw values
+    B. Mean differences
+    C. Ranking of values
+    D. Variance
+
+7. Which situation is BEST for Mann-Whitney?
+    A. Large sample, normal data
+    B. Small sample, skewed data
+    C. Categorical comparison
+    D. Time-based prediction
+
+8. p-value of 0.20 means:
+    A. Strong evidence against H₀
+    B. Weak evidence against H₀
+    C. H₁ is true
+    D. Test failed
+
+9. Mann-Whitney is an alternative to:
+    A. Z-test
+    B. ANOVA
+    C. Independent t-test
+    D. Chi-square
+
+10. Why ranking is used in Mann-Whitney?
+    A. To remove effect of outliers
+    B. To increase mean
+    C. To calculate variance
+    D. To normalize data
+

@@ -1,0 +1,99 @@
+Modifiers and Methods
+    Methods define the behaviors of objects.
+    
+    Method can take parameters, perform actions (display students info)
+    and return value
+
+    class Car
+    {
+        String model;
+
+        String get_model()
+        {
+            return model;
+        }
+
+        void set_model(String name)
+        {
+            this.model = name;
+        }
+    }
+
+ob1
+-----------
+  model = "Tata"
+-----------
+
+ob2
+-----------
+  model = "Maruti"
+-----------
+    public class CarDemo
+    {
+        public static void main(String args[])
+        {
+            Car ob1 = new Car();
+            ob1.set_model("Tata");  // stores value in model
+
+            String ans = ob1.get_model(); // returns value from model
+            System.out.println(""+ans);
+
+            Car ob2 = new Car();
+            ob2.set_model("Maruti");  // stores value in model
+
+            String ans2 = ob2.get_model(); // returns value from model
+            System.out.println(""+ans2);
+        }
+    }
+
+
+
+
+class Addition
+{
+    private int x, y;
+
+    void set_x(int num)
+    {
+        this.x = num;
+    }
+
+    void set_y(int num)
+    {
+        this.y = num;
+    }
+
+    int get_x()
+    {
+        return x;
+    }
+
+    int get_y()
+    {
+        return y;
+    }
+
+    int sum()
+    {
+        return x+y;
+    }
+}    
+
+public class AddDemo
+{
+    public static void main(String args[])
+    {
+            AddDemo ob1 = new AddDemo();
+            ob1.set_x(10);  // stores value in x
+            ob1.set_y(20);  // stores value in y
+
+            int a = ob1.get_x(); // returns value from x
+            System.out.println("X is: "+a);
+
+            int b = ob1.get_y(); // returns value from x
+            System.out.println("Y is: "+b);
+            
+            int s = ob1.sum();
+            System.out.println("Addition is: "+s);
+    }
+}

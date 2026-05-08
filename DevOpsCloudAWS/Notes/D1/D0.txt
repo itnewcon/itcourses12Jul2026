@@ -1,0 +1,183 @@
+How real companies build, test, deploy and maintain applications with zero downtim.
+
+Why this course matters ?
+    today every company - startups, MNCs, product companies - needs
+        faster delivery
+        stable applications
+        less downtime
+        automation instead of manual work
+            hosted website ecommerce - 100 users x 10 times per day
+            need more servers,
+            festival time high Traffic
+            no festival very less Traffic
+
+            CPU utilization 80% - alert - automatically scale - add more servers
+            
+    This automation is what DevOps enables.            
+
+    earlier, companies had:
+        Developers
+        testers
+        operations team
+
+    they worked separately and that caused problems.
+
+    DevOps is the solution to those problems.
+
+Traditional Software Development Problem
+    Developer writes code
+    Tester tests it
+    Operations team deploys it
+
+    Sounds simple, right ?
+
+    But in reality...
+
+    Traditional flow:
+        1. Developer says
+            mycode works on my system
+        2. Tester says:
+            it fails in testing
+
+        3. Operations says:
+            it works in staging but not in production
+        
+        Result:
+            Blame game
+            Delays
+            Late-night calls
+            Angry clients
+
+            This model is called Traditional SDLC
+
+            Dev -> Test -> Ops ( Disconnected )
+
+    Agile came... it still not enough
+        Agile improved:
+            Faster development
+            frequent relases
+            continuous feedback
+
+        But still:
+            Deployment was mostly manual
+            Infrastructure was handled separately.
+            Production issues still happened
+
+            Agile helped development speed...
+            but deployment and operations were still painful
+
+        So what is DevOps ?
+            DevOps is not a tool
+            DevOps is not a programming language
+
+            DevOps is a culture + practices + tools
+
+            DevOps = Development + Operations
+        
+        DevOps means:
+            Developers and Operations work together
+            Automation instead of manual work
+            Faster, safer deployments
+
+        DevOps is a practice where:
+            Code is automatically built
+            Automatically tested
+            Automatically deployed
+            Continuously monitored
+
+DevOps LifeCycle
+    Plan
+    Code
+    Build
+    Test
+    Release
+    Deploy
+    Operate
+    Monitor
+
+DevOps is continuous cycle, not a one-time process
+    Plan:
+        Requirement discussion
+        Tools: Jira
+
+    Code:
+        Developers write code
+        Tools: Git, GitHub
+
+    Build:
+        Convert code into executable
+        Tools: Maven
+
+    Test:
+        Automated testing
+        Tools: Selenium, Playwright
+
+    Release:
+        Ready for deployment
+
+    Deploy: 
+        Application goes live
+        Tools: Jenkins, Docker, Kubernetes
+
+    Operate:
+        Application running in production
+        Tools: AWS
+
+    Monitor:
+        Logs and Performance
+        Tools: CloudWatch, Prometheus
+            
+
+What Does a DevOps Engineer Do ?
+    A DevOps Engineer:
+        Writes automation scripts
+        Creates CI/CD pipelines
+        Manages cloud Infrastructure
+        Monitors applications
+        Fixes production issues
+
+        They don't just write code
+        They make code work in real life
+    
+
+DevOps Toolchain Overview
+    Let me show you the tools we will use in this course.
+
+    Code    -> Git
+    Build   -> Maven
+    CI/CD   ->  Jenkins
+    Container   -> Docker
+    Orchestration   -> Kubernetes
+    Cloud       -> AWS
+    IaC     -> Terraform
+    Config  ->  Ansible
+    Monitoring  ->  Prometheus, Grafana
+
+    No tool is difficult
+
+
+Why DevOps is needed
+Problems with Traditional SDLC
+DevOps Engineer role
+Tools Overview
+
+
+DevOps is 
+    practical
+    tool-oriented
+    high-paying
+    in-demand
+
+    you will deploy applications like a professional DevOps Engineer.
+
+
+DevOps is not just toolset - it is a mindset of continuous imporovement,
+automation, and collaboration.
+
+
+
+
+
+
+
+

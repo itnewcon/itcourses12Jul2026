@@ -1,0 +1,86 @@
+1. Microsoft Print to PDF is Missing
+    Possible Causes
+        Feature disabled
+        Corrupted Windows feature
+    Solution
+        Open:
+            Turn Windows features on or off
+        Enable:
+            Microsoft Print to PDF
+            Restart system if needed
+
+2. Print Button is Disabled
+    Possible Causes
+        No printer selected
+        Printer service issue
+    Solution
+        Select printer properly
+        Restart Print Spooler service
+
+3. PDF File Not Saving
+    Possible Causes
+        Invalid save location
+        No permissions
+    Solution
+        Save on Desktop/Documents
+        Run app as Administrator
+
+4. Print Job Stuck in Queue
+    Possible Causes
+        Spooler issue
+        Corrupted job
+    Solution
+        Restart Spooler:
+            Open:
+                services.msc
+            Find:
+                Print Spooler
+                Restart service
+
+5. Print Management Not Opening
+    Possible Causes
+        Print Services role not installed
+    Solution
+        Install:
+            Print and Document Services
+
+6. Unable to Print from Notepad
+    Possible Causes
+        Printer not selected
+        Driver issue
+    Solution
+        Select Microsoft Print to PDF
+        Reinstall printer feature
+
+7. Print Spooler Service Stops Automatically
+    Possible Causes
+        Corrupted drivers
+        Dependency issue
+    Solution
+        Remove problematic drivers
+        Restart spooler
+        Reboot server
+
+8. PDF Opens Blank
+    Possible Causes
+        Blank document
+        Rendering issue
+
+    Solution
+        Reprint document
+        Try another application
+
+9. Access Denied While Printing
+    Possible Causes
+        User permission issue
+    Solution
+        Run application as Administrator
+        Verify printer permissions
+
+10. Virtual Printer Not Visible in Printer List
+    Possible Causes
+        Windows feature disabled
+        Driver corruption
+    Solution
+        Re-enable feature
+        Restart system

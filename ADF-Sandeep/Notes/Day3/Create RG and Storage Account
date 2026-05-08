@@ -1,0 +1,212 @@
+Step-by-Step Progress (What You Have Achieved)
+Step 1 — Logged into Azure Portal
+
+You accessed the Microsoft Azure Portal.
+
+Purpose:
+
+Manage cloud resources
+
+Create services like storage, databases, pipelines.
+
+Step 2 — Created a Resource Group
+
+You created a resource group:
+
+Data-Engineering
+
+What it does:
+
+A Resource Group is a logical container that holds related cloud resources.
+
+Example structure:
+
+Data-Engineering
+   ├── Storage Account
+   ├── Data Factory
+   ├── SQL Database
+
+Benefits:
+
+Organizes resources
+
+Easy management
+
+Easier cost tracking
+
+Step 3 — Started Creating a Storage Account
+
+You started creating an Azure Storage Account.
+
+Purpose:
+
+A storage account stores:
+
+CSV files
+JSON files
+Parquet files
+Images
+Logs
+Backups
+
+In data engineering it acts as a data lake or staging layer.
+
+Step 4 — Configured Storage Account Settings
+
+You selected the following configuration.
+
+Subscription
+Azure Subscription 1
+
+This defines the billing account.
+
+Resource Group
+Data-Engineering
+
+This stores the storage account inside the resource group.
+
+Storage Account Name
+adfstorage123
+
+This becomes the global storage endpoint.
+
+Example URL:
+
+https://adfstorage123.blob.core.windows.net
+Region
+Central India
+
+Your storage will physically exist in India datacenter.
+
+Benefits:
+
+Lower latency
+
+Lower cost
+
+Storage Type
+
+You selected:
+
+Azure Data Lake Storage Gen2
+
+This enables:
+
+folder structure
+
+big data analytics
+
+Hadoop compatible storage
+
+Used by:
+
+Azure Data Factory
+
+Azure Synapse Analytics
+
+Azure Databricks
+
+Primary Workload
+
+You selected:
+
+Big Data Analytics
+
+Meaning your storage is optimized for:
+
+ETL pipelines
+Data lakes
+Analytics
+Machine learning datasets
+Performance
+Standard
+
+This means:
+
+Cost-efficient storage
+
+Suitable for pipelines and files
+
+Redundancy
+Locally Redundant Storage (LRS)
+
+Azure stores:
+
+3 copies of your data
+inside one datacenter
+
+Benefits:
+
+cheapest
+
+reliable
+
+Step 5 — Prepared Storage for Data Pipelines
+
+This storage will now act as a data landing zone.
+
+Typical usage:
+
+Source Data
+      ↓
+ADF Pipeline
+      ↓
+Azure Storage (Data Lake)
+      ↓
+Azure SQL / Synapse
+      ↓
+Power BI
+
+Tools involved:
+
+Azure Data Factory
+
+Azure Synapse Analytics
+
+Power BI
+
+What You Will Do Next
+
+Next steps in a typical data engineering workflow:
+
+Step 6
+
+Create Container
+
+Example:
+
+raw-data
+Step 7
+
+Upload sample file:
+
+sales.csv
+Step 8
+
+Create Linked Service in Azure Data Factory
+
+Step 9
+
+Create ADF Pipeline
+
+Pipeline example:
+
+Copy Activity
+
+Source:
+
+Local CSV / API / Database
+
+Destination:
+
+Azure Data Lake
+Final Architecture You Are Building
+Data Source
+   ↓
+Azure Data Factory
+   ↓
+Azure Data Lake Storage
+   ↓
+Azure SQL / Synapse
+   ↓
+Power BI Dashboard

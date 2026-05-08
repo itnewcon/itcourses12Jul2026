@@ -1,0 +1,109 @@
+1. What is Linux?
+    A. A programming language
+    B. An open-source operating system
+    C. A database
+    D. A cloud platform
+
+2. Which component of Linux acts as the brain of the OS?
+    A. Shell
+    B. Kernel
+    C. Terminal
+    D. Directory
+
+3. What does the pwd command do?
+    A. Creates a directory
+    B. Lists files
+    C. Shows current directory path
+    D. Deletes files
+
+4. Which command is used to list files in Linux?
+    A. show
+    B. dir
+    C. ls
+    D. list
+
+5. What does cd .. do?
+    A. Goes to home directory
+    B. Deletes folder
+    C. Moves one directory up
+    D. Creates new folder
+
+6. Which directory is the root directory in Linux?
+    A. /home
+    B. /root
+    C. /
+    D. /etc
+
+7. Which command creates a new directory?
+    A. newdir
+    B. mkdir
+    C. create
+    D. touch
+
+8. Which command removes an empty directory?
+    A. delete
+    B. rm
+    C. rmdir
+    D. erase
+
+9. What is the difference between shell and terminal?
+    A. They are exactly the same
+    B. Terminal executes hardware
+    C. Shell executes commands, terminal is the interface
+    D. Terminal is part of kernel
+
+10. In Linux, everything is treated as:
+    A. Object
+    B. Folder
+    C. File
+    D. Program
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1. B
+2. B
+3. C
+4. C
+5. C
+6. C
+7. B
+8. C
+9. C
+10. C

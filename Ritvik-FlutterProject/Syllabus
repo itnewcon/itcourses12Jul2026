@@ -1,0 +1,333 @@
+Flutter Project-Based Training
+Using Flutter & Dart
+
+WEEK 1: Foundations + First App (Strong Basics)
+
+    Day 1: Introduction + Setup
+        Concepts:
+            What is Flutter & why use it
+            Cross-platform vs native apps
+            Flutter architecture
+
+        Hands-on:
+            Install Flutter SDK
+            Setup Android Studio / Visual Studio Code
+            Run first app
+
+    Day 2: Dart Basics
+        Concepts:
+            Variables, Data Types
+            Functions, Conditions, Loops
+
+        Hands-on:
+            Write small Dart programs
+            Console-based exercises
+
+
+
+    Day 3: Widgets Basics
+        Concepts:
+            What are Widgets
+            Stateless vs Stateful
+
+        Hands-on:
+            Create UI with:
+                Text
+                Container
+                Row / Column
+
+
+
+    Day 4: Layout & Design
+        Concepts:
+            Padding, Margin
+            Alignment
+            Layout structure
+
+        Hands-on:
+            Design a simple UI screen
+
+
+
+    Day 5: Project 1 – Static Profile App
+        Build:
+            Profile UI (image, name, bio)
+
+        Features:
+            Text styling
+            Images
+            Layout design
+
+
+
+    Day 6: Navigation
+        Concepts:
+            Routes
+            Navigation between screens
+
+        Hands-on:
+            Move between pages
+
+
+
+    Day 7: Project 1 Enhancement
+        Add:
+            Multiple screens
+            Navigation
+
+
+
+## 🟡 WEEK 2: Interactive Apps + State Management Basics
+
+
+
+Day 8: Input & Forms
+
+Concepts:
+
+TextField
+Buttons
+Forms
+
+Hands-on:
+
+Build login form UI
+
+
+
+Day 9: State Management Basics
+
+Concepts:
+
+setState()
+Stateful widgets
+
+Hands-on:
+
+Counter app
+
+
+
+Day 10: Lists & Dynamic UI
+
+Concepts:
+
+ListView
+Builder pattern
+
+Hands-on:
+
+Display dynamic list
+
+
+
+Day 11: Project 2 – To-Do App
+
+Build:
+
+Add tasks
+Delete tasks
+
+
+
+Day 12: Project 2 Enhancement
+
+Add:
+
+Mark complete
+UI improvements
+
+
+
+Day 13: Local Storage
+
+Concepts:
+
+Store data locally
+
+Hands-on:
+
+Save To-Do data
+
+
+
+Day 14: Weekly Revision + Mini Project
+
+Build:
+
+Notes App
+
+
+
+## 🔵 WEEK 3: Real-World Apps (API + Advanced UI)
+
+
+
+Day 15: API Integration
+
+Concepts:
+
+HTTP requests
+JSON parsing
+
+Hands-on:
+
+Fetch data from API
+
+
+
+Day 16: Async Programming
+
+Concepts:
+
+Future
+async/await
+
+
+
+Day 17: Project 3 – Weather App
+
+Build:
+
+Fetch weather data
+Display results
+
+
+
+Day 18: UI Enhancement
+
+Add:
+
+Icons
+Loader
+Error handling
+
+
+
+Day 19: Navigation Advanced
+
+Concepts:
+
+Passing data between screens
+
+
+
+Day 20: Project 4 – News App
+
+Build:
+
+API-based news listing
+Detail screen
+
+
+
+Day 21: Weekly Revision
+
+Practice:
+
+Improve all apps
+
+
+
+WEEK 4: Industry-Level Concepts + Final Project
+
+
+
+Day 22: State Management (Provider)
+
+Concepts:
+Provider basics
+
+
+
+Day 23: Clean Code & Project Structure
+
+Concepts:
+
+Folder structure
+Code organization
+
+
+
+Day 24: Firebase Introduction
+
+Concepts:
+
+Backend basics
+Authentication
+
+
+
+Day 25: Project 5 – Login App (Firebase)
+
+Build:
+
+Login/Register
+
+
+
+Day 26: Firebase Database
+
+Concepts:
+
+Store & fetch data
+
+
+
+Day 27: Final Project Planning
+
+Choose Project:
+
+E-commerce App OR
+Chat App OR
+Expense Tracker
+
+
+
+Day 28: Final Project Development
+
+Build:
+
+Core features
+
+
+
+Day 29: Final Project Completion
+
+Add:
+
+UI polish
+API / Firebase
+
+
+
+Day 30: Deployment + Resume Prep
+
+Concepts:
+
+Build APK
+Portfolio
+
+Outcome:
+
+Publish-ready app
+
+
+
+Final Projects You Will Build
+    Profile App (UI)
+    To-Do App (CRUD)
+    Weather App (API)
+    News App (API + Navigation)
+    Firebase Login App
+    Final Major Project (Industry-level)
+
+
+
+Outcome of This Training
+    By the end of this course:
+        You can build real mobile apps
+        You understand UI, logic, APIs, and backend basics
+        You have multiple projects for your portfolio
+        You are ready for Flutter developer interviews
+

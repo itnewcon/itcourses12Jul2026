@@ -1,0 +1,11 @@
+Age,Income,Student,Buys_Computer
+<=30,High,No,No
+<=30,High,Yes,No
+31-40,Medium,No,Yes
+>40,Low,Yes,Yes
+>40,Low,No,No
+<=30,Medium,Yes,Yes
+31-40,High,Yes,Yes
+>40,Medium,No,Yes
+<=30,Low,Yes,No
+31-40,Low,No,Yes

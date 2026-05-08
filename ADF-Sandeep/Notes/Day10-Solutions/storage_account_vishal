@@ -1,0 +1,87 @@
+WHAT YOU JUST CREATED (✔ Verified)
+✔ Subscription: Azure for Students
+✔ Resource Group: ADF-RG
+✔ Storage Account: mystvishalstorage
+✔ Region: East US
+✔ Access: Enabled
+✔ Keys: Enabled
+
+👉 Everything is valid — no need to change anything.
+
+
+
+Basics
+Subscription
+Azure for Students
+Resource group
+ADF-RG
+Location
+East US
+Storage account name
+mystvishalstorage
+Preferred storage type
+Performance
+Standard
+Replication
+Read-access geo-redundant storage (RA-GRS)
+Advanced
+Enable hierarchical namespace
+Disabled
+Enable SFTP
+Disabled
+Enable network file system v3
+Disabled
+Allow cross-tenant replication
+Disabled
+Access tier
+Hot
+Managed Identity for SMB
+Disabled
+Security
+Secure transfer
+Enabled
+Blob anonymous access
+Disabled
+Allow storage account key access
+Enabled
+Default to Microsoft Entra authorization in the Azure portal
+Disabled
+Minimum TLS version
+Version 1.2
+Permitted scope for copy operations
+From any storage account
+Networking
+Public network access
+Enabled
+Public network access scope
+Enabled from all networks
+Default routing tier
+Microsoft network routing
+Data protection
+Point-in-time restore
+Disabled
+Blob soft delete
+Enabled
+Blob retainment period in days
+7
+Container soft delete
+Enabled
+Container retainment period in days
+7
+File share soft delete
+Enabled
+File share retainment period in days
+7
+Versioning
+Disabled
+Blob change feed
+Disabled
+Version-level immutability support
+Disabled
+Encryption
+Encryption type
+Microsoft-managed keys (MMK)
+Enable support for customer-managed keys
+Blobs and files only
+Enable infrastructure encryption
+Disabled

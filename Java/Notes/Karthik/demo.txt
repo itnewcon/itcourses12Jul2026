@@ -1,0 +1,47 @@
+Java Backend
+
+What is Backend Development ?
+    backend is responsible for:
+        processing user requests
+        Managing database
+        authenticating users
+        handling business logic
+        securing data
+        integrating with external systems
+
+    Frontend = waiter
+    Backend = kitchen
+    database = storage room
+
+Why learn java for backend ?
+    highly secure, scalable, widely used in enterprises.
+
+Write professional Java code
+OOP, REST APIs
+Work with databases
+Spring Boot
+Secure Application
+Deploy project to the cloud
+Crack Java backend interviews
+
+Module 1: Core Java Fundamentals
+Module 2: Object-Oriented Programming (OOP)
+Module 3: Exception Handling & Collections
+Module 4: Java 8 Features
+Module 5: JDBC & Database
+Module 6: Spring Framework Basics
+Module 7: Spring Boot
+Module 8: Spring Data JPA
+Module 9: RESTful Web Services
+Module 10: Spring Security
+Module 11: Microservices
+Module 12: Deployment
+Project: E-Commerce Backend System
+
+Java Developer
+Backend Developer
+Spring Boot Developer
+API Developer
+Software Engineer
+Microservices Developer
+

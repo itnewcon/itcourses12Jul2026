@@ -1,0 +1,118 @@
+1. What is DevOps?
+2. Why was DevOps introduced?
+3. Is DevOps a tool or a technology?
+4. What are the key benefits of DevOps?
+5. Explain the DevOps lifecycle.
+6. What problems exist in the traditional SDLC model?
+7. What is the role of a DevOps Engineer?
+8. What is CI/CD in DevOps?
+9. Why is monitoring important in DevOps?
+10. Can DevOps work without cloud computing?
+
+
+1. What is DevOps mainly focused on?
+    A. Writing more code
+    B. Managing databases
+    C. Collaboration between Development and Operations
+    D. Only cloud computing
+
+2. DevOps is best described as?
+    A. A programming language
+    B. A software tool
+    C. A culture and set of practices
+    D. An operating system
+
+3. Which problem does DevOps primarily solve?
+    A. Slow internet speed
+    B. High hardware cost
+    C. Communication gap between teams
+    D. Coding errors
+
+4. Which comes first in the DevOps lifecycle?
+    A. Deploy
+    B. Test
+    C. Code
+    D. Plan
+
+5. In traditional SDLC, which teams usually work in silos?
+    A. HR and Finance
+    B. Developers and Operations
+    C. Sales and Marketing
+    D. Support and Testing
+
+6. Which of the following is NOT a DevOps principle?
+    A. Automation
+    B. Continuous integration
+    C. Manual deployment
+    D. Continuous monitoring
+
+7. What does CI in CI/CD stand for?
+    A. Code Installation
+    B. Continuous Improvement
+    C. Continuous Integration
+    D. Code Integration
+
+8. Which tool is commonly used for version control in DevOps?
+    A. Jenkins
+    B. Docker
+    C. Git
+    D. Kubernetes
+
+9. Why is automation important in DevOps?
+    A. To increase manual effort
+    B. To reduce errors and speed up delivery
+    C. To remove developers
+    D. To avoid testing
+
+10. DevOps lifecycle is best represented as?
+    A. Straight line
+    B. One-time process
+    C. Circular and continuous
+    D. Random process
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1. C
+2. C
+3. C
+4. D
+5. B
+6. C
+7. C
+8. C
+9. B
+10. C
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

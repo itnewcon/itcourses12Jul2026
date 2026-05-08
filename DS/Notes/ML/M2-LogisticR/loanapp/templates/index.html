@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Loan Prediction App</title>
+    </head>
+    <body>
+        <h2> Loan Approval Prediction </h2>
+        <form action="/predict" method="post">
+            <label> Enter Monthly Income:</label><br>
+            <input type="text" name="income" required> <br>
+
+            <label> Enter Credit Score:</label><br>
+            <input type="number" name="credit" required> <br>
+
+            <button type="submit">Predict</button>
+        </form>
+
+        {% if prediction_text %}
+            <h3>{{prediction_text}}</h3>
+            <p>{{prob_text}}</p>
+        {% endif %}
+    </body>
+</html>

@@ -1,0 +1,97 @@
+Introduction to QA + Manual Testing
+    Why do we need testing ?
+
+    Testing ensures:
+        Software works correctly
+        No bugs reach users
+        Good user experience
+
+    That's where QA (Quality Assurance) comes in
+
+Basic Concepts
+    What is Testing
+        Testing means checking whether the application is working as expected.
+            Login should work with correct username/password
+            Error should show for wrong credentials
+
+    SDLC vs STLC
+        SDLC - How Software is built
+
+        STLC - Software Testing Life Cycle
+            How testing is done            
+
+    Types of Testing
+        MT
+        AT 
+            Tools - Selenium and Playwright
+
+    Open Test Website
+        Go to: https://the-internet.herokuapp.com
+
+        Go to website: explore, click login page, checkboxes, dropdown
+
+    BugID, Title, Steps to Reproduce, Expected Results, Actual result
+
+
+Part 2 - Introduction Test Cases
+    Before testing, we should not randomly click things.
+    We need a planned approach - i.e. test case
+
+    A test case is a set of steps to verify a feature.
+
+        Open Website
+        Enter username
+        Enter password
+        Click login
+
+    This is a test case
+
+    Standard Test case Fields
+        Test Case ID        TC_01
+        Test Scenario       Login
+        Test Steps          Enter valid u & p
+        Expected Result     Login Ok
+        Actual Result       Login Ok
+        Status (Pass/Fail)  Pass
+
+Hands-On Practical
+    Now let's do practical
+
+    Open Website:
+        https://the-internet.herokuapp.com/login
+
+    Identify Scenarios
+        What all can we test here ?
+            - Valid Login
+            -
+            -
+            -
+
+        Write Test Cases
+            Test Case 1 - Valid Login
+                steps goes here...
+
+Login                
+| TC ID | Scenario         | Steps                                               | Expected Result                           | Actual Result | Status |
+| ----- | ---------------- | --------------------------------------------------- | ----------------------------------------- | ------------- | ------ |
+| TC_01 | Valid Login      | Enter valid username & password → Click Login       | User should login successfully            |               |        |
+| TC_02 | Invalid Password | Enter valid username & wrong password → Click Login | Error message should be displayed         |               |        |
+| TC_03 | Invalid Username | Enter wrong username & valid password → Click Login | Error message should be displayed         |               |        |
+| TC_04 | Empty Fields     | Click Login without entering any data               | Validation message should appear          |               |        |
+| TC_05 | Password Masking | Enter password in password field                    | Password should be hidden (dots/asterisk) |               |        |
+
+
+Signup
+| TC ID | Scenario          | Steps                                                 | Expected Result                         | Actual Result | Status |
+| ----- | ----------------- | ----------------------------------------------------- | --------------------------------------- | ------------- | ------ |
+| TC_06 | Valid Signup      | Enter all valid details → Click Submit                | Account should be created successfully  |               |        |
+| TC_07 | Invalid Email     | Enter invalid email format → Click Submit             | Error message for invalid email         |               |        |
+| TC_08 | Password Mismatch | Enter different values in Password & Confirm Password | Error message should be shown           |               |        |
+| TC_09 | Empty Fields      | Click Submit without entering data                    | Validation messages should appear       |               |        |
+| TC_10 | Weak Password     | Enter weak password (e.g. 123)                        | Password strength error should be shown |               |        |
+
+
+I will cover:
+    Positive scenario (valid login)
+    Negative scenarios (invalid credentials)
+    Edge cases (empty fields, password masking)

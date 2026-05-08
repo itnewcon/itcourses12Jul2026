@@ -1,0 +1,74 @@
+import{test, expect} from '@playwright/test';
+
+test.describe('Dialog Handling',()=>{
+    let page;
+
+    test.beforeEach( async ({browser}) =>{
+        page = await browser.newPage();
+
+        await page.goto('http://127.0.0.1:5500/D14-AdvEleHandling/alert/dialogs.html');
+    });
+
+    test('Handle alert dialog', async ()=>{
+        page.on('dialog', async dialog =>{
+            expect(dialog.type()).toBe('alert');
+            expect(dialog.message()).toBe('This is an alert!');
+            await dialog.accept();
+        });
+
+        await page.click('#alertBtn');
+        await expect(page.locator('#result')).toHaveText('Alert was shown');
+        await page.waitForTimeout(3000);
+    });
+
+    test('Handle confirm dialog (accept) ', async ()=> {
+        page.on('dialog',async dialog =>{
+            expect(dialog.type()).toBe('confirm');
+            expect(dialog.message()).toBe('Do you confirm?');
+            await dialog.accept();
+        });
+
+        await page.click('#confirmBtn');
+        await expect(page.locator('#result')).toHaveText('Confirmed!');
+        await page.waitForTimeout(3000);
+    });
+
+    test('Handle confirm dialog (dismiss) ', async ()=> {
+        page.on('dialog',async dialog =>{
+            expect(dialog.type()).toBe('confirm');
+            expect(dialog.message()).toBe('Do you confirm?');
+            await dialog.dismiss();
+        });
+
+        await page.click('#confirmBtn');
+        await expect(page.locator('#result')).toHaveText('Cancelled!');
+        await page.waitForTimeout(3000);
+    });
+
+    test('Handle prompt dialog (accept with text)', async ()=>{
+        page.on('dialog',async dialog => {
+            expect(dialog.type()).toBe('prompt');
+            expect(dialog.message()).toBe('Please enter your name:');
+            await dialog.accept('Playwright User');
+        });
+
+        await page.click('#promptBtn');
+        const myresult = page.locator('#result');
+        await expect(myresult).toHaveText('Hello, Playwright User!');
+
+        await page.waitForTimeout(3000);
+    });
+
+    test('Handle prompt dialog (dismiss)', async ()=>{
+        page.on('dialog',async dialog => {
+            expect(dialog.type()).toBe('prompt');
+            await dialog.dismiss();
+        });
+
+        await page.click('#promptBtn');
+        const myresult = page.locator('#result');
+        await expect(myresult).toHaveText('Prompt cancelled');
+        await page.waitForTimeout(3000);
+    });
+
+});

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Page</title>
+</head>
+<body>
+
+    <h1 id="title">Login Page</h1>
+
+    <input type="text" id="username" placeholder="Enter username">
+    <input type="password" id="password" placeholder="Enter password">
+
+    <button id="loginBtn" onclick="login()">Login</button>
+
+    <p id="message"></p>
+
+    <script>
+        function login() {
+            const user = document.getElementById("username").value;
+            const pass = document.getElementById("password").value;
+
+            if (user === "admin" && pass === "admin123") {
+                document.getElementById("message").innerText = "Login Successful";
+            } else {
+                document.getElementById("message").innerText = "Invalid Credentials";
+            }
+        }
+    </script>
+
+</body>
+</html>
+
+
+import { test, expect, chromium } from '@playwright/test';
+import path from 'path';
+
+let browser;
+let context;
+let page;
+
+// Runs once before all tests
+test.beforeAll(async () => {
+    console.log("Launching browser...");
+    browser = await chromium.launch({ headless: false });
+});
+
+// Runs before each test
+test.beforeEach(async () => {
+    context = await browser.newContext();
+    page = await context.newPage();
+
+    const filePath = 'file://' + path.resolve('login.html');
+    await page.goto(filePath);
+});
+
+// Runs after each test
+test.afterEach(async ({}, testInfo) => {
+    await page.screenshot({
+        path: `screenshots/${testInfo.title}.png`
+    });
+    await context.close();
+});
+
+// Runs once after all tests
+test.afterAll(async () => {
+    console.log("Closing browser...");
+    await browser.close();
+});
+
+
+// TEST 1: Check page title
+test('Check page title', async () => {
+    await expect(page.locator('#title')).toHaveText('Login Page');
+});
+
+
+// TEST 2: Successful login
+test('Valid login', async () => {
+    await page.fill('#username', 'admin');
+    await page.fill('#password', 'admin123');
+    await page.click('#loginBtn');
+
+    await expect(page.locator('#message')).toHaveText('Login Successful');
+});
+
+
+// TEST 3: Invalid login
+test('Invalid login', async () => {
+    await page.fill('#username', 'wrong');
+    await page.fill('#password', 'wrong123');
+    await page.click('#loginBtn');
+
+    await expect(page.locator('#message')).toHaveText('Invalid Credentials');
+});
+
+
+// TEST 4: Empty fields
+test('Empty login', async () => {
+    await page.click('#loginBtn');
+
+    await expect(page.locator('#message')).toHaveText('Invalid Credentials');
+});
+

@@ -1,0 +1,98 @@
+Deploying FLASK ML APP 
+
+
+What does "Deploy" Mean ?
+    Making it available on the internet, not just your laptop.
+
+    http://127.0.0.1:5000
+
+    you get something like:
+    https://health.domain.com
+
+
+Deployment Options
+    Render
+        What is Render ?
+            Free cloud platform
+            Supports flask, python, ml
+            directly connects to GitHub
+            No server knowledge required
+
+        Very Easy
+        Free tier
+        GitHub auto-deploy
+        Perfect for Flask ML apps
+
+        if your apps sleeps if inactive (30 sec)
+
+    Railway
+        Advantage:
+            Easy
+            GitHub integration
+
+        Cons:
+            Free tier limited
+            Credit card sometimes required
+
+    PythonAnywhere
+        Pros:
+            Python-focused
+
+        Cons:
+            Free version limited
+            UI is poor
+
+
+    Heroku
+        Free tier removed
+        Paid only
+
+    AWS/Azure/GCP
+        Industry-grade
+        Resume value
+
+        Cons
+            Complex
+            Not beginner friendly
+            Requires cloud and DevOps knowledge
+
+            Use later, now now.
+    
+    Beginner
+    Flask + ML app
+    Code already on GitHub
+
+    Use: Render
+
+Deployment on Render
+    You already uploaded your project to GitHub
+    You have:
+        app.py
+        model.pkl
+        label_encoders.pkl
+        templates/
+        static/
+    
+    In your project root, create file:
+        requirements.txt
+
+        flask
+        pandas
+        scikit-learn
+        numpy
+        matplotlib
+        seaborn
+
+    Update app.py
+        Render uses PORT from environment, not fixed port.
+        app.run(debug=True)
+
+        import os
+        if __name__ == "__main__":
+            port = int(os.environ.get("PORT",5000))
+            app.run(host="0.0.0.0",port=port)
+        
+        commit and push this change to GitHub
+
+    
+        

@@ -1,0 +1,281 @@
+Active Directory Migration
+
+Learning Objectives
+    Understand what AD migration means
+    Know when companies perform migration
+    Learn common migration scenarios
+    Understand migration tools
+
+
+What happens if a company upgrades from windows 2012 to 2022
+    We migrate AD
+
+
+What is AD Migration ?
+    Moving users, groups, computers and policies
+    from one AD environment to another
+
+Company has: Old server -> Win Server 2012
+New Server: Win Server 2022
+
+Why Companies Perform AD Migration
+    Server upgrade
+    Company merger
+    Domain restructuring
+    Cloud migration
+    Security improvement
+
+Company A buys Company B
+    Both companies have different domains:
+        companyA.local
+        companyB.local
+
+    Now both must become:
+        company.com
+
+    That requires AD migration
+
+Types of AD Migration
+    1. Domain MIgration
+        Moving users between domains.
+
+        Example:
+
+        oldcompany.local → newcompany.local
+
+    2. Forest Migration 
+        Moving objects between two forests
+        Example:
+            forestA.local -> forestB.local
+
+            More complex
+    3. Server upgrade migration
+        Moving AD to a newer server
+
+        Example:
+            Windows Server 2016 -> Windows Server 2022
+
+    4. Migration Tools
+        The most common tool used is:
+
+        ADMT (Active Directory Migration Tool)
+
+        Features:
+            Migrate users
+            Migrate groups
+            Migrate computers
+            Preserve passwords
+            Maintain SID history
+
+    5. Migration Steps:
+        Typical migration process:
+        1. Prepare new domain
+        2. Install migration tool
+        3. Create trust relationship
+        4. Migrate users
+        5. Migrate groups
+        6. Migrate computers
+        7. Test Authentication
+        8. Remove old domain
+
+P1 - Identify Migration Scenario
+
+    Company has:
+        Domain 1: sales.local
+        Domain 2: corporate.local
+        
+        Move all users into:
+            company.local    
+
+        What must be migrated?
+            Users
+            groups
+            computers
+            policies
+
+P2 - create migration plan
+    Build new domain controller
+    Install migration tool
+    Establish trust between domains
+    Test migration with 5 users
+    Migrate remaining users
+    Update DNS records
+
+P3 - Pre-Migration Checklist
+    Before migration admin must check:
+        AD health
+        DNS working
+        Backup available
+        Trust relationship configured
+        test env. ready
+
+P4 - Post migration validation
+    After migration verify:
+        Users can login
+        file permission work
+        Applications authenticate
+        Group policies apply
+
+Company upgrading infrastructure.
+
+    Old domain:
+
+    corp.local
+
+    New domain:
+
+    corp.com
+
+    Migration performed in phases:
+
+    Phase 1 → IT department
+    Phase 2 → HR
+    Phase 3 → Finance
+
+    Gradual migration reduces risk.
+
+1
+
+Active Directory Migration means:
+
+A Moving users and resources to another AD environment
+B Deleting old domain controllers
+C Installing Windows Server
+D Formatting domain controllers
+
+2
+
+Which situation usually requires AD Migration?
+
+A Changing desktop wallpaper
+B Company merger
+C Installing printer drivers
+D Opening a shared folder
+
+3
+
+When moving users from one domain to another domain, it is called:
+
+A Domain migration
+B DNS migration
+C Password migration
+D Server restart
+
+4
+
+Moving objects between two forests is called:
+
+A Server upgrade
+B Forest migration
+C User authentication
+D Group policy migration
+
+5
+
+Which tool is commonly used for Active Directory Migration?
+
+A Notepad
+B Active Directory Migration Tool
+C Paint
+D Task Manager
+
+6
+
+Before migration, administrators must always:
+
+A Delete user accounts
+B Take backups
+C Disable network
+D Remove DNS
+
+7
+
+Which of the following objects can be migrated?
+
+A Users
+B Groups
+C Computers
+D All of the above
+
+8
+
+Trust relationship between domains is required for:
+
+A File sharing
+B Migration communication
+C Printer setup
+D Software updates
+
+9
+
+What is the first step in most migration projects?
+
+A Delete old domain
+B Prepare new environment
+C Remove users
+D Restart server
+
+10
+
+After migration, administrators must verify:
+
+A Users can login
+B Permissions work correctly
+C Applications authenticate
+D All of the above
+
+
+1. What is Active Directory Migration?
+
+Answer:
+Active Directory Migration is the process of transferring users, groups, computers, and policies from one Active Directory environment to another.
+
+2. Why do companies perform AD migration?
+
+Answer:
+Common reasons include server upgrades, company mergers, domain restructuring, security improvements, and cloud migration.
+
+3. What are the main types of AD migration?
+
+Answer:
+
+Domain migration
+
+Forest migration
+
+Server upgrade migration
+
+4. What tool is commonly used for AD migration?
+
+Answer:
+The Active Directory Migration Tool (ADMT) is widely used to migrate users, groups, and computers.
+
+5. Why is a trust relationship required during migration?
+
+Answer:
+Trust allows the source and target domains to communicate and authenticate objects during migration.
+
+6. What should administrators do before starting migration?
+
+Answer:
+They should perform a health check, verify DNS, take backups, and test the migration in a lab environment.
+
+7. What objects can be migrated in Active Directory?
+
+Answer:
+Users, groups, computers, service accounts, and sometimes policies.
+
+8. What is SID history in migration?
+
+Answer:
+SID history allows migrated users to retain access to resources in the old domain after migration.
+
+9. What are common risks during migration?
+
+Answer:
+Login failures, permission issues, DNS errors, and application authentication problems.
+
+10. What should be verified after migration?
+
+Answer:
+Users must be able to log in, group memberships should work, applications should authenticate correctly, and permissions should remain intact.

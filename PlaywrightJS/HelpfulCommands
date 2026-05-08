@@ -1,0 +1,77 @@
+
+Install Node.js
+
+    Download and install Node.js (LTS)
+    https://nodejs.org
+
+    Verify installation:
+
+        node -v
+        npm -v
+
+    Create a new project folder
+        mkdir playwright-demo
+        cd playwright-demo
+
+    Initialize a Node.js project
+        In VS Code terminal:
+
+        npm init -y
+        This creates a package.json.
+
+    Install Playwright
+        npm install playwright
+
+        This installs:
+            Playwright library
+            Chromium, Firefox, WebKit browsers
+            No extra browser install needed.
+
+        Create your script file
+            Create a new file:
+                browsercontext.js
+
+            Run the script
+                node browsercontext.js
+
+
+make sure you are in a project folder
+    In Terminal:
+        PS C:\vat\StudentsWorkspace\ALL - Playwright JS> cd .\Day12-Locators\code
+        PS C:\vat\StudentsWorkspace\ALL - Playwright JS\Day12-Locators\code>
+
+For Script        
+        npm init -y
+        npm install playwright
+        npx playwright install
+
+        
+        npm install -D playwright   [for script ]     
+        npm install -D @playwright/test [for test runner ]
+        npm init playwright@latest [ for latest ]
+        npx playwright install 
+
+For PW tests
+    
+    PS C:\dropdown> npm init -y
+    PS C:\dropdown> npm install -D @playwright/test
+    PS C:\dropdown> npx playwright install       
+    PS C:\dropdown> npx playwright test        
+
+playwright.config
+    playwright.config.js
+    module.exports ={
+        testDir:'./tests',
+        timeout: 30*1000,
+        use:{
+            headless:false,
+            baseURL:'http://localhost:3000', // local server
+        },
+    };    
+
+
+
+
+Live Site
+    https://the-internet.herokuapp.com/
+

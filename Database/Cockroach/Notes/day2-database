@@ -1,0 +1,34 @@
+Open the SQL Shell
+    open a new powershell window ( keep the server running in the first one)
+        cockroach sql --insecure
+        
+        root@localhost:26257/defaultdb>
+        [you are inside the database]
+
+
+    1. what databases exist
+        show databases;
+
+    2. Create databases
+        create database school;
+
+        show databases;
+        school
+
+    3. Switch to your database
+        use school
+
+    4. Create Table students
+        CREATE TABLE students(
+            id PRIMARY KEY DEFAULT gen_random_uuid(),
+        )
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,67 @@
+Phase 1
+    Day 1 – DevOps Introduction
+    Day 2 - Linux Basics
+    Day 3 – Linux File Operations
+    Day 4 – Linux Permissions & Users
+    Day 5 – Linux Process & Services
+    Day 6 – Shell Scripting
+    Day 7 – Networking Basics
+    Day 8 – Cloud Computing Fundamentals
+    Day 9 – AWS IAM
+    Day 10 – AWS EC2 Basics
+
+Phase 2 - AWS Core Services
+    Day 11 – EC2 Deep Dive
+    Day 12 – AWS Storage
+    Day 13 – AWS VPC
+    Day 14 – Load Balancer & Auto Scaling
+    Day 15 – AWS RDS
+    Day 16 – AWS S3 Static Website
+    Day 17 – CloudWatch
+    Day 18 – AWS Security
+    Day 19 – AWS CLI & Automation
+    Day 20 – AWS Mini Project    
+
+Phase 3 - Version Control and CI/CD
+    Git Basics
+    GitHub
+    Git Advanced
+    Maven
+    CI/CD Concepts
+    Jenkins Installation
+    Jenkins Jobs
+    Jenkins pipelines
+    Webhooks
+    CI/CD Project
+
+Phase 4 - Containers and Orchestration
+    Docker
+    Docker images
+    Docker hub
+    Docker Compose
+    Kubernetes
+    Pods and Deployments
+    Day 37 – Services
+    Day 38 – ConfigMaps & Secrets
+    Day 39 – Auto Scaling
+    Day 40 – Rolling Updates
+    Kubernetes Project
+
+Phase 5: Automation, Monitoring and Security
+    Terraform Basics
+    Terraform Advanced
+    Ansible Basics
+    Ansible Roles
+    Monitoring Basics
+    Grafana
+    Log Management
+    DevSecOps
+    Final DevOps Project
+        Git → Jenkins → Docker → Kubernetes → AWS
+
+End Results
+    Build CI/CD pipelines
+    Deploy apps on AWS
+    Use Docker & Kubernetes confidently
+    Automate infra with Terraform & Ansible
+    Crack DevOps interviews

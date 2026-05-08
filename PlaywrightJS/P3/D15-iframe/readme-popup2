@@ -1,0 +1,79 @@
+Popup Example
+
+html/popup.html
+    <!DOCTYPE html>
+    <html>
+        <head>
+        <title>Popup Example</title>
+            <script>
+                function openWindow() {
+                    window.open('popupchild.html', '_blank', 'width=400,height=300');
+                }
+            </script>
+        </head>
+        <body>
+            <h1>Parent Page</h1>
+            <button onclick="openWindow()">Open Popup</button>
+        </body>
+    </html>
+
+html/popupchild.html
+    <!DOCTYPE html>
+    <html>
+    <head>
+    <title>Popup Child</title>
+        <script> 
+            function showMessage(){
+                document.getElementId("message").textContent="You clicked the button";
+            }
+        </script>
+    </head>
+    <body>
+        <h2>This is the popup window</h2>
+        <button id="confirmBtn" onclick="showMessage()">Confirm</button>
+        <p id="message"></p>
+    </body>
+
+</html>
+
+popup.spec.js
+    const { test, expect } = require('@playwright/test');
+
+
+    import path from 'path';
+    import { fileURLToPath } from 'url';
+
+
+    test('Select options in custom dropdown', async ({page, context})=>{
+        const filePath = path.resolve('html/popup.html');
+        const fileUrl = `file://${filePath}`;
+
+        console.log(fileUrl);
+        
+        await page.goto(fileUrl);
+        await page.waitForTimeout(2000);
+
+
+        const [popup] = await Promise.all([
+            context.waitForEvent('page'),
+            page.click('text=Open Popup'),
+        ]);
+
+
+        await page.waitForTimeout(2000);
+        await popup.waitForLoadState();
+        await expect(popup.locator('text=This is the popup window')).toBeVisible();
+        await popup.click('#confirmBtn');
+        await page.waitForTimeout(2000);
+
+
+        const message = popup.locator('#message');
+        await expect(message).toBeVisible();
+        await expect(message).toHaveText("You clicked the button!");
+        await page.waitForTimeout(2000);
+
+
+    });
+
+
+add playwright.config.js

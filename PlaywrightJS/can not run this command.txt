@@ -1,0 +1,16 @@
+Step 1: Open PowerShell as Administrator
+    Press Start
+    Search: PowerShell
+    Right-click → Run as Administrator
+    
+Step 2: Run this command
+    Set-ExecutionPolicy RemoteSigned
+Step 3: Confirm
+    It will ask:
+        Do you want to change the execution policy?
+            Type: Y
+
+        and press Enter
+
+Step 4: Close & Reopen Terminal
+    Now reopen VS Code terminal or PowerShell

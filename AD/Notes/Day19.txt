@@ -1,0 +1,113 @@
+AD Monitoring and Health Check
+
+Learning Objectives
+    Understand why AD monitoring is important
+    Perform basic health checks
+    Check replication status
+    Check DNS health
+    Use built-in diagnotic tools
+    Identify Common AD issues
+
+    if user suddenly can not login
+    how will you know ? by monitoring
+
+Why AD monitoring is important ?
+    Active Directory controls:
+        User logins
+        Group Policies
+        Authentication
+        Domain services
+
+        if AD fails - Entire company affected
+
+What Should We Monitor?
+    Domain Controller Health
+        Services running
+        CPU and Memory
+        Disk space
+
+    Replication Status
+        if multiple DCs exist
+
+    DNS Health
+        AD depends heavily on DNS
+        if DNS fails -> Login fails
+
+    Event logs
+        Security logs
+        System logs
+        Directory service logs
+
+LAB 1 – Check Domain Controller Services
+    Open Run -> services.msc
+    Check services:
+        Active Directory Domain Services
+        DNS Servers
+        Kerberos Key Distribution Center
+    
+    Status should be running
+
+
+LAB 2 – Check Replication Status
+    Open Command Prompt as Administrator
+    Run:
+        repadmin /replsummary   ? install this if not working : Install-WindowsFeature RSAT-ADDS
+
+        If result shows:
+        0 Failures → Good
+
+
+LAB 3 – Check Domain Controller Health
+    Run:
+        dcdiag
+
+    This checks:
+        DNS
+        Replication
+        Services
+        Connectivity
+
+    If all tests pass → Healthy DC.
+
+
+LAB 3 – Check Domain Controller Health
+    Run:
+        dcdiag
+
+    This checks:
+        DNS
+        Replication
+        Services
+        Connectivity
+
+    If all tests pass → Healthy DC.
+
+LAB 4 – Check DNS Health
+    Run:
+        nslookup
+
+    Type your domain name.
+    If resolved correctly → DNS working.    
+
+
+LAB 5 – Check Event Viewer
+    Open:
+        Event Viewer → Windows Logs
+
+    Check:
+        System
+        Security
+        Directory Service
+
+    Look for:
+        Errors (Red)
+        Warnings (Yellow)
+
+
+Common AD Problems & Symptoms
+Problem	                Symptom
+DNS failure	            Users cannot login
+Replication failure	    Old passwords not updated
+Time mismatch	        Kerberos errors
+Full disk	            DC crash
+Stopped AD service	    Login failure    

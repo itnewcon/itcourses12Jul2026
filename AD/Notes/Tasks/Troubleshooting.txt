@@ -1,0 +1,226 @@
+AD Troubleshooting Scenarios
+SECTION 1 – Login Issues
+    1 User Cannot Login
+        Symptom:
+            “Username or password incorrect”
+
+        Check:
+
+            > Account locked?
+            > Password expired?
+            > Account disabled?
+            > Domain selected correctly?
+
+        Fix:
+
+        Reset password / Unlock account
+
+    2 User Account Locked Frequently
+        Cause:
+
+            > Wrong password saved in system
+            > Background service using old password
+
+        Fix:
+
+            > Unlock account
+            > Ask user to update saved credentials
+
+    3 Login Works on One PC but Not Another
+        Cause:
+            > DNS issue
+            > Domain trust issue
+
+        Fix:
+            > Check DNS settings
+            > Rejoin PC to domain
+
+    4 “The Trust Relationship Failed”
+        Cause:
+            Computer account password mismatch
+
+        Fix:
+            > Reset computer account
+            > Rejoin domain
+
+    5 Slow Login
+        Cause:
+            > GPO delay
+            > Network latency
+
+        Fix:
+
+            > Check Group Policy
+            > Check DNS
+
+    6 User Must Change Password Every Login
+        Cause:
+            Password change not applied properly
+
+        Fix:
+            > Reset password again
+            > Check replication
+
+    7 Cannot Login After Password Change
+        Cause:
+            Replication delay
+
+        Fix:
+            repadmin /replsummary
+
+    8 Login Shows Temporary Profile
+        Cause:
+            Corrupt user profile
+
+        Fix:
+
+            > Delete profile from system
+            > Recreate profile
+
+SECTION 2 – Group & Permission Issues
+    9 User Cannot Access Shared Folder
+        Check:
+            > NTFS permissions
+            > Group membership
+
+        Fix:
+            Add user to correct group
+
+    10 Permission Given but Not Working
+        Cause:
+            > Group membership not updated
+
+        Fix:
+            gpupdate /force
+
+    11 User Has Too Much Access
+        Cause:
+            Nested group membership
+
+        Fix:
+            > Check all groups
+            > Remove unnecessary access
+
+    12 Folder Access Works for Some Users Only
+        Cause:
+            Group mismatch
+
+        Fix:
+            Verify group membership
+
+    13 Cannot Add User to Group
+        Cause:
+            > Replication issue
+            > Permission issue
+
+    14 Group Changes Not Reflecting
+        Fix:
+            > Logoff/logon
+            > Force replication
+
+    15 Wrong Permissions Applied
+        Cause:
+        Applied directly to user instead of group
+
+SECTION 3 – Group Policy Issues
+    16 GPO Not Applying
+        Check:
+            > GPO linked?
+            > Correct OU?
+
+    17 GPO Applied to Wrong Users
+        Cause:
+            Wrong OU structure
+
+    18 Password Policy Not Working
+        Cause:
+            Wrong GPO edited
+
+    19 USB Not Blocked
+        Cause:
+            Policy not updated
+
+        Fix:
+            gpupdate /force
+
+    20 Wallpaper Not Changing
+        Cause:
+            Policy not applied
+
+    21 Login Script Not Running
+        Cause:
+            Wrong script path
+
+    22 GPO Conflicts
+        Cause:
+            Multiple policies applied
+
+SECTION 4 – DNS & Network Issues
+    23 Users Cannot Login to Domain
+        Cause:
+            DNS failure
+
+        Fix:
+            nslookup
+
+    24 Domain Not Found
+        Cause:
+            Wrong DNS server configured
+
+    25 Slow Authentication
+        Cause:
+            DNS delay
+
+    26 Cannot Join Domain
+        Cause:
+            > Network issue
+            > DNS issue
+
+SECTION 5 – Replication & Health Issues
+    27 Password Not Updated Across DCs
+        Cause:
+            Replication failure
+        Fix:
+            repadmin /replsummary
+
+    28 SYSVOL Not Available
+        Cause:
+            Replication issue
+
+        Fix:
+            net share
+    29 Domain Controller Not Responding
+        Cause:
+            Service stopped
+
+        Fix:
+            > Restart AD services
+
+    30 Errors in Event Viewer
+        Fix:
+            > Check logs
+            > Identify root cause
+
+Golden Troubleshooting Rule
+    Always follow this order:
+        1 Check User
+        2 Check Group
+        3 Check GPO
+        4 Check DNS
+        5 Check Replication
+
+Real Admin Scenario Practice
+    Scenario
+
+    User says:
+        “I cannot access HR folder”
+
+    Admin Steps
+
+        > Check user account
+        > Check group membership
+        > Check folder permissions
+        > Run:
+            gpupdate /force
+
+        > Test again

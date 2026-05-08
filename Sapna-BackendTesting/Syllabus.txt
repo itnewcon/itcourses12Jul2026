@@ -1,0 +1,266 @@
+Backend Testing Complete Course Syllabus
+
+Module 1 – Introduction to Backend Testing
+    Theory
+        What is Backend Testing?
+        Frontend vs Backend Testing
+        Importance of API & Database Testing
+        Client-Server Architecture
+        HTTP & HTTPS Basics
+        Request-Response Lifecycle
+        REST vs SOAP APIs
+        Monolithic vs Microservices Architecture
+    Hands-on
+        Install Testing Tools
+        Setup VS Code
+        Setup Node.js / Java / Python Environment
+        Install Postman
+        Create First API Request
+
+Module 2 – HTTP Fundamentals
+    Theory
+        HTTP Methods
+        GET
+        POST
+        PUT
+        PATCH
+        DELETE
+        Status Codes
+        1xx, 2xx, 3xx, 4xx, 5xx
+        Headers & Payloads
+        Query Parameters
+        Path Parameters
+        Cookies & Sessions
+        Authentication Basics
+    Hands-on
+        Send Different HTTP Requests
+        Analyze API Responses
+        Work with Headers & Tokens
+        Test Query Parameters
+
+Module 3 – API Testing using Postman
+    Theory
+        Postman Interface
+        Collections
+        Environments
+        Variables
+        Authorization Types
+        Request Chaining
+        API Documentation
+    Hands-on
+        Create Collections
+        Create Environment Variables
+        Write API Test Cases
+        Validate Responses
+        Save & Export Collections
+
+Module 4 – REST API Testing
+    Theory
+        REST Architecture
+        CRUD Operations
+        JSON Structure
+        XML Basics
+        Idempotent APIs
+        API Versioning
+    Hands-on
+        Test Public REST APIs
+        Create User APIs
+        Update & Delete Records
+        Validate JSON Responses
+
+Module 5 – JSON & XML Validation
+    Theory
+        JSON Objects & Arrays
+        Nested JSON
+        JSON Schema
+        XML Structure
+        XPath Basics
+    Hands-on
+        Parse JSON Responses
+        Validate JSON Keys
+        Work with Nested Objects
+        XML Response Validation
+
+Module 6 – Database Testing
+    Theory
+        Introduction to Databases
+        SQL Basics
+        CRUD Operations in SQL
+        Joins
+        Constraints
+        Data Validation
+        Backend Data Verification
+    Hands-on
+        Install MySQL/PostgreSQL
+        Write SQL Queries
+        Verify API Data in Database
+        Validate Database Records
+
+Module 7 – API Automation using Postman
+    Theory
+        JavaScript Basics for Postman
+        Test Scripts
+        Assertions
+        Dynamic Variables
+        Collection Runner
+    Hands-on
+        Write Automated API Tests
+        Validate Status Codes
+        Validate Response Time
+        Data-Driven Testing
+
+Module 8 – Newman Reporting
+    Theory
+        What is Newman?
+        CLI Execution
+        HTML Reports
+        CI/CD Basics
+    Hands-on
+        Install Newman
+        Run Collections via Command Line
+        Generate Reports
+        Export Test Results
+
+Module 9 – Backend Automation using Playwright
+    Theory
+        API Testing in Playwright
+        APIRequestContext
+        Assertions
+        Authentication Handling
+        Mock APIs
+    Hands-on
+        Create API Automation Framework
+        Perform CRUD Operations
+        Validate API Responses
+        API Mocking
+        Token Handling
+
+Module 10 – Backend Automation using Rest Assured (Java)
+    Theory
+        Introduction to Rest Assured
+        Maven Project Setup
+        Request Specification
+        Response Validation
+        JSON Parsing
+    Hands-on
+        Build API Test Framework
+        GET/POST/PUT/DELETE Testing
+        Assertions
+        Authentication Testing
+
+Module 11 – Authentication & Security Testing
+    Theory
+        Basic Auth
+        Bearer Token
+        OAuth 2.0
+        JWT Tokens
+        API Security Basics
+    Hands-on
+        Token Generation
+        Protected API Testing
+        Validate Unauthorized Access
+        Security Validation
+
+Module 12 – API Performance Testing
+    Theory
+        Load Testing Concepts
+        Stress Testing
+        Throughput
+        Response Time Analysis
+    Hands-on
+        Introduction to JMeter
+        Create Load Test Scripts
+        Analyze Performance Reports
+
+Module 13 – Mocking & Virtual APIs
+    Theory
+        API Mocking Concepts
+        Service Virtualization
+        Fake APIs
+    Hands-on
+        Mock APIs in Postman
+        Mock APIs in Playwright
+        Simulate Backend Responses
+
+Module 14 – CI/CD Integration
+    Theory
+        Introduction to CI/CD
+        Jenkins Basics
+        Git & GitHub
+        Pipeline Concepts
+    Hands-on
+        Execute API Tests in Jenkins
+        Run Newman in Pipeline
+        Generate Automation Reports
+
+Module 15 – Framework Design
+    Theory
+        Hybrid Framework
+        Folder Structure
+        Utilities
+        Reusability
+        Logging
+        Reporting
+    Hands-on
+        Build Reusable Framework
+        Environment Configuration
+        Utility Functions
+        Reporting Integration
+
+Module 16 – Real-Time Project
+    Project Topics
+        E-commerce API Testing
+        Banking API Testing
+        Employee Management APIs
+        Booking System APIs
+    Hands-on
+        End-to-End API Testing
+        Database Validation
+        Automation Framework
+        CI/CD Execution
+        Reporting
+
+Module 17 – Interview Preparation
+    Topics
+        Backend Testing Interview Questions
+        API Scenario-Based Questions
+        SQL Interview Questions
+        Automation Framework Questions
+        Real-Time Scenarios
+    Practice
+        Mock Interviews
+        Resume Preparation
+        GitHub Project Upload
+        API Testing Challenges
+
+Tools Covered
+    Postman
+    Newman
+    Playwright
+    Rest Assured
+    MySQL
+    PostgreSQL
+    JMeter
+    Jenkins
+    Git & GitHub
+    VS Code
+    Swagger
+    SoapUI
+    Bruno API Client
+    Programming Languages Covered
+    JavaScript
+    SQL
+    Java (Optional)
+    Basic JSON/XML
+    Course Outcome
+
+After completing this course, students will be able to:
+    Test REST APIs manually
+    Automate backend testing
+    Validate databases
+    Build API automation frameworks
+    Perform security & performance testing
+    Integrate tests with CI/CD
+    Work on real-time backend projects
+    Attend backend testing interviews confidently
+    

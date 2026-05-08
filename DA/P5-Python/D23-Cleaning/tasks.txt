@@ -1,0 +1,199 @@
+Advanced Data Cleaning Tasks
+
+Task 1: Fix Column Names (Standardization)
+    Problem:
+        Column names may have spaces, uppercase, inconsistent format.
+
+    Solution:
+        df.columns = df.columns.str.strip().str.lower().str.replace(" ", "_")
+        print(df.columns)
+
+
+    Drop Rows Where Name is NULL
+        Solution:
+            df = df.dropna(subset=['name'])
+        Explanation (Simple)
+            dropna() → removes missing values
+            subset=['name'] → only checks the name column
+
+            Rows where name is NaN will be removed
+            Example
+                Before:
+                    EmployeeID | Name   | Department
+                    108        | NaN    | Finance
+                After:
+                    Row removed
+                    Important Tip
+
+            If your dataset has empty strings ("") instead of NaN, then first convert:
+                df['name'].replace('', pd.NA, inplace=True)
+                df = df.dropna(subset=['name'])
+
+Task 2: Remove Extra Spaces in Data
+    Problem:
+        Values like "HR " instead of "HR"
+
+    Solution:
+        df['department'] = df['department'].str.strip()
+
+Task 3: Standardize Text (IT vs it)
+    Problem:
+        Inconsistent casing
+
+    Solution:
+        df['department'] = df['department'].str.upper()
+
+Task 4: Handle Missing Names
+    Problem:
+        Name column has null values
+
+    Solution:
+        Option 1 (Fill):
+            df['name'].fillna("Unknown", inplace=True)
+
+        Option 2 (Drop):
+            df = df.dropna(subset=['name'])
+
+Task 5: Handle Missing Salary (Smart Way)
+    Problem:
+        Salary missing
+
+    Solution:
+        df['salary'].fillna(df['salary'].mean(), inplace=True)
+
+        Better (Department-wise mean):
+
+        df['salary'] = df.groupby('department')['salary'].transform(
+            lambda x: x.fillna(x.mean())
+        )
+
+Task 6: Handle Missing Experience
+    Problem:
+        Experience is missing
+
+    Solution:
+        df['experience'].fillna(df['experience'].median(), inplace=True)
+
+Task 7: Remove Duplicate Rows
+    Problem:
+        Duplicate employee (ID 105)
+
+    Solution:
+        df = df.drop_duplicates()
+    
+    Better (based on ID only):
+        df = df.drop_duplicates(subset='employeeid')
+
+Task 8: Fix Data Types
+    Problem:
+        Numbers may be read as object
+
+    Solution:
+        df['salary'] = pd.to_numeric(df['salary'], errors='coerce')
+        df['experience'] = pd.to_numeric(df['experience'], errors='coerce')
+
+Task 9: Detect Outliers
+    Problem:
+        Unrealistic salary values
+
+    Solution:
+        print(df.describe())
+
+        # Example filter
+        df = df[df['salary'] < 100000]
+
+Task 10: Rename Values (Category Cleaning)
+    Problem:
+        Different department labels
+
+    Solution:
+    df['department'] = df['department'].replace({
+        'IT': 'Information Technology',
+        'HR': 'Human Resources'
+    })
+Task 11: Create New Column
+    Problem:
+        Need insights
+    Solution:
+        df['salary_per_year'] = df['salary'] * 12
+
+Task 12: Filter Clean Data
+    Problem:
+        Keep only valid rows
+    Solution:
+        df = df[df['salary'] > 0]
+
+Task 13: Sort Data
+    Solution:
+        df = df.sort_values(by='salary', ascending=False)
+
+Task 14: Reset Index
+    Solution:
+        df.reset_index(drop=True, inplace=True)
+
+Task 15: Save Clean Data
+    Solution:
+        df.to_csv("cleaned_hr_data.csv", index=False)
+
+
+Complete Solution:
+    import pandas as pd
+
+    df = pd.read_csv("hr_messy_data.csv")
+
+    # Clean column names
+    df.columns = df.columns.str.strip().str.lower()
+
+    # Clean text columns
+    df['department'] = df['department'].str.strip().str.upper()
+
+    # Convert data types
+    df['salary'] = pd.to_numeric(df['salary'], errors='coerce')
+    df['experience'] = pd.to_numeric(df['experience'], errors='coerce')
+
+    # Handle missing values
+    df['name'].fillna("Unknown", inplace=True)
+    df['salary'] = df.groupby('department')['salary'].transform(lambda x: x.fillna(x.mean()))
+    df['experience'].fillna(df['experience'].median(), inplace=True)
+
+    # Remove duplicates
+    df = df.drop_duplicates(subset='employeeid')
+
+    # Remove invalid salary
+    df = df[df['salary'] > 0]
+
+    # Reset index
+    df.reset_index(drop=True, inplace=True)
+
+    # Save cleaned data
+    df.to_csv("cleaned_hr_data.csv", index=False)
+
+    print(df)
+
+
+Real Interview Questions Based on This
+    Difference between dropna() and fillna()
+    When to use mean vs median
+    How to handle categorical inconsistencies
+    What is data type coercion
+    How to detect duplicates
+    Why data cleaning is critical before analysis
+
+Mini Practice Assignment
+    Try this yourself:
+    Add new column:
+        Experience Level:
+            0–2 → Junior
+            3–5 → Mid
+            6+ → Senior
+
+    Solution:
+        def exp_level(x):
+            if x <= 2:
+                return "Junior"
+            elif x <= 5:
+                return "Mid"
+            else:
+                return "Senior"
+
+        df['exp_level'] = df['experience'].apply(exp_level)

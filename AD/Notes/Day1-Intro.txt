@@ -1,0 +1,205 @@
+Introduction to Active Directory
+
+Part 1 - Active Directory Introduction
+    On your laptop, how do you log in ?
+        Username and password
+        PIN
+        Fingerprint
+
+    Imagine a company with 500 employees
+    IT team creates login accounts separately on each computer.
+        that will be difficult
+
+    What is Active Directory?
+        AD is a central system used by companies, to manage users, computers, and permissions from one place
+
+        AD is like a central database that stores information about:
+            users
+            computers
+            groups
+            and rules
+        
+        School
+            students - users
+            teachers - users
+            classrooms - computers
+            subjects - resources
+            principals office - active directory
+
+        principal decides:
+            who can enter which class
+            who can access which books
+            who is allowed in staff room
+
+        Active Directory controls who can access what in a company.
+
+Part 2 - Why Companies need Active Directory
+    Lets take an example:
+        Without Active Directory:
+            100 computers
+            IT team manually creates users on each computer
+            Different passwords everywhere
+            Very hard to control access
+            High security risk
+
+        With Active Directory
+            User created once
+            same login works on office computer
+            permissions controlled using groups
+            central control and security
+
+        If an employees leaves the company, what should IT do?
+            Delete or Disable the user ?
+
+            with AD one click disables access everywhere.
+
+Part 3 - Active Directory vs Local Account
+    Local Account
+        Works only on one computer
+        Username exists only on that machine
+        Not suitable for companies
+
+    Active Directory (Domain) Account
+        works on any computer in the company
+        centrally managed
+        used in offices
+
+    If i create a user named Omar on my laptop, can you log in on your laptop?
+    No
+
+    But if omar is a domain user, you can login anywhere in the office.        
+
+Part 4 - What can Active Directory Manage 
+    Users (employees)
+    Computers (office systems)
+    Groups (departments HR, IT)
+    Permissions (who can access files)
+    Policies (rules like password length, USB block)
+
+    Why do companies use groups instead of giving permission to each user ?
+    Groups save time and reduce mistakes.
+
+Part 5 - Get Local Users
+    Open PowerShell ->  Get-LocalUser [ type into]
+    These are all local users on this computer.
+    In a company, Active Directory stores domain users, which use similar but centralized.
+
+    Windows PowerShell
+        Copyright (C) Microsoft Corporation. All rights reserved.
+
+        Install the latest PowerShell for new features and improvements! https://aka.ms/PSWindows
+
+        PS C:\Users\kccvi> Get-LocalUser
+
+        Name               Enabled Description
+        ----               ------- -----------
+        Administrator      False   Built-in account for administering the computer/domain
+        DefaultAccount     False   A user account managed by the system.
+        Guest              False   Built-in account for guest access to the computer/domain
+        kccvi              True
+        WDAGUtilityAccount False   A user account managed and used by the system for Windows Defender Application Guard scen...
+        WsiAccount         False   A user account managed and used by the system for Web Sign-in scenarios.
+
+Part 6 - Questions
+    Q1. What is Active Directory?
+    Q2. Why do companies use Active Directory?
+    Q3. What type of organizations use Active Directory?
+    Q4. What is the difference between a local user and a domain user?
+    Q5. What is a Domain Controller?
+    Q6. What are users and groups in Active Directory?
+    Q7. What problem does Active Directory solve?
+    Q8. Can a domain user log in from any computer?
+    Q9. What happens when an employee leaves the company?
+    Q10. Is Active Directory only for large companies?
+
+Part 7 - MCQs
+    1. Active Directory is mainly used to:
+        A. Store movies
+        B. Manage users and computers
+        C. Design websites
+        D. Write programs
+
+    2. Which account works only on one computer?
+        A. Domain account
+        B. Cloud account
+        C. Local account
+        D. Admin account
+
+    3. Who manages Active Directory in a company?
+        A. HR team
+        B. End users
+        C. System Administrator
+        D. Customers
+
+    4. Active Directory helps in:
+        A. Centralized management
+        B. Gaming
+        C. Graphic design
+        D. Video editing
+
+    5. Which of the following is managed by Active Directory?
+        A. Users
+        B. Computers
+        C. Groups
+        D. All of the above
+
+    6. If a user is disabled in Active Directory:
+        A. User can still log in
+        B. User access is blocked everywhere
+        C. Only email is blocked
+        D. Nothing happens
+
+    7. Which is an example of a group?
+        A. John
+        B. Computer01
+        C. IT Department
+        D. Password
+
+    8. Active Directory is mainly used in:
+        A. Home laptops
+        B. Schools & companies
+        C. Mobile phones
+        D. Gaming consoles
+
+    9. What is the main advantage of using groups?
+        A. Looks good
+        B. Saves storage
+        C. Easy permission management
+        D. Faster internet
+
+    10. Active Directory provides:
+        A. Central login system
+        B. File editing software
+        C. Antivirus
+        D. Media player
+
+Part 8 - Summary
+    Today we learned:
+        What Active Directory is
+        Why companies use it
+        Difference between local user and domain user
+        Real-world examples
+        
+Part - Answers
+    Q1. Active Directory is a centralized system used to manage users, computers, and permissions in an organization.
+    Q2. Companies use Active Directory to manage logins, security, and access from one central place.
+    Q3. Medium and large organizations like IT companies, schools, hospitals, and banks use Active Directory.
+    Q4. A local user works only on one computer, while a domain user can log in on any computer in the company.
+    Q5. A Domain Controller is a server that stores and manages Active Directory data.
+    Q6. Users represent employees and groups represent departments or teams in Active Directory.
+    Q7. Active Directory solves the problem of managing users and security across many computers.
+    Q8. Yes, a domain user can log in from any domain-joined computer.
+    Q9. The IT team disables or deletes the user to block access everywhere.
+    Q10. No, Active Directory can be used by both small and large organizations.
+
+    MCQ Answers
+        B
+        C
+        C
+        A
+        D
+        B
+        C
+        B
+        C
+        A

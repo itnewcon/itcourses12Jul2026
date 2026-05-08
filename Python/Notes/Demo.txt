@@ -1,0 +1,42 @@
+WebDevelopment - Website - Django - Web Developer
+Data Scientist - Pandas, Numpy, scikit-learn
+Data Engineer
+Data Analyst
+Automation
+
+
+Learning Objectives
+    Understand what Python is and where it is used
+    Write and run Python program
+    Use varibales and data types
+    Take user input
+    Use conditions (if-else)
+    Write loops
+    Create simple programs
+
+Why do you think Python is popular ?
+    Easy syntax
+    Huge Community
+    Beginner friendly
+
+
+
+
+Python Syllabus
+    Module 1: Python Basics
+    Module 2: Operators & Conditional Statements
+    Module 3: Loops
+    Module 4: Data Structures [ List, Tuple, Set, Dictionary]
+    Module 5: Functions
+    Module 6: Strings
+    Module 7: File Handling
+    Module 8: Exception Handling
+    Module 9: Object-Oriented Programming (
+    Module 10: Modules & Packages
+    Module 11: Python Libraries
+    Module 12: Mini Projects
+
+Web Development (Flask / Django)
+API handling
+Automation (scripts)
+Introduction to Machine Learning    

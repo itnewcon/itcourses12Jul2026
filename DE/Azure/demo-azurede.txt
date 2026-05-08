@@ -1,0 +1,25 @@
+
+We can collect, process, transform, and analyze that data efficiently.
+
+Module 1: Introduction to Data Engineering
+Module 2: Azure Fundamentals
+Module 3: Azure Data Factory (ADF)
+Module 4: Azure Data Lake Storage (ADLS)
+Module 5: Azure SQL & Databases
+Module 6: Azure Databricks
+Module 7: Data Transformation & ETL
+Module 8: Monitoring & Optimization
+
+Apache Spark
+PySpark
+
+Python
+SQL
+
+Azure SA
+
+Azure Stream Analytics
+Apache Kafka
+
+
+Databricks

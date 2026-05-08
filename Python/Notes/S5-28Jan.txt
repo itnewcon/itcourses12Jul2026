@@ -1,0 +1,59 @@
+What is a tuple?
+    A tuple is like a list, but immutable, Ordered, Allows duplicates, Cannot be modified
+
+    my_tuple = (1, 2, 3)
+    print(my_tuple)
+
+Creating tuples
+    t1 = (10, 20, 30)
+    t2 = 10, 20, 30     
+    t3 = ("apple", "banana", "cherry")
+    t4 = (5,)
+    
+Accessing elements
+            #  0   1    2  3    4  5
+    numbers = (10, 20, 30, 40, 50, 60)
+    print(numbers[0])
+    print(numbers[-1])
+    print(numbers[-2])
+    print(numbers[1:4])  // upto 4th index, 20, 30, 40 but not 50
+
+
+Tuple is immutable
+    t = (1, 2, 3)
+    t[0] = 100  # ERROR
+
+    create a new tuple with 100 value
+
+    t = (1, 2, 3)
+    t = t + (100,)
+    print(t)  # 1, 2, 3, 100
+
+Looping through a tuple
+            #           c
+    colors = ("red", "green", "blue")
+    for c in colors:
+        print(c)
+
+Tuple unpacking
+    point = (3, 4, 5)
+    x, y = point
+
+    print(x)  # 3
+    print(y)  # 4 and 5
+
+    student = ("Alice", 21, "CS")
+    name, age, major = student
+
+Tuple methods
+       # 0  1  2  3  4  5
+    t = (1, 2, 2, 3, 2, 3)
+
+    print(t.count(2))   # 3   
+    print(t.index(3))   #  3
+
+
+    employee = ("E101", "John", 50000)
+    emp_id, name, salary = employee
+    print(f"{name} earns {salary}")
+

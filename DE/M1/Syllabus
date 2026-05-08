@@ -1,0 +1,24 @@
+MODULE 1: Data Engineering Foundations 
+
+    Session 1: Introduction to Data Engineering 
+        Role of Data Engineer 
+        DE vs DS vs Analyst 
+        Data lifecycle 
+        Modern data architecture 
+        Batch vs Streaming 
+        Career roadmap 
+
+    Session 2: Data Types, Formats & Storage 
+        Structured, Semi-structured, Unstructured CSV 
+        JSON, Avro, Parquet, ORC 
+        Schema evolution 
+        Compression & partitioning 
+        Hands-on: Explore real datasets 
+
+    Session 3: Linux, Networking & Dev Basics 
+        Linux commands 
+        SSH, ports 
+        Processes vs threads 
+        Environment setup 
+        Git basics
+        

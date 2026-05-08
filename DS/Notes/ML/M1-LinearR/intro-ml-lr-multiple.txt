@@ -1,0 +1,253 @@
+Simple Linear Regression
+    one input -> one output
+    x               y
+    study hours -> marks
+
+    area sqft -> house price
+
+
+In realf life...
+    output depends on multiple factors
+
+House price depends on only area ? No
+    Location
+    Number of rooms
+    Age of building
+    Facilties
+
+    That is where Mutliple Linear Regression is used.
+
+What is Multiple Linear Regression ?
+    it is Supervised MLA
+    used when output depends on more than one input variable
+
+    Y = b0 + b1X1 + b2X2 + b3X3
+
+    Y = Output (Prediction)
+    X1, X2, X3 ... = Inputs (Features)
+
+
+House Price Prediction
+    Inputs:
+        Area
+        Bedrooms
+        Age
+    Output:
+        Price
+
+Salary Prediction:
+    Inputs:
+        Experience
+        Education Level
+        Skill Score
+    
+    Output:
+        Salary
+
+Student Performance Prediction:
+    Inputs:
+        Study Hours
+        Attendance
+        Assignment Score
+
+    Output:
+        Final Marks
+
+
+Predict Student Marks using:
+    Study Hours
+    Attendance %
+
+Step 0 - Prerequisite
+    VSCode installed
+        python
+    Python installed
+        open cmd -> python --version
+
+    Create a Project Folder
+        Open project folder in VSCode -> File -> Open Folder [ select the project folder ]
+
+    Create Virtual Environment
+        python -m venv venv
+    
+    Activate Virtual Environment
+        .\venv\Scripts\activate
+    
+    Install Libraries
+        pip install pandas scikit-learn matplotlib
+
+    Import Libraries in the program
+        Create model.py
+            import pandas as pd
+            from sklearn.linear_model import LinearRegression
+        
+        Create dataset
+            data = {
+                "Hours":[2,4,6,8,10, 11],
+                "Attendance":[60, 70, 80, 90, 95, 97],
+                "Marks":[50, 60, 70, 80, 85, 90]
+            }
+
+            df = pd.DataFrame(data)
+            df.head(3)  # First 3 records
+            df.tail(3)  # Last 3 records
+            print(df)   # show all
+            df.head()   # First 5 default
+
+
+        Define Inputs and Output    
+            X = df[["Hours","Attendance"]]
+            y = df["Marks"]
+
+            print(X)
+            print(y)
+
+        Train Model
+            model = LinearRegression()
+            model.fit(X, y)    # Train
+
+        Make Prediction
+            Student hours : 7 hours
+            Attendance : 85
+
+            new_data = {
+                "Hours":[7],
+                "Attendance":[85]
+            }
+            new_df = pd.DataFrame(new_data)
+            prediction = model.predict(new_df)
+            print("Predicted Marks:",prediction[0])
+
+        Model learned pattern:
+            More study -> More marks
+            More attendance -> More marks
+        
+        Check Model Equation
+            print("Intercept: ", model.intercept_)
+            print("Coefficients: ",model.coef_)
+
+        
+        If attendance is very low, but study hours high
+        which input do yout hink is more important
+        Can we add more inputs ? test practice
+
+In real projects:
+    get data from kaggle website
+    We may use 10+ input features
+    Need data cleaning
+    Need feature selection
+
+
+
+
+Real Project:
+
+    import pandas as pd
+    import sklearn
+    from sklearn.linear_model import LinearRegression
+
+    df= pd.read_csv("Data/Housing.csv")
+    #print(df.head())
+
+    model= LinearRegression()
+
+    df=df.replace({"yes": 1, "no": 0})
+    df=df.replace({"furnishingstatus": {"furnished": 2, "semi-furnished": 1, "unfurnished": 0}})
+    #print(df.isna().sum())
+    #print(df.info())
+    #df["bedrooms"].fillna(df["bedrooms"].mean(), inplace=True)
+    #df["area"].fillna(df["area"].median(), inplace=True)
+
+    #print(df.head())
+
+    X= df.drop("price", axis=1)
+    #print(X.head())
+
+    y= df["price"]
+    #print(y.head())
+
+    model.fit(X, y)
+
+    new_df= pd.DataFrame({
+        "area": [2500],
+        "bedrooms": [3],
+        "bathrooms": [1],
+        "stories": [2],
+        "mainroad": [1],
+        "guestroom": [0],
+        "basement": [0], 
+        "hotwaterheating": [0],
+        "airconditioning": [1],
+        "parking": [1],
+        "prefarea":[1],
+        "furnishingstatus": [2]})
+
+    pred_price= model.predict(new_df)
+    print(pred_price)
+
+
+
+
+
+MCQs : 
+
+Q1. Linear Regression is mainly used for:
+A. Classification
+B. Prediction of continuous values
+C. Image recognition only
+D. Data encryption
+
+Q2. In Simple Linear Regression, number of input variables are:
+A. One
+B. Two
+C. Many
+D. Zero
+
+Q3. Multiple Linear Regression means:
+A. One input and multiple outputs
+B. Multiple inputs and one output
+C. Multiple outputs only
+D. No inputs
+
+Q4. Which is an example of Linear Regression problem?
+A. Predicting house price
+B. Detecting spam email
+C. Identifying cat vs dog image
+D. Face unlock system
+
+Q5. In ML, input variables are also called:
+A. Labels
+B. Features
+C. Predictions
+D. Outputs
+
+Q6. Output variable is also called:
+A. Feature
+B. Target variable
+C. Dataset
+D. Algorithm
+
+Q7. Linear Regression tries to find:
+A. Random patterns
+B. Linear relationship between variables
+C. Image colors
+D. Text meaning
+
+Q8. If we add more relevant input features, model performance usually:
+A. Improves
+B. Decreases always
+C. Becomes zero
+D. Stops working
+
+Q9. In equation Y = b0 + b1X1 + b2X2, b1 and b2 are:
+A. Inputs
+B. Coefficients (weights)
+C. Datasets
+D. Predictions
+
+Q10. Which Python library is commonly used for Linear Regression?
+A. pandas only
+B. scikit-learn
+C. numpy only
+D. tkinter
+

@@ -1,0 +1,178 @@
+Topic : Control Flow & Loops (Thinking Like AI)
+
+Previouse Session, we learned about variables, data types, and operators — which are the building blocks of Python.
+
+Now today, we are learning something very powerful.
+    How does a computer make decisions ?
+    How does AI repeat tasks automatically ?
+
+Learning Objectives
+    By the end of this session, you will:
+        Understand decision making using if-else
+        Learn loops to repeat tasks
+        See how AI uses control flow
+        Be able to write simple logical programs confidently
+
+Part 1 - What is Control Flow?
+    Do we make decisions in daily life ?
+
+    Example:
+        if it rains -> take umbrella
+        If traffic is high → start early
+        If marks ≥ 40 → pass
+
+        This decision-making logic is called control flow in programming.
+
+Part 2 - The if Statement ( Decision Making )
+    Basic Syntax:
+        if condition:
+            statement
+
+        python checks condition:
+            if true -> code runs
+            if false -> code is skipped
+
+        Example: Pass or Fail
+            marks = 15
+
+            if marks >= 40:
+                print("Pass")
+
+
+            marks >= 40 -> condition
+            python checks the values 
+            Output is automatic
+
+            This is how machines make decisions.
+
+            if marks are 30, will this print Pass ?
+            No
+
+Part 3 - if-else Statement 
+    Used when there are two possible outcomes
+
+    marks = 30
+    if marks >= 40:
+        print("Pass")
+    else:
+        print("Fail")
+
+    Explanantion:
+        python says, if condition true -> first block
+                     otherwise -> else block
+        AI makes decisions just like this!
+
+Part 4 - Multiple Conditions (elif)
+    Used when there are many decisions.
+
+    marks = 85
+
+    if marks >= 90:
+        print("Grade A")
+    elif marks >= 75:
+        print("Grade B")
+    elif marks >= 40:
+        print("Grade C")
+    else:
+        print("Fail")
+
+    Explanation:
+        Python checks from top to bottom
+        first true condition executes
+
+    if student scores marks 78, which grade will print ?
+    Grade B
+
+    Reinforce logical thinking.
+
+Part 5 - What is a Loop ?
+    Do we repeat tasks daily ?
+        Wake up every day
+        Attendance every class
+        Salary calculation for all employees
+
+    Repeating tasks = Loops
+
+Part 6 - for Loop (Most used Loop)
+    Used when number of repetitions is known.
+
+    range(5) it gives me numbers between 0 to 5 [but not 5] 
+    
+    [ 0, 1, 2, 3, 4 ]
+                      x
+    for x in range(5): 
+        print("Hello AI - ",x)
+
+
+    Hello AI 0
+    Hello AI 1
+    Hello AI 2
+    Hello AI 3
+    Hello AI 4
+
+    range(5) → 0 to 4
+    Loop runs 5 times
+
+
+
+    Example 2:
+
+        range(1,6)  - >  [ 1, 2, 3, 4, 5 ]
+
+        for student in range(1,6):
+            print("Student ",student)
+
+Part 7 - while Loop
+    Used when repetition depends on condition 
+
+    count = 1
+    while count <= 5:
+        print(count)
+        count = count+1
+
+    Explain:
+        Condition must become false
+        otherwise -> infinite loop
+
+    AI Example:
+        accuracy = 0
+        while accuracy < 90:
+            print("Training model...")
+            accuracy += 10
+        
+        Example:
+
+            AI keeps learning until accuracy improves
+
+
+Part 8 - break and continue (Loop Control)
+    break - Stop loop
+
+    range ? 1, 2, 3, 4, 5, 6, 7, 8, 9   10 Stop
+
+    for x in range(1, 10):
+        if x == 5:
+            break
+        print(x)
+
+    
+    continue - Skip iteration
+
+        range ?  1, 2, 3, 4, 5
+                          x
+        for x in range(1,6):
+            if x == 3:
+                continue
+            print(x)
+
+        AI Usage:
+            Skip invalid data
+            Stop when condition met            
+
+Where do you think loops are used in AI?
+     training data, image processing, chatbot messages   
+
+Control Flow  -> helps machines decide
+Loops help machines repeat tasks             
+These concepts make Python powerful for AI
+Every AI model internally uses these ideas

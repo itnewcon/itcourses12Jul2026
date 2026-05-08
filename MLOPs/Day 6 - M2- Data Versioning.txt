@@ -1,0 +1,199 @@
+Data Versioning → Feature Stores → Data Drift
+
+ML Project -> Data keeps changing, new customer arrives. old customers leave.
+
+Data is updated everyday.
+
+How do we know which data trained which model.
+
+Google docs, it keeps version history so that you can who made changes, you restore older versions.
+
+ML data works exactly like that.
+
+Old version -> Safe
+New version -> Trackable
+Can revert anytime
+
+Why Data versioning ?
+    Data changes.
+    Model behavior changes
+        which data produced which model result
+
+    DVC - Git for Data
+    LakeFS - Versioning data lake
+    Delta Lake - Track changes inside data storage
+
+
+Let's we are versioning a dataset using DVC.
+    dvc init
+    dvc add data.csv
+    git add .
+    git commit -m "Added versioning dataset"
+
+    Code -> versioned using Git
+    Large data files -> versioned using DVC [Git can not handle big files well ]
+
+
+    if a model FAILS in production...
+    What is the first thing we should check ?
+
+    normal guess? Code
+    training data version        
+
+Part 4 : Feature Engineering and Feature Stores
+    Features are like the toppings on your ML pizza.
+
+    Feature is any measurable input used by the model.
+
+    customer_id:1021
+    order_time = "08:30"
+    order_day: "Mon"
+    distance_km: 2.4
+    order_amount:25.00
+
+    These are raw inputs, but not all are immediately useful.
+
+    We transform them into better signals:
+        is_morning_order=True
+        is_weekend=False
+        distance_category="short"
+        high_value_order=True
+
+    These new features help the model learn patterns more easily.
+
+
+    Time-Based Features
+        order_time = "22.45"
+    
+    import pandas as pd
+
+    data["order_hour"] = pd.to_datetime(data["order_time"]).dt.hour
+    data["is_late_night"] = data["order_hour"] >= 22
+
+    Why is this useful ?
+        late night orders may have higher delivery times.
+        people ordering late night might have different behavior
+
+
+    Geography-Based Features    
+
+        10 medium
+        5  short
+        20 long
+        12 medium
+        17 long 
+        18 long
+        19 long
+        11 medium
+        22 long
+         3 short
+
+        distance_km = 12.7
+
+        def categorize_distance(d):
+            if d < 5: return "short"
+            elif d<15: return "medium"
+            else: return "long"
+
+        data['distance_category'] = data['distance_km].apply(categorize_distance)
+
+        models learn categories better than raw continuous numbers in some cases.
+
+WHAT IS A FEATURE STORE?
+       MLOps becomes real, scalable, and professional.
+       central warehouse where you store:
+            Clean
+            Verified
+            Ready-to-use
+            Consistent
+            Reusable
+        features.
+
+        Without a feature store:
+            Data scientists compute features in notebooks
+            Logic becomes inconsistent
+            Models break
+            Predictions different
+
+        With Feature Store:
+            Feature logic written once.
+            Stored in a central system
+            Reused during training and real-time prediction
+            100%consistency
+            no mismatch
+
+    Pizza Delivery apply
+
+        def is_weekend(day):
+            return day in ["Sat","Sun"]
+        
+        data["is_weekend"] = data["order_day"].apply(is_weekend)
+
+        It returns True if the day is Saturday or Sunday.
+        It returns False if the day is any other day.
+
+
+
+Q1: Why do we build features instead of using raw data?
+    Good features help the model the see pattern clearly.
+    0 to 100 => 100 cateogories
+    0 to 100 => categories Grade A, B, C
+
+
+Q2: Why is a feature store important in production ML?
+    
+
+
+Q3: What happens if training features ≠ live features?
+    wrong predictions
+    broken model behavior
+
+Q4: Should feature logic be duplicated in training and production?
+    Write once -> store -> Reuse everywhere.
+
+1. What is the main purpose of feature engineering?
+    A. To collect more data
+    B. To convert raw data into meaningful inputs for the model
+    C. To make datasets larger
+    D. To remove machine learning from the process
+
+2. Which of the following is an example of feature engineering?
+    A. Saving a CSV file
+    B. Splitting data into train/test
+    C. Converting order_time = "08:30" into is_morning_order = True
+    D. Installing Python packages
+
+3. What does the function below return?
+    def is_weekend(day):
+        return day in ["Sat", "Sun"]
+
+    A. It always returns "Weekend"
+    B. True only if day is Friday
+    C. True if the day is Saturday or Sunday
+    D. False for all days
+
+4. What will the following line produce?
+    data["is_weekend"] = data["order_day"].apply(is_weekend)
+
+    A. Deletes the order_day column
+    B. Creates a new column with True/False values
+    C. Replaces all values with "Sat"
+    D. Sorts the dataset
+
+5. What is a feature store?
+    A. A folder that keeps Python scripts
+    B. A centralized place to store clean, reusable ML features
+    C. A way to store model weights
+    D. A cloud database for images
+
+
+
+
+
+
+
+
+
+
+
+

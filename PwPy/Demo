@@ -1,0 +1,63 @@
+What PW is ?
+Why Python is powerful for automation ?
+How real automation scripts are written
+
+
+Learning Objectives
+    automation testing is
+    run your first automation script
+
+What is Automation Testing ?
+
+
+What is Playwright ?
+    Automate Chrome, Edge, Firefox, Safari
+    Handle modern web apps (React, Angular, Vue)
+    Work fast and reliable
+
+    it waits automatically
+    less falky tests
+    more stable automation
+
+    Python
+    JS
+    TS
+    C#
+
+Why Python for Automation ?
+
+JS 
+    npm init -y   
+    npm install -D @playwright/test  // node_modules
+    npx playwright install  // browsers -> chrome, firefox, webkit
+    npx playwright test    // tests/   playwright.config.js
+
+Python
+    easy to read
+    less code, more power
+
+    10-15 lines
+    python 3 - 5 lines
+
+    Automation Testing
+    AI and ML
+    Data Science
+    DevOps
+
+    One skill -> Multiple career door open
+
+Automation Test Engineer
+SDET
+QA Automation Engineer
+
+Playwright 
+Selenium
+API Testing
+CI/CD
+
+
+
+
+
+
+

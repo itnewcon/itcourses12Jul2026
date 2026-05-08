@@ -1,0 +1,94 @@
+PS C:\Users\kccvi> $env:ZONEINFO="C:\Go\lib\time\zoneinfo.zip"
+
+CORRECT WAY 1 (BEST FOR BEGINNERS – USE THIS NOW)
+    ✔ Use start-single-node
+
+    This is 100% correct for:
+
+    Learning
+
+    Teaching
+
+    SQL practice
+
+    Transactions
+
+    DBeaver
+
+    Labs till Day 4–5 (initial)
+
+    Run THIS command (copy–paste exactly)
+    cockroach start-single-node --insecure --http-addr=localhost:8081
+
+    What happens
+        Cluster created
+        Node started
+        Auto initialized
+        No join needed
+
+    No error
+
+    Open Admin UI
+    http://localhost:8081
+
+
+    🎉 DONE.
+    This is the safest and easiest mode.
+
+
+
+    Why your command keeps failing
+    Because you are running this:
+    cockroach start ...
+
+    ❌ Without:
+    --join
+
+    CockroachDB protects itself from forming a broken cluster.
+
+CORRECT WAY 2 (MULTI-NODE – ONLY IF YOU WANT CLUSTER LAB)
+
+    STEP 1 — Node 1 (WITH JOIN)
+    cockroach start --insecure `
+    --store=node1 `
+    --listen-addr=localhost:26257 `
+    --http-addr=localhost:8081 `
+    --join=localhost:26257
+
+
+    STEP 2 — Node 2 (New PowerShell)
+    cockroach start --insecure `
+    --store=node2 `
+    --listen-addr=localhost:26258 `
+    --http-addr=localhost:8082 `
+    --join=localhost:26257
+
+    STEP 3 — Initialize Cluster (MANDATORY)
+    cockroach init --insecure --host=localhost:26257
+
+
+    🎉 Now it works.
+
+
+    Decision Table (Very Important for Students)
+    What you want	                Command
+    Learning / SQL / DBeaver	    start-single-node 
+    Distributed internals	        start + join + init
+    Production	                    Secure cluster
+
+    Example 1:
+        PowerShell 1:
+            PS C:\Users\kccvi> $env:ZONEINFO="C:\Go\lib\time\zoneinfo.zip"
+            PS C:\Users\kccvi> cockroach start --insecure --store=node1 --listen-addr=localhost:26257 --http-addr=localhost:8081 --join=localhost:26257
+
+        PowerShell 2:
+            PS C:\Users\kccvi> $env:ZONEINFO="C:\Go\lib\time\zoneinfo.zip"
+            PS C:\Users\kccvi> cockroach start --insecure --store=node2 --listen-addr=localhost:26258 --http-addr=localhost:8082 --join=localhost:26257
+
+        PowerShell 3:
+            PS C:\Users\kccvi> cockroach init --insecure --host=localhost:26257
+            Cluster successfully initialized
+            PS C:\Users\kccvi>
+
+            
+

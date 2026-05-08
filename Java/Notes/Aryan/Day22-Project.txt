@@ -1,0 +1,185 @@
+Project: StudentCRUD
+
+Uses:
+    Java
+    JDBC
+    MySQL
+    PreparedStatement
+
+Before Running
+    Make sure table exists:
+        CREATE TABLE student (
+        id INT PRIMARY KEY AUTO_INCREMENT,
+        name VARCHAR(50),
+        age INT
+        );
+
+Complete Code
+    import java.sql.*;
+    import java.util.Scanner;
+
+    public class StudentCRUD {
+
+        static final String URL = "jdbc:mysql://localhost:3306/college";
+        static final String USER = "root";
+        static final String PASSWORD = "password";
+
+        public static void main(String[] args) {
+
+            Scanner sc = new Scanner(System.in);
+
+            while (true) {
+                System.out.println("\n===== Student Menu =====");
+                System.out.println("1. Insert Student");
+                System.out.println("2. View Students");
+                System.out.println("3. Update Student");
+                System.out.println("4. Delete Student");
+                System.out.println("5. Exit");
+                System.out.print("Enter choice: ");
+
+                int choice = sc.nextInt();
+
+                switch (choice) {
+                    case 1:
+                        insertStudent(sc);
+                        break;
+                    case 2:
+                        viewStudents();
+                        break;
+                    case 3:
+                        updateStudent(sc);
+                        break;
+                    case 4:
+                        deleteStudent(sc);
+                        break;
+                    case 5:
+                        System.out.println("Exiting...");
+                        System.exit(0);
+                    default:
+                        System.out.println("Invalid choice!");
+                }
+            }
+        }
+
+        // INSERT
+        public static void insertStudent(Scanner sc) {
+            try {
+                Connection con = DriverManager.getConnection(URL, USER, PASSWORD);
+
+                System.out.print("Enter name: ");
+                sc.nextLine(); // clear buffer
+                String name = sc.nextLine();
+
+                System.out.print("Enter age: ");
+                int age = sc.nextInt();
+
+                String query = "INSERT INTO student(name, age) VALUES(?, ?)";
+                PreparedStatement ps = con.prepareStatement(query);
+                ps.setString(1, name);
+                ps.setInt(2, age);
+
+                int rows = ps.executeUpdate();
+                System.out.println(rows + " student inserted!");
+
+                con.close();
+            } catch (Exception e) {
+                System.out.println(e);
+            }
+        }
+
+        // READ
+        public static void viewStudents() {
+            try {
+                Connection con = DriverManager.getConnection(URL, USER, PASSWORD);
+
+                String query = "SELECT * FROM student";
+                PreparedStatement ps = con.prepareStatement(query);
+                ResultSet rs = ps.executeQuery();
+
+                System.out.println("\n--- Student List ---");
+                while (rs.next()) {
+                    System.out.println(
+                        rs.getInt("id") + " | " +
+                        rs.getString("name") + " | " +
+                        rs.getInt("age")
+                    );
+                }
+
+                con.close();
+            } catch (Exception e) {
+                System.out.println(e);
+            }
+        }
+
+        // UPDATE
+        public static void updateStudent(Scanner sc) {
+            try {
+                Connection con = DriverManager.getConnection(URL, USER, PASSWORD);
+
+                System.out.print("Enter student ID to update: ");
+                int id = sc.nextInt();
+
+                System.out.print("Enter new age: ");
+                int age = sc.nextInt();
+
+                String query = "UPDATE student SET age=? WHERE id=?";
+                PreparedStatement ps = con.prepareStatement(query);
+                ps.setInt(1, age);
+                ps.setInt(2, id);
+
+                int rows = ps.executeUpdate();
+                System.out.println(rows + " student updated!");
+
+                con.close();
+            } catch (Exception e) {
+                System.out.println(e);
+            }
+        }
+
+        // DELETE
+        public static void deleteStudent(Scanner sc) {
+            try {
+                Connection con = DriverManager.getConnection(URL, USER, PASSWORD);
+
+                System.out.print("Enter student ID to delete: ");
+                int id = sc.nextInt();
+
+                String query = "DELETE FROM student WHERE id=?";
+                PreparedStatement ps = con.prepareStatement(query);
+                ps.setInt(1, id);
+
+                int rows = ps.executeUpdate();
+                System.out.println(rows + " student deleted!");
+
+                con.close();
+            } catch (Exception e) {
+                System.out.println(e);
+            }
+        }
+    }
+
+How to Run
+    Step 1 – Compile
+    javac -cp ".;mysql-connector-j-8.x.x.jar" StudentCRUD.java
+    Step 2 – Run
+    java -cp ".;mysql-connector-j-8.x.x.jar" StudentCRUD
+
+Sample Output
+    ===== Student Menu =====
+    1. Insert Student
+    2. View Students
+    3. Update Student
+    4. Delete Student
+    5. Exit
+    Enter choice: 1
+
+    Enter name: Rahul
+    Enter age: 22
+    1 student inserted!
+
+What You Learned
+    JDBC connection
+    PreparedStatement
+    CRUD operations
+    Menu-driven program
+    Real backend logic

@@ -1,0 +1,326 @@
+Absolutely 👍
+Below is a HIGHLY DETAILED, COMPLETE, DAY-WISE ACTIVE DIRECTORY SYLLABUS designed for a 20-day course (2 hours per day) with:
+✔ Very detailed theory sub-points
+✔ Step-by-step practical coverage
+✔ Beginner-friendly flow
+✔ Suitable for corporate + academic training
+✔ Can be taught even without Windows Server initially
+You can directly convert this into course curriculum, brochure, LMS content, or training proposal.
+
+📘 ACTIVE DIRECTORY – COMPLETE DETAILED SYLLABUS
+Duration: 20 Days | Daily: 2 Hours
+Level: Beginner → Intermediate
+Mode: Theory + Practicals + Assignments
+
+🗓️ DAY 1 – Introduction to Active Directory
+🔹 Theory (Detailed)
+What is Active Directory?
+History of Active Directory
+Why AD was introduced
+Problems without AD (manual user management)
+Centralized vs decentralized systems
+Local accounts vs domain accounts
+Where AD is used (IT companies, banks, hospitals)
+AD in on-premise vs cloud (basic intro)
+Career roles using AD (IT Support, SysAdmin)
+🔹 Practical
+Introduction to PowerShell
+Running PowerShell as Administrator
+Viewing local users: Get-LocalUser
+Identifying Administrator account
+Difference between enabled and disabled users
+🔹 Assignment
+Define Active Directory in your own words
+List 5 real-world uses of AD
+
+🗓️ DAY 2 – Active Directory Architecture & Components
+🔹 Theory
+What is a Domain?
+Why domain concept is needed
+Domain Controller (DC) role
+AD database (NTDS.dit) – concept
+Tree and Forest explained with diagram
+Logical components vs Physical components
+Trust relationship (intro only)
+Single domain vs multi-domain setup
+🔹 Practical
+Checking computer name: hostname
+Checking logged-in user: whoami
+Drawing AD architecture diagram
+Mapping real company structure to AD
+🔹 Assignment
+Draw a domain-tree-forest diagram
+Explain DC role in simple words
+
+🗓️ DAY 3 – Users, Groups & Computers (Core Objects)
+🔹 Theory
+User object definition
+Types of user accounts
+Computer accounts purpose
+Group object definition
+Security group vs Distribution group
+Group scope overview (basic)
+Why groups are mandatory in AD
+Naming conventions for users and groups
+🔹 Practical
+Create local user using PowerShell
+Create multiple users
+Create local group
+Add/remove users to/from group
+Verify group membership
+🔹 Assignment
+Create 2 users & 1 group
+Explain why groups are better than individual permissions
+
+🗓️ DAY 4 – Organizational Units (OU) & Structure Design
+🔹 Theory
+What is Organizational Unit (OU)?
+OU vs folder vs group
+Why OUs are needed
+Department-wise OU design
+OU hierarchy and inheritance
+Delegation of control (concept)
+Best practices in OU design
+Common mistakes in OU design
+🔹 Practical
+Simulate OU using folder structure
+Design OU diagram for company
+Explain inheritance using visuals
+🔹 Assignment
+Design OU structure for 50-employee company
+
+🗓️ DAY 5 – Windows Server & Active Directory Installation
+🔹 Theory
+Windows Server versions
+AD DS role overview
+Domain Controller promotion steps
+Domain naming standards (.local vs .com)
+Static IP importance
+FSMO roles (intro)
+Single DC vs multiple DCs
+🔹 Practical
+AD installation walkthrough (screenshots)
+Domain name planning activity
+Static IP explanation
+🔹 Assignment
+Propose a domain name for a company
+
+🗓️ DAY 6 – User Account Management
+🔹 Theory
+User creation process
+Password complexity rules
+Account lockout policy
+Enable/Disable users
+Password reset
+User lifecycle (join → leave)
+🔹 Practical
+Create user using PowerShell
+Reset password
+Disable and enable user
+Verify user status
+🔹 Assignment
+Write steps to handle new employee onboarding
+
+🗓️ DAY 7 – Group Management & Best Practices
+🔹 Theory
+Purpose of groups
+Security vs Distribution groups
+Group nesting concept
+Group naming standards
+Department-wise group strategy
+Role-based access control (RBAC intro)
+🔹 Practical
+Create multiple groups
+Add users to multiple groups
+Remove users
+Verify group memberships
+🔹 Assignment
+Design group structure for HR & IT teams
+
+🗓️ DAY 8 – Permissions & File Sharing
+🔹 Theory
+What are permissions?
+NTFS permissions types
+Read, Write, Modify, Full Control
+Permission inheritance
+Explicit vs inherited permissions
+Best practices using groups
+Real-world file server example
+🔹 Practical
+Create shared folder
+Assign permissions using group
+Verify permissions
+Remove access and test
+🔹 Assignment
+Explain difference between Read & Modify permission
+
+🗓️ DAY 9 – Group Policy Objects (GPO) – Basics
+🔹 Theory
+What is Group Policy?
+Why GPO is powerful
+User vs Computer policies
+Policy inheritance
+Block inheritance (concept)
+Enforced policy (concept)
+Real-world GPO examples
+🔹 Practical
+GPO flow explanation using diagrams
+Walkthrough of GPO console (screenshots)
+Identify policy types
+🔹 Assignment
+List 5 GPO examples used in companies
+
+🗓️ DAY 10 – Group Policy (Advanced Use Cases)
+🔹 Theory
+Password policies
+USB blocking
+Desktop restrictions
+Control Panel restrictions
+Software restriction policies
+GPO troubleshooting basics
+🔹 Practical
+Case study based policy design
+GPO application flow explanation
+🔹 Assignment
+Design one security GPO policy
+
+🗓️ DAY 11 – Domain Join & User Login Process
+🔹 Theory
+Domain join concept
+Computer account creation
+Local login vs domain login
+Login flow explanation
+Cached credentials
+🔹 Practical
+Domain login screen explanation
+Login troubleshooting scenarios
+🔹 Assignment
+Write steps to join a computer to domain
+
+🗓️ DAY 12 – DNS & Active Directory Integration
+🔹 Theory
+Why DNS is mandatory for AD
+Name resolution process
+Forward & reverse lookup
+Common DNS issues
+Impact of DNS failure
+🔹 Practical
+IP to name resolution example
+DNS flow diagram explanation
+🔹 Assignment
+Explain role of DNS in AD
+
+🗓️ DAY 13 – Authentication & Authorization
+🔹 Theory
+Authentication vs Authorization
+Login process step-by-step
+Kerberos authentication basics
+LDAP role in AD
+Why secure authentication is needed
+🔹 Practical
+Authentication flow diagram
+Login scenario explanation
+🔹 Assignment
+Differentiate authentication & authorization
+
+🗓️ DAY 14 – PowerShell for Active Directory
+🔹 Theory
+Why automation is important
+GUI vs PowerShell comparison
+Introduction to AD cmdlets
+Scripting basics
+🔹 Practical
+User and group commands (local)
+Help and documentation usage
+Basic script execution
+🔹 Assignment
+List 10 PowerShell commands learned
+
+🗓️ DAY 15 – Azure Active Directory (Cloud Identity)
+🔹 Theory
+What is Azure AD?
+Azure AD vs On-prem AD
+Cloud identity concept
+Single Sign-On (SSO)
+Hybrid identity overview
+🔹 Practical
+Azure portal walkthrough
+User/group creation demo (concept)
+🔹 Assignment
+Compare Azure AD and AD DS
+
+🗓️ DAY 16 – Active Directory Security
+🔹 Theory
+Least privilege principle
+Admin account separation
+Password best practices
+Account auditing
+Common AD attacks (high level)
+🔹 Practical
+Security case study discussion
+Identify weak security scenarios
+🔹 Assignment
+List 5 AD security best practices
+
+🗓️ DAY 17 – Backup & Disaster Recovery
+🔹 Theory
+Why backup is critical
+AD database backup concept
+System state backup
+Recovery scenarios
+Business continuity planning
+🔹 Practical
+Recovery process walkthrough (concept)
+🔹 Assignment
+Explain consequences of AD failure
+
+🗓️ DAY 18 – Troubleshooting & Monitoring
+🔹 Theory
+Common login problems
+Permission issues
+DNS related problems
+GPO not applying issues
+Troubleshooting methodology
+🔹 Practical
+Scenario-based problem solving
+Error analysis discussion
+🔹 Assignment
+Solve given AD troubleshooting scenario
+
+🗓️ DAY 19 – Mini Project (Complete AD Design)
+🔹 Project Tasks
+Company requirement analysis
+OU structure design
+User & group planning
+Permission design
+GPO planning
+Security considerations
+🔹 Deliverable
+Project document + presentation
+
+🗓️ DAY 20 – Revision, Interview Prep & Career Guidance
+🔹 Theory
+Full syllabus revision
+Key AD terms
+Real interview questions
+Career roadmap
+🔹 Practical
+Mock interview
+MCQs & scenario questions
+🔹 Assignment
+Final revision notes
+
+FINAL COURSE OUTCOME
+After this course, students will:
+✔ Understand AD from basics to intermediate
+✔ Be ready for system admin roles
+✔ Handle users, groups, permissions & policies
+✔ Confidently attend interviews
+
+If you want next, I can:
+✅ Create Day-wise lab manual
+✅ Prepare PowerShell scripts per practical
+✅ Design Mini-project templates
+✅ Convert this into PPT slides
+Just tell me what you want next 👍
+

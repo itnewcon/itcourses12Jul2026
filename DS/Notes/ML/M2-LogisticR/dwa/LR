@@ -1,0 +1,13 @@
+Project: Student Pass/Fail Prediction Web App
+[ ML + Flask + Bootstrap + Graphs + Metrics ]
+Feature	
+    Multi-input Logistic Regression Model
+    Flask Web App
+    Virtual Environment Setup
+    Accuracy
+    Precision
+    Recall
+    Confusion Matrix
+    Graphs directly shown in UI
+    Bootstrap Styling
+    Input Form: Study Hours + Attendance

@@ -1,0 +1,101 @@
+The goal is to combine multiple models to improve prediction 
+accuracy and stability
+
+
+
+What is Ensemble Learning?
+
+    Ensemble Learning means combining multiple machine learning models to produce a 
+    better final prediction.
+
+    Instead of relying on one model we use many models:
+
+    Example:
+        Model 1 → prediction
+        Model 2 → prediction
+        Model 3 → prediction
+        ----------------------
+        Final Prediction = Combined result
+
+    Advantages:
+        Higher accuracy
+        Reduced overfitting
+        More stable predictions
+
+    Bagging
+    Boosting
+
+
+Boostrap Sampling
+    Bootstrap Sampling
+
+    Bootstrap sampling means randomly selecting samples from the dataset with replacement.
+
+    Example dataset:
+
+    [1,2,3,4,5]
+
+    Bootstrap Sampling:
+    [2,3,3,1,5]
+
+    Notice:
+        Some values repeat
+        Some values may be missing
+
+
+Bagging Concept
+    Bagging:
+        Bootstrap + Aggregating
+    
+    Process:
+        Original Dataset
+
+        Create Multiple Bootstrap Samples
+
+        Train Multile Models
+
+        Combine Predictions
+
+    Example:
+        Dataset
+        Tree1 -> Prediction
+        Tree2 -> Prediction
+        Tree3 -> Prediction
+
+        Majority Voting
+
+    Final prediction = most common result.
+
+
+Random Forest
+    Random Forest is the most popular bagging algorithm.
+    It uses:
+        Many decision trees
+        Random feature selection
+        Bootstrap sampling
+
+
+        Each tree votes
+        ↓
+        Final prediction
+
+
+        Handles large datasets
+        Reduces overfitting
+
+Random Forest Implementation
+    Try this one
+
+Advantages of Bagging
+    Reduces variance
+    Improves stability
+    Handles Noisy data well
+    prevents overfitting
+
+Disadvantage
+    More computation
+    Larger model size
+
+train multiple models on bootstrap samples and combines their predictions to improve
+accuracy and reduce variance.
+

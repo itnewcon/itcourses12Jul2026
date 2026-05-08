@@ -1,0 +1,44 @@
+What is a Virtual Machine, and how is it different from a physical computer?
+What is an Azure Virtual Machine, and why is it used?
+What are the key components required to create a VM in Azure?
+What is the role of a Resource Group in Azure?
+What is a Virtual Network (VNet) and why is it important?
+What is a Public IP address in Azure VM?
+What is RDP and which port does it use?
+What are the different types of disks in Azure VM?
+What is the difference between OS disk and Data disk?
+What are some best practices when creating a VM in Azure?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+VM = virtual computer running in software, unlike physical hardware
+Azure VM = cloud-based virtual server used for hosting apps/services
+OS, size (CPU/RAM), region, resource group, networking
+Resource group = container for managing resources
+VNet = private network in Azure
+Public IP = allows internet access to VM
+RDP = Remote Desktop Protocol, port 3389
+OS disk, Data disk
+OS disk = system, Data disk = storage
+Use strong password, choose correct size, restrict ports, stop VM when not used

@@ -1,0 +1,150 @@
+Playwright with JavaScript
+    Manual Testing Problem
+        Open browser
+        Login
+        Click buttons
+        Verify text
+
+    Automation Testing
+        write script once
+        Tool executes it automatically
+        Faster, accurate, repeatable
+
+    
+        What is Playwright ?
+            Playwright is modern automation testing tool developed by Microsoft
+        
+        Works with Chrome, Firefox, Edge
+            npx playwright test
+
+                playwright.config.js
+                    projects: [
+                            {
+                                name: 'chromium',
+                                use: { ...devices['Desktop Chrome'] },
+                            },
+
+                            {
+                                name: 'firefox',
+                                use: { ...devices['Desktop Firefox'] },
+                            },
+                    ]
+
+        Supports JS, TS, Python, Java
+        It supports cross-browser, cross-platform, and mobile web testing.
+        It provides auto-wait, parallel execution, trace viewer.
+            auto-wait ? page loading - waiting for server to respond
+                        server takes time to respond, so your tests should wait for
+                        the web element to be visible
+                        5 seconds default timeout
+                        10 seconds default timeout
+
+        Pw works directly with browser APIs - faster and more reliable.
+            npx playwright install [ will install all browsers with this command ]
+                                   [ it has a common layer, you are calling apis from this layer]
+                                   [ below this common layer, 
+                                   there is a specific browser driver layer it is called ]
+
+        Very fast and stable [ headless=true [ no UI ]]
+            npx playwright test --headless=false  [ UI ]
+
+        used in real corporate projects
+
+
+Learning Objectives
+    Understand Pw architecture and setup
+    Werite end-to-end test scripts using JS
+    Handle UI elements, waits, and assertions effectively
+    Execute tests in parallel and headless modes
+    Work with POM and test reporting
+    Integrate Pw with CI/CD and Jenkins
+
+
+
+    Why Playwright over Selenium ?
+        Selenium - older, setup slow, more flakiness, needs extra tools
+        Playwright - modern, easy setup, very stable, built-in report
+
+        many companies are shifting from selenium to playwright
+
+    Tools Required
+        Node.js - JS Runtime
+        VS Code - Code editor
+        Playwright - Automation library
+
+        No heavy setup, no headeache
+    
+Create Project Folder 
+    Switch to your project folder
+        PS C:\PlaywrightJS> cd .\Demo-PWJS\prj\
+       
+    Initialize Node Project    
+        PS C:\PlaywrightJS\Demo-PWJS\prj> npm init -y
+
+    Install Playwright
+        PS C:\PlaywrightJS\Demo-PWJS\prj> npm install @playwright/test
+                OR
+                npm init playwright@latest
+                    “Do you want TypeScript?” → No
+                    “Tests folder name?” → tests
+                    “Install browsers?” → Yes
+    Playwright Install Browsers - chrome, firefox, webkit
+        PS C:\PlaywrightJS\Demo-PWJS\prj> npx playwright install
+
+    Run 
+        PS C:\PlaywrightJS\Demo-PWJS\prj> npx playwright test        
+
+    Project Structure
+        prj
+            tests/
+                google.spec.js
+            playwright.config.js   
+            package.json
+        
+            This structure is corporate standard
+
+    Write our First Test Case    
+
+        const { test, expect } = required('@playwright/test');
+
+        test('Open google and verify title', async ({page}) => {
+            await page.goto('https://www.google.com');
+
+            const title = await page.title();
+
+            console.log('Page title is :',  title);
+            await expect(page).toHaveText('Google');
+            
+
+        }  );
+
+        /*
+            test() → creates test case
+            page → browser page
+            goto() -> Open URL
+            expect() -> validation
+        */
+
+        $> npx playwright test
+
+        Playwright open browser, runs test and closes automatically
+
+        > npx playwright show-report
+
+Corporate Syllabus
+    JavaScript basics for testers    
+    Playwright architecture
+    Locators and Selectors
+    Assertions and waits
+    Test Runner and Reports
+    Page object Model
+    API Testing
+    CI/CD integration
+    Project
+
+Career ?
+        Automation Test Engineer
+        Playwright Automation Tester
+        QA Engineer
+        SDET
+    

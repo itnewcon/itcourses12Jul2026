@@ -1,0 +1,70 @@
+1. What is Linux and why is it important in DevOps?
+2. What is the Linux kernel?
+3. What is the difference between Shell and Terminal?
+4. What does the pwd command do?
+5. How do you create and remove a directory in Linux?
+6. What is the root directory in Linux?
+7. What does cd command do?
+8. What is the use of ls -l and ls -a?
+9. Why is Linux preferred over Windows for servers?
+10. Explain the Linux file system structure.
+
+
+PART 2: Interview Questions & Answers (Linux Basics)
+1. What is Linux and why is it important in DevOps?
+
+Answer:
+Linux is an open-source operating system widely used in servers and cloud environments. It is important in DevOps because most cloud platforms, containers, and automation tools run on Linux systems.
+
+2. What is the Linux kernel?
+
+Answer:
+The kernel is the core part of the Linux operating system. It manages system resources like CPU, memory, and hardware communication.
+
+3. What is the difference between Shell and Terminal?
+
+Answer:
+The terminal is a program or interface where users type commands. The shell is the command interpreter that processes and executes those commands.
+
+4. What does the pwd command do?
+
+Answer:
+The pwd (Print Working Directory) command shows the full path of the current directory you are working in.
+
+5. How do you create and remove a directory in Linux?
+
+Answer:
+To create a directory:
+
+mkdir foldername
+
+
+To remove an empty directory:
+
+rmdir foldername
+
+6. What is the root directory in Linux?
+
+Answer:
+The root directory is represented by /. It is the top-level directory in Linux, and all other directories exist inside it.
+
+7. What does cd command do?
+
+Answer:
+The cd (change directory) command is used to move from one directory to another in the Linux file system.
+
+8. What is the use of ls -l and ls -a?
+
+Answer:
+ls -l shows detailed file information like permissions and size.
+ls -a shows all files, including hidden files.
+
+9. Why is Linux preferred over Windows for servers?
+
+Answer:
+Linux is more stable, secure, lightweight, open-source, and better suited for automation and server environments.
+
+10. Explain the Linux file system structure.
+
+Answer:
+Linux uses a hierarchical file system starting from / (root). Important directories include /home for user files, /etc for configuration, /var for logs, /bin for system commands, and /tmp for temporary files.

@@ -1,0 +1,283 @@
+Hybrid Identity ( On Prem AD + Azure AD Integration )
+
+Cloud Platform Microsoft Azure
+Cloud Identity  Microsoft Entra ID
+On-Prem Identity Active Directory
+
+Learning Objective
+    What is Hybrid Identity
+    Why companies use Hybrid
+    What is Azure AD Connect
+    Password Hash Sync
+    Pass-through Authentication
+    Basic Hybrid Setup Flow
+
+Step 1 
+    Company alread has AD server.
+    Now they want Office 365
+    Should they delete old AD ?
+
+    No
+
+    Instead connect both
+
+    This is Hybrid Identity
+
+What is Hybrid Identity ?
+    Hybrid = On-Prem AD + Azure AD connected
+    
+    Users exist in:
+        Local domain
+        Cloud Identity
+
+        Same username
+        Same password
+
+Why Companies Use Hybrid?
+    Already invested in On-Prem AD
+    Need cloud apps (Teams, M365)
+    Want single sign-on
+    Gradual cloud migration
+
+Tool Used – Azure AD Connect
+    Tool name: Azure AD Connect
+    Installed on: Domain-joined server
+
+    purpose:
+        Sync On-Prem AD users -> Azure AD
+
+Hybrid Authentication Methods
+    Password Hash Synchronization (PHS)
+        Password has copied to Azure
+        Most common
+        Simple setup 
+
+        Easy and Reliable
+    
+    Pass-Through Authentication (PTA)
+        Login validated by on-prem server
+        No password stored in cloud
+
+        More control, requires server availability
+
+    Federation (Advanced)
+        Uses ADFS
+        Complex setup
+
+        used in large enterprises
+
+
+Practical
+    Step 1 - Prepare On-Prem AD
+        You must have:
+            Domain Controller running
+            Users created
+            Internet connectivity
+
+    Step 2 - Create Azure Account
+        Login to:
+            portal.azure.com
+
+            Open microsoft entra ID
+    
+    Step 3 - Download Azure AD Connect
+        Search: Azure AD Connect
+        Download Installer
+        Install on domain-joined server
+
+    Step 4 - Run Azure AD Connect Setup
+        Choose:
+            Express Settings
+
+            Login with:
+                Azure Global Admin
+                Domain Admin
+
+    Step 5 -  Sync Happens
+        After Configuration:
+            On-prem users -> Appear in Azure AD
+
+        LAB Test:
+            Go to:
+                Entra ID -> Users
+
+                You will see:
+                    Synced users marked as:
+                        Windows Server AD
+                
+        Password Test   
+            Change password in On-Prem AD
+            Wait for few minutes
+            Try login in Azure portal
+            Same password works
+
+        
+        On-Prem AD = Source of truth
+        Azure AD = Cloud identity copy
+
+        User logins in - Azure Validates - Azure sends request to on-prem agent
+
+
+    Company has 1000 office users 
+    300 remote users
+
+    Hybrid allows:
+        Office login locally
+        Cloud login remotely
+        Single identity everywhere
+
+    
+    Using wrong admin credentials
+    Firewall can block sync
+    DNS misconfiguration
+
+    On-prem control + Cloud flexibility
+
+
+
+
+LAB 0 – Requirements (VERY IMPORTANT)
+
+Before starting, make sure you have:
+
+    Windows Server (Domain Controller installed)
+    Active Directory configured
+    At least 2 domain users created
+    Server has internet access
+    Azure account (Global Admin access)
+    Server joined to domain
+
+
+
+LAB 1 – Verify On-Prem AD
+    Step 1
+        Login to Domain Controller
+
+    Step 2
+    Open:
+        Active Directory Users and Computers
+
+    Step 3
+        Confirm users exist:
+
+    Example:
+        user1
+        user2
+
+    If not, create test users.
+
+LAB 2 – Prepare Azure Side
+    Step 1
+        Login to:
+        portal.azure.com
+
+    Step 2
+        Open:
+        Microsoft Entra ID
+
+    Step 3
+        Verify your custom domain:
+        Default = yourtenant.onmicrosoft.com
+
+        (Optional: Add company domain later)
+
+LAB 3 – Download Azure AD Connect
+    On Domain-joined server:
+    Open browser
+    Search: Azure AD Connect
+    Download installer
+    Save file.
+
+LAB 4 – Install Azure AD Connect
+    Step 1
+        Run installer as Administrator
+
+    Step 2
+        Accept license terms
+
+    Step 3
+        Choose:
+            Express Settings (Beginner)
+
+LAB 5 – Connect Azure Account
+    Installer asks for:
+        Azure Global Administrator credentials
+
+    Enter:
+        Cloud admin email + password
+        Click Next
+
+LAB 6 – Connect On-Prem AD
+
+    Installer asks for:
+        Domain Admin credentials
+
+    Enter:
+        Domain\Administrator
+
+    Click Next
+
+LAB 7 – Configure Sync
+    Express settings will:
+        Enable Password Hash Sync
+        Enable Automatic Sync
+        Select all OUs
+        Click Install
+
+    Wait for installation to finish.
+
+LAB 8 – Verify Synchronization
+    After installation:
+    Go to:
+    Azure Portal → Entra ID → Users
+
+    You will see:
+    Synced users labeled as:
+    “Windows Server AD”
+
+LAB 9 – Test Cloud Login
+    Take one synced user.
+    Open new browser (Incognito)
+
+    Go to:
+        portal.azure.com
+
+    Login using:
+        user1@yourtenant.onmicrosoft.com
+        Password = Same as On-Prem password
+
+    If login successful → Sync working 
+
+LAB 10 – Password Change Test
+    Step 1
+    On Domain Controller:
+    Open AD Users & Computers
+    Change password for user1
+
+    Step 2
+    Wait 2–5 minutes
+
+    Step 3
+    Login again to Azure Portal
+    New password works 
+    That confirms Password Hash Sync working.
+
+LAB 11 – Force Manual Sync
+    On Azure AD Connect Server:
+    Open PowerShell
+    Run:
+        Start-ADSyncSyncCycle -PolicyType Delta
+
+    This forces immediate sync.
+
+LAB 12 – Disable a User Test
+    On Domain Controller:
+    Disable user2
+    Wait few minutes
+    Check Azure:
+        User will show as disabled.
+
+Important Observations
+    On-Prem AD = Source of Authority
+    Changes must be done On-Prem
+    Azure shows synced copy

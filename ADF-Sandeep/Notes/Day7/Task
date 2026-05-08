@@ -1,0 +1,158 @@
+PART 1 — Create Simple Pipeline (from scratch)
+
+    STEP 1 — Open ADF Studio
+        Go to https://portal.azure.com
+        Open your Data Factory
+        Click Launch Studio
+
+    STEP 2 — Go to Author
+
+        Left side → click:
+
+        ✏️ Author
+
+
+    STEP 3 — Create New Pipeline
+        Click + (Plus)
+        Click Pipeline
+        Rename pipeline
+
+        Top → click name
+
+        Simple_Pipeline_Test
+
+
+PART 2 — Add Simple Activity
+
+    We will add Wait Activity (easiest for beginners)
+
+
+    STEP 4 — Add Wait Activity
+        Left side → Activities panel
+        Search:
+
+        Wait
+
+        Drag it to canvas
+
+    STEP 5 — Configure Wait
+
+            Click the activity
+
+        Right side → Settings:
+
+            Wait time → 10 seconds
+
+        🎤 Explain:
+
+            “This pipeline will just wait for 10 seconds and finish”
+
+
+    STEP 6 — Test Pipeline
+
+    Click:
+
+        Debug
+
+    It should show:
+
+        ✔ Running
+        ✔ Succeeded
+
+        Now your pipeline is working
+
+
+PART 3 — Add Trigger to This Pipeline
+
+    STEP 7 — Add Trigger
+
+        Top → click:
+
+        Add Trigger
+
+        Click:
+
+        New/Edit
+
+
+    STEP 8 — Create Trigger
+
+        Click:
+
+        + New
+
+        Fill details:
+        Name → Simple_Trigger
+        Type → Schedule
+
+    STEP 9 — Set Time
+
+        Start time → set 5 minutes from now
+
+
+    STEP 10 — Recurrence
+        Every → 1
+        Unit → Minute
+
+        Click OK
+
+
+    STEP 11 — Confirm
+
+        Click:
+
+        OK
+
+
+    STEP 12 — Publish (VERY IMPORTANT)
+
+        Click:
+
+        Publish All
+
+
+    STEP 13 — Start Trigger
+        Go to ⚙️ Manage
+        Click Triggers
+        Find Simple_Trigger
+        Click Start
+
+    STEP 14 — Check Output
+
+        Go to:
+            Monitor
+
+        You will see:
+
+            ✔ Pipeline started automatically
+            ✔ Status → Running / Success
+
+
+FINAL RESULT
+
+You created:
+    ✔ Pipeline
+    ✔ Activity (Wait)
+    ✔ Trigger
+    ✔ Automated execution
+
+
+SIMPLE UNDERSTANDING
+
+    Pipeline = Work
+    Activity = Task
+    Trigger = Automatic start
+
+
+    REAL-LIFE ANALOGY
+    Pipeline = Machine
+    Activity = Work done by machine
+    Trigger = Timer switch
+
+NEXT STEP
+
+Now you are ready for:
+
+    ✔ Real pipeline (Copy data)
+    ✔ Event-based trigger (file upload)
+    ✔ Mini project (company scenario)

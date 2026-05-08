@@ -1,0 +1,215 @@
+1. What is a print spooler?
+    A. Printer hardware
+    B. Queue manager
+    C. Driver
+    D. Network
+
+2. Default port for RAW printing?
+    A. 80
+    B. 443
+    C. 9100
+    D. 21
+
+3. What does IPP stand for?
+    A. Internet Print Protocol
+    B. Internal Printer Port
+    C. Internet Processing Program
+    D. None
+
+4. Print server is used to:
+    A. Store data
+    B. Manage printers
+    C. Run apps
+    D. Network routing
+
+5. Azure Resource Group is:
+    A. VM
+    B. Storage
+    C. Container
+    D. Network
+
+6. What is TCP/IP used for?
+    A. Printing only
+    B. Networking communication
+    C. Security
+    D. Storage
+
+7. Printer driver is:
+    A. Hardware
+    B. Software
+    C. Cable
+    D. Protocol
+
+8. SNMP is used for:
+    A. Printing
+    B. Monitoring
+    C. Security
+    D. Storage
+
+9. WMI works on:
+    A. Linux
+    B. Windows
+    C. Mac
+    D. Cloud only
+
+10. Virtual printer example?
+    A. HP
+    B. Canon
+    C. Print to PDF
+    D. Epson
+
+
+11. LPR protocol is used for:
+    A. Storage
+    B. Printing
+    C. Backup
+    D. Security
+
+12. Secure print ensures:
+    A. Faster printing
+    B. Safe release
+    C. More color
+    D. Bigger size
+
+13. LDAP is used for:
+    A. Printing
+    B. Authentication
+    C. Monitoring
+    D. Backup
+
+14. Printer queue stores:
+    A. Drivers
+    B. Jobs
+    C. Users
+    D. Logs
+
+15. Cloud printing allows:
+    A. Offline print
+    B. Anywhere print
+    C. Local only
+    D. USB print
+
+16. What is duplex printing?
+    A. One side
+    B. Two sides
+    C. Color
+    D. Scan
+
+17. PrinterLogic is:
+    A. Hardware
+    B. SaaS platform
+    C. OS
+    D. Browser
+
+18. Equitrac is used for:
+    A. Gaming
+    B. Print management
+    C. Coding
+    D. Storage
+
+19. SafeQ is:
+    A. Antivirus
+    B. Print solution
+    C. OS
+    D. Network tool
+
+20. Print logs help in:
+    A. Speed
+    B. Tracking usage
+    C. Storage
+    D. Design
+
+21. SNMP port is:
+    A. 21
+    B. 80
+    C. 161
+    D. 25
+
+22. Print spooler service name:
+    A. spool
+    B. spooler
+    C. Spooler Service
+    D. Print Spooler
+
+23. What happens if spooler stops?
+    A. Print works
+    B. Print fails
+    C. Faster
+    D. No effect
+
+24. Universal Print removes:
+    A. Printer
+    B. Server dependency
+    C. Network
+    D. User
+
+25. Print migration means:
+    A. Delete printer
+    B. Move printer setup
+    C. Restart server
+    D. Add user
+
+26. GPO is used for:
+    A. Security policies
+    B. Printing only
+    C. Storage
+    D. Backup
+
+27. Printer not discovered issue may be due to:
+    A. Color
+    B. Network issue
+    C. Paper
+    D. Ink
+
+28. Azure VM is:
+    A. Physical machine
+    B. Virtual machine
+    C. Printer
+    D. Driver
+
+29. Follow-me printing improves:
+    A. Speed
+    B. Security & flexibility
+    C. Cost only
+    D. Storage
+
+30. Print monitoring helps in:
+    A. Gaming
+    B. Cost & performance tracking
+    C. Coding
+    D. Designing
+
+
+
+1-B
+2-C
+3-A
+4-B
+5-C
+6-B
+7-B
+8-B
+9-B
+10-C
+
+11-B
+12-B
+13-B
+14-B
+15-B
+16-B
+17-B
+18-B
+19-B
+20-B
+
+21-C
+22-D
+23-B
+24-B
+25-B
+26-A
+27-B
+28-B
+29-B
+30-B

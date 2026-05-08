@@ -1,0 +1,82 @@
+NLP - Natural Language Processing
+    it is a field of AI that helps computers understand, read, process, and generate human language
+
+    Human Language -> Computer understanding -> Useful Output
+
+Chatbots    ->  Customer Support bots
+Voice Assistants -> Alexa
+Translation -> English - Hindi
+Sentiment Analysis -> Positive/ Negative reviews
+Spam Detection -> Email Spam Filtering
+
+Raw Text -> Text Cleaning [ playing, played -> play ] -> Tokenization -> Stopword Removal [ is, are, it ]
+Lemmatization / Stemming -> Feature Extraction -> ML Model
+
+Raw text is messy
+    computers need clean text
+
+    Tokenization -> Breaking text into small pieces
+    Tokens can be:
+        words
+        sentences
+        characters
+    
+    Example:    
+        I am learning NLP today
+                   learn
+    ["I", "am", "learning", "NLP", "today"]
+
+from nltk.tokenize import word_tokenize
+
+text = "I am learning NLP today"
+tokens = word_tokenize(text)
+print(tokens)
+
+
+Stopword Removal
+    Common words that don't add meaning
+    is, am, The, a, an, are, was
+
+    I am learning NLP today
+        after processing
+
+    learning NLP today
+
+from nltk.tokenize import word_tokenize
+
+text = "I am learning NLP today"
+tokens = word_tokenize(text)
+print(tokens)
+
+stop_words = set(stopwords.words("english"))
+filtered = [word for word in tokens if word.lower() not in stop_words]
+print(filtered)
+
+
+
+What is Lemmatization?
+
+Converts words to their root dictionary form
+
+running -> run
+
+studies -> study
+
+
+from nltk.stem import WordNetLemmatizer
+lemmatizer = WordNetLemmatizer()
+
+print(lemmatizer.lemmatize("running", pos="v"))  # run
+
+
+
+
+
+Feature	            Stemming	Lemmatization
+Accuracy	        Low	        High
+Speed	            Fast	    Slower
+Uses Dictionary	    No	        Yes
+Example	running →   runn	    running → run
+
+
+

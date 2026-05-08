@@ -1,0 +1,141 @@
+if i want to study student's performance in our college -
+would i need to collect data from every single student, or could i just
+collect data from only just a few ?
+
+??
+
+A sample
+just a few
+
+why ?
+  faster, cheaper, it gives us useful insights if its chosen correctly
+
+
+
+Imagine we want to understand how much time students in our college spend studying per week
+
+Who's our population ?  All students in our college.
+
+Population = All students in college
+
+if we only collect data from this class, who are we studying ? A sample
+
+Let's collect some mini data right now.
+
+
+Study hours                Number of Students
+ < 5 hours                 5
+ 5 - 10 hours              12
+ > 10 hours                3
+
+We recalled what population and sample mean
+why sampling is useful 
+we created mini data set
+
+
+Case Study : Applying Data concepts in real-world
+
+10000 customers all across india, they want to improve how happy
+their customers are ?
+
+conduct a survey of 200 customers ?
+
+    What is your age ?
+    How often do you visit cafe in a week ?
+    Rate your satisfaction ( 1: very poor, 5 = excellent )
+    Which city are you from ?
+    Would you recommend Brew Bliss to others ? (yes/no)
+
+Every sruvey has a population and a sample.
+    - All 10000 customers across india
+
+Who's our sample ?
+    - 200 customers who actually took the survey
+    sample = 200 sruveyed customers
+
+if our sample is biased,
+    - only people from one city
+    - one type of customer
+
+
+
+Sampling Techniques ?
+    the way we choose affects how fair our results are ...
+        - Random Sampling
+        - Stratified Sampling
+        - Cluster Sampling
+        - Systematic Sampling
+
+Scenario 1
+    - They chose customers randomly from all over India - anyone could be picked.
+        random sampling gives everyone fair chance.
+
+
+Scenario 2
+    - They made sure each major city - Mumbai, Delhi, Chennai, Bengaluru had equal
+    representation, like 50 customers from each.
+
+    - it means dividng the population into groups and taking samples from each.
+
+Scenario 3
+    they picked 2 branches - delhi and one in chennai and surveyed everyone in those 
+    branches.
+
+    Cluster sampling, we pick whole groups instead of individuals.
+
+Scenario 4:
+    ask every 10th customer who enters a store.
+    Systematic Sampling - easy to use and fairly random, no ordering.
+
+
+Random ? equal chance
+Stratified ?  divide and sample each
+Cluster ?  divide, whole groups
+Systematic ? nth customer
+
+
+Why do you think companies use samples instead of full population ?
+What could go wrong if the sanple isn't diverse ?
+    biased results, poor decisions, misleading conclusions
+
+Which sampling method do you think Brew Bliss should use and why?
+
+  if accuracy and representation are most important -> Stratified Sampling is best,
+    it includes voices from every major city or segment
+
+  if pseed and simplicity matter more -> Cluster Sampling, Systematic could work...
+
+  if money is not the issue, and time -> Random Sampling, in practice its hard and costly,
+    fair, balanced, and practical.
+
+
+Questions ?
+
+1. What is the population in the Brew Bliss Café case study?
+2. Who represents the sample in this case?
+3. Why do companies like Brew Bliss use a sample instead of studying the whole population?
+4. If Brew Bliss randomly selects 200 customers from across India, what type of sampling is this?
+5. If Brew Bliss divides customers by city and takes 50 from each — say Mumbai, Delhi, Chennai, and Bengaluru — what sampling method is that?
+6. What if Brew Bliss chooses two branches and surveys everyone in those branches?
+7. Suppose Brew Bliss asks every 10th customer who enters the café to take the survey. What sampling method is that?
+8. Which sampling method would be most suitable for Brew Bliss, and why?
+9. What could happen if Brew Bliss only surveyed customers from one city, say Mumbai?
+10. Why is it important for companies like Brew Bliss to understand their sampling method 
+before collecting data?
+
+
+If you were data analyst, what sampling Techniques would give the most
+meaningful insights.
+
+
+
+
+
+
+
+
+
+
+
+
+

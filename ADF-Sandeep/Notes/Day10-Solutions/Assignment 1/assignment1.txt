@@ -1,0 +1,252 @@
+Perfect here is your complete end-to-end step-by-step guide for building this pipeline in Azure Data Factory.
+
+You can follow this anytime from scratch — no assumptions, no missing steps.
+
+FULL WORKFLOW — START TO END
+
+
+
+PART 1 — CREATE DATA FACTORY
+    Step 1 — Open Portal
+        Go to:
+        Microsoft Azure Portal
+
+    Step 2 — Create Data Factory
+            * Click Create Resource
+            * Search: Data Factory
+            * Click Create
+
+        Fill:
+
+            * Subscription → your account
+            * Resource Group → create/select (e.g., `ADF-RG`)
+            * Name → `my-data-factory`
+            * Region → any (e.g., East US)
+
+            Click Review + Create → Create
+
+
+
+    Step 3 — Open ADF Studio
+        After deployment:
+            Click Launch Studio
+
+
+
+PART 2 — CREATE STORAGE ACCOUNT
+
+    Step 4 — Create Storage
+        In Azure Portal:
+        * Click Create Resource
+        * Search: Storage Account
+
+        Fill:
+        * Name → `mystvishalstorage` (unique)
+        * Region → same as ADF
+        * Performance → Standard
+
+        Click Create
+
+    Step 5 — Create Containers
+        Go to Storage:
+            Data storage → Containers
+
+        Create:
+            #Container 1:
+                inputfiles
+
+            #Container 2:
+                outputfiles
+
+
+    Step 6 — Upload Files
+        Upload inside `inputfiles`:
+            * sales.csv
+            * sales2.csv
+
+
+
+PART 3 — CREATE LINKED SERVICE
+
+    Step 7 — Go to ADF
+        ADF Studio → Manage (⚙️) → Linked Services → + New
+
+
+    Step 8 — Configure
+        * Type → Azure Blob Storage
+        * Name → `LS_BlobStorage`
+        * Auth → Account Key
+        * Select storage → `mystvishalstorage`
+
+        Click Test Connection → Create
+
+
+
+PART 4 — CREATE DATASET (SOURCE)
+
+    Step 9 — Create Dataset
+        Author → + → Dataset
+
+    Choose:
+        Azure Blob → Delimited Text
+
+
+
+    Step 10 — Fill Details
+
+        * Name → `Dynamic_Dataset`
+        * Linked Service → `LS_BlobStorage`
+        * Container → `inputfiles`
+        * Directory → EMPTY
+        * File → EMPTY 
+
+        Click Create
+
+
+
+    Step 11 — Add Parameter
+        Go to Parameters tab
+            Name: fileName
+            Type: String
+
+
+
+
+    Step 12 — Use Parameter
+
+    Go to Connection tab → File name → Add dynamic content
+        @dataset().fileName
+
+
+
+
+PART 5 — CREATE PIPELINE
+    Step 13 — Create Pipeline
+        Author → + → Pipeline
+
+        Name:
+            Assignment_Dynamic_File
+
+
+    Step 14 — Add Pipeline Parameter
+
+        Click empty canvas → Parameters:
+            Name: fileName
+            Type: String
+            Default: sales.csv
+
+
+
+PART 6 — ADD COPY ACTIVITY
+
+    Step 15 — Drag Activity
+        Left panel → Activities → Move & Transform → Copy data
+        Drag to canvas
+        Rename:
+            Copy_File
+
+
+
+
+PART 7 — CONFIGURE SOURCE
+
+    Step 16 — Source Setup
+        Click Copy_File → Source tab
+
+        * Dataset → `Dynamic_Dataset`
+
+
+
+Step 17 — Map Parameter
+
+    In dataset parameter:
+        @pipeline().parameters.fileName
+
+
+
+
+PART 8 — CONFIGURE SINK
+
+    Step 18 — Create Sink Dataset
+        Sink tab → + New
+
+        Choose:
+            Azure Blob → Delimited Text
+
+        Fill:
+            * Name → `Output_Dataset`
+            * Linked Service → `LS_BlobStorage`
+            * Container → `outputfiles`
+            * File name → `output.csv`
+
+        Click Create
+            Ignore schema error (normal)
+            Choose schema: NONE
+
+
+
+PART 9 — RUN PIPELINE
+
+    Step 19 — Debug Run
+    Click Debug
+
+    Enter:
+        sales.csv
+
+
+
+
+Step 20 — Test Again
+
+    Run again:
+        sales2.csv
+
+
+
+
+PART 10 — VERIFY OUTPUT
+
+    Step 21 — Check File
+        Go to:
+            Storage → `outputfiles`
+
+        You will see:
+            output.csv
+
+        Open / Download → verify data
+
+
+
+# FINAL RESULT
+    ✔ One pipeline
+    ✔ Multiple files processed
+    ✔ No code changes needed
+
+
+
+KEY CONCEPTS YOU USED
+    * Linked Service → connection
+    * Dataset → structure
+    * Pipeline → workflow
+    * Parameter → dynamic input
+    * Copy Activity → data movement
+
+
+YOU CAN NOW REPEAT THIS ANYTIME
+    Just follow:
+        Storage → Dataset → Pipeline → Parameter → Copy → Debug
+
+
+
+If you want next
+
+    Say:
+        “next level”
+
+        I’ll teach:
+
+        Date-based files (`sales_YYYYMMDD.csv`)
+        Multiple files (ForEach loop)
+        Real project scenario
+
+        You’ve just done a real Data Engineering task

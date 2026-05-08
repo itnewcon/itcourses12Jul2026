@@ -1,0 +1,76 @@
+Sets
+   unordered
+   contains unique elements only
+   written using { }
+
+   it is like it removes duplicates automatically.
+
+
+Creating a set
+    numbers = {1,2,3,4,5}
+    print(numbers)
+
+
+    numbers = {1,2,2,2,2,3,4,5}
+    print(numbers)
+   
+Creating a set from a list
+    my_list = [ 10, 20, 30, 40, 50]
+    my_set = set(my_list)
+
+    print(my_set)
+
+    Very useful for duplicate removal.
+
+
+Adding elements
+    fruits = {"apple", "banana"}
+    fruits.add("orange")
+
+    print(fruits)
+
+Add multiple elements
+    fruits.update(["mango", "grapes"])
+    print(fruits)    
+
+Removing elements
+    fruits.remove("banana")
+    print(fruits)   
+
+Safe removal
+    fruits.discard("pineapple")  # no error
+    print(fruits)  
+
+Checking membership
+    print("apple" in fruits)
+    print("kiwi" in fruits)       
+
+Union (combine)
+    A = {1, 2, 3}
+    B = {3, 4, 5}
+
+    print(A | B)    
+
+Intersection (common)
+    print(A & B)
+
+    Result:
+    {3}
+
+Difference (A - B)
+    print(A - B)
+
+    Result:
+        {1, 2}
+
+Symmetric Difference
+    print(A ^ B)
+    Result:
+        {1, 2, 4, 5}
+
+Printing all fruits in fruits sets
+    fruits = {"apple", "banana"}
+    for x in fruits:
+        print(x)
+
+    Order is not guaranteed.

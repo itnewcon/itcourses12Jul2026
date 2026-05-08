@@ -1,0 +1,152 @@
+Practical Project 2 – Customer Orders Analysis (AWS)
+Problem Statement
+
+“An e-commerce company wants to analyze customer orders to understand:
+
+Total sales per category
+Top-selling products
+Region-wise performance”
+
+Dataset
+Step 1: Create File (on your PC)
+
+Open Notepad → save as orders.csv
+
+OrderID,Product,Category,Amount,Region
+1,Laptop,Electronics,50000,North
+2,Mobile,Electronics,30000,South
+3,Shirt,Clothing,2000,West
+4,Laptop,Electronics,60000,North
+5,Shoes,Clothing,3000,East
+6,Tablet,Electronics,20000,South
+7,Shirt,Clothing,2500,West
+8,Mobile,Electronics,35000,South
+9,Shoes,Clothing,4000,East
+10,Laptop,Electronics,70000,North
+STEP-BY-STEP AWS EXECUTION
+Step 2: Login + Region
+Login to AWS
+Select region: us-east-1
+
+Step 3: Create S3 Bucket
+Go to S3
+Click Create bucket
+
+Fill:
+
+Name → orders-demo-<yourname>
+Region → us-east-1
+
+Click Create
+
+Step 4: Upload Dataset
+Open bucket
+Click Upload
+Select orders.csv
+Upload
+Step 5: Create Key Pair
+Go to EC2 → Key Pairs
+Click Create key pair
+Name → orders-key
+Format → .pem
+
+Download it
+
+Step 6: Create EMR Cluster
+Go to EMR
+Click Create cluster → Quick create
+
+Fill:
+
+Name → orders-cluster
+Apps → Spark + Hadoop
+Key pair → orders-key
+
+Click Create
+
+Wait until status = Waiting
+
+Step 7: Connect to EMR
+Open terminal
+chmod 400 orders-key.pem
+ssh -i "orders-key.pem" hadoop@<MASTER_PUBLIC_DNS>
+Step 8: Start Spark
+pyspark
+Step 9: Load Data from S3
+from pyspark.sql import SparkSession
+
+spark = SparkSession.builder.appName("OrdersAnalysis").getOrCreate()
+
+df = spark.read.csv("s3://orders-demo-<yourname>/orders.csv", header=True, inferSchema=True)
+
+df.show()
+Step 10: Data Analysis (Core Logic)
+1. Total Sales per Category
+df.groupBy("Category").sum("Amount").show()
+2. Top-Selling Products
+df.groupBy("Product").sum("Amount") \
+  .orderBy("sum(Amount)", ascending=False) \
+  .show()
+3. Region-wise Sales
+df.groupBy("Region").sum("Amount").show()
+Step 11: Save Results to S3
+df.groupBy("Category").sum("Amount") \
+.write.csv("s3://orders-demo-<yourname>/output/category/", header=True)
+
+df.groupBy("Product").sum("Amount") \
+.write.csv("s3://orders-demo-<yourname>/output/product/", header=True)
+
+df.groupBy("Region").sum("Amount") \
+.write.csv("s3://orders-demo-<yourname>/output/region/", header=True)
+Step 12: Verify Output
+
+Go to S3 bucket:
+
+output/category/
+output/product/
+output/region/
+
+Step 13: Download Output
+Click files → Download
+Step 14: Visualization
+
+Open in:
+
+Excel OR
+Microsoft Power BI
+Create Dashboard:
+Charts
+Bar chart → Category vs Sales
+Pie chart → Region distribution
+Bar chart → Top products
+Step 15: Terminate Cluster
+
+EMR → Select cluster → Terminate
+
+Avoid charges
+
+Final Output
+
+You should have:
+
+Cloud dataset (S3)
+Spark processing
+Output files
+Dashboard
+
+Interview Explanation (VERY IMPORTANT)
+
+Say this:
+
+“I built a customer order analytics pipeline using AWS S3 and EMR (Spark), where I analyzed category-wise, product-wise, and region-wise sales, and visualized the results using Power BI.”
+
+Upgrade (Optional Advanced)
+
+If you want to impress interviewer:
+
+Add:
+
+# Top 2 products only
+df.groupBy("Product").sum("Amount") \
+.orderBy("sum(Amount)", ascending=False) \
+.limit(2).show()

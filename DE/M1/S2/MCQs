@@ -1,0 +1,153 @@
+Q1
+Which type of data is organized in rows and columns?
+    A. Unstructured
+    B. Semi-structured
+    C. Structured
+    D. Raw
+
+Q2
+Which of the following is an example of semi-structured data?
+    A. Excel sheet
+    B. JSON file
+    C. Image
+    D. Video
+
+Q3
+Which type of data includes images, videos, and emails?
+    A. Structured
+    B. Semi-structured
+    C. Unstructured
+    D. Tabular
+
+Q4
+CSV stands for:
+    A. Column Structured Values
+    B. Comma Separated Values
+    C. Common Storage Value
+    D. Compressed Standard Value
+
+Q5
+Which format stores data in key-value pairs?
+    A. CSV
+    B. JSON
+    C. Parquet
+    D. ORC
+
+Q6
+Which format is best for big data analytics?
+    A. CSV
+    B. JSON
+    C. Parquet
+    D. TXT
+
+Q7
+Which of the following is a column-based storage format?
+    A. CSV
+    B. JSON
+    C. Parquet
+    D. TXT
+
+Q8
+Avro format is mainly used in:
+    A. Image processing
+    B. Streaming systems
+    C. Gaming
+    D. UI design
+
+Q9
+What is schema?
+    A. Data value
+    B. Data format
+    C. Structure of data
+    D. File name
+
+Q10
+Schema evolution means:
+    A. Deleting schema
+    B. Changing structure of data over time
+    C. Compressing data
+    D. Sorting data
+
+Q11
+Which format supports schema evolution?
+    A. CSV
+    B. Avro
+    C. TXT
+    D. Excel
+
+Q12
+Compression is used to:
+    A. Increase data size
+    B. Reduce data size
+    C. Delete data
+    D. Duplicate data
+
+Q13
+Partitioning helps in:
+    A. Slower queries
+    B. Faster queries
+    C. Data deletion
+    D. Data duplication
+
+Q14
+Which is an example of partitioning?
+    A. One big file
+    B. Splitting data by year/month
+    C. Deleting rows
+    D. Sorting columns
+
+Q15
+Which format is easiest to read for beginners?
+    A. Parquet
+    B. Avro
+    C. CSV
+    D. ORC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ANSWERS (ALL TOGETHER)
+
+1 → C
+2 → B
+3 → C
+4 → B
+5 → B
+6 → C
+7 → C
+8 → B
+9 → C
+10 → B
+11 → B
+12 → B
+13 → B
+14 → B
+15 → C

@@ -1,0 +1,58 @@
+1. What is DevOps?
+
+Answer:
+DevOps is a combination of development and operations practices that focuses on collaboration, automation, and continuous delivery to build, test, and deploy applications faster and more reliably.
+
+2. Why was DevOps introduced?
+
+Answer:
+DevOps was introduced to solve problems like slow releases, deployment failures, and communication gaps between development and operations teams in traditional software development.
+
+3. Is DevOps a tool or a technology?
+
+Answer:
+DevOps is not a tool or a technology. It is a culture supported by tools and practices that help teams work together efficiently.
+
+4. What are the key benefits of DevOps?
+
+Answer:
+
+Faster application delivery
+
+Reduced deployment failures
+
+Better collaboration
+
+Automation of repetitive tasks
+
+Improved system stability
+
+5. Explain the DevOps lifecycle.
+
+Answer:
+The DevOps lifecycle includes continuous stages such as Plan, Code, Build, Test, Release, Deploy, Operate, and Monitor, forming a continuous loop for faster and reliable delivery.
+
+6. What problems exist in the traditional SDLC model?
+
+Answer:
+Traditional SDLC has siloed teams, manual deployments, slow feedback, blame culture, and frequent production issues.
+
+7. What is the role of a DevOps Engineer?
+
+Answer:
+A DevOps Engineer automates build and deployment processes, manages cloud infrastructure, monitors applications, and ensures smooth collaboration between development and operations teams.
+
+8. What is CI/CD in DevOps?
+
+Answer:
+CI/CD stands for Continuous Integration and Continuous Deployment, where code changes are automatically built, tested, and deployed to production.
+
+9. Why is monitoring important in DevOps?
+
+Answer:
+Monitoring helps detect issues early, track application performance, and ensure system reliability in production environments.
+
+10. Can DevOps work without cloud computing?
+
+Answer:
+Yes, DevOps can work without cloud, but cloud platforms make DevOps faster, scalable, and cost-effective.

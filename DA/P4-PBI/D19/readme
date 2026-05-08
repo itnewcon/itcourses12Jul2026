@@ -1,0 +1,99 @@
+Power BI Service
+
+    Till now we created dashboards in PowerBI Desktop
+
+    But in companies, dashboards must be shared online, so managers can see them.
+
+Today we will:
+    Publish dashboard to cloud
+    Access dashboard from browser
+    Share dashboard with others
+
+
+What is Power BI Service
+    Power BI Desktop → Create Dashboard
+    Power BI Service → Share Dashboard Online
+
+    Runs in Browser
+    Cloud Based
+    Used for Team Sharing
+
+Before starting,
+    we need,
+        Power BI Desktop Installed
+        Dashboard Already Created
+        Microsoft Account (Gmail / Outlook works)
+
+
+STEP 1 — Save Your Dashboard (Desktop)
+    open powerBI desktop
+        File -> Save As
+        sales.pbix
+
+STEP 2 — Sign In to Power BI Desktop
+    Top Right → Click Sign In
+        Email
+        Password
+
+    Now Desktop connected to cloud
+
+STEP 3 — Publish Dashboard - This is MAIN STEP
+    Click: Home -> Publish
+    Select Workspace: My Workspace
+    Click -> Select -> publish
+    Message Shows: Published Successfully
+
+STEP 4 — Open Power BI Service (Browser)
+    Open Browser -> Go to:
+        app.powerbi.com
+        Login with same email
+
+STEP 5 — Find Your Dashboard
+    Left menu -> Click:
+        My Workspace
+        Datasets
+        Reports
+
+        Open your report
+
+STEP 6 — Test Online Dashboard
+    Try:
+        Click slicer
+        Hover charts
+        Change filters
+
+    Everything should work same as desktop        
+
+STEP 7 — Share Dashboard
+    Click -> Share Button Top right
+    Enter Email -> Send
+
+Real Company
+    Company Flow:
+        Analyst -> Builds Dashboard
+            -> Publishes Online
+            -> Manger -> Opens Dashboard -> Makes Decision
+
+Desktop = Build
+Service = Share
+Mobile = View
+
+Practice Assignment
+    Task 1
+        Publish Dashboard to My Workspace
+
+    Task 2
+        Login to Browser → Open Dashboard
+
+    Task 3
+        Share Dashboard with Friend / Second Email
+
+
+Summary:
+    Power BI Desktop is where we build dashboards.
+    Power BI Service is where business uses dashboards
+
+    Today you learned how real dashboards reach decision makers.
+    From today, you are not just making reports — you are delivering business insights.
+
+

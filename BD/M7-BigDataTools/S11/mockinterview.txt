@@ -1,0 +1,86 @@
+Tell me about yourself
+    I have recently completed training in Big Data technologies where i worked
+    extensively with Apache Spark, AWS services like S3 and EMR, and SQL.
+
+    I have built end-to-end projects like a Netflix data analysis pipeline where
+    i uploaded data to cloud storage, processed it using Spark, and visualized results
+    using Power BI
+
+    I am particularly interested in DE roles where i can build scalable data pipelines.
+
+
+What is Big Data ?
+    Big Data refers to large volumes of structured and unstructured data 
+    that cannot be processed using traditional tools. 
+    It is characterized by Volume, Velocity, and Variety.
+
+
+Difference Hadoop vs Spark ?
+    Hadoop is disk-based and mainly used for batch processing, 
+    whereas Spark is in-memory   and much faster, supporting real-time and iterative processing.
+
+What is S3 ?
+    Amazon S3 is a scalable object storage service used to store large datasets, 
+    logs, and processed outputs in the cloud.
+
+What is EMR ?
+    EMR (Elastic MapReduce) is a managed cluster service in AWS used to run 
+    big data frameworks like Hadoop and Spark.
+
+
+
+Project:
+    I worked on a Netflix data analysis project where I uploaded dataset to S3,
+    processed it using Spark on EMR, performed aggregations like genre popularity and year-wise growth, and stored results back to S3. 
+    Finally, I visualized insights using Power BI.                
+
+What is DF in Spark ?
+    A DataFrame is a distributed collection of data organized in rows 
+    and columns, similar to a table in SQL.    
+
+
+What is groupBy in Spark?
+    It is used to group data based on a column and perform aggregations like count, sum, or average.
+
+What is the difference between transformation and action?
+    Transformation → Lazy (e.g., select, filter)
+    Action → Executes (e.g., show, count)        
+
+What is lazy evaluation ?
+    Spark delays execution until an action is called, optimizing the execution plan    
+
+
+If your data is 1TB, can you process it on your laptop ?
+No, we use distributed systems like Spark on cloud clusters such as EMR.
+
+optimize spark job ?
+    Use caching
+    Avoid unnecessary shuffles
+    Use proper partitioning
+
+What happens if EMR cluster fails?    
+    We can restart cluster, check logs in CloudWatch/S3, and debug errors.
+
+
+HR Round
+
+    Why should we hire you ?
+    I have hands-on experience in Spark, AWS, and building real-world projects. 
+    I am eager to learn and contribute to building scalable data pipelines.
+
+
+    What are your strengths?
+        Quick learner
+        Strong problem-solving
+        Hands-on project experience
+
+    I can design and implement end-to-end data pipelines using AWS and Spark
+
+
+
+
+
+
+
+
+

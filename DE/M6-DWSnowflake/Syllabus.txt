@@ -1,0 +1,26 @@
+MODULE 6: Data Warehousing & Snowflake
+    Sessions: 5
+        Session 28: Data Warehousing Concepts
+            OLAP systems
+            Fact/dimension modeling
+            SCD types
+
+        Session 29: Snowflake Architecture
+            Virtual warehouses
+            Storage & compute separation
+            Micro-partitions
+
+        Session 30: Snowflake SQL (Snow Query)
+            Snowflake SQL syntax
+            Time travel queries
+            Zero-copy cloning
+
+        Session 31: Snowflake Performance Optimization
+            Query profiling
+            Warehouse sizing
+            Cost optimization
+
+        Session 32: Snowflake Case Study
+            Load data
+            Transform
+            Optimize queries

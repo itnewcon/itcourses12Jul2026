@@ -1,0 +1,233 @@
+Active Directory Troubleshooting
+
+No company runs Active Directory without problems
+What matters is how fast you identify and fix issues.
+
+Today we will learn real AD issues that admins face daily.
+
+Learning Objectives:
+    Identify common AD problems
+    Use Troubleshooting commands
+    Fix login, GPO, DNS, replication issues
+    Think like a system admistrator
+
+AD issues are usually caused by DNS, permissions, replication, or GPO
+IF AD breaks - check DNS first
+
+ISSUE 1: USER CANNOT LOGIN TO DOMAIN
+    The user name or password is incorrect
+
+    Checklist
+        1. Check account status
+           Open Active Directory Users and Computers
+              is user disabled ?
+              is account locked ?
+        2. Unlock Account
+              RC user -> Properties -> Account
+              Uncheck Account is locked out
+        3. Reset Passwords
+              RC user -> reset password
+
+            
+
+ISSUE 2: Computer not joining Domain
+    Domain not found - root cause : DNS misconfiguration
+
+    Fix:
+        On Clinet Machine:
+            Control Panel -> Network -> Adapter Settings
+
+        Set DNS to:
+            Domain Controller IP
+
+        Restart and retry domain join
+        Never use public DNS like 8.8.8.8 for domain join.
+
+
+A Domain Controller (DC) is a Windows Server
+    Runs Active Directory Domain Services (AD DS)
+    Stores user accounts
+    Authenticates computers and users
+    Runs DNS service for the domain
+
+    Active Directory cannot work without DNS
+
+    DNS = Name to IP translation
+
+    company.local → 192.168.1.10
+
+
+In Active Directory:
+    DNS helps computers find the Domain Controller
+    DNS helps logins work
+    DNS helps Group Policy work
+
+
+When a client computer tries to join a domain:
+    It asks DNS:
+        “Where is my Domain Controller?”
+
+    If DNS points to:
+        8.8.8.8
+        1.1.1.1
+
+        DNS replies:
+
+        “I don’t know that domain.”
+
+    Domain not found
+
+
+Start from the server.
+    On windows server:
+        Install AD DS role
+        Promote server to Domain Controller
+        Create a domain
+            company.local [ installs DNS Server role ]
+
+        Confirm Server has a static IP Address
+
+        On the server:  
+            Open Network Settings
+            Assign static IP
+                IP Address: 192.168.1.10
+                Subnet:     255.255.255.0
+                Gateway:    192.168.1.1
+                DNS:        192.168.1.10 
+
+            Server uses itself as DNS
+
+        Verify DNS Is Working on Server
+            On the server: nslookup company.local
+                If it returns the server IP → DNS is OK
+
+        Verify AD is Ready to Accept Clients
+            Now the client machine (Windows 10 / 11)
+
+            Common Beginner Mistake: DNS set to : 8.8.8.8 [ will never work in AD ]
+            What must be done on the client ?
+                Set DNS to Domain Controller IP
+                On the client computer:
+                    Control Panel
+                    → Network and Internet
+                    → Network and Sharing Center
+                    → Change adapter settings
+
+                    Right-click Ethernet / Wi-Fi
+                    Click Properties
+                    Double-click IPv4
+
+                    Preferred DNS: 192.168.1.10   (Domain Controller IP)
+                    Alternate DNS: (leave empty)
+
+                Click OK
+
+            Restart Client Computer
+                Why?
+                    Refreshes DNS cache
+                    Applies network settings
+
+
+                Test DNS Before Domain Join ?
+                    On client:
+                        nslookup company.local
+                            if it resolves -> DNS is working
+                            if not -> domain join will fail
+                        
+            Join the Domain
+                    Right-click This PC
+                    Click Properties
+                    Click Advanced system settings
+                    Click Computer Name tab
+                    Click Change
+                    Select Domain
+                        Enter:
+                            company.local
+                    Enter Domain Admin credentials
+                    Restart when prompted        
+            Computer is now joined to the domain
+
+    What Happens During Domain Join
+        Client asks DNS:
+            “Where is the Domain Controller?”
+            DNS responds with DC IP
+            Client contacts DC
+            DC authenticates the request
+            Computer account is created in AD
+            Trust relationship is established
+
+    Active Directory works ONLY when the client uses the Domain Controller as its DNS server.
+
+
+1. What is the main role of Active Directory?
+
+A. Store files for users
+B. Manage users, computers, and authentication
+C. Provide internet access
+D. Replace Windows operating system
+
+2. What is a Domain Controller (DC)?
+
+A. A client computer
+B. A router
+C. A server that runs Active Directory
+D. A public DNS server
+
+3. Which service is REQUIRED for Active Directory to work properly?
+
+A. DHCP
+B. FTP
+C. DNS
+D. HTTP
+
+4. Why does a computer fail to join a domain when DNS is misconfigured?
+
+A. The computer is too slow
+B. The domain controller is offline
+C. The client cannot find the domain controller
+D. The user password is wrong
+
+5. What DNS server should a domain-joined client use?
+
+A. 8.8.8.8
+B. 1.1.1.1
+C. ISP DNS
+D. Domain Controller IP address
+
+6. Where do you configure DNS settings on a client machine?
+
+A. BIOS
+B. Control Panel → Network Adapter → IPv4
+C. Active Directory Users and Computers
+D. Task Manager
+
+7. Why should a Domain Controller have a static IP address?
+
+A. To improve internet speed
+B. To prevent DNS records from breaking
+C. To reduce RAM usage
+D. To allow Wi-Fi connections
+
+8. Which command can be used to test DNS name resolution?
+
+A. ping
+B. tracert
+C. nslookup
+D. netstat
+
+9. What happens first when a client tries to join a domain?
+
+A. User logs in
+B. Client contacts public DNS
+C. Client asks DNS to locate the Domain Controller
+D. Group Policy is applied
+
+10. Which of the following is a common beginner mistake when joining a domain?
+
+A. Restarting the computer
+B. Using the Domain Controller as DNS
+C. Using public DNS like 8.8.8.8
+D. Using domain admin credentials
+
+
+

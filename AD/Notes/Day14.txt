@@ -1,0 +1,98 @@
+PowerShell for ActiveDirectory
+
+Administrative automation tool used widely in Microsoft Windows and Active Directory environments.
+
+Learning Objectives
+    Understand PowerShell is
+    Understand why admins use PowerShell instead of only GUI
+    Learn basic PowerShell commands for AD work
+    Understand command structure
+    Run basic safe commands
+
+
+if we have to create 500 users, we don't create manually, we use PowerShell
+
+
+What is PowerShell ?
+    Power SHell = Command Line + Automation Tool
+
+    Used to:
+        Manage users
+        Manage groups
+        Automate admin tasks
+        Get system info
+
+    if you create 50 users manually takes hours.
+    with powershell takes 2 minutes
+
+Why PowerShell is important in AD
+    Faster
+    Automation possible
+    Bulk Operations
+    Remote management
+    Real admin skill
+
+PowerShell Command structure
+    Verb-Noun
+
+    Get-User   Get ? fetch information    
+    New-User   New ? Create something
+    Remove-User
+    Set-User
+
+
+Practical 1 - Open Powershell
+    Click Start Menu
+        PowerShell
+
+
+    Windows PowerShell
+
+Practical 2 - Check PowerShell Version
+    $PSVersionTable   [ shows powershell details ]
+
+Practical 3 - Get Help
+    Get-Help Get-Process  [ Shows Command Help ]
+
+Practical 4 - See Running Processes
+    Get-Process   [ Shows system running apps ]
+
+Practical 5 - Find commands 
+    Get-Command *user*     [ Shows user related commands available ]
+
+
+Practical 6 - See Local Users
+    Get-LocalUser       [ Shows local users list ]
+
+Practical 7 - See Local Groups
+    Get-LocalGroup
+
+Practical 8 - Check Current Logged User
+    whoami
+
+Why companies prefer PowerShell?
+
+Can we manage AD fully using PowerShell?
+
+
+
+Assignment 1
+    Run:
+        Get-Command *process*
+        Write 3 commands you see.
+
+Assignment 2
+    Run:
+        Get-Help Get-Service
+        Explain what it shows.
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,102 @@
+Data Cleaning & Preparation
+
+Learning Objectives:
+    Understand why data cleaning is required
+    Identify common data quality issues
+    Clean messy data using Excel tools
+    Prepare data for analysis and visualization
+
+    Before analysis, before charts, before dashboards — data must be clean
+
+    In real companies, 70% of analyst time goes into cleaning data.
+    Dirty data gives wrong insights and wrong decisions
+
+Common Data Problems
+    Missing values
+    Extra spaces
+    Inconsistent text
+    Wrong data types
+    Duplicate records
+
+    Gargbage in -> Garbage out
+
+Messy Dataset
+    raw_expense_data    
+
+    | Date       | Category      | Amount        | Payment Mode |
+    | ---------- | ------------- | ------------- | ------------ |
+    | 01-01-2024 | rent          | 12000         | cash         |
+    | 03-01-24   | Groceries     | 4500          | Cash         |
+    | 05/01/2024 | Electricity   | 1800          | online       |
+    | 06-01-24   | Internet      |               | Online       |
+    | 08-01-2024 | Mobile bill   | 800           | UPI          |
+    | 10-01-24   | Transport     | 2500          | cash         |
+    | 12/01/2024 | Entertainment | 3000          | CARD         |
+    | 12/01/2024 | Entertainment | 3000          | CARD         |
+    | 15-01-24   | Medical       | 1500          | Cash         |
+    | 18-01-2024 | Dining out    | 2200          | Card         |
+    | 20-01-2024 | shopping      | four thousand | UPI          |
+
+
+Step-By-Step Data Cleaning
+    Step 1 - Fix Date Format
+        Multiple date formats
+
+        Solution:
+            1. Select Date column
+            2. Format Cells -> Date -> Standard format
+        
+        Dates must be in one format for trend analysis
+
+
+    Step 2 - Fix Text Case and Spacing
+        Problems:
+            rent vs Rent
+            Extra spaces
+
+        Solution:
+            use formulas:
+                = TRIM(PROPER(B2))
+                Apply to Category column
+
+    Step 3 - Clean Payment Mode
+        Problem:
+            cash, Cash, CARD, online
+
+        Solution:
+            =UPPER(TRIM(D2))
+
+    Step 4 - Handle Missing Values
+        Problem:
+            Internet amount missing 
+        
+        Solution:   Enter correct value ( 1500)
+                    Replace with average
+                    =average(C2:C12)
+
+        Never ignore missing data
+
+    Step 5 - Fix Wrong Data Types
+        Problem:
+            four thousand instead of 4000
+        
+        Solution:
+            Manually correct to 4000
+            Ensure column is numeric
+
+
+    Step 6 - Remove Duplicates
+        Problem:
+            Duplicate Entertainment entry
+
+        Solution:   
+            Select Full Table
+            Data -> Remove Duplicates
+
+    Step 7 - Validate Clean Data
+        No blanks
+        Consistent text
+        Numeric amounts
+        Correct dates
+
+    

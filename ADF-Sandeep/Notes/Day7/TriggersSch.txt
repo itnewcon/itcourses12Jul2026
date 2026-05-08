@@ -1,0 +1,166 @@
+Triggers and Scheduling
+
+We learned how to:
+    Build pipelines
+    Add logic (if, foreach, variables)
+
+    But we had to click Debug manually to run pipelines
+
+Today we will learn how t orun pipelines automatically.
+
+What is Trigger
+Types of Triggers
+Manual vs Automated execution
+Shedule Trigger
+
+Part 1 - What is Trigger ?
+    Trigger = Auto-start button for pipeline
+
+    Witout Trigger: click "Debug" => pipeline runs
+
+    With Trigger:
+        pipeline runs automatically
+
+    Every day at 10 AM run pipeline automatically.
+
+Part 2 - Types of Triggers
+    There are 3 types:
+        1. Shedule Trigger
+            Runs pipeline at fixed time
+
+            Example: 
+                Daily at 10 AM
+                Every hour
+                Weekly
+
+        2. Tumbling Window Trigger
+            Runs pipeline for fixed time interval
+            Every 1 hour process data
+            Every 1 day process logs
+
+            Used for continuous data processing
+
+        3. Event-Based Trigger
+            Runs when event happens
+            Example:
+                File uploaded -> run pipeline
+                Data arrives -> start processing
+
+Part 3 - Manual vs AUtomated
+    Manual   - click debug
+    Automated - Trigger runs pipeline
+
+
+
+Part 4 - Hands-On
+    We will create:
+        Daily trigger
+        Pipeline runs automatically
+
+    
+    Open pipeline
+        1. Go to ADF Studio
+        2. Click Author
+        3. Open your pipeline
+            controlflow_final
+
+    Add Trigger
+        Top menu -> click
+            Add Trigger
+            Click: New/Edit
+
+    Create New Trigger
+        Click New
+
+    Configure Trigger
+        Name - Daily Trigger
+        Type - Shedule
+
+        Shedule:
+            start date - Today
+            Time - choose any time ( 5 mins from now)
+            Recurrence - 1 Day
+
+        Run Pipeline every day at 10 AM
+
+    You can set:
+        Time Zone
+        End date
+
+    Save Trigger
+        Click: Ok
+
+    Publish:
+        Click: publish all    
+
+    Without publish - trigger will not work.
+    
+    Start Trigger
+        Manage ( icon)
+        Triggers
+
+            Find:
+
+                Daily_Trigger
+
+            Click:
+
+                Start
+
+        STEP 9 — WAIT & CHECK
+
+            At scheduled time:
+                Pipeline will run automatically
+
+        STEP 10 — Monitor
+            Go to:
+                Monitor tab
+
+            You will see:
+                Pipeline run triggered automatically
+                Status (Success/Fail)
+        
+        FINAL OUTPUT
+
+            Your pipeline now:
+
+                Runs automatically
+                No manual Debug needed
+
+                REAL COMPANY EXAMPLE
+                    Daily sales data → run at midnight
+                    Logs → process every hour
+                    File upload → trigger pipeline
+
+
+
+Delete Trigger (IMPORTANT — do this first)
+
+👉 You must stop/delete trigger first, otherwise pipeline may still run.
+
+Steps:
+Go to ADF Studio
+Click Manage (⚙️ icon) on left side
+Click Triggers
+You’ll see your trigger list
+🔻 To delete:
+Click your trigger
+Click Delete
+Confirm
+⚠️ If Delete option disabled:
+Click Stop first
+Then delete
+🧹 Delete Pipeline
+Steps:
+Go to Author (✏️ icon)
+Click Pipelines
+Select your pipeline
+🔻 To delete:
+Click Delete (🗑️ icon)
+Confirm
+🚀 Final Step (VERY IMPORTANT 🔥)
+
+👉 Nothing is actually removed until you Publish
+
+Click Publish All
+Confirm

@@ -1,0 +1,147 @@
+Z-score :
+Part 1 : What is a Z-score ?
+    Z score as way to measure how far a number from the average.
+
+    10, 20, 40, 60, 70 => 200 ; avg = 40
+
+    but instead of using regular units, we use standard deviation.
+
+    it like measureing distnace,
+
+        z =  ( x - mean ) / SD
+
+        z > 3 => unusually high
+        z < -3 => unusually low
+
+    Example: Game score
+        95 points.
+        class average is 70 with SD of 10
+
+        Z = (95 - 70)  /  10  => 
+
+        Z ?  2.5  you didn't do just well but you crushed it.
+
+        if your score was exactly the average, what would the z-score be...
+    
+    Strange Credit Card Activity
+        bank people spend 40$ per transaction.
+        someone spends 500$
+
+        system calculates Z-score
+        z = 4.7, what does it mean ?
+
+        unusually high - very unusual.
+        Let's check for fraud.
+
+    That's why Z-score is used in:
+        Fraud detection
+        CC anomalies
+        Website / server logging systems
+        ML preprocessing
+        Detecting outliers in datasets
+
+    what does z = -3.5 tell us ?    
+        The value below the mean - extremely low
+
+
+    Height Comparison
+        student height is 165 cm avg
+        SD = 8 cm
+
+        if Maya is 181 cm tall:
+            Z ?  181-165 = 16/8  = 2  
+
+        z > 3 ?
+        z < -3 ?
+        She is 2 SDs above average - taller than about most of students.
+
+    Z-score is just a tiny formula with big superpowers.
+    it tells us how far, in SD, a value is from the mean.
+        +ve = higher than average  
+        -ve = lower than average
+
+    Big numbers >3 or <-3 = unusual    
+
+    if a person has a Z-score of 1.2, are they above or below the mean ? 
+
+    1. What does a Z-score tell you?
+        A. How many meters a value is from the mean
+        B. How many standard deviations a value is from the mean Correct
+        C. The difference between the highest and lowest value
+        D. How many values are in the dataset
+
+    2. If a Z-score is 0, the value is…
+        A. Far above the mean
+        B. Far below the mean
+        C. Exactly equal to the mean
+        D. Not related to the mean
+
+    3. The formula for Z-score is:
+        A. (mean – SD) / x
+        B. (x – mean) / SD
+        C. (x × SD) – mean
+        D. (SD – x) / mean
+
+    4. A Z-score of +4.2 likely indicates…
+        A. A very typical value
+        B. A value very close to the mean
+        C. An unusually high value
+        D. An unusually low value
+
+    5. If a value has a Z-score of –2.5, what does that mean?
+        A. The value is 2.5 SDs above the mean
+        B. The value is 2.5 SDs below the mean
+        C. The value is the highest in the dataset
+        D. The value cannot be calculated
+
+Part 2 : Box Plot ?
+    What is a BoxPlot
+        compact summary of your entire dataset.
+        It shows you the important landmarks.
+            Minimum value
+            Q1 -> 25th Percentile
+            Median -> Middle Value 50th Percentile
+            Q3 -> 75th Percentile
+            Maximum Value not outliers.
+            Outliers -> weird far-away value , don't behave like the rest.
+
+    Why is it useful ?
+        instead of thousands of numbers, one boxplot can instantly reveal     :
+            Whats normal
+            Whats unusual high
+            Whats unusual low
+            how spread out the data is
+            Wheather your data is clean or suspicious   
+
+        its like using magnifying glass to spot the oddballs in your dataset.
+
+
+    Example:
+        BigBasket orders.
+            we draw a boxplot and suddenly we can see:
+                Normal customers 
+                High spenders/ VIP customers - high outliers above everyone else
+                Fraudulent orders - massive spikes far above everyone else
+                Corrupted records - negative values.
+                Seasonal spikes - holidays purchase sticking out
+            
+            all of that from one single picture
+            Boxplot a beatiful diagnostic machine.
+
+        Q: What does a dot far above the top whisker represent?
+            unusual high value -> high outlier.
+
+        Q: If the median line is very close to the bottom of the box, what does that tell you?
+            the lower half of the data is tightly packed and upper half is more spread out.
+
+            quick visual detector for :
+                center
+                spread
+                extreme values(outliers)            
+        
+
+
+
+
+
+

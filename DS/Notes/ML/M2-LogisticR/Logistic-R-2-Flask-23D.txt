@@ -1,0 +1,89 @@
+Web app that predicts:
+    Student will Pass or Fail
+
+    CSV Data
+
+    Train LRM
+
+    Evaluate Model (Confusion Matrix)
+
+    Flask Web App
+
+    User enters Study Hours
+
+    Prediction shown on Web Page
+
+Confusion Matrix    
+    Did the model predict correctly or not ?
+
+Actual/Predicted        Fail                Pass
+Fail                    TN                  FP
+Pass                    FN                  TP
+
+
+True Positive TP -> Pass Predicted as Pass
+True Negative TN -> Fail predicted as Fail
+False Positive FP -> Fail predicted as Pass
+False Negative FN -> Pass predicted as Fail
+
+
+
+
+
+import pandas as pd
+import matplotlib.pyplot as plt
+from sklearn.linear_model import LogisticRegression
+
+df = pd.read_csv("")
+df.head(5)
+
+X = df[["StudyHours"]]
+y = df["Result"]
+
+print("\nShape of X:",x.shape)
+print("\nShape of y:",y.shape)
+
+model=LogisticRegression()
+model.fit(X,y)
+
+probability = model.predict_proba([[3.5]])
+print("probability of passing:",probability)
+# [[0.30, 0.70]]
+# predict()
+
+y_pred = model.predict([[3.5]])
+print("Prediction (0:Fail, 1:Pass)", y_pred[0])
+
+
+
+cm = confusion_matrix(y, y_pred)
+print("\nConfusion Matrix:")
+print(cm)
+
+
+
+plt.scatter(df["StudyHours"],df["Result"])
+ptl.xlabel("Study Hours")
+ptl.ylabel("Result (0=Fail, 1=Pass)")
+plt.title("Logistic Regression - Pass/Fail")
+plt.show()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

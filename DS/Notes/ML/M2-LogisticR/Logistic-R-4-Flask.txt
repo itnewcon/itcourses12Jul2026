@@ -1,0 +1,149 @@
+
+Part 0 - Virtual Environment + Flask
+
+    Step 1: New project Folder
+        LoanPredictionApp
+
+    Step 2: Open Project in VSCode
+        in terminal:
+            cd LoanPredictionApp
+
+    Step 3: Create Virtual Environment
+        py -m venv venv
+
+    Step 4: Activate venv
+        venv\Scripts\activate
+        if any error like running scripts disabled
+            Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+
+        [your app has its own python space]
+
+    Step 5: Install Required Libraries
+        py -m pip install flask pandas scikit-learn
+
+Part 1: Prepare ML Model
+    Create CSV dataset in the same folder
+        loan.csv
+    Income,CreditScore,Approved
+    20000,580,0
+    25000,600,0
+    30000,610,0
+    40000,650,1
+    50000,700,1
+    60000,720,1
+    45000,650,1
+    35000,620,0
+
+Part 2 - loanapp/model_train.py
+    import pandas as pd
+    from sklearn.linear_model import LogisticRegression
+    import pickle
+
+    df = pd.read_csv("loan.csv")
+
+    # Split
+    X = df[["Income", "CreditScore"]]
+    y = df["Approved"]
+
+    model = LogisticRegression()
+    model.fit(X,y)
+
+    #Save the model
+    pickle.dump(model, open("loan_model.pkl","wb"))
+
+    print("Model trained and saved successfully!")
+
+    How to run ?
+        Run this file once:
+            python model_train.py
+
+            This generates:
+                loan_model.pkl
+                Saved ML Model ready for web app
+
+        PS C:\vat\StudentsWorkspace\courses\DS-Statistics\Notes\ML\M2-LogisticR\loanapp>py model_train.py   
+        Model trained and saved successfully!
+
+Part 3 - Flask Web App
+    loanapp/app.py
+        from flask import Flask, render_template, request
+        import pickle
+        import numpy as np
+
+        app = Flask(__name__)
+
+        model = pickle.load(open("loan_model.pkl","rb"))
+
+        @app.route("/")
+        def home():
+            return render_template("index.html")
+
+        @app.route("/predict",methods=["Post"])
+        def predict():
+            income = float(request.form["income"])
+            credit = float(request.form['credit'])
+
+            features = np.array([[income,credit]])
+            prediction = model.predict(features)[0]
+            probability = model.predict_proba(features)[0][1]
+
+            result = "Loan Approved" if prediction == 1 else "Loan Rejected"
+
+            return render_template("index.html",
+                                    prediction_text=result, 
+                                    prob_text=f"Approval Probability: {probability:.2f}")
+
+        if __name__=="__main__":
+            app.run(debug=True)
+
+PART 4 — Create UI (HTML Page)
+    Create folder → templates
+    Inside templates create file → index.html
+
+    loanapp/templates
+       <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Loan Prediction</title>
+        </head>
+        <body style="font-family:Arial;">
+            <h2>Loan Approval Prediction</h2>
+
+            <form action="/predict" method="post">
+                <label>Enter Monthly Income:</label><br>
+                <input type="number" name="income" required><br><br>
+
+                <label>Enter Credit Score:</label><br>
+                <input type="number" name="credit" required><br><br>
+
+                <button type="submit">Predict</button>
+            </form>
+
+            {% if prediction_text %}
+                <h3>{{ prediction_text }}</h3>
+                <p>{{ prob_text }}</p>
+            {% endif %}
+        </body>
+        </html>
+`
+PART 5 — Run Flask App
+    In Terminal:
+        python app.py
+
+        Open browser →
+        http://127.0.0.1:5000
+
+Part 6 - Congrats! You Built an ML Web App
+    Now users can input:
+        Income
+        Credit Score
+        Model predicts Loan Approved or Rejected
+
+Part 7 - What You Learned Today
+    Topic	                        Status
+    Virtual Environment	            Ok
+    Install ML + Flask	            Ok
+    Train Logistic Regression Model	Ok
+    Save & Load Model (Pickle)	    Ok
+    Flask Routes & Forms	        Ok
+    Web UI + Deployment	            Ok        

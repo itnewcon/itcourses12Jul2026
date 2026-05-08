@@ -1,0 +1,139 @@
+We will build very first Airflow DAG from scratch
+
+What you will build:
+    A simple workflow that:
+        Prints "Hello"
+        Prints today's date
+        Prints "workflow completed"
+
+        Start -> Print Hello -> Print date -> Complete
+
+    Pre-requisites  
+        VSCode
+        Python - 3.11, 3.10, 3.9
+
+        python --version
+
+    Step 1 - Create Project Folder
+        Create a folder:
+            AirflowProject
+
+        Open it in Visual Studio Code.
+
+    Step 2 - Open VSCode Terminal
+        Terminal → New Terminal
+
+    Step 3 - Create VENV
+        python -m venv venv
+
+    Step 4 - Activate VENV
+        venv\Scripts\activate
+
+    Step 5 - Install Apache Airflow
+        pip install apache-airflow
+
+        This takes a few minutes. Airflow likes to unpack
+
+    Step 6 - Initialize Airflow Database
+        airflow db init
+    
+        this creates airflows internal database
+
+    Step 7 - Start airflow standalone
+        airflow standalone
+    
+        Keep this terminal running.
+        Airflow will display:
+            Username
+            Password
+
+        Copy them.
+
+    Step 8 - Open Airflow UI
+        http://localhost:8080
+
+        Login using the credentials shown in the terminal
+
+    Step 9 - Locate DAGs Folder
+        Airflow creates a folder automatically.
+
+        Typical path:
+
+        C:\Users\kccvi\airflow\dags
+
+    Step 10 - Create your first DAG File
+        hello_airflow.py
+
+    Step 11: Paste This Code
+        from airflow import DAG
+        from airflow.operators.python import PythonOperator
+        from datetime import datetime
+
+        def say_hello():
+            print("Hello from Apache Airflow!")
+
+        def print_date():
+            print(f"Today's date is: {datetime.now()}")
+
+        with DAG(
+            dag_id="hello_airflow",
+            start_date=datetime(2025, 1, 1),
+            schedule="@daily",
+            catchup=False,
+            tags=["beginner"]
+        ) as dag:
+
+            task1 = PythonOperator(
+                task_id="say_hello",
+                python_callable=say_hello
+            )
+
+            task2 = PythonOperator(
+                task_id="print_date",
+                python_callable=print_date
+            )
+
+            task1 >> task2
+
+    Step 12 - Save the File
+        Ctrl + S
+
+    Step 13: Refresh Airflow UI
+        Open browser
+        hello_airflow
+
+        Your DAG will appear
+
+    Step 14 - Enable the DAG
+        Toggle the switch to ON
+
+    Step 15 - Trigger the DAG
+        Click Trigger DAG
+
+    Step 16 - View Execution
+        Click the DAG name
+            Then:
+                Graph View
+                Select task
+                Click Logs
+
+        Expected Output
+            For Task 1:
+                Hello from Apache Airflow
+
+            For Task 2:
+                Todays data is : ....
+
+
+
+
+
+
+
+
+
+
+
+
+
+PS C:\WINDOWS\system32> wsl --install

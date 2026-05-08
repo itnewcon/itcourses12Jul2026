@@ -1,0 +1,70 @@
+Lists, tuples, dictionaries, and sets are all iterable objects
+All these objects have a iter() method.
+
+
+mytuple = ("apple", "banana", "cherry")
+myit = iter(mytuple)   # iter method gives iterator
+
+print( next(myit) )
+print( next(myit) )
+print( next(myit) )
+
+
+mystr = "banana"
+myit = iter(mystr)
+
+print( next(myit) )
+print( next(myit) )
+print( next(myit) )
+print( next(myit) )
+print( next(myit) )
+print( next(myit) )
+
+
+The for loop actually creates an iterator object and executes the next() method 
+for each loop
+
+    mytuple = ("apple", "banana", "cherry")
+
+    for x in mytuple:
+    print(x)
+
+    mystr = "banana"
+
+    for x in mystr:
+    print(x)
+
+
+
+Create an iterator that returns numbers, 
+starting with 1, and each sequence will increase by one
+
+class MyNumbers:
+    def __iter__(self):
+        self.a = 1
+        return self
+    
+    def __next__(self):
+        x = self.a
+        self.a = self.a + 1
+        return x
+    
+
+myclass = MyNumbers()
+myiter = iter(myclass)
+
+print(next(myiter))
+print(next(myiter))
+print(next(myiter))
+print(next(myiter))
+print(next(myiter))
+print(next(myiter))
+
+
+
+
+
+
+
+
+

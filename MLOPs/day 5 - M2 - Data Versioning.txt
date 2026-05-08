@@ -1,0 +1,168 @@
+Data Engineering for MLOps
+
+Part 1 - Intro...
+    Garbage In => Garbage Out : Why Data is the Real Hero
+
+        food delivery prediction model.
+        accuracy is 95%
+        you deploy it to production...
+
+        complaints...
+            Delivery time predictions are completely wrong!
+
+        but the model find.
+            problem is ?
+                Data Changed.
+        This is where DE in MLOps begins.
+
+
+    What is DE in MLOps ?
+        Collecting, Validating, Versioning, and Preparing data in an automated and reliable way.
+        so that model behave well in production.
+
+        In Normal ML:
+            Load CSV
+            Clean manually
+            Train model
+
+        In MLOps
+            Data comes daily/hourly
+            Data must be checked automatically
+            Old data must be saved
+            Changes must be tracked
+            Piplelines must run without humans
+
+        Q? if data is wrong, can even the best ML model work?
+
+Part 2 - Data Collection (Batch vs Real-Time)
+    Swiggy /Zomato /Uber
+
+    Batch Data
+        Collected at intervals (daily, weekly)
+            Yesterday’s sales data
+            Monthly customer churn data
+            Daily sensor logs    
+
+    Used for:
+        Model training
+        Periodic retraining
+
+    Real-Time (Streaming) Data
+        comes instantly
+            Live GPS location
+            Clicks on a website
+            Stock prices
+
+    Which data type is used for training models mostly ?
+        Batch Data
+    
+    Which data type is used for live predictions ?
+        Real-time data
+
+    
+    make sure you have orders.csv, excel
+    Google Colab...
+
+        import pandas as pd
+
+        data = pd.read_csv("orders.csv")
+        print(data.head())
+        print(data.info())
+
+    This is batch data
+    In MLOps this step will be automated by Piplelines.
+
+Part 3 : Data Validation and Cleaning Automation
+    When building ML models, bad data = bad predictions.
+    before using any dataset, we must check:
+        is data complete?
+        is it correct ?
+        is it realistic ?
+        is it the right format ?
+
+    This process is called Data Validation and Data Cleaning    
+
+    Why Do We Need Automated Data Validation?
+
+        dataset has,
+            If  age = -45 → impossible
+            salary = 10 millions for college student → unrealistic
+            city = missing → incomplete
+
+        if you feed this data directly to ML model:
+            Predictions become unreliable
+            Model performance drops
+            The model starts learning wrong patterns
+
+        Doing this by hand for thousands/millions of rows is impossible.
+            thats why we automate it.
+
+        Automated checks fix errors before they enter the ML pipeline.
+
+    Common Data Validation Rules
+        No missing values
+
+        Correct Data Types
+            Age -> should be integer
+            Salary -> should be float
+
+            If types are wrong (e.g., age = "twenty"), calculations will fail.
+
+        Correct value range
+            Every column must stay within a realistic range:
+                age should be between 0 - 120
+                salary should be non-negative
+                BMI should be 10-60
+
+                if not data error
+        
+        No Duplicates
+            Duplicate rows artificially increase the importance of some patterns
+
+        if your data is incorrect or incomplete, ML models won't work.
+
+
+    Practical:
+        Check Missing Values
+            print(data.isnull().sum())
+                isnull() → checks which cells are empty
+                sum() -> counts how many missing values per column
+            
+            column has 300 missing ages, data source is broken
+
+        Remove Duplicates
+            data = data.drop_duplicates()
+                Removes repeated rows from the dataset
+
+        Check Value Range Errors
+            print( data[ data["age"] < 0 ])
+                Filters rows where age is negative
+                Helps detect unrealistic values
+                You can replace them or remove them later
+
+
+    How This Fits Into MLOps Pipelines,
+        New user data
+        New transactions
+        New logs
+        New sensor readings
+
+        because data always changes, validation must be automated.
+
+        Automation Tools.
+            Great Expectations
+            Pandera
+            Datafold
+            TensorFlow Data Validation 
+
+        These tools run validation scripts every time new data arrives—not just once
+
+        Data validation ensures your model receives clean, reliable, realistic data,
+            Missing values
+            Wrong data types
+            Out-of-range values
+            Duplicates
+
+        This validation should be done every single time new data enters the system, 
+        which is why it becomes automated in MLOps.
+

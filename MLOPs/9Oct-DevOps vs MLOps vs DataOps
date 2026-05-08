@@ -1,0 +1,94 @@
+DevOps vs MLOps vs DataOps
+
+DevOps
+    - Software development & operations
+    - Automating deployment, CI/CD, infrastructure
+
+
+MLOps
+    - Machine Learning models in production
+    - Training, tracking, deploying, monitoring models
+
+
+DataOps
+    Data pipelines & data quality
+    Moving, cleaning, transforming, validating data
+
+
+DevOps ensures that software code goes smoothly from development to production.
+
+MLOPs add to this by managing the lifecycle of ML models which involve code, and a experimentation.
+
+DataOps focuses on ensuring data pipelines are reliable, automated and high quality
+
+While all three overlap, they each have a unique role in modern data-driven application
+
+
+
+DevOps (Development + Operations)
+- Main Goal: Deliver software quickly, reliably and repeatedly
+- Used By: Software engineers and IT ops
+- Key Tools: Jenkins, Docker, Kubernetes, Terraform, GitHub Actions
+Example: Automating code deployment for a web app from Github to AWS
+
+MLOps (Machine Learning + Operations)
+- Main Goal: Manage the entire ML lifecycle — from data to model to monitoring.
+- Used By: Data scientists, ML engineers.
+- Key Tools: MLflow, Kubeflow, SageMaker, TFX.
+Example: Training a fraud detection model, deploying it to production, monitoring drift over time.
+
+DataOps (Data + Operations)
+- Main Goal: Ensure data flows efficiently, accurately, and securely.
+- Used By: Data Engineers, analysts
+- Key Tools: Apache Airflow, dbt, Great Expectations
+Example: Creating a data pipeline that ingests sales data daily, transforms it, and loads it into a dashboard.
+
+DataOps makes sure the user behavior data is clean, timely, and available
+MLOps handle building and deploying the recommendation model
+DevOps manages the web app where the recommendations are shown.
+
+They’re like three gears in a machine: working together, but each turning its own part.
+
+
+
+Part 5: Key Tools & Ecosystem Overview
+
+1. Experiment Tracking and Model Management
+    These tools help you keep track of your ML work.
+    MLflow,
+        like a diary for your machine learning experiments
+    
+    DVC (Data Version Control)
+        like Git, but for you data and models
+        it helps you track versions of your datasets and model files, so you know what changed and when
+
+
+2. Workflow Orchestration
+    These tools help you automate and schedule your ML steps, like a recipe
+    Apache Airflow
+    Imagine writing a to-do list for your data pipeline
+        Get data => Clean data => Train model
+
+        Airflow makes sure these steps run in the right order, automatically
+
+    Kubeflow Pipelines
+        similar to Airflow, but built especially for ML and works well with kubernetes
+
+
+
+3. Packaging & Deployment
+    These tools help you package your model and put it online, so others can use it,
+
+    Docker ? lunchbox for your code, it holds everything your model need to run
+    Kubernetes ?Imagine you are running lots of lunchboxes (containers)
+                like a lunch delivery system - and makes sure they are all running properly and can handle lots of people
+
+
+Track Experiments ? MLflow
+Version data & models ? DVC
+Automate ML steps  ? Airflow/Kubeflow
+Package models  ? Docker
+Deploy at scale ? Kubernetes
+Do everything in the clude ? SageMaker, Vertex AI, Azure ML
+
+

@@ -1,0 +1,135 @@
+Part 1 - Learning Objective,
+    Understand basic JS Syntax and Structure
+    Variables, Data Types, Operators and Conditionals
+    Build your own mini calculator using functions and control flows
+
+Part 2 - JavaScript Language Introduction 
+    What is JavaScript?
+    Where JS fits in Automation
+    JavaScript engines V8, runtime (Node.js) - brief overview
+    Console-based execution (Node REPL)
+
+    Hands-on Node.js REPL / browser console / and write 
+        console.log("Hello JS!");
+
+    We will run console.log("Hello everyone!"); outside browser / inside browser
+
+Part 3 - JS language introduction
+    3.1 What is JS really ?
+        JS is high level, interpreted language, make web pages interactive.
+        Note: Interpreter meaning it executes code line by line
+
+        JS originally developed for the browser, its now used everywhere from
+        web and mobile apps to backend servers and even automation.
+
+        it is lightweight, dynamically typed and event-driven
+
+        JS can power automation, testing and even backend servers through Node.js
+        [Download and install node js]
+        CMD > node --version
+
+        its dynamic, lightweight and even-driven, make it favorite for automation
+
+        JS is one of the core technologies of the web, alongside HTML and CSS.
+
+    3.2 Compiler vs Interpreter ?
+        compiled -> entire source file converted to machine code [ exe file ]
+        interpreter -> source file -> it will take line by line code 
+                       and give it to machine
+
+
+    3.3 whats one place you have seen JS in action ?
+        website - validations
+        testscript
+        chatbot
+
+    3.4 Where JS fits in Automation ?
+        JS only executed by browsers.
+        JS for only front-end.
+
+        With tools like Node.js, you can run js outside browsers.
+
+        Node.js Runtime
+            Built on V8
+            Lets you run JS outside browser
+            Adds powerful modules for file systems, HTTP, networking etc.
+
+            > Node.js - interactive command line
+                Open CMD -> Type Node
+                        > console.log("");
+            > Browser Dev Tools Console - testing scripts in real-time
+
+            it has become popular in:
+                Test automation (e.g., with Selenium, Playwright, Puppeteer)
+                Task automation (file operations, API testing, etc.)
+                CI/CD scripting, custom tooling
+
+                You can write JavaScript to control browsers, run server tasks, 
+                or automate repetitive jobs.
+
+
+        JS Engines and Runtime
+            engine - converts your code into machine code
+            V8 (by Google) - used in Chrome and Node.js
+            
+            Node.js uses the same engine to run JS outside browser    
+
+            any guesses, run JS without Node or browsers ?
+            Without a browser, JavaScript alone can't access files or the network — 
+            Node.js adds that capability
+            
+            Using Broser Console - Browser Dev Tools Console – for testing scripts in real-time
+                1. open any browser (chrome/firefox)
+                2. Press F12 -> Console Tab
+                    > console.log("Hello everyone")  
+                      Enter key
+                        Output: Hello everyone
+            Node.js REPL (Read-Eval-Print Loop) - interactive command line
+
+    3.5 Hands-on - Hello JavaScript
+        simple command in the Node.js REPL or your browser console.
+
+        A] Open VSCode
+            Create Folder: Day1
+            Create Folder: Code
+            Inside Code Folder Create file: hello.js
+                console.log("Hello everyone");
+
+                Save File
+            Open Terminal
+                cd Day1\Code
+
+            Run:
+                node hello.js
+
+            Example:
+                PS C:\vat\SW\CO\PlaywrightJS\D1\code> node .\hello.js
+                Hello everyone
+
+        B] Using Node.js
+            Open Terminal / CMD
+            $ node
+            > console.log("Hello JS!");
+
+            Example: Open CMD
+                Microsoft Windows [Version 10.0.26100.7840]
+                (c) Microsoft Corporation. All rights reserved.
+
+                C:\Users\kccvi>node
+                Welcome to Node.js v22.16.0.
+                Type ".help" for more information.
+                > console.log("Hello Everyone")
+                Hello Everyone
+                undefined
+                > 
+
+        C] Using Browser Console
+            Open Browser
+            Press F12
+            Goto Console tab
+            Type:
+                > console.log("Hello JS!");    
+
+    3.6 Summary:
+        JS is versatile and powerful
+        Works in browsers, on servers (Node.js) and in automation

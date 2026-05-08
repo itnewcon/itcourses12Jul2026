@@ -1,0 +1,64 @@
+AI ?
+    make machines think and act like humans
+
+ML ?
+    teaching machines to learn from data instead of programming every rule.
+
+DL ?
+
+Data ?  anything which is raw facts, not meaningful - outliers, scattered
+        login to website - server logs [ country, ip, timezone ... ]
+        app - user using android/iOS [ generating data - order food ]
+        reviews
+        customer care - information customer care systems
+        payment systems - mysql
+        delivery systems - store your information
+        restaurents/hotels - details
+
+        ,unknown,0,
+
+Information ? processed data,
+             it gives useful insights, what is average temperature for last week, 
+             what is average delivery time for last week.
+
+Intelligenee ?
+        what should be done ?
+        action ?
+
+
+Why anyone should learn AI and ML ?
+    everywhere, High demand and Salaries, AI is future proof skill
+    problem solving mindset
+
+Basics to Advanced
+Real Datasets -> Kaggle
+
+Linear Regression -> Single input -> Multiple Input 2 - 3 application
+                     DevOps methodologies -> Frontend with Backend -> Deploy to AWS/render
+                     We test our product live [ on cloud ]
+
+Logistic Regression -> 
+
+Build ML -> Accuracy -> AI applications -> Deploy  -> Prepared interviews
+
+Python
+Numpy and Pandas
+Matplotlib
+Scikit-learn
+Tensorflow and Keras
+NLP tools
+Flask for deployment
+Git and GitHub
+
+
+
+
+
+
+
+
+
+
+
+
+

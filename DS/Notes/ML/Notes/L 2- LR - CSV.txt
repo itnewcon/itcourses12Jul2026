@@ -1,0 +1,46 @@
+Single input LR - CSV DataFrame
+    we load existing data from a CSV file
+    convert it into pandas DataFrame
+    train a single Input LR model
+
+    data usuall comes from files.
+
+    Load Data from a CSV file.
+    Convert CSV data into a pandas DF
+    Indentify features and target columns
+    Train a single input LR model
+    predict house price for a new input value
+
+Create a file - CSV
+    Area,Price
+    500,30
+    800,50
+    1000,65
+    1200,80
+    1500,100
+
+Create a file - CSV
+    Area,Bedrooms,Age,Price
+    800,2,10,50
+    1000,2,8,65
+    1200,3,5,80
+    1500,3,3,100
+    1800,4,1,130        
+
+Visualize
+    import matplotlib.pyplot as plt
+
+    plt.scatter(df[],df[])
+    plt.xlabel("")
+    plt.ylabel("")
+    plt.title("House ...")
+    plt.show()
+
+
+
+
+
+
+
+
+

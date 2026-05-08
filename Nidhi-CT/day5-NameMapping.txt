@@ -1,0 +1,95 @@
+Name Mapping in TestComplete
+
+we learned:
+    Automation basics
+    TC interface
+    Object Spy
+    Creating and running first test
+
+    Name Mapping ?
+        without name mapping automation becomes fragile
+        with name mapping automation becomes reliable
+
+    Name mapping is TestComplete's way of remembering objects
+
+    Instead of identifying objects using long technical properties, we assign
+    friendly names
+
+    Without name mapping:
+        Sys.Process("notepad").Window("Notepad")
+    
+    With Name Mapping:
+        Aliases.notepad
+
+        Much easier right ?
+
+    Why Name mapping is important
+        Easier to read
+            tests become simple and understandable
+
+        Easier to Maintain
+            if the application changes, update one mapping instead of many tests
+
+        Stable Automation
+            Tests become less likely to fail
+
+        Reusable Across multiple tests
+            The same mapped object can be used everywhere
+
+    What are aliases ?
+        Aliases are user-friendly names assigned to mapped objects.
+            NotepadWindow
+            EditorTextbox
+            SaveButton
+
+        Think of aliases as nicknames for UI objects    
+
+Hands-On
+
+Step 1 - Open Notepad
+    Win + R
+    Type: notepad
+    Open Notepad
+
+Step 2 - Open Your TestComplete Project
+    Launch your Notepad automation project
+
+Step 3 - Open Name Mapping
+    1. In project explorer
+    2. double click name mapping
+
+    the name mapping editor opens
+
+Step 4 - Start Mapping
+    Click the Map Object from Screen button
+    A crosshair icon appears
+
+Step 5 - Map the Notepad Window
+    Drag the crosshair onto the Notepad title bar
+    Release the mouse button
+
+Step 6 - Set Alias Name
+    Enter: NotepadWindow
+    Click OK
+
+Step 7 - Map the Text Area
+    Click Map Object from Screen again
+    Drag the crosshair onto the Notepad typing area
+    Release
+    Set alias as: EditorTextbox
+    Click OK
+
+Step 8 - Verify Mapping Structure
+    You should now see:
+        Aliases
+            NotepadWindow
+                EditorTextbox
+
+Step 9 - Use Mapped Objects in Test
+    Open your keyword test
+    Replace recorded objects with mapped aliases
+        Aliases.NotepadWindow.EditorTextbox
+
+Step 10 - Run the Test
+    Run button
+    

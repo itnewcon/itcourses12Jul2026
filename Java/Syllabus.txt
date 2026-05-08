@@ -1,0 +1,63 @@
+Week 1 – Java Fundamentals
+    Day 1: Introduction to Java
+        What is Programming?
+        Why Java?
+        Features & Applications
+        Java Editions
+
+        Assignment
+            Write 5 real-world applications using Java
+            Compare Java vs Python (2 points)
+
+    Day 2: Java Installation & Setup
+        JDK, JRE, JVM
+        Install JDK
+        Set PATH
+        First Java Program
+
+        Assignment
+            Install JDK and take screenshot
+            Write & run HelloWorld
+
+    Day 3: Java Program Structure
+        Class structure
+        main() method
+        Compilation & Execution Flow
+
+        Assignment
+            Modify HelloWorld to print your name, city, and role
+
+    Day 4: Variables & Data Types
+        Primitive & Non-Primitive
+        Variable Types
+        Type Casting
+
+        Assignment
+            Program to store student details
+            Perform implicit & explicit type casting
+
+    Day 5: Operators
+        Arithmetic
+        Relational
+        Logical
+        Ternary
+
+        Assignment
+            Simple calculator
+            Check largest of 3 numbers
+
+Week 2 – Control Flow
+    Day 6: if, if-else
+        Conditions & syntax
+
+        Assignment
+            Check even/odd
+            Check voting eligibility
+
+    Day 7: if-else-if & switch
+        Multiple conditions
+        switch case
+        
+        Assignment
+            Grade calculator
+            Menu-based program using switch

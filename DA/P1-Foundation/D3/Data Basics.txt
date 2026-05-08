@@ -1,0 +1,169 @@
+Data Basics and Data Types
+
+Learning Objectives
+    Understand what data is in practical terms
+    Identify different types of data
+    Differentiate structured, semi-structured, and unstructured data
+    Understand quantitative and qualitative data
+    Identify data types inside a dataset
+    Prepare data for analysis
+
+We understood what Data Analytics is and how the analytics lifecycle works.
+
+Without understanding data types, analysis becomes confusing.
+
+So today, we will learn:
+    what kind of data exists
+    How data is classified
+    How to recognize data inside real datasets
+
+    Once you understand this,
+    Data cleaning and Data analysis will become very easy.
+
+What is Data ?
+    Data is collection of facts, values, or observations that can be analyzed.
+
+    Student marks
+    Employee Salary
+    Product price
+    Customer feedback
+    Login time
+
+    Data can be numbers, text, dates, or even images.
+
+Structured vs Semi-Structured vs Unstructured Data
+    Structured data is well-organized and stored in rows and columns.
+
+    Examples:
+        Excel sheet
+        Database table
+
+        StudentID	Name	Marks
+        101	        Rahul	85
+
+        Easy to analyze using Excel & SQL
+    
+Semi-Structured Data
+    Semi-structured data has some structure, but not fixed rows and columns
+    
+    Example:
+        JSON
+        XML
+        API responses
+
+    Used in web and application data
+
+Unstructured Data
+    Unstructured data has no fixed format.
+
+    Example:
+        Emails
+        Images
+        Videos
+        Social media comments
+
+    Harder to analyze, but very valuable
+
+Quantitative vs Qualitative Data
+    Quantitative Data (Numerical)
+        it is numeric data that can be measured
+
+       Examples:
+                Salary = 40,000
+                Age = 25
+                Sales = 5,00,000 
+
+
+        used for calculations and analysis
+
+    Qualitative Data (Categorical)
+        it describes qualities or categories
+    
+        Examples:
+            Gender
+            Department
+            Product Category
+            Customer feedback text
+
+        Used for classification and grouping
+
+Types of Data Based on Measurement
+    Nominal Data
+        it is used for labels only
+
+        Gender
+        Blood Group
+        City name
+
+        No order, no ranking
+
+    Ordinal Data
+        it has orders or ranking.
+
+        Ratings (Good, Better, Best)
+        Student mark
+        Satisfaction level
+
+        Order matters, difference doesn't
+
+    Interval Data
+        Interval data has meaninful differences, but no true zero.
+
+        Temperature  -  0 [ no temperauture -1 -100]
+        Dates
+
+        Zero doesn't mean nothing
+
+    Ratio Data
+        Ratio data has a true zero
+
+        Salary  0 nothing
+        Age
+        Distance
+
+        Most common in analytics
+
+Data Sources (Where Data comes from)
+    Where data comes from before analysis.
+
+    Sources:
+        Excel / CSV files
+        Databases
+        Company software
+        Surveys
+        APIs
+        Sensors / logs
+
+File Formats used in DA
+    CSV - Simple
+    Excel - Business favorite
+    JSON - Web & API
+
+Column Data Dypes
+    Inside every dataset, each column has a data type.
+
+    Integer
+    Float
+    String
+    Date
+
+    wrong data type - wrong analysis
+
+
+Activity: Identify Data Types
+
+Dataset Example:
+
+Age     22              Numeric
+Gender  Male            Categorical
+Salary  4500            Numeric
+Date    2025-03-01      Date
+
+Summary
+ today you learned that not all data is the same
+    Understanding data types is the foundation of:
+        Data cleaning
+        Data analysis
+        Data visualization
+    
+    

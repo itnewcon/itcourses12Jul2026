@@ -1,0 +1,121 @@
+Collections Slide 9 - ADT and Java Interface
+
+What is an Abstract Data Type ?
+    ADT defines:
+        What operations can be performed
+        What behavior is expected
+        But not how it is implemented
+
+    if focuses on what, not how
+
+ATM Machine:
+    Insert card
+    Enter PIN
+    Withdraw money
+    Check Balance
+
+    But you don't know the internal banking logic.
+
+    That is an ADT
+
+ADT Structure
+    an ADT contains:
+        Data
+        Operations on that data
+
+    Example:
+        Stack ADT
+        Operations:
+            push()
+            pop()
+            peek()
+            isEmpty()
+        
+        You use these operations without worrying about implementation
+
+    How Java Supports ADT
+        Java provides ADTs using:
+            Interfaces
+            Abstract Classes
+            Collection Framework
+
+        Examples:
+            List
+            Set
+            Queue
+            Map
+        
+    Java Interface
+        An interface is a blueprint of a class.
+        It defines:
+            Method declarations
+            Constants
+        
+        But no implementation.
+
+    interface Animal{
+        void sound();
+        void eat();
+    }
+
+    any class implementing this interface must define both methods.
+
+
+
+interface Animal {
+    void sound();
+}
+
+class Dog implements Animal {
+    public void sound() {
+        System.out.println("Dog barks");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Animal a = new Dog();
+        a.sound();
+    }
+}
+
+
+Why Use interface ?
+    Achieve abstraction
+    Support multiple inheritance
+    Promote loose coupling
+    Improve maintainability
+
+    Think of a TV remote
+    Buttons are the interface
+    Internal circuits are the implementation
+
+Example 2 : Payment System
+    interface Payment
+    {
+        void pay(double amount);
+    }
+
+    class CreditCardPayment implements Payment{
+        public void pay(double amount)
+        {
+            System.out.println("Paid ₹" + amount + " using Credit Card");
+        }
+    }
+
+    class UPICardPayment implements Payment{
+        public void pay(double amount)
+        {
+            System.out.println("Paid ₹" + amount + " using UPI");
+        }
+    }
+
+    public class Main {
+        public static void main(String[] args) {
+            Payment p1 = new CreditCardPayment();
+            Payment p2 = new UpiPayment();
+
+            p1.pay(5000);
+            p2.pay(1500);
+        }
+    }

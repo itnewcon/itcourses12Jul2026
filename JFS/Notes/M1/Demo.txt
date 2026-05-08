@@ -1,0 +1,121 @@
+Java Developer -> Enterprise Developer -> Microservices developer
+
+
+Learning Objectives
+    1. Where java is used in real companies
+    2. What Microservices means
+    3. How modern backend systems are built
+
+Part 1 - Topic Introduction
+    What is Java Today ?
+        it is not just programming language.
+        It is used for:
+            Banking Systems
+            E-commerce backend
+            Enterprise software
+            Cloud applications
+            Microservices architecture
+
+    What are Microservices ?
+        Old style - one big applications
+        new style - many small services working together
+
+    Food Delivery App
+        Instead of 1 big app -> we make small services:
+        User service
+        Order Service
+        Payment Service
+        Notificaiton Service
+
+        Each runs independently -> Faster + Scalable + Easy to maintain
+
+Part 2 - Main Topics 
+    Module 1 - Core Java Refresher
+
+        OOP Concepts
+        Collections
+        Exception Handling
+        File Handling
+        Multithreading Basics
+
+        Strong java foundation
+        how real programs manage data
+        how backend logic is written
+
+        Student Management using OOP
+        List + Map real data Handling
+        Custom Exception programming
+        File Read/Write Program
+
+    Module 2 - Advanced Java Concepts
+        Streams API
+        Lambda Expressions
+        Functional Programming Basics
+        Concurrency Basics
+
+        Modern Java Coding Style
+        Performance optimized Coding
+        Writing less code, more logic
+
+        Filter stuent list using streams
+        Sorting using Lambda
+        Parallel processing 
+
+    Module 3 - Database Integration
+        JDBC Basics
+        Connection Handling
+        CRUD operations
+
+        How java talks to database
+        How real apps store data
+
+        Insert user into DB
+        Fetch Data and Display
+        Update/Delete Record
+
+    Module 4 - Introduction to Microservices
+        Monolith vs Microservices
+        REST API Basics
+        Service communication
+        API Gateway concept
+        Load balancing concept
+
+        How modern companies design systems
+        How backend API work
+        How systems scale to millions of users
+
+        Simple REST API design
+        JSON request/response understanding
+        Service to service call concept
+
+    Module 5 - Industry Exposure
+        Logging Basics
+        Configuration Management
+        Cloud Deployment Basics
+        Container Concept
+
+        Production level thinking
+        How real apps are deployed
+
+
+
+
+Hands-On
+    Simulate Mini Service Logic:
+        User enters order amount
+        System calculates Delivery charge.
+
+        
+
+
+
+
+
+
+
+
+
+
+
+
+

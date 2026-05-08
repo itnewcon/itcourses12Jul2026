@@ -1,0 +1,133 @@
+Topic: User & Group Management
+    we understood what Active Directory is, how it is structured, and what users, groups, and computers are
+    we start real admin work.
+    This is what IT administrators actually do daily.
+        create users
+        create groups
+        reset passwords
+        disable accounts when employees leave
+
+        Today we learn how IT fixes that.
+    
+Part 1 - User Account Creation
+    When a new employee joins a company, the first task of IT is to create a user account.
+    Why User Creation is Needed:
+        Login to computer
+        Access email
+        Access company data
+
+    
+    Omer joins HR
+    IT creates: omer.hr
+
+    Information needed to create user:
+        Username
+        Password
+        Department
+        Email   
+    Can an employee work without a user account? No
+
+Part 2 - Group Creation
+    Groups are created to simplify access management.
+    Why Groups are Important:
+        Easy permission assignment
+        Better security
+        Less manual work
+
+    Group name: HR Group
+    Members: All HR employees
+
+    If 20 HR users need folder access, how many times will you assign permission?
+    Once — to the group
+
+Part 3 - Adding Users to Groups
+    After creating users and groups, we connect them.
+    Flow:
+        Create user
+        Create group
+        Add user to group
+
+    Example:
+        User: Amit
+        Group: HR_Group
+
+        What happens if Amit moves to IT?
+
+        Remove from HR group, add to IT group.
+
+Part 4 - Disable & Enable User Accounts
+    When an employee leaves the company, we disable the account instead of deleting it.
+    Why Disable, Not Delete:
+        Audit purpose
+        Data recovery
+        Legal reasons
+    
+    Disable Means:
+        User cannot login
+        Account still exists
+
+    Enable Means:
+        User can log in again
+
+    Should we delete user immediately? No
+
+Part 5 - Password Reset & Unlock
+    Password reset is the most common IT support task
+    When Reset is Needed:
+        User forgot password
+        Account locked
+        Security issue
+    Password Policy:
+        Strong password
+        Change periodically     
+
+    Should admin know user’s password? No
+
+
+
+
+
+
+
+
+
+
+
+
+OPTION 1: EXECUTING AD COMMANDS USING RSAT (STEP-BY-STEP)
+Step 1: Check Your Windows Version
+
+    Press:
+        Windows + R → type winver → Enter
+
+        You need:
+            Windows 10 Pro / Enterprise
+            Windows 11 Pro / Enterprise
+            Home edition will NOT work.
+
+
+
+Step 2: Install RSAT (Very Important)
+    On Windows 10:
+        Open Settings
+        Go to Apps
+        Click Optional Features
+        Click Add a feature
+        Search for:
+            RSAT: Active Directory Domain Services and LDS Tools
+
+        Click Install
+
+
+
+
+
+
+
+
+
+
+
+
+
+

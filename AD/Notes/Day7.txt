@@ -1,0 +1,108 @@
+Advanced Group Policy (USB Block & Software Restriction)
+
+
+We learned how to control user settings using GPO
+advance security GPOs that companines use daily.
+    Blocking USB devices
+    Restricting software usage
+
+    These are real corporate rules to protect company data.
+
+Block USB pen drives using Group Policy
+Restrict software execution
+Understand why companies use these policies
+Apply and test GPOs on client machines
+
+PART 1: USB BLOCKING
+
+“USB devices are dangerous because employees can:
+    Copy company data:
+    Bring viruses
+    Leak confidential information
+
+That’s why HR, Finance, Support teams usually have USB blocked.
+
+Types of USB Control:
+    1. Block USB Storage only
+    2. Allow keyboard and mouse
+    3. Block pen drives and external hard disks
+
+    We will block USB storage devices.
+
+Block USB storage devices for HR Users.
+
+    Step 1: Open Group policy management
+        Login to Domain Controller
+            Start -> Group Policy Management
+
+        Create New GPO
+            Right click HR OU
+                Create a GPO in this domain and link it here
+                HR_USB_BLOCK
+                OK
+
+
+        EDIT USB BLOCK POLICY
+            Right-click HR_USB_Block
+            Click Edit
+
+            Navigate to:
+                User Configuration
+                → Administrative Templates
+                → System
+                → Removable Storage Access
+
+            Enable These Policies:
+                Policy	Setting
+                Removable Disks: Deny execute access	Enabled
+                Removable Disks: Deny read access	    Enabled
+                Removable Disks: Deny write access	    Enabled
+
+            Read, Write, Execute — all blocked means USB is fully blocked.
+
+
+            APPLY & TEST
+                On HR Client Machine:
+                    gpupdate /force
+                    Insert USB →  Access denied
+                    USB BLOCK SUCCESS
+
+PART 2: SOFTWARE RESTRICTION
+    Employees should work, not install games or illegal software
+
+    Block .exe files
+    Allow only approved apps
+
+    Software Restriction Policy
+        Block Notepad.exe or any EXE for HR users
+        1 - EDIT SAME GPO   
+            HR_USB_Block
+                User Configuration
+                Security Settings
+                Software Restriction Policies
+
+        2 - Create Software Policy
+            Right-click Software Restriction Policies
+                New Software Restriction Policies
+
+        3 - Create Path Rule    
+            Right click Additional Rules
+                New Path Rule
+                C:\Windows\System32\notepad.exe
+                Security Level: Disallowed
+                Ok
+        4 - Test on HR User
+            try opening notepad
+                                
+
+
+
+
+
+
+
+
+
+
+
+

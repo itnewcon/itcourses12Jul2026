@@ -1,0 +1,172 @@
+How to start after virtual machine created in cloud, 
+
+
+let’s start from ZERO after your VM is created in cloud 
+and make it a working Active Directory server step-by-step.
+
+
+STEP 0: What You Already Have
+
+You created a VM with:
+
+👉 Windows Server 2022 Datacenter
+
+Now we will:
+
+➡️ Connect → Configure → Install AD → Create Domain
+
+🔥 STEP 1: Connect to Your VM (Very First Step)
+If using AWS / Azure / Any Cloud:
+
+👉 You will connect using Remote Desktop (RDP)
+
+Steps:
+Copy:
+Public IP
+Username
+Password / Key
+
+Open:
+
+Remote Desktop Connection (mstsc)
+
+Enter:
+
+IP Address
+Login with credentials
+
+✅ Now you are inside your server 🎉
+
+🔥 STEP 2: Initial Setup (VERY IMPORTANT)
+
+When you login first time:
+
+Do this:
+
+✔ Click Server Manager (opens automatically)
+
+✅ Turn OFF IE Enhanced Security (Optional but useful)
+Server Manager
+Local Server
+IE Enhanced Security → OFF
+🔥 STEP 3: Rename Server
+
+👉 Important for real setup
+
+Server Manager → Local Server
+Click Computer Name
+Change to:
+DC01
+Restart
+🔥 STEP 4: Set Static IP (Critical Step)
+
+👉 Without this, AD will break ❌
+
+Steps:
+Open:
+Control Panel → Network → Change Adapter Settings
+Right-click Ethernet → Properties
+Select:
+Internet Protocol Version 4 (IPv4)
+Set manually:
+IP Address:   10.0.0.4  (example)
+Subnet Mask:  255.255.255.0
+Gateway:      10.0.0.1
+DNS:          10.0.0.4   (same as IP)
+🔥 STEP 5: Install Active Directory
+Open Server Manager
+Click:
+Add Roles and Features
+Choose:
+
+👉 Active Directory Domain Services
+
+Click Next → Install
+🔥 STEP 6: Promote to Domain Controller
+
+After install:
+
+👉 Click:
+
+Promote this server to a domain controller
+Choose:
+
+✔ Add new forest
+
+Enter domain:
+
+mycompany.local
+Set:
+
+✔ Password (DSRM password)
+
+👉 Save this somewhere!
+
+Click Install
+
+👉 Server will restart automatically
+
+🔥 STEP 7: Verify Active Directory
+
+After restart:
+
+Open:
+Server Manager → Tools
+Click:
+Active Directory Users and Computers
+
+If it opens → SUCCESS 🎉
+
+🔥 STEP 8: Create First User
+Go to:
+Users → Right click → New → User
+
+Example:
+
+Name: John
+Username: john
+Password: Password@123
+🔥 STEP 9: Create Organization Structure
+
+👉 Create OUs:
+
+Right click domain → New → Organizational Unit
+
+Example:
+
+IT
+HR
+Sales
+🧠 Real-World Understanding
+
+Now your server is:
+
+✔ Domain Controller
+✔ Authentication server
+✔ Central user management system
+
+🚨 Cloud-Specific Tips (VERY IMPORTANT)
+
+✔ Always allow port 3389 (RDP) in security group
+✔ Keep VM running
+✔ Save login credentials
+✔ Don’t change public IP randomly
+
+🏁 YOU ARE DONE 🎉
+
+You now have:
+
+👉 A real working Active Directory environment
+
+🚀 NEXT (I recommend)
+
+Tell me and I’ll guide you:
+
+👉 Join another VM to domain
+👉 Create 50 users automatically
+👉 Apply Group Policy (block USB, etc.)
+👉 Setup login system like companies
+
+Just say:
+
+👉 “Next AD practical” 🔥

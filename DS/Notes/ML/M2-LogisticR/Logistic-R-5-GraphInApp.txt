@@ -1,0 +1,168 @@
+Student Pass/Fail Prediction Web App
+    ML + Flask + Bootstrap + Graphs + Metrics
+
+stdpredapp/
+    static/
+        plots/
+
+    templates/  
+        index.html
+
+    model.pkl
+    app.py
+    dataset.csv
+    requirements.txt
+    train_model.py
+
+Create activate Virtual Environment
+    cd stdpredapp
+    py -m venv venv
+    venv\Scripts\activate
+
+    Install required libraries
+    py -m pip install flask pandas scikiit-learn matplotlib seaborn
+
+    Freeze libraries:
+        pip freeze > requirements.txt
+
+dataset.csv
+    StudyHours,Attendance,Result
+    1,40,0
+    2,45,0
+    2.5,50,0
+    3,60,0
+    3.5,62,1
+    4,70,1
+    4.5,72,1
+    5,80,1
+    6,85,1
+    7,90,1
+
+Train and Save Model (MLPipeline)
+train_model.py
+
+    import pandas as pd
+    import pickle
+    from sklearn.model_selection import train_test_split
+    from sklearn.linear_model import LogisticRegression
+    from sklearn.metrics import accuracy_score, precision_score, recall_score, confusion_matrix
+    import seaborn as sns
+    import matplotlib.pyplot as plt
+
+    df = pd.read_csv("dataset.csv")
+
+    X = df[['StudyHours','Attendance']]
+    y = df['Result']
+
+    X_train, X_test, y_train, y_test = train_test_split(X,y,test_size=0.3, random_state=42)
+
+    model = LogisticRegression()
+    model.fit(X_train, y_train)
+
+    y_pred = model.predict(X_test)
+
+    acc = accuracy_score(y_test,y_pred)  # how many correct predictions overall
+    precision = precision_score(y_test,y_pred) # when model predicted PASS how many were actually PASS
+    recall = recall_score(y_test,y_pred) # Out of actual PASS cases, how many model caught
+    cm = confusion_matrix(y_test,y_pred) # Summary table correct and incorrect
+
+    print("Accuracy:",acc)
+    print("Precision:",precision)
+    print("Recall:",recall)
+    print("Confusion Matrix:",cm)
+
+    sns.heatmap(cm, annot=True, fmt='d')
+    plt.title("Confusion Matrix")
+    plt.xlabel("Predicted")
+    plt.ylabel("Actual")
+    plt.savefig("static/plots/confustion_matrix.png")
+    plt.close()
+
+    '''
+    Actual/Pred ->  0                                 1
+    0       3TN [correctly predicted fail]            1 FP Predicted Pass but actually Fail
+    1       0FN [predicted FAIL but actually PASS]    6 TP correctly predicted PASS
+    '''
+
+    pickle.dump(model,open("model.pkl","wb"))
+    print("Model Saved Successfully")
+
+app.py
+    from flask import Flask, request, render_template
+    import numpy as np
+    import pickle
+
+    app = Flask(__name__)
+    model = pickle.load(open("model.pkl", "rb"))
+
+    @app.route("/")
+    def home():
+        return render_template("index.html")
+
+    @app.route("/predict", methods=["POST"])
+    def predict():
+        study_hours = float(request.form["study_hours"])
+        attendance = float(request.form["attendance"])
+        
+        input_data = np.array([[study_hours, attendance]])
+        prediction = model.predict(input_data)[0]
+        prob = model.predict_proba(input_data)[0][1]
+
+        result_text = "Pass " if prediction == 1 else "Fail "
+
+        return render_template(
+            "result.html",
+            study_hours=study_hours,
+            attendance=attendance,
+            result=result_text,
+            probability=round(prob*100, 2)
+        )
+
+    if __name__ == "__main__":
+        app.run(debug=True)
+
+templates/index.html
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>Student Prediction</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    </head>
+    <body class="bg-light">
+    <div class="container mt-5 p-4 bg-white shadow rounded">
+        <h2 class="text-center text-primary mb-4">Pass/Fail Prediction</h2>
+        <form action="/predict" method="POST">
+            <div class="mb-3">
+                <label>Study Hours</label>
+                <input type="number" step="0.1" name="study_hours" class="form-control" required>
+            </div>
+            <div class="mb-3">
+                <label>Attendance (%)</label>
+                <input type="number" name="attendance" class="form-control" required>
+            </div>
+            <button class="btn btn-primary w-100">Predict</button>
+        </form>
+    </div>
+    </body>
+    </html>
+
+templates/result.html
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>Prediction Result</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    </head>
+    <body class="bg-light">
+    <div class="container mt-5 p-4 bg-white shadow rounded text-center">
+        <h3 class="mb-3">Prediction Result</h3>
+        <h4 class="fw-bold text-success">{{ result }}</h4>
+        <p><b>Probability:</b> {{ probability }} %</p>
+
+        <img src="/static/plots/confustion_matrix.png" width="350">
+
+        <br><br>
+        <a href="/" class="btn btn-secondary">Try Again</a>
+    </div>
+    </body>
+    </html>

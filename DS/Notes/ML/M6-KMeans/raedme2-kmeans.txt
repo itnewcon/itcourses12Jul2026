@@ -1,0 +1,130 @@
+K-means is a way to automatically group similar things together by distance.
+
+you tell it how many groups (K), it will figure out which items belongs together
+
+
+20 coffee shops in a city
+3 delivery hubs so deliveries are fast
+    you have locations and you want K = 3 hubs
+
+Pick K = 3
+
+1 hub = 1 group  =  5 coffee shops
+2nd hub = 2nd group = 5 coffee shops
+3rd hub = 3rd group = 10 coffee shops
+
+What is Centroid ?
+    The center of a group
+    average location
+    the spot that best represents the group
+
+K-mean works ?
+    Start with random centroids
+        randomly 3 centroid on the map
+
+    Assign each point to the nearest centroid
+        for every coffee shop we measure distance to each centroid
+        assign it to the closes one
+
+    Now you have 3 groups of shops.
+        This is how groups are decided: whichever centroid is closes wins
+
+
+    Move the centroids
+        Now K-mean recalculates each centroid
+            Take all the shops in a group
+            find their average location
+            move the centroid there
+
+        The centroid “slides” to the middle of its group
+
+    Repeat until nothing changes - assign shops and move centroids
+        Shops stop switching groups
+        Centroids stop moving  
+
+    K-means just grouped by similarity
+    How does K-means decide similarity? Usually by distance 
+        Points close together → same group
+        Points far apart → different groups
+
+    K → number of groups
+    Means → average (the centroid is the mean of the points)
+
+    K-means keeps moving group centers until every point is closest to its own center.
+
+
+
+Full ML Deployment Project – K-Means Clustering with Flask & Azure
+
+We will build:
+    A K-Means clustering model
+    Use a real CSV dataset
+    Save model as model.pkl
+    Create a Flask web app
+    User enters values → gets Cluster result
+    Upload to GitHub
+    Deploy on Microsoft Azure App Service
+
+
+Azure Startup File
+    startup.txt
+        gunicorn app:app
+
+requirements.txt
+    flask
+    pandas
+    numpy
+    scikit-learn
+    gunicorn
+
+Install Required Libraries
+    pip install flask pandas numpy scikit-learn matplotlib gunicorn
+
+Real CSV Dataset
+    data/customers.csv
+        AnnualIncome,SpendingScore
+        15,39
+        16,81
+        17,6
+        18,77
+        19,40
+        20,76
+        25,5
+        30,60
+        35,50
+        40,65
+        45,70
+        50,80
+        60,20
+        70,90
+        80,10
+
+    templates/index.html
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>K-Means Clustering</title>
+        </head>
+        <body>
+            <h2>Customer Segmentation</h2>
+
+            <form method="post">
+                Annual Income:
+                <input type="number" step="any" name="income" required><br><br>
+
+                Spending Score:
+                <input type="number" step="any" name="score" required><br><br>
+
+                <button type="submit">Predict Cluster</button>
+            </form>
+
+            {% if cluster is not none %}
+                <h3>Customer belongs to Cluster: {{ cluster }}</h3>
+            {% endif %}
+        </body>
+        </html>
+
+Push to GitHub
+
+Deploy on Azure

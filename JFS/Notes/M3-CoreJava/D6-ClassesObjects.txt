@@ -1,0 +1,130 @@
+classes and objects are the foundation of object-oriented programming (OOP)
+
+Java is an object-oriented language, which means that it allows you to model real-world entities using classes and objects
+
+
+Part 1 - Class in Java
+    A class is a blueprint or template that defines the properties (fields/variables) and behaviors (methods) of objects.
+
+    Syntax:
+        class ClassName {
+            // Fields (variables)
+            type field1;
+            type field2;
+            // ...
+
+
+            // Methods (behaviors)
+            returnType method1() {
+                // method body
+            }
+            
+            returnType method2() {
+                // method body
+            }
+        }
+
+
+
+    Fields/Variables: Variables that define the state or attributes of the class (i.e., properties of an object).
+    Methods: Functions that define the behavior or actions an object of the class can perform
+
+    A class itself is not an object;  it is just a template to create objects.
+
+    class Car {
+        // Fields (properties)
+        String color;
+        String model;
+        int year;
+
+        // Method (behavior)
+        void startEngine() {
+            System.out.println("The engine is started.");
+        }
+
+        void drive() {
+            System.out.println("The car is driving.");
+        }
+    }
+
+
+    The Car class has fields color, model, and year to represent the properties of a car.
+
+    The startEngine() and drive() methods represent behaviors of the car
+
+
+
+Part 2 - Object in Java
+    An object is an instance of a class.
+    It is a concrete representation of a class, meaning that when you create an object from a class, it holds specific data and can perform the behavior defined by the class.
+
+
+    To create an object, you use the new keyword,  followed by the constructor of the class
+
+    ClassName objectName = new ClassName();
+
+    Car myCar = new Car();
+
+    myCar.color = "Red";
+    myCar.model = "Toyota";
+    myCar.year = 2020;
+
+    System.out.println("Car model: " + myCar.model);    
+    myCar.startEngine();
+    myCar.drive();
+
+
+    Example: CarDemo.java
+
+        class Car {
+            // Fields
+            String color;
+            String model;
+            int year;
+
+
+
+            // Default constructor
+            Car() {
+                color = "Unknown";
+                model = "Unknown";
+            }
+
+            // Constructor
+            Car(String carColor, String carModel, int carYear) {
+                color = carColor;
+                model = carModel;
+                year = carYear;
+            }
+
+            void startEngine() {
+                System.out.println("The engine is started.");
+            }
+
+            void drive() {
+                System.out.println("The car is driving.");
+            }
+
+            void displayInfo() {
+                System.out.println("Car Color: " + color + ", Model: " + model + " Year:"+ year);
+            }
+
+        }
+
+    public class CarDemo
+    {
+        public static void main(String args[])
+        {
+               Car myCar = new Car("Red", "Toyota", 2020);
+               myCar.displayInfo();  
+        }
+    }
+
+
+
+mycar
+----------
+ color - red
+ model - Toyota
+ year - 2020
+----------

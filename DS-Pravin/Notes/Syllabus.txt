@@ -1,0 +1,194 @@
+“Agentic AI Systems with MCP, A2A, RAG & SLM Optimization” 
+MODULE 1 – Foundations of GenAI & LLMs 
+Goal: 
+Understand how modern AI systems work 
+Theory: 
+● What are LLMs? 
+● Transformers (attention mechanism) 
+● Tokens, embeddings 
+● Prompt engineering basics 
+● Limitations (hallucination, context window) 
+Practical: 
+● Use OpenAI / open models (Llama) 
+● Basic prompts (Q&A, summarization) 
+Tools: 
+● Hugging Face Transformers 
+● Ollama 
+MODULE 2 – Agentic AI Fundamentals 
+Goal: 
+Understand AI agents and workflows 
+Theory: 
+● What is an AI Agent? 
+● Agent vs LLM vs Workflow 
+● Tool usage 
+● Memory (short-term / long-term) 
+● Planning & reasoning 
+Practical: 
+● Build simple agent (tool calling) 
+● Add memory to agent 
+Tools: 
+● LangChain 
+● LangGraph 
+MODULE 3 – MCP (Model Context Protocol) & A2A 
+Goal: 
+Enable tool integration & agent communication 
+Theory: 
+● What is MCP? 
+● Context sharing between tools 
+● Tool registry concept 
+● A2A (Agent-to-Agent communication) 
+● Multi-agent collaboration patterns 
+Practical: 
+● Build MCP-based tool server 
+● Create agents: 
+○ Research Agent 
+○ Coding Agent 
+● Enable A2A communication 
+Example: 
+User → Planner Agent → Research Agent → Code Agent → Output 
+MODULE 4 – Advanced Agent Frameworks 
+Goal: 
+Build real-world multi-agent systems 
+Theory: 
+● ReAct (Reason + Act) 
+● Planning vs execution agents 
+● Orchestration vs autonomy 
+Practical: 
+● Multi-agent workflow system 
+● Task decomposition system 
+Tools: 
+● AutoGen 
+● LlamaIndex 
+MODULE 5 – RAG (Retrieval-Augmented Generation) 
+Goal: 
+Use external knowledge with LLMs 
+Theory: 
+● What is RAG? 
+● Embeddings 
+● Vector databases 
+● Chunking strategies 
+● Retrieval techniques 
+Practical: 
+● Build RAG pipeline: 
+○ Load PDF 
+○ Create embeddings 
+○ Store in vector DB 
+○ Query with LLM 
+Tools: 
+● FAISS 
+● Chroma 
+MODULE 6 – RAG + Knowledge Graphs (KG) 
+Goal: 
+Improve reasoning using structured knowledge 
+Theory: 
+● What is Knowledge Graph? 
+● Nodes, edges, relationships 
+● Graph-based retrieval 
+● Hybrid RAG (vector + graph) 
+Practical: 
+● Build KG from documents 
+● Integrate KG with RAG 
+● Query with graph + embeddings 
+Tools: 
+● Neo4j 
+● NebulaGraph 
+MODULE 7 – Fine-Tuning SLMs 
+Goal: 
+Customize models for domain-specific tasks 
+Theory: 
+● What is SLM (Small Language Model)? 
+● Fine-tuning vs Prompting 
+● LoRA & PEFT 
+● Dataset preparation 
+Practical: 
+● Fine-tune model using: 
+○ Custom dataset 
+● Evaluate model 
+Tools: 
+● Hugging Face 
+● PEFT 
+MODULE 8 – Model Optimization (Edge Deployment) 
+Goal: 
+Run models on low-resource devices 
+Theory: 
+● Quantization 
+● Model compression 
+● Latency vs accuracy trade-off 
+Practical: 
+● Convert model to: 
+○ ONNX 
+○ GGML 
+● Run locally 
+Tools: 
+● ONNX Runtime 
+● GGML 
+MODULE 9 – Evaluation Frameworks 
+Goal: 
+Measure reliability & safety 
+Theory: 
+● Evaluation metrics: 
+○ Accuracy 
+○ Hallucination rate 
+● Benchmarking 
+● Safety & guardrails 
+Practical: 
+● Build evaluation pipeline: 
+○ Input → Agent → Output → Score 
+● Test edge cases 
+MODULE 10 – ReAct + Human-in-the-Loop 
+Goal: 
+Improve decision-making systems 
+Theory: 
+● ReAct loop (Reason + Act) 
+● Feedback loops 
+● Human validation 
+Practical: 
+● Build system: 
+○ Agent asks human for approval 
+○ Iterative improvement 
+MODULE 11 – Production Deployment 
+Goal: 
+Move from prototype → real system 
+Theory: 
+● System architecture 
+● Scaling agents 
+● API deployment 
+● Monitoring 
+Practical: 
+● Deploy: 
+○ Agent API 
+○ RAG system 
+● Add logging & monitoring 
+MODULE 12 – Capstone Project 
+Build Real System: 
+Project Ideas: 
+1. Multi-Agent Research Assistant 
+● Planner agent 
+● Research agent 
+● Summarizer agent 
+2. Enterprise RAG + KG System 
+● Company docs + graph reasoning 
+3. AI DevOps Assistant 
+● Debug code 
+● Suggest fixes 
+4. Customer Support AI (Production Ready) 
+● RAG + human fallback 
+SKILLS YOU WILL GAIN 
+● Agent orchestration 
+● RAG pipelines 
+● Knowledge Graph integration 
+● Model fine-tuning 
+● Edge deployment 
+● Production AI systems 
+JOB ROLES AFTER THIS 
+● AI Engineer 
+● GenAI Engineer 
+● LLM Engineer 
+● Applied AI Engineer 
+● AI Platform Engineer 
+FINAL ADVICE 
+This is not beginner level. 
+Before starting, you should know: 
+● Python 
+● APIs 
+● Basic ML

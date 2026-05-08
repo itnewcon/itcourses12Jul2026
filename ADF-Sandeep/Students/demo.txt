@@ -1,0 +1,74 @@
+> Day 1 — Introduction & Setup
+What is Azure Data Factory (ADF) and use-cases
+How ADF fits in Azure ecosystem
+Create Azure free account
+Portal walkthrough and navigation
+- Learn core concepts: pipelines, datasets, linked services
+> Day 2 — Creating Your First ADF
+Create a Data Factory instance
+Explore UI & key panes (Author, Monitor)
+Create your first pipeline
+Run and Debug pipeline
+- Understand pipeline execution basics
+> Day 3 — Linked Services & Datasets
+Linked services: define connections to data sources
+Create datasets: reference files/tables
+Hands-on: Blob Storage → SQL via linked services
+- Core connectivity concepts
+> Day 4 — Integration Runtimes (IR)
+Azure IR vs Self-hosted IR
+Use cases for different IR types
+Setup a self-hosted IR for hybrid sources
+- Build practical connectivity scenarios
+> Day 5 — Copy Activity & Data Movement
+Introduction to Copy activity
+Copy data between sources (e.g., Blob → ADLS/SQL)
+Mapping basics
+- Practice basic ingestion pipelines
+> Day 6 — Pipeline Activities & Control Flow
+Activity types: data movement, transformation, control flow
+Conditional activities, loops (ForEach), variables
+- Understand control logic in pipelines
+
+
+> Day 7 — Triggers & Scheduling
+Trigger types: schedule, tumbling window, event-based
+Set up scheduled pipelines
+Hands-on: schedule daily runs
+- Automate pipeline execution 
+> Day 8 — Parameters & Variables
+Parameterization in pipelines & datasets
+Pipeline, activity, global parameters
+Use variables & expressions for dynamic behavior
+- Build reusable and dynamic pipelines 
+> Day 9 — Mapping Data Flows
+Convert pipeline logic to Mapping Data Flows
+Data transformations (joins, filters, aggregates)
+- Practice transforming large datasets visually 
+> Day 10 — Wrangling Data Flows
+Explore Wrangling Data Flow (Power Query style)
+Hands-on transformation exercises
+- Alternate visual transform tool
+
+> Day 11 — Monitoring & Debugging
+Monitor tab walkthrough
+Debug pipeline runs, view logs
+Error handling & retries
+- Troubleshooting pipelines
+> Day 12 — Real-World Scenarios
+Incremental loads
+Bulk data flows
+Using web activities, API integration
+- Practical integration tasks 
+> Day 13 — CI/CD & DevOps Integration
+Source control integration (GitHub/Azure Repos)
+CI/CD setup with Azure DevOps
+- Automate deployments
+> Day 14 — Integration with Other Services
+ADF + Azure Databricks
+ADF + Azure Synapse Analytics
+- Build end-to-end analytics workflow
+> Day 15 — Mini Project / Case Study
+Build a full ETL pipeline from source → transform → load
+Use triggers, parameters and monitoring
+- Consolidate learnings

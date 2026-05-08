@@ -1,0 +1,81 @@
+Topic: iFrames, Multi-Window, Cross-Page Testing
+
+project/
+    tests/
+        iframe.spec.js
+    html/
+        iframe.html
+    playwright.config.js
+    package.json
+
+
+Setup PW Project
+    npm init -y
+    npm install -D @playwright/test
+    npx playwright install
+
+    playwright.config.js
+        module.exports ={
+            testDir:'./tests',
+            timeout: 30*1000,
+            use:{
+                headless:false,
+                baseURL:'http://localhost:3000', // local server
+            },
+        };
+
+Create HTML Files
+    html/iframe-example.html
+        <!DOCTYPE html>
+        <html>
+            <head>
+                <title>iFrame Test</title>
+            </head>
+            <body>
+                <h1>Main Page</h1>
+                <iframe src="inner.html" name="testFrame" id="myFrame"></iframe>
+            </body>
+        </html>
+
+    html\inner.html
+        <!DOCTYPE html>
+        <html>
+            <head>
+                <title>Inner Frame</title>
+                <script>
+                    // JavaScript to run when the button is clicked
+                    function showMessage() {
+                        document.getElementById("message").textContent = "You clicked the button!";
+                    }
+                </script>
+            </head>
+            <body>
+                <h2>Inside the iframe</h2>
+                <button id="clickMe" onclick="showMessage()">Click Me</button>
+                <p id="message"></p>
+            </body>
+        </html>
+
+
+    tests/iframe.spec.js
+        const {test, expect} = require('@playwright/test')
+        
+        test('Interact with iFrame content', async ({page})=>{
+            await page.goto('iframe-example.html');
+            await page.waitFortTimeout(2000);
+
+            const frame = await page.frame({name:'testFrame'});
+            await expect(frame.locator('text=Inside the iframe')).toBeVisible();
+
+            await page.waitFortTimeout(2000);
+
+            await frame.click('#clickMe');
+            await page.waitForTimeout(2000);
+
+            const message = frame.locator('#message');
+            await expect(message).toBeVisible();
+            await expect(message).toHaveText("You clicked the button!");
+
+        });
+
+        // npx playwright test tests\iframe-example.js --headed

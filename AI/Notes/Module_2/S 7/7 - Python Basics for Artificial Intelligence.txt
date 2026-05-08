@@ -1,0 +1,137 @@
+Topic: Python Basics for AI
+
+We understood what AI is.
+From today, we start learning how to build AI.
+
+Before machines can become intelligent, we must speak their language -
+and that language is Python.
+
+Section 1 — Why Python for AI?
+    Why do you think Python is so popular ?
+
+    Python is used in AI because:
+        Simple and readable
+        Less code, more logic
+        Huge AI libraries
+        Industry standard
+
+        Google, Netflix, Tesla, Instagram use Python
+        Almost all AI research uses Python
+
+    Python is like English language of programming - simple, powerful, universal.
+    
+
+Section 2 — What is Python?
+    Python is high-level programming language used to tell computers what to do.
+
+    High-leve means:
+        Easy for humans
+        No complex memory handling
+        Focus on problem-solving
+
+    Do we need deep computer knowledge to learn Python?
+    No
+
+Section 3 — Variables: Storing Information
+    What is a Variable?
+        Variable is a container to store data.
+
+        Water bottle
+        Bottle name = variable
+        Water inside = value
+
+        Example:
+            age = 25  [ number ]
+            name= "John" [ string ]
+            marks = 89.5 [ float ]
+
+        Can the value inside a bottle change?
+        Yes, variable can change        
+
+
+    Why variables are important in AI ?
+        In AI, we store:
+            User age
+            Product prices
+            Medical readings
+            Sensor values
+        Without variables -> AI can not remember data.
+
+
+
+Section 4 — Data Types
+    Data Type tells Python what kind of data it is storing and what kind of operations you can 
+    perform on those variables.
+
+    x = 20  [ int ]  Integer
+    y = 45.6 [float ]   Float
+    name="AI" [str]  String
+    isFlag = True/False   Yes or No
+
+    Example:
+        In a health App:
+            Age -> Integer
+            Body temperature -> Float
+            Patient Name -> String
+            is diabetic -> Boolean
+
+        can we store text inside numbers ?
+            No, correct data type is required
+
+        You don't store milk in a paper bag
+
+Section 5 — Operators
+    Operators help us perform action on data
+
+    x = 10
+    y = 20
+
+    + : Addition operation
+
+    z = x + y
+
+
+    Examples:
+        +  Addition
+        -  Subtraction
+        *  Multiplication
+        /  Division
+
+    AI Examples:
+        Calculate average marks
+        Calculating total bill
+        Predicting values mathematically
+
+    How does AI calculate scores or predictions?
+    Using operators and logic
+
+Section 6 — Simple Python Thinking
+    Store data
+    Peform operations
+    Produce output
+
+    1. Input [ Data ]  - store marks
+    2. Operations [ Perform Operations ]  - calculate average
+    3. Output [ Print Output ]  - Display result
+
+    Python is like a calculator with memory and intelligence
+
+Section 7 - Activity
+    Student record system:
+        What variables do we need?
+            Student name
+            Age
+            Marks
+            Passed or failed
+
+Part 8 - Summary
+    Python is the foundation of AI
+    Variables store information
+    Data types define data nature - what values you can keep and what operations you can perform.
+    Operators perform calculations
+
+Before teaching machines to think, we must first teach them to calculate and store information.
+    
+
+
+

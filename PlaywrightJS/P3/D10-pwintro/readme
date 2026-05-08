@@ -1,0 +1,72 @@
+First create a folder
+    cd '.\Day 10 - Playwright Introduction\project'
+    File - Open Folder
+        project
+
+        Click Open
+
+
+Open Terminal
+    initialize project
+        npm init -y
+        [ this creates package.json file ]
+
+    Install Playwright
+        npm install -D @playwright/test
+    
+    Install Browsers
+        npx playwright install
+    
+    Create Project Folder - "tests"
+        mkdir tests
+        mkdir html
+
+    Inside html folder create file:
+        index.html
+            <!DOCTYPE html>
+            <html>
+                <head>
+                    <title>My Test Page</title>
+                </head>
+                <body>
+                    <h1 id="main-heading">Hello Playwright!</h1>
+
+                </body>
+            </html>
+                
+    <h1> ? id=main-heading ? for easy selection in playwright
+        Hello Playwright! ? we will verify
+
+    
+    Inside this tests folder, create first test file:
+        h1-text.spec.js
+            const {test, expect} = require('@playwright/test')
+
+            test('', async ({page})=>{ 
+                await page.goto('http://127.0.0.1:5500/D10-pwintro/project/html/index.html');
+                const heading = page.locator('#main-heading');
+                await expect(heading).toHaveText('Hello Playwright!');
+            });
+
+
+            How to RUN
+            /* Headless mode
+            PS C:\vat\StudentsWorkspace\project> npx playwright test
+
+            Running 1 test using 1 worker
+
+            ✓  1 tests\h1-text.spec.js:3:1 ›  (1.3s)
+
+            1 passed (6.0s)
+            */
+
+            /* Headless mode
+            PS C:\vat\project> npx playwright test --headed
+
+            Running 1 test using 1 worker
+
+            ✓  1 tests\h1-text.spec.js:3:1 ›  (1.3s)
+
+            1 passed (6.0s)
+            */            
+

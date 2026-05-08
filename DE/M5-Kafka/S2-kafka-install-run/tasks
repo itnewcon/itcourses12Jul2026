@@ -1,0 +1,148 @@
+Task 1 — Start Kafka Server
+    Question
+    Start Kafka server using KRaft configuration.
+
+    Solution
+    cd C:\kafka
+
+    Run:
+    bin\windows\kafka-server-start.bat config\kraft\server.properties
+
+    Expected output:
+    KafkaServer started
+
+
+Task 2 — Create Topic
+    Question
+    Create a topic named orders with:
+
+    partitions = 3
+
+    replication factor = 1
+
+    Solution
+    bin\windows\kafka-topics.bat --create --topic orders --bootstrap-server localhost:9092 --partitions 3 --replication-factor 1
+
+    Output:
+
+    Created topic orders
+
+Task 3 — List All Topics
+    Question
+
+    Display all available topics.
+
+    Solution
+    bin\windows\kafka-topics.bat --list --bootstrap-server localhost:9092
+
+    Output:
+
+    orders
+
+Task 4 — Produce Messages
+    Question
+
+    Send messages to orders topic.
+
+    Solution
+    bin\windows\kafka-console-producer.bat --topic orders --bootstrap-server localhost:9092
+
+    Type:
+
+    Order 101 created
+    Order 102 created
+    Order 103 created
+
+    Press Enter.
+
+Task 5 — Consume Messages
+    Question
+
+    Read messages from topic.
+
+    Solution
+    bin\windows\kafka-console-consumer.bat --topic orders --from-beginning --bootstrap-server localhost:9092
+
+    Output:
+
+    Order 101 created
+    Order 102 created
+    Order 103 created
+
+Task 6 — Create Another Topic
+    Question
+
+    Create topic called payments.
+
+    Solution
+    bin\windows\kafka-topics.bat --create --topic payments --bootstrap-server localhost:9092 --partitions 2 --replication-factor 1
+
+Task 7 — Check Topic Details
+    Question
+
+    Describe topic configuration.
+
+    Solution
+    bin\windows\kafka-topics.bat --describe --topic orders --bootstrap-server localhost:9092
+
+    Output shows:
+
+    Partition count
+    Replication factor
+    Leader
+
+Task 8 — Consumer Group Example
+    Question
+
+    Start consumer with group name group1.
+
+    Solution
+    bin\windows\kafka-console-consumer.bat --topic orders --group group1 --bootstrap-server localhost:9092
+
+Task 9 — Check Consumer Group
+    Question
+
+    Check consumer group offsets.
+
+    Solution
+    bin\windows\kafka-consumer-groups.bat --bootstrap-server localhost:9092 --describe --group group1
+
+    Output shows:
+
+    CURRENT-OFFSET
+    LOG-END-OFFSET
+    LAG
+
+Task 10 — Delete Topic
+    Question
+
+    Delete topic payments.
+
+    Solution
+    bin\windows\kafka-topics.bat --delete --topic payments --bootstrap-server localhost:9092
+
+Mini Real-Time Practice Project
+
+    Simulate Food Delivery Streaming System like:
+        Swiggy
+        Zomato
+
+    Step 1 — Create Topic
+        food_orders
+    Step 2 — Produce Orders
+        Send messages:
+
+        OrderID:101 User:45 Amount:450
+        OrderID:102 User:33 Amount:320
+        OrderID:103 User:87 Amount:700
+
+    Step 3 — Start Consumer
+        Consumer prints real-time orders.
+        This simulates live order streaming system.
+
+After these exercises you know:
+    Kafka installation
+    Topic creation
+    Producer & consumer
+    Consumer groups
+    Real-time streaming basics        

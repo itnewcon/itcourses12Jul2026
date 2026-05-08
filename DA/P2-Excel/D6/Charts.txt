@@ -1,0 +1,140 @@
+Excel Charts & Data Visualization
+
+Learning Objectives
+    Understand why charts are used in DA
+    Create different types of excel charts
+    Choose the right chart for right data
+    present data visually for decision making
+
+So far we have worked with numbers, formulas, and logic.
+Decision makers don't read numbers - they read charts.
+
+Charts convert raw data into:
+    Patterns
+    Trends
+    Insights
+
+    In real companies dashboards and reports are built using these charts
+
+Why Charts Matter in Data Analytics
+    Numbers - hard to understand quickly
+    Charts - easy to understand instantly
+    Managers - Prefer visuals
+    Analysis - Convert data into stories
+
+    If formula give us answers, charts tell the story
+
+Types of Charts used in Data Analytics
+    Column Chart - Comparison
+        Comparing values across categories
+
+        Category vs Amount
+
+        Select Category and Amount columns
+        Insert -> Column Chart -> Clustered Column
+
+        Column charts are best for category comparison.
+
+    Bar Chart – Ranking Data
+        Ranking higest to lowest
+
+        Top spending categories
+
+        Steps:
+            1. Sort data by Amount (Hight -> Low)
+            2. Insert -> Bar Chart
+
+    Pie Chart - Distribution
+        Showing proportion or percentage
+
+        Expense distribution
+
+        Steps:
+            1. Select Category and Amount
+            2. Insert -> Pie Chart
+            3. Add Data Labels (Percentages)
+
+            Pie Charts answer one question: Where is the money going?
+                
+    Line Chart - Trends
+        Data Changes over time
+
+        Date vs Amount
+
+        Steps:
+            1. Select Date and Amount
+            2. Insert -> line Chart
+
+            Line charts are mostly used for sales, growth or performance trends.
+
+
+
+Q1. Which chart is best for comparing categories?
+
+A) Pie Chart
+B) Line Chart
+C) Column Chart
+D) Scatter Plot
+
+Q2. Which chart shows percentage distribution?
+
+A) Bar Chart
+B) Column Chart
+C) Pie Chart
+D) Line Chart
+
+Q3. Which chart is best for trends over time?
+
+A) Pie Chart
+B) Line Chart
+C) Bar Chart
+D) Column Chart
+
+Q4. What should every chart have?
+
+A) Colors
+B) Animation
+C) Title
+D) Background image
+
+Q5. Which chart is best for ranking data?
+
+A) Pie
+B) Line
+C) Bar
+D) Area
+
+Q6. If you want to show expense contribution, use:
+
+A) Line Chart
+B) Pie Chart
+C) Column Chart
+D) Scatter Plot
+
+Q7. Which Excel feature adds values on charts?
+
+A) Filters
+B) Data Labels
+C) Sorting
+D) Conditional Formatting
+
+Q8. Before creating a bar chart, data should be:
+
+A) Filtered
+B) Sorted
+C) Deleted
+D) Hidden
+
+Q9. Dashboards mainly use:
+
+A) Only tables
+B) Only charts
+C) Charts + summaries
+D) Only formulas
+
+Q10. Who mainly uses charts in companies?
+
+A) Developers
+B) Testers
+C) Managers & Analysts
+D) HR only

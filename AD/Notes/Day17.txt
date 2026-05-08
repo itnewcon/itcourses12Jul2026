@@ -1,0 +1,135 @@
+Active Directory Security
+
+Learning Objectives
+    Understand Least Privilege
+    Understand Admin Account Separation
+    Learn Password Best Practices
+    Understand Account Auditing
+    Know Common AD attacks
+    Identify Weak Security Scenarios
+
+
+Least Privilege Principle
+    If HR emplyee needs to reset password
+    Should we make them Domain Admin ? No
+
+    Give user minimum access required to do their job
+
+    HR Staff:
+        Reset passwords
+        Should not manage servers
+
+    IT Support:
+        Unlock accounts
+        Should not change forest settings
+
+    Why important?
+        less damage if account gets hacked.
+
+Admin Account Separation
+    Should IT admin use Domain Admin account for browsing internet ?
+    Never
+
+    Every admin must have:
+        Normal user account (Daily work)
+        Separate admin account (privileged tasks)
+
+        john = normal login
+        john-admin = admin login
+
+    why ?
+        if browsing account infected
+        domain admin remains safe
+    
+Password Best Practices
+    Strong password policy
+    min 12-14 chars
+    mix of uppercase
+    lowercase
+    numbers
+    special characters
+
+    P@ssword123!
+
+    123456
+    password
+    company123
+
+
+    Additional controls
+        account lockout policy
+        password expiration
+        MFA
+
+Account Auditing
+    Auditing = Tracking who did what
+
+    What can be audited ?
+        Logon attempts
+        account lockouts
+        password changes
+        group membership changes
+        
+    Where to Check ?
+        on domain controller:
+            event viewer -> Security logs
+        
+        4624 - successful login
+        4625 - failed login
+
+
+Common AD attacks (High Level only)
+
+Password Brute Force
+    Attacker tries many passwords
+        account lockout policy
+
+Pass the Hash
+    Attacker steals password hash
+
+    Admin separation
+    patch systems
+
+Privilege Escalation
+    User gains higher access
+    Least privilege
+
+
+Company gives:
+    All it staff - domain admin rights
+
+    what is wrong ?
+        high risk
+
+    admin uses same account for 
+        email
+        internet
+        domain admin
+
+        risk ?
+            domain compromise
+
+
+    No account policy ?
+        Risk ?
+            Brute force attack
+
+    Company setup:
+        Password legnth=6
+        no lockout policy
+        10 domain admins
+        shared admin password
+        no auditing enabled
+
+        what are weakness ?
+
+
+Tasks:
+    Check account lockout policy
+    Check password policy
+    Check Security logs
+
+    List 5 AD Security best practices
+
+AD security = Prevention + Monitoring + Control
+If security weak = entire company at risk

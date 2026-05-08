@@ -1,0 +1,143 @@
+STEP 0: Open SSMS & Connect
+    Open SQL Server Management Studio (SSMS)
+    Enter:
+        Server name: localhost (or your server)
+        Authentication: Windows Authentication
+        Click Connect
+
+STEP 1: Create Database
+    Run this query
+        CREATE DATABASE DemoDB;
+    Use Database
+        USE DemoDB;
+
+STEP 2: Create Table (orders)
+    CREATE TABLE orders(
+        order_id INT,
+        customer_name VARCHAR(50),
+        amount INT
+    );
+
+    Insert Sample Data
+        INSERT INTO orders VALUES (1, 'Rahul', 300);
+        INSERT INTO orders VALUES (2, 'Amit', 700);
+        INSERT INTO orders VALUES (3, 'Neha', 1000);
+        INSERT INTO orders VALUES (4, 'Priya', 200);
+
+    Check Data
+        SELECT * FROM orders;
+
+STEP 3: Create Stored Procedure
+    Goal: Reusable query to get all orders
+
+    Run this
+        CREATE PROCEDURE GetAllOrders
+        AS
+        BEGIN
+            SELECT * FROM orders;
+        END;
+
+    Execute Procedure
+        EXEC GetAllOrders;
+
+    What Happened?
+        You created a reusable program
+        Now no need to write SELECT again and again
+
+STEP 4: Create Stored Procedure with Condition
+    Task: Get High Orders (>500)
+        CREATE PROCEDURE GetHighOrders
+        AS
+        BEGIN
+            SELECT * FROM orders WHERE amount > 500;
+        END;
+    Execute
+        EXEC GetHighOrders;
+        
+STEP 5: IF CONDITION
+    In SQL Server, variables must be declared
+
+    Example
+        DECLARE @amount INT;
+        SET @amount = 700;
+
+        IF @amount > 500
+            PRINT 'High Order';
+        ELSE
+            PRINT 'Low Order';
+    Output
+        High Order
+
+STEP 6: WHILE LOOP
+    Example
+        DECLARE @i INT = 1;
+
+        WHILE @i <= 5
+        BEGIN
+            PRINT @i;
+            SET @i = @i + 1;
+        END;
+
+    Output
+        1
+        2
+        3
+        4
+        5
+
+
+STEP 7: Combine Logic Inside Stored Procedure
+    Advanced Example
+        CREATE PROCEDURE CheckOrders
+        AS
+        BEGIN
+            DECLARE @amount INT;
+
+            SELECT TOP 1 @amount = amount FROM orders;
+
+            IF @amount > 500
+                PRINT 'High Order Found';
+            ELSE
+                PRINT 'Low Order Found';
+        END;
+    Execute
+        EXEC CheckOrders;
+
+HANDS-ON TASKS
+    Task 1
+        Create procedure:
+
+        CREATE PROCEDURE GetAllCustomers
+        AS
+        BEGIN
+            SELECT * FROM orders;
+        END;
+
+    Task 2
+        Write IF condition for amount < 300
+
+    Task 3
+        Print numbers 1 to 10 using WHILE
+
+    Task 4
+        Modify procedure to filter amount > 800
+
+
+    Where used?
+        Reports generation
+        APIs (backend calls procedure)
+        ETL pipelines
+        Automation jobs        
+
+INTERVIEW
+    Q1: What is Stored Procedure?
+        Predefined reusable SQL program
+
+    Q2: Why use Stored Procedure?
+        Reusable, faster, secure
+
+    Q3: What is IF in SQL?
+        Conditional logic
+
+    Q4: What is WHILE loop?
+        Repeated execution        

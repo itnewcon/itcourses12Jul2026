@@ -1,0 +1,186 @@
+Matrix Operations & Transformations
+
+Topic Introduction
+    We understood what vectors and matrices are.
+    Today, we will learn what we can do with matrices
+
+    How do we add, multiply, and transform them?
+    And more importantly, why AI needs these operations.
+
+
+    Why Matrix Operations Matter in AI?
+
+    How does AI learn patterns?
+        By doing calculations
+        By adjusting numbers
+        By transforming data
+
+    All these happen using matrix operations
+
+PART 1: Matrix Addition
+    You can add two matrices only if their size is the same
+
+    Example:
+        A = [ 1  2 ]
+            [ 3  4 ]
+
+        B = [ 5  6 ]
+            [ 7  8 ]
+
+        A + B = [ 6  8 ]
+                [10 12 ]      
+
+        Matrix A -> Marks in Midterm
+        Matrix B -> Marks in Final
+
+        Add them gives total marks                      
+
+        Can we add a 2×2 matrix with a 3×2 matrix? No - size must match
+
+        Python Example:
+            import numpy as np
+
+            A = np.array([[1, 2], [3, 4]])
+            B = np.array([[5, 6], [7, 8]])
+
+            print(A + B)
+
+            Output:
+                PS C:\vat\StudentsWorkspace\courses\AI\Notes\Module_3\S_17\code> python trans.py
+                [[ 6  8]
+                [10 12]]
+
+PART 2: Matrix Subtraction
+    Same rule applies,
+    Size must be same.
+
+        A - B = [ -4  -4 ]
+                [ -4  -4 ]
+
+    AI Example:
+        used in error calculation:
+            Predicted output
+            Actual output
+            Difference between predicted and actual i.e. loss
+            Difference = loss
+
+PART 3: Scalar Multiplication
+    Multiply every element by a number.
+
+    2 × [ 1  2 ]
+        [ 3  4 ]
+
+        = [ 2  4 ]
+        [ 6  8 ]
+
+    Salary hike of 10% for all employees.
+    Same operations applied to everyone -> Scalar multiplication
+
+
+    Python Example:
+        import numpy as np
+
+        A = np.array([[1, 2], [3, 4]])
+
+        print(2 * A)
+
+        Output:
+            PS C:\vat\StudentsWorkspace\courses\AI\Notes\Module_3\S_17\code> python .\multi.py
+            [[2 4]
+            [6 8]]
+
+PART 4: Matrix Multiplication
+    This is where AI magic starts.
+        Matrix A × Matrix B is possible only if.
+            Columns of A = Rows of B      2  x  3   =  3 x 2
+        Example:
+            A = (2×3)
+            B = (3×2)
+            Result = (2×2)
+
+
+            A -> Input Data
+            B -> Weights
+
+            AI does:
+                Input × Weights = Output
+
+
+            Python Example:
+                import numpy as np
+                A = np.array([[1, 2, 3],
+                            [4, 5, 6]])
+
+                B = np.array([[1, 2],
+                            [3, 4],
+                            [5, 6]])
+
+                print(np.dot(A, B))
+
+                1+6+15  2+8+18
+
+                first row + first column    first row + second column
+                second rows+ first column  second row + second column
+                #PS C:\vat\StudentsWorkspace\courses\AI\Notes\Module_3\S_17\code> python .\multi1.py
+                #[[22 28]
+                # [49 64]]
+
+        Why do you think AI uses multiplication instead of addition?
+            Because it combines features with importance (weights)
+
+PART 5: Transpose of a Matrix
+    Transpose = Flip rows into columns
+    A = [ 1  2  3 ]
+        [ 4  5  6 ]
+
+    Aᵀ = [ 1  4 ]
+        [ 2  5 ]
+        [ 3  6 ]
+
+    Switching:
+        Student-wise data
+            to
+
+        Subject-wise data
+
+        Python Code:
+            import numpy as np
+
+            A = np.array([[1, 2], [3, 4]])
+            print(A.T)
+
+            PS C:\vat\StudentsWorkspace\courses\AI\Notes\Module_3\S_17\code> python transpose.py
+            [[1 3]
+            [2 4]]
+
+PART 6: Matrix Transformations
+    Changing data’s shape, direction, or scale
+        Examples:
+            Rotation
+            Scaling
+            Translation
+
+
+        AI Example:
+            Image Rotation
+            Zooming in/out
+            Feature scaling
+
+        CNNs use transformations heavily in image processing.
+
+PART 7: Why Transformations Help AI?
+    Better pattern learning
+    Faster convergence
+    Improved accuracy
+
+    Same data, better representation.
+
+
+Part 8: Summary
+    Matrix operations allow AI to combine, compare, and transform data.
+    Matrix multiplication is the backbone of neural networks,
+    and transformations help AI understand data from different perspectives
+
+
+
+

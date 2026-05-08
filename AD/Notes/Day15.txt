@@ -1,0 +1,113 @@
+Azure AD
+
+Now called Microsoft Entra ID ( new name of Azure AD)
+
+Cloud Platform: Microsoft Azure
+
+Learning Objective
+    Understand what Azure AD is
+    Difference between On-Prem AD vs Azure-AD
+    Understand Cloud Identity
+    Create Azure AD User
+    Assign Role
+    Understand Basic Authentication Flow
+
+If company has employees working from home
+how will they login Office 365 ? Azure AD
+
+What is Azure AD ?
+    Azure AD = Cloud Identity Service
+
+    It manages:
+        Users
+        Groups
+        Applications
+        Cloud Login
+
+    Outlook Web
+    Teams
+    SharePoint
+    Azure Portal
+
+    Authentication is handled by Azure AD
+
+            On-Prem Ad              vs      Azure AD
+Location    Inside company server           Cloud
+Login Type  Domain Login                    Internet login
+Requires DC Yes                             No
+Works No Internet   Yes                      No
+
+On-Prem AD -> Domain Based
+Azure AD -> Cloud Based
+
+
+
+Create Azure Account
+
+Login to Azure Portal
+
+Open Microsoft Entra ID
+    Search bar - Microsoft Entra ID -> Click
+
+Create New User
+    Click Add Users
+    New User
+    Create Username
+    Set Password
+    etc.
+    Click Create
+
+Assign Role
+    Open User
+    Click Assigned Roles
+    Click Add Assignment
+    Select Role
+    Save
+
+
+    Role ? Permission
+
+    Global Administrator -> Full Control
+    User Adminstrator -> Manage Users
+    Globar Reader   -> Read only
+
+    User -> Internet -> AzureAD -> Access Granted
+
+
+
+Optional - PowerShell
+    Install Azure Module
+        Install-Module AzureAD
+
+    Connect to Azure:
+        Connect-AzureAD
+
+    List Users:
+        Get-AzureADUser
+
+
+Azure AD uses
+    Roles
+    RBAC
+    Conditional Access
+
+    employee joins company remotely
+
+    Admin
+        Create Azure AD account
+        Assigns Microsoft 365 license
+        Employee logs in from home
+
+
+Most modern companies use:
+    Hybrid (On-Prem + Azure AD)
+    or Cloud Only
+
+Create 2 Users in Azure AD
+Assigne one as Global Reader
+Login using that user and test access
+
+Summary:
+    Azure AD = Cloud Idntity
+    On-Prem AD = Local Domain
+    Azure AD = Internet Based Login

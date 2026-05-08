@@ -1,0 +1,366 @@
+Part - Introduction
+    Mann Whitney -> compares 2 different groups
+    App A users vs App B users
+
+    what if the same users are measured twice ?
+        weight before diet and after diet
+        BP before medicine and after medicine
+        App speed before update and after update
+
+
+    In this case;
+        same people
+        same system
+        only time or condition has changed
+
+    So these are paired observations.
+        Mann-Whitney will not work here.
+        Independent t-test will not work
+
+    That's why we use
+        Wilcoxon Signed-Rank Test
+
+
+Wilcoxon signed-rank test checks whether the median difference between BEFORE and AFTER values
+is Zero or Not.
+
+    if the median difference is:
+        0 -> no real change
+        Not 0 -> real improvement or decline
+
+    is Wilcoxon fo independent samples ?
+        No
+    
+    is it for paired samples ?
+        Yes
+
+
+Example1:
+    you are working in a startup.
+    your app team released a new update.
+
+    now your manager asks:
+        did the update actually improve app speed?
+
+    Before update:
+        120,130, 125, 140, 150
+
+    After update:
+        100, 115, 110, 120, 130
+
+    are these same users before and after ?
+        yes
+    is data paired ?
+        yes
+    Normal distribution guaranteed ?
+        no
+    
+    use Wilcoxon
+
+
+    Before   Ater   Difference
+    120      100    -20
+    130     115     -15
+    125     110     -15
+    140     120     -20
+    150     130     -20
+
+
+    Step 2: ignore signs, take absolute values
+        20, 15, 15, 20, 20
+        
+    Step 3: Rank the absolute differences
+        15 15 20 20 20
+        
+        15 -> 1.5
+        15 -> 1.5
+        20 -> 4
+        20 -> 4
+        20 -> 4
+
+    Step 4: Put back the signs
+        All ranks would be negative
+        -1.5
+        -1.5
+        -4
+        -4
+        -4
+
+    Step 5: Add ranks
+        Sum of +ve ranks = 0
+        Sum of -ve ranks = large number = 15
+
+        Test statistic = smaller of the two
+
+    if almost all differences go in one direction,
+    Wilcoxon says -> this is NOT random
+
+
+        from scipy.stats import wilcoxon
+
+        before = [120, 130, 125, 140, 150]
+        after = [100, 115, 110, 120, 130]
+
+        stat, p_value = wilcoxon(before, after)
+
+        print("statistic:",stat)
+        print("p-value:",p_value)
+
+    stat -> how strong the difference is 
+    p_value -> probability that difference is random
+
+
+    p-value < 0.05
+        the update significantly improved performance
+        we reject null H0, accept improvement
+    Does wilcoxon need normal data ?
+        no
+    
+    is wilcoxon sensitive to outliers ?
+        much less than t-test
+
+
+    Mann–Whitney -> different people
+    Wilcoxon -> same people
+        same users, same phones, same conditions, only update changed.
+
+    checks the median differences before and after is zero or not.
+
+
+    Different groups -> Mann–Whitney
+    Same group, before, afer => wilcoxon
+    3+ groups   -> Kruskal Wallis
+
+
+
+
+Part - Kruskal Wallis Test ( 3+ groups )
+    ANOVA ? 3 or more groups
+        assumes: normal data, no strong outliers
+
+        what if these assumptions fail ?
+
+    Then we use Kruskal Wallis Test
+
+    Kruskal Wallis checks whether at least one groups median is different from others.
+
+    it doesn't say which group is different 
+    it only says some group is different
+
+    City A:
+        30, 35, 40, 45
+    
+    City B:
+        25, 30, 35, 38
+
+    City C:
+        40, 45, 50, 55
+
+    How many groups ?
+        3
+    
+    Normal distribution guaranteed ?
+        No
+    
+    Kruskal Wallis
+
+        Combine all values
+        Rank them from smallest to largest
+        Check if one group is consistently has higher/ lower ranks
+        if yes -> groups are different
+
+
+        from scipy.stats import kruskal
+
+        city_A = [ 30, 35, 40, 45]
+        city_B = [ 25, 30, 35, 38]
+        city_C = [ 40, 45, 50, 55]
+
+        stat, p_value = kruskal(city_A, city_B, city_C)
+
+        print("Statistic:",stat)
+        print("p-value:",p_value)
+
+        if p-value < 0.05
+            at least one citys delivery time is different
+
+
+    Step 1 - state hypothesis
+        H0 - All cities have same delivery performance
+        H1 - At least one city is different
+
+    
+    Step 2 - Combine all data
+        25, 30, 30, 35, 35, 38, 40, 40, 45, 45, 50, 55
+        1    2   3   4   5   6  7   8   9   10  11  12
+
+        25  -> 1
+        30  -> 2.5
+        30  -> 2.5
+        35  -> 4.5
+        35  -> 4.5
+        38  -> 6
+        40  -> 7.5
+        40  -> 7.5
+        45  -> 9.5
+        50  -> 11
+        55  -> 12
+
+         sum of ranks A ->  30, 35, 40, 45 -> 2.5, 4.5, 7.5, 9.5 => 24
+         sum of ranks B ->  25, 30, 35, 38 -> 1, 2.5, 4.5, 6 => 14
+         sum of rankc C ->  40, 45, 50, 55 -> 7.5, 9.5, 11, 12 => 40
+
+    Step 3: What do these ranks tell us ?
+        which city has highest ranks?  C  higher rank -> worse performance
+        which city looks fastest? city B
+
+        we make decision using p-value
+            p-value < 0.05
+                reject H0
+                at least one city is different
+            
+            p-value > 0.05
+                no strong evidence of difference
+        
+    What kruskal wallis does not do    
+        it doesn't say which city is better
+        it doesn't compare pairs
+        it only says difference exists
+
+    if get 0.05,
+        we conclude that at least one city's delivery performance is significantly different.
+
+
+    Why not use ANOVA ?
+        Data not normal
+    Can we use Kruskal-Wallis for 2 groups ?
+        No -> use Mann-Whiteny
+    Does Kruskal-Wallis compare means ?
+        No -> Compares medians via ranks
+
+    t-test-> means -> normal
+    Mann–Whitney-> medians -> 2 groups
+    Kruskal-Wallis-> median -> 3+ groups
+
+
+
+1. A t-test is mainly used when:
+    A. Data is categorical
+    B. Population standard deviation is known
+    C. Sample size is small or SD is unknown
+    D. Comparing frequencies
+
+2. Which t-test is used for BEFORE vs AFTER measurements on the same people?
+    A. One-sample t-test
+    B. Independent t-test
+    C. Paired t-test
+    D. Z-test
+
+3. Independent t-test compares:
+    A. One sample with a population
+    B. Two related samples
+    C. Two independent groups
+    D. Three or more groups
+
+4. Which assumption is required for t-test?
+    A. Data must be categorical
+    B. Data should be normally distributed
+    C. Sample size must be > 100
+    D. Median comparison
+
+5. If data is NOT normal and sample size is small, which test replaces t-test?
+    A. Z-test
+    B. Mann-Whitney test
+    C. Chi-square test
+    D. ANOVA
+
+6. t-test mainly compares:
+    A. Means
+    B. Medians
+    C. Frequencies
+    D. Variances
+
+7. Which situation is best suited for a paired t-test?
+    A. Comparing salaries of two companies
+    B. Comparing test scores of two different classes
+    C. Comparing weight before and after diet
+    D. Comparing delivery times in 3 cities
+
+
+8. Mann-Whitney U test is used for:
+    A. Paired samples
+    B. Independent samples
+    C. Categorical data
+    D. Frequencies only
+
+9. Mann-Whitney is a non-parametric alternative to:
+    A. Z-test
+    B. Paired t-test
+    C. Independent t-test
+    D. ANOVA
+
+10. Mann-Whitney test compares:
+    A. Means
+    B. Medians / distributions
+    C. Variances
+    D. Percentages
+
+11. Which condition makes Mann-Whitney more suitable than t-test?
+    A. Data is normal
+    B. Data has outliers or is skewed
+    C. Sample size is very large
+    D. Data is categorical1
+
+12. Mann-Whitney test works by:
+    A. Comparing raw values directly
+    B. Ranking all values and comparing ranks
+    C. Comparing variances
+    D. Counting frequencies
+
+13 Which example is correct for Mann-Whitney?
+    A. Blood pressure before & after medicine
+    B. Same students tested twice
+    C. Delivery time of App A vs App B
+    D. One sample vs population
+
+14 If p-value < 0.05 in Mann-Whitney, it means:
+    A. Both apps perform same
+    B. One group performs significantly better
+    C. Sample size is small
+    D. Data is normal
+
+15. Kruskal-Wallis test is used when:
+    A. Comparing 2 paired groups
+    B. Comparing 2 independent groups
+    C. Comparing 3 or more independent groups
+    D. Comparing frequencies
+
+16. Kruskal-Wallis is the non-parametric version of:
+    A. t-test
+    B. Z-test
+    C. Chi-square
+    D. ANOVA 
+
+17. Kruskal-Wallis test compares:
+    A. Means of groups
+    B. Medians / rank distributions
+    C. Variances
+    D. Proportions  
+
+18. What does a significant Kruskal-Wallis result tell us?
+    A. All groups are same
+    B. Exactly which groups differ
+    C. At least one group is different
+    D. Data is normal
+
+19. After Kruskal-Wallis, how do we find WHICH group differs?
+    A. Re-run Kruskal test
+    B. Use Z-test
+    C. Use post-hoc tests (pairwise Mann-Whitney)
+    D. Stop analysis
+    
+20. Which scenario is BEST for Kruskal-Wallis?
+    A. Before vs after weight
+    B. App A vs App B delivery time
+    C. Delivery times across 4 cities
+    D. One sample vs population mean    

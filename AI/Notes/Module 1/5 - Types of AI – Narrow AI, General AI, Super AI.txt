@@ -1,0 +1,125 @@
+Types of Artificial Intelligence
+
+what AI is, history, and real-world applications
+
+Are all AI systems equally intelligent? NO
+
+AI comes in 3 levels:
+    Narrow AI, General AI & Super AI
+
+Part 1 - Classification of AI 
+    Types of AI
+        1. Narrow AI (weak AI)
+        2. General AI (strong AI)
+        3. Super AI
+
+    AI is classified based on how intelligent it is compared to humans
+
+Part 2 - Narrow AI (Weak AI)
+    What is Narrow AI ?
+        Narrow AI is designed to perform ONE specific task - and it does it very well.
+
+        it can not think outside its assigned job.
+
+        Examples:
+            Can google maps cook food ?
+            No
+
+            Google Maps - navigation only
+            Face unlock - recognizes faces only
+            Chatbots - answer specific queries
+            Netflix recommendations
+            Email spam filter
+
+            Narrow AI - Specialist doctor
+            Great at one thing, not everything
+
+        Characteristics:
+            Task            Single
+            Learning        Limited
+            Thinking        No self-awareness
+            Exist Today ?   Yes
+
+        Is ChatGPT Narrow AI ?
+        Yes - very powerful, but still Narrow AI 
+
+Part 3 - General AI (String AI)
+    What is General AI ?
+        General AI can think, learn, and perform ANY intellectual task like a human.
+    
+    it can:
+        learn new skills
+        reason logically
+        adapt to new situations
+
+        General AI = Human brain
+
+    Example:
+        A robot can:
+            Drive a car
+            Teach students
+            Cook food
+            Write code
+            Understand emotions
+        
+        Does such AI exist today. NO
+
+        General AI is still under research
+
+    Why is General AI Difficult ?
+        Human brain is extremely complex
+        Emotions, creativity, common sense are hard to copy
+
+    Can you program common sense ?
+
+Part 4 - Super AI 
+    What is Super AI ?
+        Super AI Intelligence that surpasses humans in ALL aspects.
+
+        includes:
+            Intelligence
+            Creativity
+            Emotional understanding
+            Decision-making
+
+            Super AI = Einsten + Doctor + Artist + CEO combined
+
+        Example:
+            AI that invents new medicines faster than scientists
+            AI that solves climate change
+            AI that predicts global events
+
+Part 5 - Realit Check
+    Narrow AI       Yes
+    General AI      Under Research
+    Super AI        NO
+            
+                        Narrow AI           General AI        Super AI
+    Intelligence    -  Task specific  -    Human level   -   Beyond Human
+    Learning        -  Limited        -    Adaptive      -   self improving
+    Emotions        -  NO             -    Possible      -   Yes
+    Example         -  Google maps    -    None yet      -   Sci-fi
+
+Part 6 - Career Perspective
+    Every AI job today - Data Scientist, ML Engineer, AI Developer - works on Narrow AI
+
+    Master Narrow AI first.
+
+Part 7 - Summary
+    Narrow AI -> Exist now
+    General AI -> Future goal
+    Super AI -> Science fiction
+
+We are not creating human replacements - we are creating human assistants.
+
+
+
+
+
+
+
+
+
+
+
+

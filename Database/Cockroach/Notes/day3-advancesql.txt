@@ -1,0 +1,52 @@
+Advanced SQL in CockaroachDB
+    Joins, Aggregations, Subqueries, View and Indexes
+
+    Learning Objectives
+        Perform different types of Joins
+        Use Group By and Having for reports
+        Write Subqueries
+        Create Views for simplified access
+        Improve search Performance using Indexes
+
+
+    Create 2 Tables
+
+    Open SQL shell:
+        cockroach sql --insecure --host=localhost:26257
+
+        USE school_db;
+
+        CRAETE TABLE students
+        (
+            id INT PRIMARY KEY,
+            name STRING,
+            std INT
+        );
+
+        CREATE TABLE courses
+        (
+            cid INT PRIMARY KEY,
+            course_name STRING,
+            student_id INT
+        );
+
+
+        insert data:
+            STUDENTS
+            COURSE 
+
+        Check:
+            students;
+            courses
+
+    
+Part 1 - JOINS
+    1. INNER JOIN
+        SELECT s.id, s.name, c.course_name
+        FROM students s
+        INNER JOIN courses c
+        ON s.id = c.student_id;
+
+
+
+

@@ -1,0 +1,214 @@
+Part 1 - Basics of Probability & Rules
+        Examples ?
+            Weather forecast: there is a 70% chance of rain
+            Cricket India has an 80% chance to win
+            Hospitals: predict disease risk
+            Online shopping: Recommendation system
+            Banks: loan approvals based on risk Probability
+            games: winning chances
+
+    What is Probability ?
+        How likely is an to happen
+            P = numer of favorable outcomes/ total outcomes
+
+        Coin Toss:
+            Outcomes = {H, T} = 2
+            P(Head) = 1/2 = 0.5 or 50%
+
+            If I toss a coin 10 times, will i always get exactly 5 heads?
+
+            No, Probability is theoretical, results may vary
+            but long-term pattern follow Probability.
+
+        Dice Roll
+            a dice has 6 sides {1,2,3,4,5,6}
+
+            Probability of getting a 4
+            P(4) = 1/6 = 16.67 %
+
+            Probability of getting an odd number
+            Odd numbers {1,3,5} = 3 outcomes
+            P(Odd) = 3/6 = 0.5
+
+    Basic Probability Rules
+        Rule 1: Probability Range
+            0<= P(A) <= 1
+        
+        P(India wind World up final) = 0.8 (likely)
+        P(earth becomes square tomorrow) = 0 (impossible)
+        P(Sun rises tomorrow) = 1 (Certain)
+
+        Rule 2: Complementary Rule
+                P(A) + P(Not A) = 1
+
+                if P(rain) = 0.3
+                then P(no rain) = 1-0.3 = 0.7
+
+            if the chance of getting admitted to college is 60%
+            what is the chance of not getting admitted
+            40%
+
+        Rule 3: Addition Rule
+            When we want either event A or B
+            if A & B do not overlap
+                if(A or B) = P(A) + P(B)
+
+                In a dice roll:
+                    A = Get a 1 -> 1/6
+                    B = Get a 4 -> 1/6
+
+                P( A or B) = 1/6 + 1/6 = 2/6 = 0.3333
+
+
+            if events can happen together (overlap)
+                P(A or B) = P(A) + P(B) - P(A intersect B)
+                Students who like Cricket C and Football F
+
+                P(C) = 0.6
+                P(F) = 0.5
+                P(C intersect F) = 0.3 (like both)
+
+                P( C or F) = 0.6 + 0.5 - 0.3 = 0.8
+
+                Subtract intersection to avoid double counting
+
+        Rule 4: Multiplication Rule
+            When both events happen
+            Case A: Independent events
+                One doesn't affect the other
+                    P(A and B) = P(A) . P(B)
+
+                Toss a coin and roll a dice
+                P(Head and 6) = 1/2 * 1/6 = 1/12
+
+
+        If Probability = 0.90 event is ? very likely
+        
+        if i pick card from deck:
+            P(get Ace or King)
+            Aces = 4
+            Kings = 4
+            Total = 52
+            No overlap
+                P = 8/52 = 2/13
+
+            
+        10 students chocolates based on lucky draw
+
+        P = 1/10 = 10%
+        What if your name written 3 times in the box ?
+            P = 3/10 = 30%
+
+        shows how Probability adjusts with data
+
+        Probability - Winning lottery
+        Complement - Rain vs No rain
+        Addition Rule - Liking cricket or football
+        Multiplication Rule - Coin + dice outcome
+
+    Probability helpsus make smart decisions when outcomes are uncertain
+
+Part 2: Conditional Probability and Bayes Theorem
+    we learned Probability - a number from 0 to 1 that tells how likely something will happen.
+
+    1. Conditional Probability - whats that ?
+            Probability of an event happening given that another event has already happend
+
+            P(A given that B) = P(A intersect B) / P(B)
+
+        Example:
+            Total students are 100
+            Drink Coffee        60
+            Drink Coffee and Passed the exam  45
+
+            Whats the Probability that a student passed the test, given they drink coffee.
+
+            P(Pass givent that Coffee) = 45/60 = 3/4 = 0.75
+
+            So if we know the student drinks cofee, now chances of passing increase to 75%
+
+        Example:
+            80% of days have clouds
+            30% have clouds and rain
+
+            Probability of rain given cloudy ?
+
+            P(Rain given that CLoudy) = 0.30 / 0.80 = 0.375 = 37.5 Percent
+
+            is it guaranteed to rain if cloudy ?
+            but chances becomes higher
+
+        Conditional Probability = We update our belief using new information
+
+
+Bayes Theorem 
+    it helps us reverse Conditional Probability
+
+    P(A | B) = [P(B|A) . P(A)]   /  P(B)
+
+    1% of population has COVID  - P(Disease) = 0.01
+    Test is 99% accurate if you have disease
+    5% false positive rate for healthy people
+    99% are healthy - P (No Disease) = 0.99
+
+    You test positive, what are the chances you actually have COVID?
+
+    1: True positive    
+        0.99 accuracy x 0.01 = 0.0099
+    
+    2: False Positive
+        0.05 x 0.99 healthy people = 0.0495
+
+    3: Total +ve results
+        0.0099 + 0.0495 = 0.0594
+
+    Final Bayes Calculation:
+        P(D|+) = [ P(+|D) x P(D)  ] / P(+)
+
+        P(Disease|Positive) = 0.0099 / 0.0594 = 0.167
+
+
+2% of all emails are spam  P(S) = 0.02
+98% are normal emails      P(-S) = 0.98
+Filter catches 95% of spam emails P(Flag | S) = 0.95
+4% of normal emails are wrongly flagged  P(Flag|-S) = 0.04
+
+An email is flagged as spam
+what is the Probability it is actually spam ?
+
+    P(S|Flag) = [P(Flag|S) x P(S)] / P(Flag)
+
+    Step 1: True Spam ( Spam and Flagged)
+            P(Flag intersection S) = 0.95 x 0.02
+                                   = 0.019
+
+    Step 2: False Spam (Normal But Flagged)
+            P(Flag intersect -S) = 0.04 * 0.98
+                                 = 0.0392
+
+    Step 3: Total Flagged Emails
+            P(Flag) = 0.019 + 0.0392
+                    = 0.0582
+
+    Step 4: Apply Bayes Theorem
+            P(S | Flag ) = 0.019 / 0.0582
+                        = 0.326
+
+    Final Answer:
+        P(Spam | Flagged) = 32.6 %
+
+        Even filter is very good, most flagged emails are not spam
+        because spam emails are rare.
+
+
+3% of bulbs are defective   -   P(D)  = 0.03
+97% are good                -   P(-D) = 0.97
+Test correctly detects 90% of defective bulbs =  P(Fail | D) = 0.90
+8% of good bulb wrongly fail -  P(Fail | -D ) = 0.08
+
+A bulb fails the quality test
+what is the Probability it is actually defective ?
+
+
+
+

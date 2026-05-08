@@ -1,0 +1,230 @@
+CASE STUDY 1 — High Printing Cost Issue
+    Scenario
+    A company with 500 employees is experiencing very high printing costs.
+    Most users print in color and single-sided, and there is no tracking system.
+
+    Questions
+        What are the root causes of high cost?
+        What solutions will you implement?
+        Which technologies/tools will help?
+        How will you measure improvement?
+
+        Expected Answer Points
+            Root causes:
+                No print policies
+                Excessive color printing
+                No tracking
+
+            Solutions:
+                Enable duplex printing
+                Restrict color printing
+                Set quotas
+
+            Tools:
+                Print server policies
+                Reporting tools
+                SaaS tools like PrinterLogic
+
+            Measurement:
+                Monthly print reports
+                Cost per user
+
+CASE STUDY 2 — Sensitive Data Leak
+    Scenario
+    An HR team prints salary documents, but sometimes papers are left unattended on printers.
+
+    Questions
+        What is the risk here?
+        How will you solve this?
+        What feature should be implemented?
+        Which tools support this?
+
+    Expected Answer Points
+        Risk:
+            Data breach
+            Compliance issue
+        Solution:
+            Secure print release
+        Feature:
+            Authentication-based printing
+        Tools:
+            Equitrac / SafeQ / PrinterLogic
+
+CASE STUDY 3 — Printer Not Discovering
+    Scenario
+    A network printer is not visible to users even after installation.
+
+    Questions
+        Possible reasons?
+        How will you troubleshoot?
+        What tools will you use?
+
+    Expected Answer Points
+        Reasons:
+            Wrong IP
+            Network issue
+            Firewall blocked
+            
+        Troubleshooting:
+            Ping printer
+            Check port 9100
+            Restart spooler
+
+        Tools:
+            Print Management Console
+            Command prompt
+
+CASE STUDY 4 — Migration to Cloud Printing
+    An organization wants to move from on-prem print servers to cloud printing.
+
+    Questions
+        What steps will you follow?
+        What tools are required?
+        What challenges may arise?
+
+    Expected Answer Points
+        Steps:
+            Setup cloud environment
+            Install Universal Print connector
+            Migrate printers
+
+        Tools:
+            Azure
+            Microsoft Universal Print
+
+        Challenges:
+            Driver compatibility
+            Network latency
+            User training
+
+
+CASE STUDY 5 — No Print Tracking
+    Scenario
+        Management wants to know:
+            Who printed
+            How many pages
+            Cost per department
+
+            But no reporting exists.
+
+    Questions
+        What solution will you design?
+        What data should be captured?
+        How will reports be generated?
+    Expected Answer Points
+        Solution:
+            Enable logging
+            Use reporting tools
+        Data:
+            User
+            Pages
+            Printer
+        Reports:
+            Daily / monthly reports
+            CSV export
+
+CASE STUDY 6 — Printer Overload in One Location
+    Scenario
+    One printer is overloaded while others are idle.
+
+    Questions
+        What is the problem?
+        How will you balance load?
+        Which feature helps?
+
+    Expected Answer Points
+        Problem:
+            Poor distribution
+
+        Solution:
+            Printer pooling
+            Load balancing
+
+        Feature:
+            Follow-me printing
+
+CASE STUDY 7 — Remote Workforce Printing
+    Employees work from home and cannot access office printers.
+
+    Questions
+        What solution will you propose?
+        What architecture is needed?
+        What tools will you use?
+
+        Expected Answer Points
+            Solution:
+                Cloud printing
+            Architecture:
+                Cloud-based print system
+            Tools:
+                Universal Print
+                PrinterLogic
+CASE STUDY 8 — Authentication Requirement
+    Scenario
+    Company wants only authorized users to access printers.
+
+    Questions
+        What authentication method will you use?
+        How will you implement it?
+        Which protocol is used?
+    Expected Answer Points
+        Method:
+            AD / LDAP
+        Implementation:
+            Group-based access
+        Protocol:
+            LDAP
+
+CASE STUDY 9 — Monitoring Printer Health
+    Scenario
+    IT team wants alerts when:
+        Printer offline
+        Toner low
+
+    Questions
+        What technology will you use?
+        How will alerts be configured?
+        What data is monitored?
+    
+    Expected Answer Points
+    Technology:
+        SNMP
+        WMI
+    Alerts:
+        Monitoring tools
+    Data:
+        Status
+        Toner level
+
+CASE STUDY 10 — Compliance Requirement
+🧾 Scenario
+
+Banking organization needs audit logs of all print jobs.
+
+❓ Questions
+What needs to be implemented?
+What data is required?
+Which tools help?
+✅ Expected Answer Points
+Implementation:
+Print logging
+Data:
+User
+Document
+Time
+Tools:
+Equitrac / SafeQ
+🎯 HOW TO USE THESE
+
+👉 Use for:
+
+Final exam
+Client demo
+Interview prep
+Certification
+💬 PRO TIP (FOR YOU IN MEETING)
+
+Say this confidently:
+
+👉
+“Along with theory and hands-on, we also include real-world case studies so participants can handle enterprise-level print issues in production environments.”

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "206562963216",
+    "project_id": "vmart-1d0b0",
+    "storage_bucket": "vmart-1d0b0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:206562963216:android:0335534db3b17d329d3f95",
+        "android_client_info": {
+          "package_name": "com.example.ecom"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCarKfJX9p8o02A-sgMJ-JLHVk1IJ43vTg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,209 @@
+Node.js ?  we use to run JS applications outside the browser
+
+Download Node.js
+
+Variables ? like a container. stores values ( number, string, boolean )
+    var x = 10;   NUMBER Variable
+    var y = "Rahul";  String variables
+
+    console.log("X is "+x);   // X is 10
+    console.log("Y is "+y);   // Y is Rahul
+
+Operators:
+    Arithmetic + - * /
+        P1:
+            var x = 10;
+            var y = 20;
+
+            var add = x + y;
+            var sub = x - y;
+            var mul = x * y;
+            var div = x / y;
+
+            console.log("Addition is:"+add);
+            console.log("Subtraction is:"+sub);
+
+            console.log("Multiplication is " + mul);    //Multiplication is 200
+            
+
+        P2:
+        addition.js
+
+            function add(x, y)
+            {   
+                console.log(x+y);
+                return x+y;
+            }
+
+            console.log( add(5,3) );
+
+        Run:
+            node addition.js
+            8
+            8
+
+
+        Example:
+            function add(x,y)
+            {
+                return x+y;
+            }
+
+            function sub(x,y)
+            {
+                return x-y;
+            }
+
+            function mul(x,y)
+            {
+                return x*y;
+            }
+
+            function div(x,y)
+            {
+                return x/y;
+            }
+
+            console.log("Addition is: ", add(10,20) );
+            console.log("Subtraction is: ", sub(10,20) );
+            console.log("Multiplication is: ", mul(10,20) );
+            console.log("Division is: ", div(10,20) );
+
+            /*
+            PS C:\vat\SW\CO\PlaywrightJS\D1\code> node add.js
+            Addition is:  30
+            Subtraction is:  -10
+            Multiplication is:  200
+            Division is:  0.5
+            */
+            
+    Comparison ==, ===, !=, <, >, <=, >=
+        x == y  [ only values ]
+
+        Example:
+            function equal(x,y)
+            {
+                if( x == y )
+                {
+                    console.log("Equal");
+                }else{
+                    console.log("Not equal");
+                }
+            }
+
+            equal(10,10);
+
+            function notequal(x,y)
+            {
+                if( x != y )
+                {
+                    console.log("Not Equal");
+                }else{
+                    console.log("Equal");
+                }
+            }
+
+            notequal(10,10);
+
+
+        Run: node filename.js
+           Both values are equal/not equal= false
+
+        x === y [ values and type as well ]
+
+        x < y
+        Example:
+            function lessthan(x,y)
+            {
+                if( x < y )
+                {
+                    console.log("X is less than y");
+                }else{
+                    console.log("Y is less than X");
+                }
+            }
+
+            lessthan(10,20);
+
+
+        x > y
+                Example:
+            function greaterthan(x,y)
+            {
+                if( x > y )
+                {
+                    console.log("X is greater than y");
+                }else{
+                    console.log("Y is greater than X");
+                }
+            }
+
+            greaterthan(10,20);
+
+
+    Logical: &&, ||, !
+
+    console.log( 10>5 && 3<5 )  // true
+    Find Greater number between X, Y and Z
+    x = 100
+    y = 200
+    z = 30
+                  T      T
+    console.log( x>y && x>z ); true ?  meaning is X is greater
+
+    if( x>y && x>z  )
+    {
+        console.log("meaning is X is greater");
+    }
+
+    if( y>x && y>z  )
+    {
+        console.log("meaning is Y is greater");
+    }
+    
+    if( z>x && z>y  )
+    {
+        console.log("meaning is Z is greater");
+    }
+
+
+
+    console.log("5" == 5) // true
+    console.log("5" === 5) // false
+
+
+    || - logical OR
+        var day = "Saturday";
+
+
+        if( day == "Sunday" || day == "Saturday" )
+        {
+            console.log("Holiday");
+        }else{
+            console.log("Workdays");
+        }
+
+In VSCode ?
+    download VSCode
+    Open VSCode
+    create a file
+        arithmetic.js
+            function add(a,b)
+            {
+                return a+b;
+            }
+            function sub(a,b)
+            {
+                return a-b;
+            }
+            let ans = add(5,3);
+            console.log("Add:"+ans);
+
+            ans = sub(5,3);
+            console.log("Sub:"+ans);
+
+        Save it.
+
+    Open Terminal -> New Terminal
+        node arithmetic.js
+            Add:8

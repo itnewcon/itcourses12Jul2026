@@ -1,0 +1,145 @@
+Here’s a **step-by-step guide** to run your Selenium script in **VS Code**.
+
+---
+
+# ✅ Step 1: Install Python
+
+Make sure Python is installed:
+
+```bash
+python --version
+```
+
+or
+
+```bash
+py --version
+```
+
+If not installed, download from:
+👉 [https://www.python.org/downloads/](https://www.python.org/downloads/)
+
+---
+
+# ✅ Step 2: Install VS Code Extensions
+
+Open **VS Code** → Go to **Extensions (Ctrl+Shift+X)** → Install:
+
+* ✅ **Python** (by Microsoft)
+
+---
+
+# ✅ Step 3: Create a Project Folder
+
+1. Create a new folder (e.g., `selenium_project`)
+2. Open it in VS Code
+   `File → Open Folder`
+
+---
+
+# ✅ Step 4: Create Virtual Environment (Recommended)
+
+Open Terminal in VS Code:
+
+```
+Ctrl + `
+```
+
+Then run:
+
+```bash
+python -m venv venv
+```
+
+Activate it:
+
+### ▶ Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+### ▶ Mac/Linux:
+
+```bash
+source venv/bin/activate
+```
+
+---
+
+# ✅ Step 5: Install Required Packages
+
+Your script needs:
+
+* selenium
+* webdriver-manager
+
+Install them:
+
+```bash
+pip install selenium webdriver-manager
+```
+
+---
+
+# ✅ Step 6: Save Your Script
+
+Create a new file:
+
+```
+frame_demo.py
+```
+
+Paste your code inside and save.
+
+---
+
+# ✅ Step 7: Run the Script
+
+In the VS Code terminal:
+
+```bash
+python frame_demo.py
+```
+
+OR click the ▶ **Run** button in the top right.
+
+---
+
+# ⚠ If Chrome Doesn’t Open
+
+Make sure:
+
+* Google Chrome is installed
+* Chrome is up to date
+
+`webdriver-manager` automatically downloads the correct ChromeDriver version.
+
+---
+
+# 🎯 What Should Happen
+
+1. Chrome opens
+2. Navigates to iframe page
+3. Switches to frame
+4. Types text
+5. Clicks “Elemental Selenium”
+6. Closes browser
+
+---
+
+# 🚀 Pro Tip (Better Version Without time.sleep)
+
+Instead of `time.sleep()`, use **WebDriverWait** (more professional way):
+
+```python
+from selenium.webdriver.support.ui import WebDriverWait
+from selenium.webdriver.support import expected_conditions as EC
+
+wait = WebDriverWait(driver, 10)
+frame = wait.until(EC.presence_of_element_located((By.ID, "mce_0_ifr")))
+```
+
+---
+
+If you tell me your OS (Windows/Mac/Linux), I can give you exact commands tailored to your system.

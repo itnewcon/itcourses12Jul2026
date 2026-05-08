@@ -1,0 +1,227 @@
+Corporate Playwright + TypeScript Training Plan
+Phase 1: TypeScript Essentials for Automation 
+Goal: learners comfortable with TypeScript syntax, typing, and automation-ready coding.
+
+Day 1: Introduction to TypeScript
+What is TypeScript & why corporates prefer it
+TypeScript vs JavaScript (real automation examples)
+Installing Node.js & TypeScript
+tsconfig.json explained
+First TS program
+Hands-on
+Convert a JS program to TypeScript
+
+Day 2: Variables, Types & Operators
+string, number, boolean
+any vs unknown
+Union & literal types
+Operators & conditionals
+Hands-on
+Calculator app using typed functions
+
+Day 3: Functions & Arrays
+Function typing
+Optional & default parameters
+Arrow functions
+Typed arrays
+Hands-on
+Array utilities (filter, map, reduce)
+
+Day 4: Objects, Interfaces & Type Aliases
+Object typing
+Interfaces vs type aliases
+Nested objects
+Readonly & optional properties
+Hands-on
+User & Login data models for automation
+
+Day 5: OOP in TypeScript
+Classes & constructors
+Access modifiers
+Inheritance
+Abstract classes
+Hands-on
+Page Object base class design
+
+Day 6: Async TypeScript & Error Handling
+Promises
+async/await
+Custom error handling
+Debugging TS code
+Hands-on
+API call using async/await
+
+
+
+
+
+
+
+
+
+Phase 2: Testing Fundamentals 
+
+Day 7: Testing Concepts for Automation
+What is testing?
+Manual vs Automation
+Types of testing
+Automation pyramid
+
+Day 8: Test Structure & Assertions
+Test cases vs test scripts
+Assertions explained
+Good vs bad test design
+
+Day 9: Preparing for Playwright
+Node + NPM recap
+Creating Playwright + TypeScript project
+Playwright folder structure
+Running first test
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Phase 3: Playwright Core with TypeScript
+    Day 10: Playwright Introduction
+        Playwright architecture
+        Why Playwright over Selenium/Cypress
+        Playwright Test Runner
+        First Playwright TS test
+
+    Day 11: Browser & Context Handling
+        Chromium, Firefox, WebKit
+        Browser contexts
+        Headless vs headed
+        Multiple pages
+
+    Day 12: Locators & Element Interaction 
+        CSS, XPath
+        Role-based & text locators
+        Click, type, hover, drag-drop
+        Best locator strategies
+
+    Day 13: Assertions & Test Hooks
+        Built-in Playwright assertions
+        Timeouts & retries
+        Hooks (BeforeEach, AfterEach)
+
+    Day 14: Advanced UI Handling
+        Dropdowns
+        Checkboxes & radio buttons
+        Alerts, dialogs
+        File upload/download
+        
+Day 15: Frames & Multi-Window
+iFrames
+Multiple tabs & windows
+Switching contexts
+Day 16: Network, Cookies & Sessions
+Network interception
+API mocking
+Cookies & session handling
+Day 17: Data-Driven Testing
+Test parameterization
+Fixtures
+External test data (JSON, CSV)
+Hands-on
+Login tests with multiple users
+Day 18: Parallel & Cross-Browser Testing
+Parallel execution
+Test sharding
+CI-ready project setup
+
+Phase 4: Advanced Playwright + API Automation
+Day 19: API Testing with Playwright
+REST basics
+GET, POST, PUT, DELETE
+Response validation
+Day 20: Hybrid UI + API Automation
+Token-based authentication
+Session reuse
+Faster E2E tests
+Day 21: Advanced API Testing
+Chained requests
+Schema validation
+Data-driven API tests
+Day 22: Debugging & Reporting
+Screenshots & videos
+Trace viewer
+Allure & HTML reports
+
+
+Day 23: CI/CD Integration
+Jenkins pipeline
+GitHub Actions
+Report publishing
+Phase 5: Appium for Mobile Automation
+Day 24: Mobile Automation Basics
+Native vs hybrid vs web apps
+Appium architecture
+Android Studio & Emulator setup
+Day 25: Appium Core Concepts
+Desired capabilities
+Appium Inspector
+Project setup with TS
+Day 26: Mobile Element Handling
+Locators
+Gestures & touch actions
+Scrolling & swiping
+Day 27: Mobile Framework Design
+Page Object Model (Mobile)
+WebDriverIO integration
+Reusable utilities
+Day 28: Advanced Appium
+Context switching
+GPS, notifications
+Real device testing basics
+
+
+
+
+
+Phase 6: Cloud, GenAI & Performance 
+Day 29: Cloud Testing
+BrowserStack
+Sauce Labs
+Parallel cloud execution
+Day 30: GenAI Automation – ZeroStep
+AI-based test generation
+Natural language → Playwright
+Customizing AI output
+Day 31: Performance Testing with Playwright
+Page load metrics
+Network throttling
+Identifying flaky tests
+Day 32: Cloud Deployment (AWS)
+Running Playwright on EC2
+CI/CD cloud setup
+Secure credentials handling
+Phase 7: Best Practices & Capstone Project
+Day 33: Corporate Automation Best Practices
+Scalable test design
+Folder structure
+Naming conventions
+Handling flaky tests
+Day 34: Capstone Project – Part 1
+Design complete automation framework
+UI + API + Mobile
+Playwright + TypeScript + Appium
+Day 35: Capstone Project – Part 2
+Cloud execution
+CI/CD pipeline run
+Final review & Q&A

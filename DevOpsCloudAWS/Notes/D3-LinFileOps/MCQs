@@ -1,0 +1,108 @@
+1. Which command is used to copy files in Linux?
+
+A. mv
+B. cp
+C. rm
+D. cat
+
+2. Which command is used to rename or move files?
+
+A. move
+B. shift
+C. mv
+D. rename
+
+3. Which command deletes files in Linux?
+
+A. delete
+B. remove
+C. rm
+D. erase
+
+4. What does the cat command do?
+
+A. Deletes file
+B. Copies file
+C. Displays file content
+D. Renames file
+
+5. Which command is best for viewing large files page by page?
+
+A. cat
+B. less
+C. ls
+D. pwd
+
+6. What does the head command show?
+
+A. Last lines of file
+B. First lines of file
+C. File size
+D. File location
+
+7. What does the tail command show?
+
+A. First lines
+B. Last lines
+C. File permissions
+D. Directory list
+
+8. Which command is used for live log monitoring?
+
+A. cat -f
+B. tail -f
+C. head -f
+D. less -f
+
+9. Which option is used with rm to delete directories?
+
+A. -d
+B. -r
+C. -l
+D. -a
+
+10. In DevOps, which files are checked most frequently?
+
+A. Music files
+B. Log files
+C. Image files
+D. Video files
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+MCQ ANSWERS (All Together)
+1. B
+2. C
+3. C
+4. C
+5. B
+6. B
+7. B
+8. B
+9. B
+10. B

@@ -1,0 +1,231 @@
+First session we understood What AD is ?
+Second Session we learned how AD is structured - domain, DC, tree, forest
+
+We are going to learn the actual objects we manage daily.
+
+    Users
+    Groups
+    Computers
+
+    These are the heart of AD
+
+    Who uses a computer in a company? Employees
+
+    In AD language, employees are Users, teams are Groups, and laptops/desktops are Computers.
+
+What is an AD object?
+    In AD anything that can be managed is calle an object.
+
+    User
+    Group
+    Computer
+    Printer
+
+    Employee = User object
+    Laptop = Computer object
+    HR Team = Group object
+
+    is a user account an object ? yes
+
+User Object 
+    User object represents a person who logs into the system.
+
+    What User Object Contains
+        Username
+        Password
+        Email
+        Department
+        Login permission
+
+    Why User Objects are Important        
+        Login authentication
+        Access control
+        Tracking activity
+
+    What happens if we disable user?
+        The user cannot log in anywhere.
+
+Types of User Accounts
+    Not all the users same in AD.
+    Common Types:
+        Regular User
+            Normal employee
+        
+        Administrator
+            IT staff
+
+        Service Account
+            Used by applications
+
+        Email server uses a service account
+        Backup software uses service account
+
+    Should service accounts be used for login ? No
+
+
+Group Object
+    A Group is a collection of users or computers.
+
+    Why Groups are Needed
+        Easy permission management.
+        Avoid giving permissions to individual users
+
+        Instead of giving folder access to 10 users
+
+        Create HR_GROUP
+        Add users
+        Give permission once
+
+
+    Types of Groups
+        Security Group
+            Used for permissions
+        
+        Distribution Group
+            Used for emails
+
+        Is it better to give permission to users or groups? Groups
+
+Computer Object
+    A Computer object represents a machine joined to the domain
+
+    Why Computer Objects Exist 
+        Apply policies
+        Control security
+        Track devices
+
+        Laptop of Omar
+        Desktop in Accounts department
+
+        Each domain-joined PC has one computer object
+
+        If a computer is removed from domain what happens ? it loses domain access
+
+Organizational Unit
+    OU is used to organize objects logically
+    
+    Why OUs are needed
+        apply policies
+        organize departments
+        delegate administration
+
+    Company
+        HR OU
+        IT OU
+        Sales OU
+
+    Can we apply different rules to HR and IT? Yes, using OUs
+
+
+Practicals:
+    Check current user  
+        whoami
+
+        this is logged-in user, in a domain, this is AD user
+
+    Check User Details
+        cmd
+            echo %USERNAME%
+
+        powershell
+            $env:USERNAME
+
+        this shows username
+
+    Check Computer Name
+        hostname
+
+Summary:
+    Today we learned:
+        What AD objects are
+        User, Group, Computer objects
+        Why groups are important
+        How OUs help in management    
+
+Questions:
+    Q1. What is an Active Directory object?
+    Q2. What is a user object in Active Directory?
+    Q3. Why are groups used in Active Directory?    
+    Q4. What is the difference between a user and a group?
+    Q5. What is a computer object in Active Directory?
+    Q6. What happens if a user account is disabled?
+    Q7. What is a security group?
+    Q8. Why should permissions be assigned to groups instead of users?
+    Q9. What is an Organizational Unit (OU)?
+    Q10. Can a user belong to multiple groups?
+
+    Q1. Which of the following is an Active Directory object?
+        A. Keyboard
+        B. User
+        C. Monitor
+        D. Mouse
+
+    Q2. What is the main purpose of groups in Active Directory?
+        A. Login authentication
+        B. File storage
+        C. Permission management
+        D. Antivirus protection        
+
+    Q3. Which object represents a laptop or desktop in a domain?
+        A. User
+        B. Group
+        C. Computer
+        D. Printer
+
+    Q4. Which group type is used for assigning permissions?
+        A. Distribution Group
+        B. Email Group
+        C. Security Group
+        D. Dynamic Group
+
+    Q5. What happens when a computer is removed from the domain?
+        A. It becomes faster
+        B. It cannot use domain login
+        C. It deletes user data
+        D. Nothing changes
+
+    Q6. Which object is used to organize users and computers logically?
+        A. Domain
+        B. Forest
+        C. OU
+        D. Tree
+
+    Q7. Can a group contain another group?
+        A. No
+        B. Yes
+        C. Only in Linux
+        D. Only for emails
+
+    Q8. Which account type is used by applications and services?
+        A. Guest Account
+        B. Normal User
+        C. Service Account
+        D. Local Account
+
+    Q9. What is the best practice for assigning folder permissions?
+        A. Assign to individual users
+        B. Assign to everyone
+        C. Assign to groups
+        D. No permissions needed
+
+    Q10. Which command shows the currently logged-in user?
+        A. hostname
+        B. ipconfig
+        C. whoami
+        D. net user
+
+Key Points:
+    AD Object – Manageable entity in AD
+    User Object – Login account
+    Groups – Simplify permission management
+    User vs Group – Individual vs collection
+    Computer Object – Domain-joined machine
+    Disabled User – Cannot log in
+    Security Group – Used for permissions
+    Groups over Users – Easier & secure
+    OU – Logical organization
+    Multiple Groups – Yes
+
+
+
+

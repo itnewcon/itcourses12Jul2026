@@ -1,0 +1,174 @@
+Introduction to Data Analytics
+
+Learning Objectives,
+    What is DA ?
+    Data vs Information
+    Types of Analytics
+        Descriptive
+        Diagnostic
+        Predictive
+        Prescriptive
+
+
+Is data useful by itself ?
+    No
+
+Data becomes useful only when we analyze it and convert it into decisions.
+
+This process of converting raw data into meaningful insights is called
+Data Analytics.
+
+
+What is Data ?
+    Data is raw facts and figures
+
+    Example - Student Marks
+        78, 85, 62, 90, 45
+
+        This is data
+
+        What does it tell ?
+            Who passed ?
+            Who failed ?
+            What is the class average ?
+        
+        We don't know it yet.
+
+
+    Example - Office Attendance
+        Emp ID - 101 - Present
+        Emp ID - 102 - Absent
+        Emp ID - 103 - Present 
+
+        This is raw data
+
+
+    When we analyze data -> give it meaning -> and it becomes information    
+
+
+    Convert Data -> Information
+
+    Example - student example
+        Average marks = 72
+        Higehst score = 90
+        Student below 50 = 1
+
+        Now we can make decisions.
+
+    Example - Office
+        Attendance percentage = 85%
+        Employee frequently absent = 2
+
+    Data is input
+    Information is output
+    DA is bridge between them.
+
+
+What is DA ?
+    DA is the process of:
+        Collecting Data
+        Cleaning Data
+        Analyzing Data
+        And Converting it into meaningful insights
+
+    DA helps organizations answer questions using data
+
+Why DA is important ?
+    Amazon suggesting products thats DA.
+
+    Amazon analyzes ?
+        past purchases
+        search history
+        time spent on products
+
+        and then predicts what you might buy next ?
+
+    HR Department  
+        Identify Employees likely to resign
+        Decide salary hikes
+        Track performance
+
+        Without Analytics, HR decisions guesswork
+
+    Hospital
+        Hospitals analyze patient data to:
+            predict disease risk
+            Reduce emergency cases
+            improve treatment
+
+        DA is used in every industry
+
+    
+Types of DA
+    Descriptive Analytics - What happened ?
+        DA tells us what has already happened.
+
+        Last month sales = 10 lakhs
+        Number of students enrolled = 120
+
+        Tools used - Excel reports, Dashboards
+
+    Diagnostic Analytics - Why did it happen ?
+        Diagnostic Analytics explain why something happened ?
+
+        Why did sales drop last month ?
+        Why did student Attendance reduce ?
+
+        Festival holidays
+        Increased competition
+        Price hike
+
+    Predictive Analytics - What will happen ?
+        Predictive Analytics predicts future outcomes based on using past data
+
+        Expected sales next month
+        Chances of employee leaving
+
+        Forecasting
+        Risk analysis
+
+    Prescriptive Analytics - What should we do ?
+        Predictive Analytics suggests actions
+
+        Offer discounts to increase sales
+        Provide training to improve performance
+
+    Descriptive -> past
+    Predictive -> future
+    Prescriptive -> Suggests action
+
+
+
+Who Uses Data Analytics ?
+    DA is not only for programmers 
+
+    used by:
+        Managers
+        HR Teams
+        Finance professionals
+        Marketing teams
+        Business owners
+
+    Data Analytics is more about logic and thinking, not heavy coding.
+
+
+Hands on 
+
+ Identify Analytics Type
+    1. Monthly sales report → ?
+    2. Why sales dropped → ?
+    3. Forecast next year revenue → ?
+    4. Suggest discount strategy → ?
+
+
+Data is the new oil,
+but Analytics is the engine.
+
+
+
+
+
+
+
+
+

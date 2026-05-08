@@ -1,0 +1,159 @@
+https://github.com/itnewcon/kotlin.git
+
+…or create a new repository on the command line
+echo "# kotlin" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/itnewcon/kotlin.git
+git push -u origin main
+…or push an existing repository from the command line
+git remote add origin https://github.com/itnewcon/kotlin.git
+git branch -M main
+git push -u origin main
+
+
+in VSCode
+
+PS C:\vat\StudentsWorkspace\Kotlin> git --version
+git version 2.51.0.windows.1
+
+STEP 2: Create a GitHub repository (online)
+    Go to github.com
+    Log in
+    Click + (top right) → New repository
+    Fill in:
+        Repository name → (example: my-first-project)
+        Choose Public (or Private if you want)
+    Click Create repository
+
+STEP 3: Open your project in VS Code
+    Open VS Code
+    Click File → Open Folder
+    Select your project folder
+    Click Open
+
+STEP 4: Initialize Git in your project (make it a Git project)
+    In VS Code, open Terminal
+        Run:
+            git init
+    Example:
+        PS C:\vat\StudentsWorkspace\Kotlin> git init
+        Initialized empty Git repository in C:/vat/StudentsWorkspace/Kotlin/.git/
+
+STEP 5: Tell Git who you are (one time setup)
+    First Verify:
+        Check global username
+            git config --global user.name
+        Example:    
+            PS C:\vat\StudentsWorkspace\Kotlin> git config --global user.name
+            Vishal Teli
+
+        Check global email
+            git config --global user.email
+        Example:
+            PS C:\vat\StudentsWorkspace\Kotlin> git config --global user.email
+            kcc.vishal@gmail.com
+
+    If you don't see email or name then set it:
+        git config --global user.name "Your Name"
+        git config --global user.email "your-email@gmail.com"
+STEP 6: Check project status
+    Run:
+        git status
+
+    Example:
+        PS C:\vat\StudentsWorkspace\Kotlin> git status
+        On branch master
+
+        No commits yet
+
+        Untracked files:
+        (use "git add <file>..." to include in what will be committed)
+                Notes/
+                Students/
+                temp
+
+        nothing added to commit but untracked files present (use "git add" to track)
+        You’ll see files listed in red
+        
+        That means Git sees them but isn’t tracking them yet.
+
+STEP 7: Add files to Git (stage them)
+    To add everything:
+        git add .
+    Example:
+        PS C:\vat\StudentsWorkspace\Kotlin> git add .
+
+    Check again:
+        git status
+    Example:
+        PS C:\vat\StudentsWorkspace\Kotlin> git status
+        On branch master
+
+        No commits yet
+
+        Changes to be committed:
+        (use "git rm --cached <file>..." to unstage)
+                new file:   Notes/Day 1-introduction.txt
+                new file:   Students/sneha-demo
+                new file:   temp
+
+    Now files should be green        
+
+STEP 8: Commit your files
+    Run:
+        git commit -m "Initial commit"
+    This saves your project locally in Git
+
+    Example:
+        PS C:\vat\StudentsWorkspace\Kotlin> git commit -m "Initial Commit"
+        [master (root-commit) e734369] Initial Commit
+        3 files changed, 210 insertions(+)
+        create mode 100644 Notes/Day 1-introduction.txt
+        create mode 100644 Students/sneha-demo
+        create mode 100644 temp
+
+STEP 9: Connect your project to GitHub
+    Go back to your GitHub repo page
+
+    Now run in VS Code terminal:
+        PS C:\vat\StudentsWorkspace\Kotlin> git remote add origin https://github.com/itnewcon/courses.git
+
+STEP 10: Push your code to GitHub
+    git branch -M main   
+    git push -u origin main
+
+    A browser may open → Sign in to GitHub
+    Allow access
+
+    
+
+For courses https://github.com/itnewcon/courses.git
+…or create a new repository on the command line
+echo "# courses" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/itnewcon/courses.git
+git push -u origin main
+…or push an existing repository from the command line
+git remote add origin https://github.com/itnewcon/courses.git
+git branch -M main
+git push -u origin main    
+
+
+
+
+
+
+
+Remove-Item -Recurse -Force .git 
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/itnewcon/itcourses.git
+git push -u origin main

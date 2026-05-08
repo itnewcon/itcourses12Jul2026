@@ -1,0 +1,156 @@
+Q1
+What is the primary role of a Data Engineer?
+A. Build ML models
+B. Create dashboards
+C. Build and manage data pipelines
+D. Design websites
+
+Q2
+Which role mainly works on machine learning algorithms?
+A. Data Engineer
+B. Data Scientist
+C. Data Analyst
+D. DevOps Engineer
+
+Q3
+Who mainly creates business reports and dashboards?
+A. Data Analyst
+B. Data Engineer
+C. Data Scientist
+D. Network Engineer
+
+Q4
+Which of the following best describes the data lifecycle?
+A. Collect → Store → Process → Analyze
+B. Analyze → Collect → Store
+C. Code → Deploy → Run
+D. Design → Test → Release
+
+Q5
+Which is an example of a modern data architecture pipeline?
+A. App → Kafka → Spark → Snowflake → Power BI
+B. App → Excel → Notepad
+C. Browser → Printer
+D. UI → CSS → HTML
+
+Q6
+Batch processing means:
+A. Real-time continuous processing
+B. Processing data in chunks or schedules
+C. Deleting data
+D. Compressing files
+
+Q7
+Which is an example of streaming data?
+A. Monthly payroll
+B. Daily sales report
+C. Live Uber driver location
+D. End-of-day banking report
+
+Q8
+Which skill should a beginner Data Engineer learn first?
+A. Photoshop
+B. SQL
+C. Networking only
+D. Animation
+
+Q9
+Which tool is commonly used in modern data pipelines?
+A. MS Paint
+B. Kafka
+C. VLC Player
+D. Chrome
+
+Q10
+Data Engineer is mainly responsible for:
+A. Preparing clean data for analysis
+B. Designing logos
+C. Writing blog posts
+D. Creating games
+
+Q11
+Which of the following is a real-time processing use case?
+A. Salary generation
+B. Live stock market data
+C. Daily attendance report
+D. Weekly summary report
+
+Q12
+Which role works most closely with ETL pipelines?
+A. Data Engineer
+B. HR Manager
+C. UI Designer
+D. Accountant
+
+Q13
+Which is a final storage system in modern architecture?
+A. Snowflake
+B. MS Word
+C. Paint
+D. Zoom
+
+Q14
+Which of the following is NOT a Data Engineering tool?
+A. Spark
+B. Kafka
+C. Snowflake
+D. PowerPoint
+
+Q15
+The main goal of Data Engineering is:
+A. Manage and process data efficiently
+B. Build mobile games
+C. Design graphics
+D. Manage social media
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1 → C
+2 → B
+3 → A
+4 → A
+5 → A
+6 → B
+7 → C
+8 → B
+9 → B
+10 → A
+11 → B
+12 → A
+13 → A
+14 → D
+15 → A
+
+

@@ -1,0 +1,38 @@
+WEEK 4 — Cloud Printing & Policies
+    Session16 – Cloud Printing Basics
+        Theory
+            Hybrid vs cloud printing
+
+        Hands-on
+            Setup cloud print simulation
+
+    Session17 – Universal Print 
+        Theory
+            Cloud print architecture
+
+        Hands-on
+            Install Universal Print Connector
+            Register printer
+
+    Session18 – Rules-Based Printing
+            Theory
+                Policies, cost control
+
+            Hands-on
+                Set duplex default
+                Restrict color printing
+
+    Session19 – Print Quotas
+            Theory
+                Usage limits
+
+            Hands-on
+                Simulate quotas
+
+    Session20 – Reporting
+        Theory
+            Print analytics
+
+        Hands-on
+            Generate reports
+            Export CSV

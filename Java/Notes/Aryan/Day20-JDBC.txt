@@ -1,0 +1,81 @@
+
+What is JDBC (Java Database Connectivity)
+
+JDBC = Java Database Connectivity
+It is an API (library) in Java used to:
+    Connect Java program to database
+    Execute SQL queries
+    Fetch data from database
+
+    JDBC is a bridge between Java and Database
+
+2. Why JDBC is Needed?
+    You wrote SQL in MySQL Workbench
+    Users interact with UI
+    Java backend processes request
+    Java talks to databae
+
+    User → Java Program → JDBC → MySQL → Data
+
+3. JDBC Architecture
+    JDBC works in layers:
+
+    Components:
+
+        Java Application
+        JDBC API
+        JDBC Driver
+        Database (MySQL)    
+
+    Flow Diagram:
+        Java Program
+            ↓
+        JDBC API
+            ↓
+        JDBC Driver
+            ↓
+        MySQL Database  
+
+4. JDBC Driver
+    Driver is required to connect Java with database.  
+
+    For MySQL, we use:
+        MySQL Connector/ JDBC Driver
+
+Steps to Connect Java with MySQL
+    There are 5 main steps:
+        Step 1 - Import Package
+            import java.sql.*;
+
+        Step 2 - Load Driver
+            Class.forName("com.mysql.cj.jdbc.Driver");                            
+
+        Step 3 – Create Connection
+            Connection con = DriverManager.getConnection(
+                "jdbc:mysql://localhost:3306/college",
+                "root",
+                "root"
+            )
+
+            Part	    Meaning
+            jdbc:mysql	database type
+            localhost	server
+            3306	    MySQL port
+            college	    database name
+            root	    username
+            password	your password
+                
+
+        Step 4 - Create Statement
+            Statement stmt = con.createStatement();
+
+        Step 5 – Execute Query
+            ResultSet rs = stmt.executeQuery("SELECT * FROM student");  
+
+        Step 6 – Process Result
+            while(rs.next()){
+                System.out.println(rs.getInt(1) + " " + rs.getString(2));
+            }                                              
+
+        Step 7 - Close Connection
+            con.close();            

@@ -1,0 +1,51 @@
+1. What is Python?
+    Introduction to Programming
+    Why Python is popular?
+    Features of Python
+    Where Python is used (Web, AI, ML, Automation, Games)
+
+Programming is exactly like giving instructions step by step — 
+but instead of humans, we give instructions to computers.    
+
+Programming means writing instructions that a computer can understand
+and execute.
+    Wake up
+    Brush teeth
+    Breakfast
+    Go to office
+
+If steps are in wrong order → result is wrong.
+    Can a computer think on its own?
+    No. It only follows instructions.
+
+What is Python?
+    Python is a programming language used to communicate with computers.    
+
+    Python is:
+        Simple
+        Easy to read
+        Easy to write
+        Beginner-friendly
+
+    Python code looks almost like English.
+        print("Hello world!")
+
+        Create a file 
+            hello.py
+                print("Hello world!")
+        and run it
+            PS C:\code> python hello.py
+            Hello world!
+
+
+Download VSCode
+    install
+
+Download Python
+    install
+
+Why Python?
+
+x = int( input)
+
+

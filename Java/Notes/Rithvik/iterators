@@ -1,0 +1,112 @@
+an iterator is used to traverse all elements one by one
+
+works with collection (List, Set, Queue)
+
+Key Methods
+    Method	        Purpose
+    hasNext()	    Check if more elements exist
+    next()	        Get next element
+    remove()	    Remove current element safely
+
+Hands-On: Visit All Elements
+    import java.util.*;
+
+    public class IteratorVisitDemo {
+        public static void main(String[] args) {
+            List<String> list = Arrays.asList("Java", "Python", "C++");
+
+            Iterator<String> itr = list.iterator();
+
+            while (itr.hasNext()) {
+                String value = itr.next();
+                System.out.println(value);
+            }
+        }
+    }    
+
+2. Java Enhanced For Loop (for-each)
+    Hands-On: Enhanced For Loop
+    import java.util.*;
+
+    public class ForEachDemo {
+        public static void main(String[] args) {
+            List<String> list = Arrays.asList("Java", "Python", "C++");
+
+            for (String obj : list) {
+                System.out.println(obj);
+            }
+        }
+    }        
+
+    Iterator<String> itr = list.iterator();
+
+    while (itr.hasNext()) {
+        if (itr.next().equals("Python")) {
+            itr.remove();
+        }
+    }
+
+
+    import java.util.*;
+
+    public class ForEachDemo {
+        public static void main(String[] args) {
+            List<String> list = Arrays.asList("Java", "Python", "C++");
+
+            Iterator<String> itr = list.iterator();
+
+            while (itr.hasNext()) {
+                if (itr.next().equals("Python")) {
+                    itr.remove();
+                }
+            }
+        }
+    }        
+
+
+    Iterator Pattern
+        Iterator is actually a Design Pattern.
+        The Iterator Pattern provides a way to access elements of a collection 
+        without exposing its internal structure.
+
+        import java.util.*;
+
+        class MyCollection {
+            private List<String> data = Arrays.asList("A", "B", "C");
+
+            public Iterator<String> getIterator() {
+                return data.iterator();
+            }
+        }
+
+        public class IteratorPatternDemo {
+            public static void main(String[] args) {
+                MyCollection collection = new MyCollection();
+
+                Iterator<String> itr = collection.getIterator();
+
+                while (itr.hasNext()) {
+                    System.out.println(itr.next());
+                }
+            }
+        }    
+
+import java.util.*;
+
+public class IteratorPatternDemo2 {
+    public static void main(String[] args) {
+        List<String> list = new ArrayList<>(Arrays.asList("A", "B", "C"));
+                            // ArrayList<> ? converts it into modifiable list
+        Iterator<String> itr = list.iterator();
+
+        while (itr.hasNext()) {
+            String value = itr.next();
+
+            if (value.equals("B")) {
+                itr.remove();
+            }
+        }
+
+        System.out.println(list);
+    }
+}        

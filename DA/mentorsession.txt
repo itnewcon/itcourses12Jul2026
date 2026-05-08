@@ -1,0 +1,94 @@
+Experience Clarity
+    “Out of everything you’ve done, what are your top 2 strongest areas?”
+    “Do you see yourself more as:
+        Data Analyst
+        Data Engineer
+        Data Scientist
+        Or Analytics Lead?
+
+Ownership Level
+    “Have you led projects end-to-end or mostly contributed?”
+    “Any experience mentoring juniors or leading teams?”
+
+    This decides:
+
+    Senior vs Lead vs Manager
+
+
+Business Impact
+“What is ONE project where your work directly impacted business revenue or cost?”
+
+
+3. Resume Feedback
+
+Problem 1: TOO MUCH STACK (Looks unfocused)
+    Data Engineering
+    Data Science
+    NLP
+    BI
+    Streaming
+    Cloud
+
+    Right now your profile looks very strong, 
+    but slightly overloaded and unfocused, which can confuse recruiters
+
+If a recruiter asks ‘What role should we hire you for?’ — 
+what will you say in 10 seconds?    
+
+
+Problem 3: Responsibilities
+
+    Instead of:
+        “Built ETL pipelines”
+
+    Should be:
+        “Reduced data processing time by 40% by optimizing ETL pipelines using PySpark”
+
+
+Option 1: Senior Data Analyst / Analytics Lead
+    Focus:
+        SQL + BI + Business impact
+        A/B testing
+        Stakeholder communication
+
+Option 2: Data Engineer / Analytics Engineer ( you are strong here )
+    Focus:
+        Airflow, Spark, AWS, pipelines
+        Data modeling
+        Scalability
+
+Option 3: Data Scientist / ML Engineer
+    Focus:
+        ML models
+        NLP
+        experimentation
+
+
+If Data Analyst Track:
+    Gaps:
+        Business storytelling
+        KPI ownership
+        Product thinking
+
+If Data Engineer Track:
+    Gaps:
+        System design (VERY important)
+        Data architecture discussions
+        Cost optimization on AWS        
+
+If Data Scientist Track:
+    Gaps:
+        Production ML
+        Model deployment (MLOps)
+        Clear measurable impact        
+
+You are given hospital data. Readmission rates are high. What will you do?
+    Define KPI (readmission rate)
+    Data collection (EHR, claims)
+    EDA
+    Feature engineering
+    Model (classification)
+    Insights
+    Business recommendation   
+    
+         

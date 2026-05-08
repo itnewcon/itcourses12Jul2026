@@ -1,0 +1,196 @@
+Topic : Functions & Modular Programming
+
+We learned about Control Flow and Loops.
+
+Today we are planning to write clean, reusable, professional AI code.
+That powerful concept is called Functions & Modular Programming
+
+Learning Objectives
+    By the end of this session, you will:
+        Understand what a function is
+        Learn how to create and use functions
+        Pass data to functions
+        See how AI projects use modular programming
+        Write clean and reusable code
+
+Part 1 - What is a Function?
+    Do we repeat the same work again and again ?
+        Cooking daily
+        Attendance checking
+        Salary calculation
+
+        Follow the same steps
+        That is exactly what a function is.
+
+        Function is a block of code that performs a specific task and can be used again and again.
+
+
+        Remote Control,
+            Button -> press
+            Function -> Work done
+
+            You don't care how TV works inside - you just use the function.
+
+
+
+Part 2 - Creating a Function in Python
+
+    Basic Syntax:
+        def function_name():
+            code block
+
+        def ? define function
+        () -> inputs (parameters)
+
+
+    Example: simple greeting function
+        def greet():
+            print("Hello, welcome to AI class")
+        
+        Function is created, but not execuited yet.
+
+    Calling the Function
+        greet()
+
+        output:
+            Hello, welcome to AI class
+    
+        If I don’t call the function, will it run?
+        Functions run only when called.
+
+
+Part 3 - Functions with Parameters
+    Do we want different outputs sometimes? Yes
+
+    Example: Personalized Greeting
+        def greet(name):
+            print(f"Hello, welcome to {name} class")
+
+        greet("AI")
+        greet("Database")
+
+        '''
+        OUTPUT:
+        PS C:\code> py .\funparameter.py
+        Hello, welcome to AI class
+        Hello, welcome to Database class
+        '''
+
+        AI Example: Model Accuracy
+            def show_accuracy(acc):
+                print("Model accuracy is: ",acc, "%")
+                print(f"Model accuracy is: {acc}, %")
+            show_accuracy(80)
+
+
+        AI models use functions to:
+            Print accuracy
+            Load data
+            Train model
+
+
+
+
+Part 4 - Functions with Return Values
+    Sometimes we don’t just print — we want to return results.
+
+    Example: Add Two Numbers
+        def add(x, y):
+            return x + y
+        
+        result = add(10,20)
+        print(result)
+
+    Note: return sends data back.
+
+    AI Example: Prediction Logic
+        def predict(score):
+            if score >= 40:
+                return "Pass"
+            else:
+                return "Fail"
+
+    AI uses return values for:
+        Predictions
+        Decisions
+        Outputs
+
+
+Part 5 - Why Functions Are Important in AI?
+    Data cleaning repeated
+    Model training repeated
+    Evaluation repeated
+    Messy and confusing!
+
+    Functions help in:
+        Reusability
+        Readability
+        Debugging
+        Team collaboration
+
+Part 6 - Modular Programming
+    What is Modular Programming?
+        Breaking a big program into small manageable modules
+
+        def load_data():
+            print("Loading data...")
+
+        def preprocess_data():
+            print("Cleaning data...")
+
+        def train_model():
+            print("Training model...")
+
+        def evaluate_model():
+            print("Evaluating model...")
+
+        load_data()
+        preprocess_data()
+        train_model()
+        evaluate_model()
+
+        This is professional AI coding style.
+
+Part 7 - Using Functions Across Files
+    In real AI projects:
+        One file → data
+        One file → model
+        One file → evaluation
+
+    This improves:
+        Maintainability
+        Scalability    
+
+
+    Task: Student Result System
+        def calculate_result(marks):
+            if marks >= 40:
+                return "Pass"
+            else:
+                return "Fail"
+
+
+        students = [55, 30, 78]
+                   #        m
+        for m in students:
+            print( calculate_result(m) )
+
+        Explanation:
+            Loop sends data
+            Function decides
+            Output returned
+
+        This is AI-style logic flow
+
+        Where else can we use functions in AI?
+            chatbot replies, image processing, prediction, data cleaning
+
+Part 8 - Summary
+    Functions avoid repetition
+    Functions make code clean
+    AI projects heavily depend on functions
+    Modular programming is industry standard
+
+
+
+

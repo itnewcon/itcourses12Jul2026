@@ -1,0 +1,22 @@
+SECTION 2 – Group Management
+Create a security group called HR_Group.
+Create a security group called IT_Group.
+Create a distribution group called Sales_Mailing_List.
+Add users to HR_Group.
+Remove a user from a group.
+View group membership of a user.
+Create nested groups (Group inside group).
+Convert group scope from Global to Universal.
+Create a group policy for department users.
+Assign permissions to groups instead of users.
+
+Verify group membership using command line.
+Create a new group for Finance Managers.
+Add multiple users to group at once.
+Export group members list.
+Rename an existing group.
+Delete a group.
+Restore deleted group.
+Identify built-in groups in AD.
+Explain difference between Security and Distribution groups.
+Check effective permissions for a user.

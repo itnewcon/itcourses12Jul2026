@@ -1,0 +1,173 @@
+Topic: Object-Oriented Programming (OOP) Essentials
+
+we have learned:
+    Python basics
+    Control flow & loops
+    Functions
+    Data structures
+    Strings & files
+
+Now today, we are stepping into professional-level Python coding.
+    This is how real AI systems are designed and maintained.
+    This concept is called Object-Oriented Programming, or simply OOP.
+
+Learning Objectives
+    Understand what OOP is
+    Learn class and object concepts
+    Use attributes and methods
+    Understand why AI projects use OOP
+    Write clean, structured Python programs
+
+Part 1 - What is Object-Oriented Programming?  
+    How do we see the real world ?
+    Student
+    Car
+    Mobile phone
+    Bank account
+
+    Each thing has:
+        properties (data)
+        actions (behavior)
+
+    OOP models programming the same way as real life
+
+    Object-Oriented Programming is a way of writing programs using objects, which contain data
+    and behavior together.
+
+    Student:
+        properties -> name, age, marks
+        actions -> study(), write_exam(), avg()
+
+        That student is an object
+
+Part 2 - Class and Object 
+    What is a Class ?
+        A class is a blueprint or template.
+        Example:
+            House Plan
+
+    What is an Object ?
+        An object is a real instance created from a class
+        Example:
+            Actual House
+
+Part 3 - Create a class in Python
+    class Student:
+        pass
+
+    This creates an empty class 
+
+Part 4 - Creating an object
+    s1 = Student()   
+
+    s1 is an object of class Student   
+
+    Can we create multiple objects from one class?
+    Yes
+
+Part 5 - Attributes (Data inside Object)
+    class Student:
+        name = "Rahul"
+        marks = 85
+
+    s1 = Student()
+    print(s1.name)   # Rahul
+    print(s1.marks)  # 85
+
+
+    Using __init__ Constructor
+            self ? current object
+
+        class Student:
+            def __init__(self, name, marks):
+                self.name = name
+                self.marks = marks
+        
+        s1 = Student("Amit",78)
+        s2 = Student("Neha",92)
+
+        self referes to current object
+
+Part 6 - Methods (Functions inside class)
+        class Student:
+            def __init__(self, name, marks):
+                self.name = name
+                self.marks = marks
+            def display(self):
+                print("Name: ",self.name)
+                print("Marks: ",self.marks)
+
+        s1 = Student("Amit",78)
+        s2 = Student("Neha",92)
+
+        s1.display()
+        s2.display()
+
+Part 7 - Why OOP is important for AI
+    Imagine an AI project without OOP:
+        Data scattered everywhere
+        Functions mixed randomly
+        Hard to debug
+
+    With OOP:
+        Each model → one class
+        Each dataset → one class
+        Each pipeline → one class
+
+    Example for AI: 
+
+        class AIModel:
+    def train(self):
+        print("Training model")
+    def predict(self):
+        print("Predicting output")
+
+
+    model = AIModel()
+    model.train()
+    model.predict()
+
+    #This is how real AI frameworks work
+
+Part 8 - Features of OOP
+    Encapsulation -> data + methods together
+    Inheritance -> reuse existing code
+    Polymorphism -> Same method, different behavior
+
+Part 9 - MINI AI USE CASE
+   Simple AI Student Evaluator
+
+   class Evaluator:
+        def __init__(self,marks):
+            self.marks = marks
+
+        def predict(self):
+            if self.marks >= 40:
+                return "Pass"
+            else:
+                return "Fail"
+
+
+        s1= Evaluator(50)
+        s2= Evaluator(30)
+        s3=  Evaluator(80)
+        students = [ s1, s2, s3 ] 
+
+        for s in students:
+            s.predict()
+
+        Each student → object
+
+        Each object → independent data
+
+        AI-style evaluation logic
+
+    Why do you think AI libraries like TensorFlow or PyTorch use OOP?
+    structure, scalability, reuse
+
+Part 10 - Summary
+    OOP models real-world entities
+    Classes define structure
+    Objects store data and behavior
+    AI projects heavily depend on OOP
+

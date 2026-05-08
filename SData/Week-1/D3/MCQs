@@ -1,0 +1,215 @@
+Basics
+1. Windows Server is:
+A. Mobile OS
+B. Server Operating System
+C. Browser
+D. Application
+
+2. Windows Server is mainly used for:
+A. Gaming
+B. Enterprise management
+C. Watching videos
+D. Social media
+
+3. Which is NOT a server task?
+A. Managing users
+B. Hosting applications
+C. Playing games
+D. Running services
+
+4. Windows Server supports:
+A. Multiple users
+B. Single user only
+C. No users
+D. Guest only
+
+5. Server OS is designed for:
+A. Personal use
+B. Enterprise use
+C. Gaming
+D. Mobile
+
+6. Windows Server can run:
+A. Roles
+B. Features
+C. Both
+D. None
+
+7. Server Manager is used for:
+A. Gaming
+B. Managing server
+C. Printing only
+D. Browsing
+
+8. Windows Server is installed on:
+A. Printer
+B. Server machine
+C. USB
+D. Mobile
+
+9. Windows Server is more powerful than:
+A. Linux
+B. Windows 10/11
+C. Android
+D. iOS
+
+10. Server OS is used in:
+A. Homes only
+B. Enterprises
+C. Cars
+D. Cameras
+
+Roles & Features
+11. Role means:
+A. Tool
+B. Main function
+C. Storage
+D. Network
+
+12. Feature means:
+A. Main job
+B. Supporting tool
+C. Network
+D. Disk
+
+13. Example of Role:
+A. .NET Framework
+B. Print Server
+C. Firewall
+D. RAM
+
+14. Example of Feature:
+A. Active Directory
+B. Web Server
+C. .NET Framework
+D. Print Server
+
+15. Roles are installed using:
+A. Browser
+B. Server Manager
+C. Paint
+D. Notepad
+
+16. Features support:
+A. Roles
+B. Disk
+C. Network
+D. Printer
+
+17. Print Server is a:
+A. Feature
+B. Role
+C. Tool
+D. Disk
+
+18. Active Directory is a:
+A. Feature
+B. Role
+C. App
+D. Storage
+
+19. Roles define:
+A. Server identity
+B. Server job
+C. Server speed
+D. Server size
+
+20. Features provide:
+A. Extra functionality
+B. Storage
+C. Network
+D. IP
+
+Server Management & Security
+21. Server Manager opens by default:
+A. Yes
+B. No
+C. Sometimes
+D. Never
+
+22. Firewall is used for:
+A. Storage
+B. Security
+C. Speed
+D. Backup
+
+23. Firewall controls:
+A. CPU
+B. Network traffic
+C. Disk
+D. RAM
+
+24. Inbound rules control:
+A. Incoming traffic
+B. Outgoing traffic
+C. Storage
+D. CPU
+
+25. Outbound rules control:
+A. Incoming
+B. Outgoing
+C. Storage
+D. RAM
+
+26. RDP requires:
+A. Port 80
+B. Port 3389
+C. Port 22
+D. Port 21
+
+27. Windows updates are used for:
+A. Gaming
+B. Security
+C. Storage
+D. Network
+
+28. Without updates, system becomes:
+A. Faster
+B. Secure
+C. Vulnerable
+D. Stable
+
+29. Renaming server requires:
+A. Restart
+B. Shutdown
+C. Delete
+D. Format
+
+30. Firewall can:
+A. Allow traffic
+B. Block traffic
+C. Both
+D. None
+
+
+MCQ Answers
+1-B
+2-B
+3-C
+4-A
+5-B
+6-C
+7-B
+8-B
+9-B
+10-B
+11-B
+12-B
+13-B
+14-C
+15-B
+16-A
+17-B
+18-B
+19-B
+20-A
+21-A
+22-B
+23-B
+24-A
+25-B
+26-B
+27-B
+28-C
+29-A
+30-C

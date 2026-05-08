@@ -1,0 +1,71 @@
+LOCATORS
+
+Learning Objectives:
+    Understand what locators are
+    Inspect elements using browser DevTools
+    Use ID, Name, ClassName, LinkText, PartialLinkText, TagName
+    Automate simple login & search scenarios
+
+
+Part 1. What is a Locator?
+    Locator is a way to identify an element on a web page so that Selenium can interact with it.
+
+    Can Selenium click a button without knowing where it is? No
+
+Part 2 - DOM Inspection
+    Step 1: Open any website
+        Example: https://www.google.com
+    Step 2: Right-click → Inspect
+    Step 3: Click Inspector icon
+    Step 4: Hover over element
+            <input class="gLFyf" name="q" type="text">                  
+
+        | Attribute | Value |
+        | --------- | ----- |
+        | tag       | input |
+        | class     | gLFyf |
+        | name      | q     |
+
+        These attributes are used as locators
+
+Part 3 - Types of Locators
+    | Locator         | Usage               |
+    | --------------- | ------------------- |
+    | id              | Fastest & preferred |
+    | name            | Common in forms     |
+    | className       | Multiple elements   |
+    | linkText        | Exact link text     |
+    | partialLinkText | Partial match       |
+    | tagName         | Rare usage          |
+
+Practical 1 – Locate Search Box using NAME
+    Problem Statement
+        Open Google and enter text “Selenium Automation” in search box using name locator.
+        Search box has attribute name="q"
+            sendKeys() types text
+
+        Example 1:
+
+            driver.get  Google
+            search = driver.findElement(By.name('q'));
+            search.sendKeys("Selenium Automation");
+
+        What happens if name attribute changes?
+
+Practical 2 - Click Gmail Link using LINKTEXT        
+    Problem Statement
+        Open Google and click on Gmail link using linkText.
+            linkText works only for <a>Gmail</a> tags
+            Text must match exactly
+
+        driver.findElement(By.linkText("Gmail")).click();
+
+
+Practical 3 – Click Link using PARTIAL LINK TEXT
+    Problem Statement
+        Click “Gmail” using partial text.
+
+    Explanation
+        Partial match is useful when full text is dynamic
+
+

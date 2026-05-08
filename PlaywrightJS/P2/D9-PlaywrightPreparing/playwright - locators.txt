@@ -1,0 +1,262 @@
+Part 1 - Preparing for Playwright
+    how do we check node is installed ?
+        node -v
+        npm -v
+
+        Open CMD or VSCode Terminal
+        Example:
+            PS C:\vat\StudentsWorkspace\courses\PlaywrightJS> node -v
+            v22.16.0
+            PS C:\vat\StudentsWorkspace\courses\PlaywrightJS> npm -v
+            10.9.2
+            
+    Set up a project 
+        mkdir playwright-demo
+        cd playwright-demo
+
+    Initialize project
+        npm init -y     [ creates a package.json ]
+
+
+    NPM Concepts:
+        node_modules/ : where dependencies live
+        package-lock.json :  dependency tree snapshot
+        npm install <package> : Add packages
+        --save-dev or -D : for dev dependencies ( playwright )
+
+    Install Playwright
+        // Adds a playwright as a dev dependencies.
+        npm install -D @playwright/test
+        Example: 
+            PS C:\playwright-demo> npm install -D @playwright/test
+        
+    // Download browsers (C,F,W)
+        npx playwright install    
+        Example:
+            PS C:\playwright-demo> npx playwright install
+
+    Confirm installation:
+        npx playwright --version
+        Example:
+            PS C:playwright-demo> npx playwright --version
+            Version 1.57.0
+
+    node_modules/ ?
+        where all the tools your project needs are stored.
+        npm install -D @playwright/test
+            this creates a folder node_modules/
+            and puts playwright in it and all its helpers inside.
+        you don't write code here.    
+
+    package-lock.json ?
+        file locks the exact version of packages you installed.
+        don't edit this file. it is created automatically
+        npm install
+
+    package.json ?
+        what tools you installed.
+        the name of your project
+        scripts to run your app or tests.
+
+    Regular dependencies
+        you build a website with React
+            npm install react
+
+        "dependencies":{
+            "react":"18.0.0"
+        }
+
+    Dev Dependencies
+        These are tools only use while developing - like test runners.
+        you write tests with playwright
+
+        npm install @playwright/test --save-dev
+        npm install -D @playwright/test
+
+        "devDependencies":[
+            "@playwright/test":"1.44.0"
+        ]
+
+    node_modules ?
+    package.json ?
+    package.lock.json ?
+    dependencies ?
+    devDependencies ?
+
+
+
+Difference between playwright vs @playwright/test
+    1] Playwright?  pwautolib
+        [ Initialize Node Project ]
+        npm init -y
+
+        [ Install Playwright ]
+        npm install playwright
+
+        [ Now install browsers ]
+        npx playwright install 
+
+        low level browser automation library created by Microsoft.
+        Provides:
+            Control over browsers
+            API to launch browsers, create contexts/pages, click, type, navigate, etc.
+            Used for automation, scraping, backend testing, custom frameworks
+
+        Doesn't include:
+            No test runner
+            No assertion library
+            No fixtures
+            No parallel execution
+            No reporters
+            No test configuration system
+
+        Project Structure
+            pwautolib
+            │
+            ├── node_modules/
+            ├── package.json
+            ├── package-lock.json
+            └── script.js
+
+        Create script.js file
+        const { chromium } = require('playwright');
+
+        (async () => {
+
+            console.log("Launching browser...");
+
+            const browser = await chromium.launch({ headless: false }); // show browser
+            const page = await browser.newPage();
+
+            console.log("Opening Google...");
+            await page.goto('https://www.google.com');
+            
+            await page.waitForTimeout(5000); // wait 5 sec
+
+            const title = await page.title();
+            console.log("Page Title: "+title);
+
+            if (title === 'Google') {
+                console.log("Test Passed");
+            }else{
+                console.log("Test Failed");
+            }
+            
+            console.log("Closing browser...");
+            await browser.close();
+
+        })();
+
+        This is just browser automation - you write your own testing structure.
+
+
+        1. RUN with node?
+            node script.js
+
+            What Happens
+                Browser opens
+                Google loads
+                Waits 5 seconds
+                Closes browser
+
+
+
+        2. npm run start ?
+            package.json
+                "scripts":{
+                    "start":"node script.js"
+                }
+
+            Example:
+                PS C:\vat\SW\CO\PlaywrightJS\P2\D9-PlaywrightPreparing\pwautolib> npm run start
+                > pwautolib@1.0.0 start
+                > node script.js
+
+                Launching browser...
+                Opening Google...
+                Page Title: Google
+                Test Passed
+                Closing browser...
+
+
+
+
+    2] @playwright/test (test runner + fixtures)
+        Create Project Folder
+            npm init -y
+            npm install -D @playwright/test
+            npx playwright install
+
+        A full featured testing framework built on top of Playwright.
+        It adds:
+            test() / expect() API
+            Automatic browser/page fixture
+            Parallel execution
+            Reporters (HTML report)
+            Automatic retries, traces, video, screenshots
+            Configuration ( playwright.config )
+            Test isolation
+            CI-friendly test structure
+
+        Create "test" folder
+        create google.spec.js file inside test folder
+
+        test/google.spec.js
+            import {test,expect} from '@playwright/test';
+            test( 'Open Google and Check Title', async ({page}) => {
+                    await page.goto('https://google.com');
+                    await expect(page).toHaveTitle(/Google/);
+                }
+            );
+        
+        RUN:
+            npx playwright test tests/example.spec.js
+
+Installing Playwright
+    npm init -y
+    npm install -D @playwright/test
+    npx playwright install
+
+    npx playwright --version
+
+    > Objective: Opens the file and verifies the text
+
+        inside project create index.html
+        index.html
+            <!DOCTYPE html>
+            <html lang="en">
+            <head>
+            <meta charset="UTF-8" />
+            <title>My Custom Page</title>
+            </head>
+                <body>
+                    <h1 id="main-heading">Hello Playwright!</h1>
+                </body>
+            </html>
+
+        Run on Live Server: http://127.0.0.1:5500/D9-PlaywrightPreparing/playwright-demo/index.html
+
+        tests/heading.spec.js
+            import { test, expect } from '@playwright/test';
+
+            test('verify h1 text using id', async ({ page }) => {
+                    
+            await page.goto('http://127.0.0.1:5500/index.html');
+
+            const heading = page.locator('#main-heading');
+            await expect(heading).toHaveText('Hello Playwright!');
+            });
+
+        How to Run:
+            Start Live Server in VSCode for your project folder.
+            Make sure the URL matches the one in page.goto() (port may vary).
+            Run Playwright tests:
+                npx playwright test
+
+            Example:
+                PS C:\playwright-demo> npx playwright test
+                Running 1 test using 1 worker
+
+                ✓  1 tests\heading.spec.js:3:5 › verify h1 text using id (1.2s)
+
+                1 passed (7.9s)

@@ -1,0 +1,177 @@
+AWS & Cloud Automation
+
+What is Cloud Computing ?
+    CC means using computers, storage and software over internet instead of buying your own servers.
+
+    Open AWS -> Create Server -> Pay as you go.
+
+    Cloud = Rent IT resources on demand
+
+Types of Cloud Services
+    IaaS - EC2, VPC
+    PaaS - Elastic Beanstalk
+    SaaS - Gmail Dropbox
+
+
+Why AWS ?
+    Largest Cloud provider
+    More services thatn anyone else
+    used by startups + enterprises
+    Pay as you go
+    Free for practice
+    Huge job market
+
+Companies using AWS:
+    Netflix
+    Amazon
+    Adobe
+    Airbnb
+    Swiggy / Zomato    
+
+
+What is Automation in Cloud ?
+    let programs do cloud work instead of humans clicking buttons
+
+    Without Automation:
+        Login to AWS console   
+        Click EC2
+        Launch instance
+        Configure security
+        Repeat daily
+
+    Run Python Script
+        Run one python script
+        Everything happens automatically
+
+        Automation = Speed + Accuracy + Cost Saving
+
+
+
+        Start 50 EC2 servers:
+            Manual : takes 2 hours
+            Automation : 10 seconds
+
+
+    Where Python fits in AWS Automation
+        Python is used because:
+            Easy syntax
+            Huge libraries
+            Official AWS SDK → boto3
+            Widely used in DevOps
+
+    What Python can automate in AWS:
+        Start/Stop EC2
+        Upload files to S3
+        Create users in IAM
+        Take backups
+        Monitor CPU usage
+        Cost optimization
+
+        Python = Brain of AWS Automation
+
+
+    What is Boto3?
+        boto3 is the official AWS SDK for Python
+        boto3 allows Python to talk to AWS services
+
+        Example:
+
+            import boto3
+            ec2 = boto3.client('ec2')
+            ec2.start_instances(InstanceIds=['i-123456'])
+
+        This script replaces 10 manual clicks in AWS Console
+
+        boto3 can automate:
+            EC2
+            S3
+            IAM
+            RDS
+            Lambda
+            CloudWatch
+            Almost everything in AWS
+
+Practical 1 : Create AWS Free Tier Account
+
+Steps:
+    Go to aws.amazon.com
+    Click Create an AWS Account
+    Enter:
+        Email
+        Password
+        Account name
+        Add Debit/Credit card
+        Verify phone number
+        Choose Basic Support (Free) 
+
+    AWS gives Free Tier for 12 months     
+
+Practical 2: AWS Management Console Overview
+    After login:
+        Important services to show:
+            EC2 → Virtual Servers
+            S3 → Storage
+            IAM → Users & Security
+            RDS → Database
+            CloudWatch → Monitoring
+
+        Regions concept:
+            AWS resources are created in regions
+            Example:
+                Mumbai (ap-south-1)
+                US East (us-east-1)    
+
+
+Practical 3: Create IAM User
+    Step 1: Open IAM
+        In search bar, type IAM
+        Click IAM
+
+    Step 2: Go to Users
+        Menu -> Click Users
+        Click Create user
+
+    Step 3: User Details
+        User name -> python-boto3-user
+        Next
+    
+    Step 4 - Permissions
+        Select Attach policies directly
+        Search policy -> Administrator Access
+        Check AdminstratorAccess
+        Next
+
+    Review and Create
+
+    IAM User created Successfully
+
+Practical 4 : Download Access Key and Secret Key
+    Step 1: Open User Security Credentials
+        Click on python-boto3-user
+        Go to security credentials tab
+
+    Step 2: Create Access Key
+        Scroll to Access keys
+        Click Create access key
+        Select: 
+            CLI
+        Tick confirmation checkbox
+        Next
+        Create access key   
+
+    Step 3: Download Keys
+        Access Key ID
+        Secret Access Key
+
+        Download .CSV file
+        Store this file safely, can not download again
+
+AWS Account
+AWS Console access
+IAM User created
+Access Key & Secret Key downloaded
+
+These keys allow:
+    AWS CLI access
+    boto3 automation
+    Python scripts to control AWS

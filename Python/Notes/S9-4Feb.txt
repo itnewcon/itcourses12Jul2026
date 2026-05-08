@@ -1,0 +1,52 @@
+for loops
+
+fruits = ["apple", "banana", "cherry"]
+for x in fruits:
+    print(x)
+
+for x in "Banana":
+    print(x)    
+
+
+for x in "Banana":
+    if x == 'n':
+        break
+    print(x)    
+
+
+fruits = ["apple", "kiwi", "banana", "cherry"]
+for x in fruits:
+    if x == "banana":
+        break
+    print(x)                     #      "apple", "kiwi",
+
+
+fruits = ["apple", "kiwi", "banana", "cherry"]
+for x in fruits:
+    print(x)         
+    if x == "banana":
+        break          # "apple", "kiwi", "banana",
+
+
+
+
+fruits = ["apple", "kiwi", "banana", "cherry"]
+for x in fruits:
+    if x == "banana":
+        continue
+    print(x)                     #      "apple", "kiwi", "cherry"       
+
+
+# Note that range(6) is not the values of 0 to 6, but the values 0 to 5.
+# 0 to 5   range(6)   numbers between 0 to 5
+for x in range(6):
+    print(x)
+
+for x in range(5,11):    # 5,6,7,8,9,10
+    print(x)    
+
+for x in range(0,21,2):    # 0 2 4 6 
+    print(x)     
+
+for x in range(0,31,3):    # 3 6 9 12 
+    print(x)               

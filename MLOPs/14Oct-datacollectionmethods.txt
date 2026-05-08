@@ -1,0 +1,94 @@
+Data collection methods is crucial, these method determine how data is gathered, stored and
+processed for machine learning pipelines
+
+batch vs real-time
+
+
+Data Collection Methods: Batch vs Real-time ?
+
+dump truck loading data into a warehouse -> Batch
+conveyor belt with continuous stream of items -> Real-time
+
+When you build machine learning systems, your model is only as good as the data it learns from.
+
+There are two primary ways data is collected in ML systems:
+    - Batch Collection
+    - Real-time Collection, also called Streaming.
+
+
+Batch Data Collection
+    Think of batch processing doing laundry
+
+    Data is collected over a time period
+    its stored temporarily
+    then process in large chunks or batches
+
+Example:
+    A retail company exports all sales data at the end of each day.
+
+    That data is then processed overnight by an ML pipeline.
+
+Pros ?
+    Efficient for large data volumes.
+    Easier to manage and schedule.
+    Great for use cases where real-time decisions aren’t needed.
+
+Cons ?
+    Latency — models are trained or updated on stale data.
+    Not suitable for time-sensitive applications.    
+
+Tools used ?
+    Apache Hadoop
+    Apache Spark (in batch mode)
+    AWS S3 + Glue + Athena combo"    
+
+Real-time (Streaming) Data Collection
+    Imagine live sports score app.
+
+    Streaming data is:
+        - Collected immediately as it’s generated.
+        - processed in small pieces
+        - Fed to ML systems instantly or near-instantly
+
+     An e-commerce site logs user clicks and interactions 
+     in real time to recommend products immediately.   
+
+     Pros:
+        Very low latency.
+        Supports real-time insights and predictions.
+        enables real-time monitoring and altering
+
+    Cons:
+        More complex infrastructure.
+        Requires robust fault tolerance and scalability.
+        Higher development and maintenance cost.        
+
+Tools often used:
+    Apache Kafka
+
+    Apache Flink
+
+    AWS Kinesis
+
+    Google Cloud Pub/Sub
+
+    Spark Streaming"        
+
+Use case comparison
+
+Use Case                    Batch or Real-time
+Monthly sales forecasting   Batch
+Fraud-detection in banking  Real-time
+Model retraining every night Batch
+Stock price monitoring      Real time
+
+Choose batch : when latency isn't ciritical and simplicity matter
+Choose real-time : like alerts, personalization, or live analytics
+
+
+The method you choose influences your entire MLOps pipeline - from data ingestion to feature enginnering, 
+model training, deployment and monitoring.
+
+
+Batch = Collect, store, and process in chunks → simple but slower
+Rea-time = continuous data flow -> complex but forecasting

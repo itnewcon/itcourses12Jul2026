@@ -1,0 +1,121 @@
+Mini Project: Sales Dashboard (End-to-End)
+    Objective
+        Build a Sales Dashboard using Excel data and share it online. 
+
+# STEP 1: Create Dataset in Excel
+    Open Excel and create a file:  sales_data.xlsx 
+
+     Sheet: `SalesData`
+
+    | OrderID | Date       | Region | Product | Category  | Sales | Profit |
+    | 1001    | 01-01-2024 | West   | Laptop  | Tech      | 50000 | 8000   |
+    | 1002    | 02-01-2024 | East   | Phone   | Tech      | 20000 | 3000   |
+    | 1003    | 03-01-2024 | North  | Chair   | Furniture | 8000  | 1200   |
+    | 1004    | 04-01-2024 | South  | Table   | Furniture | 15000 | 2500   |
+    | 1005    | 05-01-2024 | West   | Phone   | Tech      | 22000 | 4000   |
+
+    Add 20–30 rows for better visuals
+    Save file.    
+
+# STEP 2: Import Excel into Power BI Desktop
+    1. Open Power BI Desktop
+    2. Click Home → Get Data → Excel
+    3. Select your file
+    4. Click Load
+
+# STEP 3: Data Cleaning (Power Query)
+    Click - Transform Data
+
+    Do these:
+        * Change Date → Date format
+        * Ensure Sales & Profit → Decimal Number
+        * Remove blanks
+        * Rename columns if needed
+
+    Click  Close & Apply  
+
+# STEP 4: Create Visualizations
+    Now build dashboard:
+
+    1. KPI Cards
+        * Total Sales → Card
+        * Total Profit → Card
+
+        Drag  Sales → Card 
+
+    2. Bar Chart
+        * Axis → Region
+        * Values → Sales    
+
+    3. Pie Chart
+        * Legend → Category
+        * Values → Sales
+    
+    4. Line Chart
+        * Axis → Date
+        * Values → Sales
+    
+    5. Table
+        * Show: Product, Sales, Profit
+
+    
+# STEP 5: Create DAX Measures
+    Go to  Modeling → New Measure 
+
+    Total Sales
+        Total Sales = SUM(SalesData[Sales])
+
+    Total Profit
+        Total Profit = SUM(SalesData[Profit])
+
+    Profit Margin
+        Profit Margin = DIVIDE([Total Profit], [Total Sales], 0)
+    
+
+# STEP 6: Design Dashboard
+    Make it look professional:
+        * Add  Title : "Sales Dashboard"
+        * Add  Slicer  → Region
+        * Use colors & themes
+        * Align visuals properly
+
+# STEP 7: Publish to Cloud
+    1. Click  Publish 
+    2. Sign in to Power BI Service
+    3. Select  My Workspace 
+ 
+# STEP 8: Share Dashboard
+    In Power BI Service:
+        1. Open report
+        2. Click  Share 
+        3. Options:
+            * Share via email
+            * Generate link
+            * Embed in website    
+
+# FINAL OUTPUT
+    You now have:
+        Excel dataset
+        Interactive dashboard
+        Published report
+        Shareable link 
+
+# For Interview
+    Be ready to explain:
+        * Data cleaning steps
+        * DAX formulas
+        * Why you chose visuals
+        * Insights like:
+            * Which region has highest sales?
+            * Which category is profitable?
+
+# PRACTICE TASK
+    Try improving project:
+
+    1. Add  Month column 
+    2. Create:
+        Monthly Sales = SUM(SalesData[Sales])
+    3. Add:
+        * Top 5 Products visual
+        * Profit by Category chart
+

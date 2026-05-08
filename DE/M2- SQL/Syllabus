@@ -1,0 +1,35 @@
+MODULE 2: SQL & Relational Databases
+        Session 4: SQL Fundamentals
+            RDBMS concepts
+            Tables, keys
+            CRUD operations
+            Constraints
+
+        Session 5: Advanced SQL Queries
+            Joins
+            Subqueries
+            CTEs
+            Window functions
+
+        Session 6: Cursor Queries & Procedural SQL
+            Cursor queries (important for legacy systems)
+            Stored procedures
+            Loops & conditional logic
+            Use-cases in ETL jobs
+
+        Session 7: SQL Optimization
+            Indexing
+            Query execution plans
+            Partition pruning
+            Performance tuning
+
+        Session 8: Data Modeling (Relational)
+            Normalization vs denormalization
+            OLTP vs OLAP
+            Star & Snowflake schema
+            Fact & dimension tables
+
+        Session 9: SQL Case Studies & Interview Problems
+            Business queries
+            Optimization scenarios
+            Real interview questions

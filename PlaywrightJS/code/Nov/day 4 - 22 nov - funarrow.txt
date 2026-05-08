@@ -1,0 +1,54 @@
+
+
+Functions mini machines,
+
+you give them somthing -> they do something -> they return something.
+
+await page.goto("https://google.com");
+
+function display()
+{
+    console.log("Hello from a function");
+}
+
+display();
+
+
+/*
+    test('test addition 2+3',  async ()=>{ 
+        await page.goto("https://google.com");
+
+    } );
+*/
+
+
+Function expression ?
+    create function expression and assign it to a variable
+
+    const display = function (){
+        console.log("Parcel is delivered!");
+    }
+
+    creating function
+    storing it inside a variable display
+
+
+    display();
+
+    treated as variable, main advatage is you can pass them around.
+
+
+    function addition( x, y, callback )
+    {
+        do addition of x and y
+        callback();
+    }
+
+
+    if(true)
+        addition(10,20, delivered )
+    else
+        addition(4,2, rejected )
+
+
+

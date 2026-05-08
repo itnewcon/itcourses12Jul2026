@@ -1,0 +1,260 @@
+Java Basics: Data Types, Operators, and Variables
+ x  [int]  -> defines it holds numbers, define what operations you can perform +, -, *, /, %
+----
+[] [] [] []  -> 4 bytes allocated    
+---- 
+
+Part 1 - Data Types in Java
+        it defines type of data a variable can hold.
+        it define what operations you can perform on those data.
+        you need to specify the type of data that each variable will hold.
+
+        Primitive Data Types
+            Java has 8 basic (primitive) data types:
+           [] byte - [0000 0000] [ 2 to the power 8 => 256 ]  +0 to +127  -1 to -128
+                0 - 255 [256]
+                8-bit signed integer
+                Range: -128 to 127 [ 256 values including + and - ]
+                byte age = 127;
+
+                128 - 256 => -128
+                129 - 256 => -127
+
+            short -  65536
+                16-bit signed integer
+                Range: -32,768 to 32,767
+                short distance = 10000;
+
+            int - it requires 4 bytes of memory locations
+                32-bit signed integer (most commonly used for integer values)
+                Range: -2^31 to 2^31-1 (approximately -2 billion to 2 billion)
+                Example: int salary = 50000;
+
+            long - 8 locations of 8 bytes
+                64-bit signed integer
+                Range: -2^63 to 2^63-1 (much larger range than int)
+                Example: long population = 7000000000L; (Note the L suffix)
+
+            float
+                32-bit floating-point number
+                Used for precise decimal values (not very precise, so use double when precision is needed)
+                Example: float pi = 3.14f; (Note the f suffix)
+
+            double
+                64-bit floating-point number (more precise than float)
+                Example: double price = 19.99;
+
+
+            char
+                16-bit Unicode character (used to store single characters)
+                Range: 0 to 65,535
+                Example: char grade = 'A';
+
+            boolean
+                Represents one of two values: true or false
+                Example: boolean isJavaFun = true;
+                        if(isJavaFun)
+                        {
+                            System.out.println("Enjoy Java");
+                        }else{
+                            System.out.println("Enjoy C");
+                        }
+
+    Non-Primitive Data Types
+        These include objects like:
+            String (a sequence of characters)
+                String name = "Kavya";
+
+            Arrays (containers for storing multiple values)
+                int[] x = new int[10];
+                x[0]=10;
+                x[1]=20;
+
+            Classes/Interfaces
+                class A
+                {
+                    void display()
+                    {
+                        System.out.println("Welcome to Gym!");
+                    }
+                }
+
+                A me = new A();
+                me.display();
+
+Part 2 - Variable is Java
+    A variable is a named container that stores a value. 
+    Each variable has a data type associated with it, and its value can change during the execution of the program
+
+    Declaring a Variable:
+        You declare a variable by specifying its data type followed by the variable name.
+        int number;       // Declare an integer variable  [ go to the market - purchasing cups ]
+        number = 10;      // Assign the value 10 to the variable
+        number = 20;
+
+        String name = "John";  // Declare and initialize a String variable
+
+        Variables can be initialized at the time of declaration, like this:
+        int x = 5; // x is initialized to 5
+
+Part 3 - Operators in Java
+    Operators are special symbols used to perform operations on variables and values. 
+    Java provides various types of operators:
+
+    Arithmetic Operators
+        Used to perform basic mathematical operations:
+        
+        Example
+            +
+                Addition
+                a + b
+            -
+                Subtraction
+                a - b
+            *
+                Multiplication
+                a * b
+            /
+                Division
+                a / b
+            %
+                Modulus (remainder)
+                a % b
+
+        int a = 10;
+        int b = 5;
+        int sum = a + b;  // sum will be 15
+        System.out.println("Sum is "+sum);  //Sum is 15
+
+        int remainder = a % b; // remainder will be 0
+
+    Relational (Comparison) Operators
+        Used to compare two values:
+        a=10
+        b=20
+        Example
+            ==
+                Equal to
+                a == b     true/false
+            !=
+                Not equal to
+                a != b
+            >
+                Greater than
+                a > b
+            <
+                Less than
+                a < b
+            >=
+                Greater than or equal
+                a >= b
+            <=
+                Less than or equal
+                a <= b
+
+            if( a==b )
+            {
+                System.out.println("Equal");
+            }else{
+                System.out.println("Not Equal");
+            }
+
+            int a = 10;
+            int b = 20;
+            boolean result = a < b;  // result will be true
+
+
+    Logical Operators
+        Used to combine multiple boolean expressions:
+        
+        Example
+        && AND (both true)     a && b
+        || OR  (either one has to be true )    a || b
+        !  NOT (inverts value)   !a
+
+        Example:
+            boolean x = true;
+            boolean y = false;
+            boolean result = x && y;  // result will be false
+            boolean resultor = x || y; // resultor will be true
+            boolean resultnot = !x;  // resultnot will be false
+
+    Assignment Operators
+        Used to assign values to variables:
+     
+        Example
+        =
+            Assign value
+            x = 5
+        +=
+            Add and assign
+            x += 3 
+            x = x + 3
+        -=
+            Subtract and assign
+            x -= 2
+        
+        *=
+            Multiply and assign
+            x *= 2
+        /=
+            Divide and assign
+            x /= 2
+        %=
+            Modulus and assign
+            x %= 2
+
+        Example:
+            int x = 10;
+            x += 5;  // x becomes 15 (same as x = x + 5)
+
+    Unary Operators
+        Operate on a single variable:
+        
+        Example
+        ++
+            Increment
+            x++ or ++x
+            int x = 10;
+
+            [ post increment ]
+            int y = x++;   [ int y=x;  
+                             x=x+1; ]
+            [ pre increment ]
+            int y = ++x;   [ x=x+1; 
+                             int y=x;]                             
+        --
+            Decrement
+            x-- or --x
+        +
+            Positive (identity)
+            +x
+
+            int x = 10;
+        -
+            Negation
+            -x
+            int x = -10;
+
+
+        !
+            Logical NOT
+            !x
+
+        Example:
+        int a = 10;
+        a++;  // a becomes 11
+
+Part 4 - Summary
+    Data Types: 
+        Java provides primitive data types like int, float, char, boolean, etc., and non-primitive types like String, arrays, and objects.
+    
+    Variables: 
+        Variables are containers for storing values of a specified type. 
+        They need to be declared and optionally initialized before use.
+
+    Operators: 
+        Operators perform operations on variables and values, 
+        including arithmetic, logical, relational, and assignment operations.
+
+

@@ -1,0 +1,40 @@
+MODULE 1: IT, Linux & DevOps Foundation
+1️. Introduction to DevOps
+2️. Linux for DevOps (Very Important)
+
+MODULE 2: Networking & Cloud Fundamentals
+3️. Networking Basics for DevOp
+4️. Cloud Computing Fundamentals (AWS)
+
+MODULE 3: AWS Core Services
+5️. AWS EC2 & Storage
+6️. AWS Networking (VPC)
+
+MODULE 4: Version Control & Build Tools
+7️. Git & GitHub
+8️. Build Tools – Maven
+
+MODULE 5: CI/CD – Automation Heart
+9️. Jenkins (CI/CD Tool)
+
+MODULE 6: Containerization
+10. Docker
+
+MODULE 7: Container Orchestration
+
+MODULE 8: Infrastructure as Code (IaC)
+
+MODULE 9: Configuration Management
+
+MODULE 10: Monitoring & Logging
+
+MODULE 11: Security & DevSecOps
+
+MODULE 12: Real-Time DevOps Projects
+
+    Project 1: CI/CD Pipeline
+    Project 2: Kubernetes Deployment
+    Project 3: Infrastructure Automation
+
+MODULE 13: Interview & Career Preparation
+

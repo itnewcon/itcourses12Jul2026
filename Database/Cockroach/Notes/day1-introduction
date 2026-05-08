@@ -1,0 +1,39 @@
+CockroachDB
+
+Learning Objectives
+    1. Understand what CockroachDB is and why it exists
+    2. SQL vs distributed SQL
+    3. Install and run first local cluster
+    4. Use SQL Shell to create a database and run simple commands
+
+MySQL, SQL Server
+    - runs on one Server
+    - server fails - application goes down
+    - manual recovery needed
+
+
+What is CockroachDB?
+    - Distributed SQL Database
+    - High Availability
+    - Horizontal Scalability
+        if one machine goes down/ dies... database keeps running
+    - Strong Consistency   
+
+CockroachDB
+    - multiple servers (nodes)
+    - Self-heals and continues running
+    - Auto scale-out 
+    - Replicated across mutliple node
+
+Architecture
+    A cluster = many nodes
+    Data divided into ranges and replicated
+    Uses Raft algorithm
+    Tradition SQL interface + distributed magic behind the scenes
+
+Install CockroachDB
+    Choose ZIP/EXE for windows
+    Extract, add folder to System PATH
+
+    cockroach version
+    

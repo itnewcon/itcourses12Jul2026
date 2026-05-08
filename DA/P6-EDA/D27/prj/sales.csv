@@ -1,0 +1,13 @@
+OrderID,Region,Product,Sales,Quantity,Discount
+    1001,North,Laptop,50000,2,5
+    1002,South,Mobile,20000,5,10
+    1003,East,Laptop,55000,1,5
+    1004,West,Tablet,15000,3,15
+    1005,North,Mobile,25000,4,10
+    1006,South,Laptop,60000,2,5
+    1007,East,Tablet,18000,2,12
+    1008,West,Mobile,22000,3,10
+    1009,North,Laptop,52000,2,5
+    1010,South,Tablet,17000,3,15
+    1011,East,Mobile,24000,4,8
+    1012,West,Laptop,58000,2,5

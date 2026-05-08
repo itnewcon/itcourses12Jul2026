@@ -1,0 +1,48 @@
+WEEK 1 — Foundations & Azure Setup
+
+    Session 1 – Enterprise Printing Overview
+        Theory
+            Enterprise printing ecosystem
+            Business drivers: cost, security, compliance
+            On-prem vs cloud printing
+
+        Hands-on
+            Azure login
+            Resource Group creation
+            Lab environment overview
+
+    Session 2 – Azure Virtual Machine Setup
+        Theory
+            Azure VM basics
+            Networking, storage
+
+        Hands-on
+            Create Windows Server VM
+            Configure RDP
+            Connect to VM
+
+    Session 3 – Windows Server Basics
+        Theory
+            Roles & features
+            Server management
+
+        Hands-on
+            Configure Windows Server
+            Install updates & firewall setup
+
+    Session 4 – Print Server Installation
+        Theory
+            Print architecture
+            Spooler, drivers
+
+        Hands-on
+            Install Print Services role
+            Open Print Management
+
+    Session 5 – Virtual Printing
+        Theory
+            Virtual printers & use cases
+
+        Hands-on
+            Add Microsoft Print to PDF
+            Print test document

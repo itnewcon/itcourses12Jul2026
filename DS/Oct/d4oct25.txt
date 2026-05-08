@@ -1,0 +1,124 @@
+What is Statistics ?
+    Statistics is the science of 
+        - collecting 
+        - organizing
+        - analyzing
+        - interpreting
+        - presenting
+
+Key aspects of Statistics
+
+1. Collection
+   we start by gathering the data
+
+2. Organization
+   once we have data, we organize it
+
+3. Analysis
+    we analyze the data, using math, graphs, or formulas to find patterns or answers
+
+4. Intepretation
+    we understand what the data is telling us
+
+5. Presentation
+    Finally we share what we found 
+
+Why ?
+
+1. Helps in Decision Making
+    Businesses, healthcare providers, governments
+
+2. Supports Research
+    if theory really works
+
+3. Enable Predictions
+    want to predict sales next month?
+
+4. Critical in Many Fields
+
+Statistics helps us understand data and make smart decisions. its all around us.
+
+
+
+Part 2: Types of Statistics
+
+    - Descriptive Statistics
+    - Inferential Statistics
+
+Descriptive Statistics ?
+    - Descriptive Statistics is all about summarizing and describing the data you already have
+
+    - You are not trying to make predictions, you are just descriing whats
+     in front of you.
+
+    Tools,
+        - Mean : the average
+        - Median - the middle value - for odd numbder [ centered value ]
+        - Mode : the frequent value
+        - Standard Deviation - how spread out the data is
+        - Graphs & Charts - bar graphs, pie charts, histograms etc.
+
+    When you any news you saw a chart/ graph in the news, thats descriptive statistics at work.
+
+
+Inferential Statistics ?
+    Inferential statistics goes one step further - it uses a small group to make predictions 
+    or draw conclusions about a larger group.
+
+    You are inferring something beyond the data you directly see.
+
+    Tools used ?
+        - Hypothesis Testing - testing assumptions
+        - Confidence Intervals - estimate the range of possible values
+        - Regression Analysis - Identifying relationships between variables
+
+
+        Why do we study a small group or we use samples instead of studying everyone in the population.
+        time, cost, practicality
+
+Descriptive ? What do we have...
+Inferential ? what can we predict or assume based on waht we have  ?
+
+Descriptive helps us understand our current situation.
+Inferential helps us make decisions for the future.
+
+
+
+
+Part 3 : Data Types
+
+1. Qualitative 
+2. Quantitative
+
+
+1. Qualitative Data
+    it describes qualities or categories.
+    it is made up of words, labels or categories
+
+    Colors - red, blue, green, black
+    Yes/No answers
+    Gender - Male, Female
+
+    Favorite subject in school ?
+
+
+2. Quantitative Data ( Numerical Data )
+    all about numbders - you can count or measure
+    how many ? or how much?
+
+    age, height, weight, exam scores
+
+    - Discrete Data : countable numbers [ number of cars, pets, siblings etc.]
+    - Continuous Data : Measurable and can take any value within a range
+                        time - 6pm to 9pm
+                        height - 150cm to 170cm
+                        temperature - 20c to 30c
+
+    Classify the Data ?
+        Hair Color - Qualitative
+        Number of cars - Quantitative - Discrete
+        temperature - Quantitative - Continuous
+        Blood type - Qualitative
+        Age in years - Quantitative - Continuous
+
+fist step is : working with data is knowing what kind of data you are dealing with.

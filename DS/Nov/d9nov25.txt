@@ -1,0 +1,75 @@
+Central Limit Theorem and Random Variables
+
+Learning Objectives
+1. random variable
+2. CLT
+3. CLT connets to the bell curve
+
+When you flip a coin, can you tell which side will come up ?
+    its random - can't be sure
+
+    outcome - heads or tails - it can be described by a random variable
+
+
+Random variable ?
+    it is a number that represents and outcome of something random.
+
+    Roll a die -> random variable is the number showing up on top
+                  1 to 6
+    flip a coin -> RV could be Heads 1, 0 for tails
+
+
+    count how many cars pass your house in 10 minutes -> its random
+
+
+    how long people take to brush their teeth every morning ?
+    yes, it changes person to person and day to day
+
+    anything that varies by chance can be called a random variable.
+
+
+Part 2 : From Randomness to Patterns
+        Single events are random,
+        when we collect many raondom results pattern appears.
+
+
+    every student here bakes cookies
+    each cookie has random number of pistas /walnuts/ almonds
+    now, if i take one cookie from each student and count pistas/ walnuts/ almonds ?
+      its random
+
+    but if i take averages from groups of cookies ?
+    averages start forming bell shaped curve
+
+
+    CLT says something special,
+        if you take many random samples and find their averages,
+        those averages will form a bell curve.
+
+    cookie weigh 10grams, tiny differences - 9.8, 10.2 g
+    each cookie weight is slightly different
+
+    Now,
+    sample 1 : 5 cookies and average weight 
+    sample 2 : another 5 cookies, find another average
+    keep doing it many times,
+
+    when you plot all those averages on a graph - what shape appears ?
+    bell curve.
+    averages of random samples form a normal pattern - bell shaped
+
+Why its powerful ?
+    if the data is messy/ uneven
+
+    many random samples from any population, and compute the sample means,
+    those averages start to follow a predictable pattern.
+
+    the predictable pattern is the bell-shaped curve
+
+
+Imagine rolling dice,
+
+one die -> results are messy
+average of 2 dice -> looks a bit smoother
+average of 10 dice -> bell shaped
+average of 30 dice -> very close to normal

@@ -1,0 +1,160 @@
+Advanced Excel
+
+Learning objectives
+    Understand lookup concepts in Excel
+    Use VLOOKUP and XLOOKUP confidently
+    Create and analyze Pivot tables
+    Generate summary reports like a data analyst
+
+Till now we cleaned data and prepared it for analysis.
+Today, we move from data handling to data intelligence.
+
+Companies rarely keep data in one sheet.
+We use LOOKUPs to connect data and PIVOT Tables to summarize it.
+
+One file has employee IDs
+Another file has salary details
+
+How do we connect them ?
+    LOOKUP functions.
+
+
+DATASETS
+
+Dataset 1 – Employee Master
+    Sheet Name: Employees
+
+    | EmpID | Name  | Department |
+    | ----- | ----- | ---------- |
+    | E101  | Rahul | IT         |
+    | E102  | Neha  | HR         |
+    | E103  | Amit  | Finance    |
+    | E104  | Pooja | IT         |
+    | E105  | Karan | Sales      |
+
+Dataset 2 - Salary Details
+    Sheet Name: Salaries
+
+    | EmpID | Salary |
+    | ----- | ------ |
+    | E101  | 60000  |
+    | E102  | 45000  |
+    | E103  | 55000  |
+    | E104  | 62000  |
+    | E105  | 50000  |
+
+Part 1 - VLOOKUP
+    What is VLOOKUP ?
+        VLOOKUP searches a value in the first column and returns related data from another column.
+
+        =VLOOKUP(lookup_value, table_array, col_index, FALSE)
+            lookup_value ? the value you want to search (Employee ID )
+            table_array -> The range where data is stored
+            col_index -> Column number to return data from
+            False -> Exact Match
+
+    Fetch salary in employees sheet  :  
+    Displays the salary of the employee whose ID is in cell A2
+        = VLOOKUP(A2, Salaries!A:B, 2, FALSE)      
+        This pulls salary based on employee ID
+            A2 -> Employee ID to search
+            Salaries!A:B -> Data Range in Salaries sheet
+                    Salaries -> Sheet Name
+                    A:B -> A Column A -> Employee ID (lookup column)
+                           B Column -> Salary (return column)
+
+                           | A (Emp ID) | B (Salary) |
+                            | ---------- | ---------- |
+                            | 101        | 25000      |
+                            | 102        | 30000      |
+                            | 103        | 28000      |
+
+            2 -> Salary Column
+            False -> Exact ID match
+
+
+
+    VLOOKUP searches a value in the first column and returns related data from another column
+
+
+PART 2 – XLOOKUP
+    What is XLOOKUP? used to search a value in one column and return matching data from another column
+        XLOOKUP is smarter, flexible, and safer than VLOOKUP
+            =XLOOKUP(lookup_value, lookup_array, return_array)
+
+        Example:
+            =XLOOKUP(A2, Salaries!A:A, Salaries!B:B)
+
+        Fetch Salary in Employees Sheet
+            A2 -> Employee ID to search
+            Salaries!A:A  ? Lookup column (EmployeeID)
+            Salaries!B:B ? Return column (Salary)
+
+        Displays the salary of the employee whose ID is in cell A2.
+
+        This pulls salary based on employee ID using XLOOKUP.
+
+PART 3 – Pivot Tables
+    What is a Pivot Table?
+        Pivot Tables summarize thousands of rows into useful insights in seconds
+
+
+    Dataset 3 – Expense Data
+
+    | Date   | Category      | Amount |
+    | ------ | ------------- | ------ |
+    | 01-Jan | Rent          | 12000  |
+    | 03-Jan | Groceries     | 4500   |
+    | 05-Jan | Electricity   | 1800   |
+    | 06-Jan | Internet      | 1200   |
+    | 08-Jan | Mobile Bill   | 800    |
+    | 10-Jan | Transport     | 2500   |
+    | 12-Jan | Entertainment | 3000   |
+    | 15-Jan | Medical       | 1500   |
+    | 18-Jan | Dining Out    | 2200   |
+    | 20-Jan | Shopping      | 4000   |
+
+
+    Create Pivot Table
+        1. Select Dataset
+        2. Insert -> Pivot Table
+        3. Rows -> Category
+        4. Values -> Sum of Amount
+
+        Total expenses per category
+
+
+    Create Pivot Table
+        Step 1: Select the Dataset
+
+            Click on any one cell inside the data
+            (or select the full table)
+
+        Step 2: Insert Pivot Table
+
+            Go to the Insert tab
+
+            Click on PivotTable
+
+            A dialog box appears
+
+            Click OK (default settings)
+
+            Excel creates a new sheet with an empty Pivot Table.
+
+        Step 3: Add Category to Rows
+
+            On the right side, you will see PivotTable Fields
+
+            Drag Category → Rows
+
+            Each expense category appears as a row.
+
+        Step 4: Add Amount to Values
+
+            Drag Amount → Values
+
+            Excel automatically calculates Sum of Amount.
+
+
+

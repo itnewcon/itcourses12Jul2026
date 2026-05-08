@@ -1,0 +1,49 @@
+1. What is Windows Server?
+
+Answer:
+Windows Server is a server operating system designed to manage network resources, users, and services in an organization. It is used for enterprise-level tasks like hosting applications, managing users, and running services like Active Directory and Print Server.
+
+2. What is the difference between Windows Server and Windows 10/11?
+
+Answer:
+Windows Server is designed for managing multiple users, networks, and services, while Windows 10/11 is designed for personal use. Server OS includes advanced features like roles, domain control, and centralized management.
+
+3. What is a Server Role?
+
+Answer:
+A Role is the primary function of a server. Example: Print Server, Web Server, Active Directory.
+
+4. What is a Feature in Windows Server?
+
+Answer:
+A Feature is a supporting component that enhances the functionality of the server, such as .NET Framework or backup tools.
+
+5. What is Server Manager?
+
+Answer:
+Server Manager is a central dashboard used to manage roles, features, and monitor the server.
+
+6. Why are Windows Updates important?
+
+Answer:
+Updates provide security patches, bug fixes, and performance improvements, protecting the server from vulnerabilities.
+
+7. What is Windows Firewall?
+
+Answer:
+Windows Firewall is a security system that controls incoming and outgoing network traffic based on rules.
+
+8. What are Inbound and Outbound Rules?
+
+Answer:
+Inbound rules control incoming traffic to the server, while outbound rules control outgoing traffic from the server.
+
+9. What happens if RDP is blocked in Firewall?
+
+Answer:
+You will not be able to connect to the server remotely using Remote Desktop.
+
+10. Why do we rename a server?
+
+Answer:
+Renaming helps in identifying the server easily in a network environment and follows naming conventions.

@@ -1,0 +1,130 @@
+
+Linear Algebra Basics (Vectors & Matrices)
+
+Today, we are starting a very important foundation module — Linear Algebra for AI
+
+Why Linear Algebra is Important for AI?
+    How does AI understand data ?
+    Images ?
+    Text ?
+    Audio ?
+    Sensor data ?
+
+    AI converts everything into numbers.
+
+    And those numbers are stored as:
+        Vectors
+        Matrices
+
+    One students marks - maths, science, english - [ 60, 70, 90 ] -> Vector
+    Marks of entire class - Matrix 
+
+PART 1: What is a Vector?
+    A vector is : A list of numbers arranged in a single row or column
+
+    Suppose a student has marks:
+        Math = 80
+        Science = 75
+        English = 90
+
+    We write this as a vector:
+        If one student has multiple values, what do we use?
+        [ 80, 75, 90 ] - This is a row vector
+
+        AI Example - Height and Weight
+        [Height, Weight]
+        [170, 65]
+         
+        This is how AI sees a person - as numbers
+
+        AI Code:
+            import numpy as np
+
+            students_marks = np.array([80, 75, 90])
+            print(students_marks)
+
+            This array is a vector
+
+PART 2: What is a Matrix?
+    A matrix is:
+        A table of numbers arranged in rows and columns
+
+
+    Classroom Marks
+        | Student | Math | Science | English |
+        | ------- | ---- | ------- | ------- |
+        | A       | 80   | 75      | 90      |
+        | B       | 70   | 85      | 88      |
+        | C       | 90   | 92      | 95      |
+
+
+    This entire table is a matrix
+
+    If we store data for many students together, what do we call it?
+    Matrix
+
+    AI Example – Image Data
+        An image is:
+            Not a picture for AI
+            It is a matrix of pixel values
+
+            . - > RGB -  1 dot or 1 pixel has information - 255,128,90
+
+    Example (black & white image):
+        [ [0, 255, 255],
+        [255, 0, 255],
+        [255, 255, 0] ]
+
+        Each number represents pixel brightness
+
+        Example:
+            image_data = np.array([
+                [0,255,255],
+                [255, 0, 255],
+                [255,255, 0]
+            ])
+
+            print(image_data)
+
+        This is matrix
+
+PART 3: Rows & Columns
+    Row → Horizontal
+    Column → Vertical
+
+
+    [ 1  2  3 ]   ← Row
+    [ 4  5  6 ]
+    [ 7  8  9 ]
+        ↑
+        Column
+
+    Shape of matrix:
+
+    3 rows × 3 columns
+
+
+    If a dataset has 100 rows and 5 columns, what does it mean?
+        100 rows meaning 100 data points
+        5 features
+    
+PART 4: Vector vs Matrix
+
+    | Feature   | Vector               | Matrix         |
+    | --------- | -------------------- | -------------- |
+    | Structure | Single row or column | Rows + columns |
+    | Example   | One student data     | Class data     |
+    | AI Use    | One data point       | Dataset        |
+
+PART 5: Why AI Loves Vectors & Matrices
+    AI calculations = matrix operations
+    Neural networks = matrix multiplication
+    Images = pixel matrices
+    Text = word vectors
+
+    No vectors & matrices = No AI    
+
+Part 6 : Summary
+    A vector represents one data point with multiple values.
+    A matrix represents multiple data points arranged in rows and columns.
+    AI systems store, process, and learn using vectors and matrices.    

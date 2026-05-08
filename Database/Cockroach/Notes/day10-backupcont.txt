@@ -1,0 +1,180 @@
+We’ll do 4 parts:
+    Create a database & table
+    Insert sample records
+    Backup the database
+    Restore it into a NEW database
+
+CockroachDB Community Edition DOES support BACKUP and RESTORE, but:
+    You must use nodelocal:// (local storage)
+    You cannot use cloud backups (S3, GCS, etc.)
+    BACKUP/RESTORE must be run by an admin user (usually root)
+
+PART 1️ - Create Database & Table
+    Step 1: Connect in DBeaver
+        Open DBeaver
+        Connect to CockroachDB (usually port 26257)
+        Use database: defaultdb
+        User: root
+
+    Step 2: Create a Database
+        CREATE DATABASE mydb;
+
+    Step 3: Use the Database
+        USE mydb;
+
+    Step 4: Create a Table
+        CREATE TABLE employees (
+            id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+            name STRING,
+            department STRING,
+            salary INT
+        );
+
+PART 2️ - Insert Sample Records
+    Insert Records
+        INSERT INTO employees (name, department, salary) VALUES
+        ('Alice', 'IT', 60000),
+        ('Bob', 'HR', 45000),
+        ('Charlie', 'Finance', 70000);
+
+    Verify Data
+        SELECT * FROM employees;
+
+
+    You should see 3 rows.
+
+
+PART 3️ - Backup the Database (Community Edition)
+Step 1: Create Backup Location
+
+    You do NOT create backup1 manually.
+    CockroachDB creates it automatically.
+    
+    Default location (single-node setup)
+    <cockroach-data-directory>/extern/backup1/
+
+    C:\Users\kccvi\cockroach-data\extern\backup1\
+
+
+    CockroachDB stores local backups under:
+        cockroach-data/
+
+    You do NOT need to create anything manually.
+        CockroachDB will create both:
+        the extern folder
+        the backup1 folder
+        automatically when you run the BACKUP command.
+
+    After you run this query in DBeaver:
+        BACKUP DATABASE mydb
+        TO 'nodelocal://1/backup1';
+
+        CockroachDB will automatically create:
+            C:\Users\kccvi\cockroach-data\
+            └── extern\
+                └── backup1\
+                    ├── BACKUP-CHECKPOINT
+                    ├── manifest
+                    └── data files...
+
+
+    Take Backup
+        BACKUP DATABASE mydb
+        TO 'nodelocal://1/backup1';
+
+        Succeded
+
+        Check Folder and Files
+
+            PS C:\Users\kccvi> cd .\cockroach-data\extern\backup1\
+            PS C:\Users\kccvi\cockroach-data\extern\backup1> dir
+
+                Directory: C:\Users\kccvi\cockroach-data\extern\backup1
+
+            Mode                 LastWriteTime         Length Name
+            ----                 -------------         ------ ----
+            -a----        15-01-2026     07:18           1054 1141543032572379137.sst
+            -a----        15-01-2026     07:18              4 BACKUP-CHECKPOINT-CHECKSUM
+            -a----        15-01-2026     07:18            430 BACKUP-STATISTICS
+            -a----        15-01-2026     07:18            764 BACKUP_MANIFEST
+            -a----        15-01-2026     07:18              4 BACKUP_MANIFEST-CHECKSUM
+
+
+
+    Next step
+        Once backup works, run:
+
+        Step 1: Drop original database
+            Only do this if you no longer need mydb. or copy it before delete to new DB
+            CREATE DATABASE mydb_copy;
+
+            [Copy data to new DB]
+            CREATE TABLE mydb_copy.employees AS
+            SELECT * FROM mydb.employees;
+
+            [verify]
+            SELECT * FROM mydb_copy.employees;
+
+            DROP DATABASE IF EXISTS mydb CASCADE;
+
+            🔹 Step 2: Restore database normally
+            RESTORE DATABASE mydb
+            FROM 'nodelocal://1/backup1';
+
+
+            ✔ This is fully supported
+            ✔ No rename involved
+            ✔ No conflicts
+
+
+        Why this works (simple explanation)
+        Method	                    Result
+        Rename DB during restore	Not supported
+        Restore table into new DB	Conflicts
+        Restore DB with same name	Always works
+        Copy table afterward	    Always works
+
+
+    Note:
+        Best Practice for Community Edition
+        Restore database with same name → copy if needed
+        Enterprise edition allows more flexibility, but Community does not.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        [Do NOT create the database before restore]
+        DROP DATABASE IF EXISTS mydb_restored;        
+
+        [into_db is only allowed when restoring tables, not full databases.]
+        [This is by design in CockroachDB (Community Edition included).]
+            RESTORE DATABASE mydb
+            FROM 'nodelocal://1/backup1'
+            WITH new_db_name = 'mydb_restored';
+
+
+    See node-level info (SQL-accessible)
+        You can see where each node is running, but not its filesystem paths:
+
+        SELECT node_id, address, locality
+        FROM crdb_internal.gossip_nodes;        
+
+    

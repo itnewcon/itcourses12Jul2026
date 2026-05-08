@@ -1,0 +1,31 @@
+Problem Statement: Real-World Use of Inheritance and Polymorphism
+
+    In a transportation system, different types of vehicles exist, and each vehicle starts in its own unique way. However, all vehicles share the common behavior of starting.
+
+    Your task is to design a Java program using Inheritance and Polymorphism to model this real-world scenario.
+
+Requirements:
+
+    1. Create a base class named Vehicle that contains a method start() which displays a general starting message.
+
+    2. Create two subclasses:
+        Bike
+        Truck
+
+    Each subclass must override the start() method to display a message specific to how that vehicle starts.
+
+    3. In the main method:
+
+        Use a Vehicle reference to create objects of both Bike and Truck.
+
+        Call the start() method using these references.
+
+        Ensure that the correct start() method is executed for each object at runtime, demonstrating polymorphism.
+
+    Learning Objectives:
+
+        Understand how inheritance promotes code reusability.
+
+        Learn how method overriding works in Java.
+
+        Observe runtime polymorphism using parent class references.

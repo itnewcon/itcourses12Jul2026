@@ -1,0 +1,111 @@
+FSMO Roles - Flexible Single Master Operations
+
+In AD some operations can not be done by all servers at the same time
+
+So special responsibilities are given to specific domain controllers.
+
+These special responsibilities are called FSMO Roles.
+
+Concept introduced by Microsoft for AD stability.
+
+Why FSMO Roles Are Needed ?
+    If all servers:
+        create same object at the same time
+        give same RID numbers
+        update shema simulateneously
+
+        AD database can break/ conflict
+
+    One server handles specific tasks
+    Avoids conflicts
+    Keeps AD healthy
+
+Real Company
+
+CEO - Final decision
+HR - Employee records
+Finance - Salary control
+
+Similarly - FSMO roels control AD operations
+
+Total FSMO roles = 5
+    divided into 
+        Forest Level - 2 Roles
+        Domain Level - 3 Roles
+
+    
+Forest Level Roles (Whole Forest)
+    Schema Master
+        What it controls:
+            AD Schema (Structure of AD)
+            Example:
+                Adding new attribute
+                Extending schema for new software
+
+            Very rarely used
+            usually kept safe
+    DOmain Naming Master
+        What it controls:
+            Domain add/ remove in forest
+
+            Example:
+                Adding new child domain
+                Removing domain
+
+Domain Level Roles (Per Domain)
+    RID Master
+        Most important for Daily user creation
+        What it controls:
+            RID pool distribution
+                Every user/ group gets unique SID
+                RID master gives RID blocks to DCs
+
+            If Down:
+                New users can not be created 
+
+    PDC Emulator
+        Handles:
+            Password changes priority
+            Account lockout processing
+            Time synchronization
+            Legacy system support
+
+        if user changes password => PDC knows first
+
+    
+    Infrastructure Master
+        Handles:
+            Cross domain object references
+            Updates group membership references
+
+        User moved from one domain to another -> updates reference
+
+How to Check FSMO Roles
+    CMD
+        netdom query fsmo
+
+        [ shows all 5 roles instantly ]
+
+Q: Which FSMO role is MOST critical?
+   PDC Emulator         
+    Password authentication priority
+    Time sync
+    Lockout control
+
+
+If RID Master fails:
+    New users creation may stop
+
+PDF fails:
+    Password login issues
+    Time mismatch errors
+
+If Schema fails:
+    Rare impact (only during schema change)
+
+FSMO roles are special AD roles assigned to specific Domain Controllers to prevent conflicts in critical Active Directory operations.        
+
+Think FSMO roles like company management.
+Not everyone can approve salary, hire employees, or change company rules.
+Same way AD gives special powers to specific servers.
+

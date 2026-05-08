@@ -1,0 +1,66 @@
+MLOps ?
+    - MLOps stands for Machine Learning Operations. 
+    - It’s a combination of Machine Learning (ML) and DevOps.
+
+    - Machine Learning (ML) is about building models that learn from data.
+    - DevOps is a set of practices in software engineering that combine development 
+    and operations to automate and streamline the software delivery process.
+
+    - Now imagine you’ve built a great ML model that predicts sales or detects fraud. 
+
+    But just building the model isn’t enough! You need to:
+        - Train it with new data regularly
+        - Deploy it to production
+        - Monitor it for errors or performance issues
+        - Update it when it starts to ‘drift’ or perform poorly.
+
+    - MLOps helps teams manage the entire lifecycle of machine learning models,
+    from development to deployment and monitoring – just like DevOps does for traditional software.
+
+    - So, think of MLOps as the bridge that connects your cool ML experiments 
+    with the real world."
+
+Why MLOps is Needed ( Challenges in Production ML )
+    Some common challenges when working with ML in production:
+
+    1. Model Drift - Your model may work well today but might start making poor predictions over time.
+
+    2. Reproducibility - You train a model today, and it works great. 
+    But in six months, you want to retrain it – and now it doesn’t work. Why? 
+    Maybe the data changed, or the code version was different. 
+    MLOps helps track and version everything: data, code, models, and configs.
+
+    3. Deployment Complexity - Getting an ML model from a notebook to production 
+    can be HARD. Different environments, software dependencies, 
+    and hardware needs make deployment tricky.
+
+    4. Collaboration - Data scientists, ML engineers, and software engineers 
+    all need to work together. 
+    Without good tools and processes, it’s easy to step on each other’s toes.
+
+    5. Monitoring & Logging - Once the model is live, how do you know its still performing well ?
+    You need tools to monitor metrics, detect anomalies, and log predictions.
+
+So in short, MLOps solves the “last mile” problem of ML: getting models from the lab into the real world – 
+and keeping them working there."    
+
+
+Part 3: MLOps Lifecycle Stages
+    1. Data Collection: Gather raw data from different sources – 
+            databases, APIs, sensors, etc.
+    2. Data Validation & Preparation: Clean, validate, and transform data to make it ready for training. 
+            This includes handling missing values, duplicates, outliers, etc.
+    3. Model Training: Use the prepared data to train a machine learning model using algorithms 
+            like decision trees, neural networks, or linear regression            
+    4. Model Evaluation: Test the model to see how well it performs. 
+            Use metrics like accuracy, precision, recall, etc.
+    5. Model Packaging: Wrap the model with its dependencies into a package or container like 
+            docker to make it portable
+    6. Model Deployment: Push the model to production – so that it can start making predictions 
+            in real-time or on batch data.
+    7. Model Monitoring: Watch the model’s performance over time. 
+            If it degrades, you may need to retrain it.
+    8. Model Retraining: Periodically retrain the model with new data to keep it fresh.
+
+    And this cycle continues... This lifecycle is at the heart of MLOps.
+

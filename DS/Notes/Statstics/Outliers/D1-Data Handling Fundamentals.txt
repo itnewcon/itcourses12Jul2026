@@ -1,0 +1,109 @@
+Data Handling Fundamentals
+
+Learning Objectives
+    Understand dataset structure
+    Identify feature type
+    Detect missing values
+    perform basic EDA
+    split data correctly
+
+
+Understanding Types of Data
+   Numerical Data
+        Continuous → Age, Salary
+        Discrete → Number of children 
+
+  Categorical Data
+        Nominal → Gender, City
+        Ordinal → Education (Low, Medium, High)  
+
+  Why matters ?
+    Different DT need different pre-processing
+    Categorical - Encoding
+    Numerical - Scaling
+
+
+Loading Dataset
+    We will use any dataset
+
+    import pandas as pd
+    df = pd.read_csv("dataset.csv")
+    print(df.head())
+
+Basic Dataset Inspection
+    print(df.shape)   # rows and columns
+    print(df.columns) # features names
+    print(df.info())  # data types + missing values
+    print(df.describe()) # statistical summary
+
+    What to Look For:
+        Null values?
+        Wrong data types?
+        Outliers?
+        Skewed distribution?  
+
+
+Handling missing values
+    Check missing values
+        print(df.isnull().sum())
+
+    Strategies
+        Drop rows
+            df.dropna()
+
+        fill with mean (Numerical)
+            df["Age"].fillna(df["Age"].mean(), inplace=True)
+
+        Fill with mode (Categorical)
+            df["Embarked"].fillna(df["Embarked"].mode()[0], inplace=True )
+        
+    Train-Test Split
+            Never train on full data.
+
+            from sklearn.model_selection import train_test_split
+
+            X = df.drop("Survived", axis=1)
+            y = df["Survived"]
+
+            X_train, X_test, y_train, y_test = train_test_split(
+                X, y, test_size=0.2, random_state=42
+            )
+
+        test model on unseen data
+
+    Basic Data Visualization (EDA)
+        distribution plot
+            Draws bars showing how often age values appear
+            adds a smooth curve over the bars.
+
+            import seaborn as sns
+            import matplotlib.pyplot as plt
+
+            sns.histplot(df["Age"],kde=True)  KDE - kernel density estimate curve
+            plt.show()
+
+        Count plot
+            sns.countplot(x="Survived", data=df)   #  creates a bar chart, shows count of unique values
+            plt.show()
+
+            0 = Did not survive
+            1 = Survived
+
+            How many survived and how many did not survive
+
+
+    Understanding Target Variable   
+        is it binary ? classification
+        continuous ? regression
+        Imbalanced
+
+        print( df["Survived"].value_counts())
+
+    Data Cleaning = Preparing ingredients before cooking        
+
+    if ingredients are dirty:
+        Boosting wont' save you
+        Bagging wont save you
+        XGBoos wont save you
+
+        

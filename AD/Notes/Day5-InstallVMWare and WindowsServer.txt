@@ -1,0 +1,53 @@
+Steps How to Install VMWare and WindowsServer 2012
+
+
+
+NOW YOU CAN EXECUTE ALL COMMANDS FOR REAL 
+    Open PowerShell as Administrator inside Windows Server:
+        Get-ADDomain
+        New-ADUser
+        New-ADGroup
+        Disable-ADAccount
+
+
+
+Get-ADDomain when gives error ?
+    Step 1: Confirm you are on a Domain Controller or Server
+        Run:
+        systeminfo | findstr /B /C:"OS Name"
+
+        If this is Windows Server → continue
+
+        If this is Windows 10/11 → you need RSAT (different fix)  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
+              

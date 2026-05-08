@@ -1,0 +1,192 @@
+Random Variables 
+
+    Marks? Salary? Time? Age? Temperature?
+
+    These are Random Variables
+
+A Random Variable ?
+    a number whose value depends on chance
+    number
+    comes from a random experiment.
+
+    Single dice - 1, 2, 3, 4, 5, 6
+    X = number on the dice
+
+Discrete Random Variable
+    countable
+    fixed
+    separate
+    X = {1, 2, 3, 4, 5, 6}
+
+    Hence Discrete
+
+    In a class 60,
+        0, 1, ... 60
+
+        can 25.7 students be present ?
+
+
+    Marks scored by student - discrete if rounded  / exact - continuous
+
+
+Continuous Random Variable    
+    something that you measure and not count.
+    Height
+
+    Y = Height of a student
+    150.5, 150.7, 150.251, 160.02
+
+    is there a fixed gap between values ? No
+    can not be counted exactly
+    can take infinite values in a range
+    we call it Continuous Random Variable
+
+
+Discrete
+    1. Count
+    2. Fixed, Separate
+    3. Number of Students in a Class
+
+Continuous 
+    1. Measure 
+    2. Infinite 
+    3. Height
+
+
+Probability Distribution,
+
+    X(Dice value)       P(X)
+    1                   1/6
+    2                   -
+    3
+    4
+    5
+    6
+
+    if i add all probabilities?
+        Total Probability must always be 1
+
+
+    Why random variable?
+        random variable is a function that assigns a numerical value to the outcome of a random experiment
+    1. to convert outcomes into numbers.
+        Statistical analysis works with numbers and not words
+
+    2. to describe randomness mathematically
+        model uncertainty
+        use Probability laws
+
+    3. to calculate probabilities
+        short, tall, medium short
+        random variables make probability calculation possible
+
+    4. To summarize data using Distribution
+        Mean
+        Variance
+
+        prediction
+        Inference
+
+    5. To apply statistical theorems:
+        Variance
+        Expectation
+        CLT
+
+
+    Why discrete or continuous?
+        different types of data behaves differently and need different probability models
+        Probabilities are assigned to exact values
+
+        it can take any value in an interval
+        measurement is involved
+        infinite possible values
+        Height
+        Temperature
+
+        Probability of exact value is zero
+
+
+    What happens if we don't classify ?
+
+
+
+An institute wants to understand the relationship between students study habits 
+and exam results.
+
+100 students collected data
+
+understand probabilities from real data
+additional information changes probability
+conditional probability
+
+Total students: 100
+Given:
+    Study regular   60
+    passed exam     50
+    regular+passed  40
+
+
+Basic Probability
+
+    1. Probability randomly selected student studies regularly
+        Total students = 100
+        Regularly study = 60
+        P(Study) = 60/100 = 0.6 = 60%
+
+        there is 60% chance they study regularly.
+
+    2. Probability that a randomly selected student passed the exam
+        Passed the exam = 50
+        P(Pass) = 50/100 = 0.5 = 50%
+
+        the chance of passing is 50%
+
+    Does studying automatically guarantee passing ?
+
+
+Conditional Probability
+    I tell you student studies regularly 
+
+    we now focus only on students who study
+
+    Probability that a student passed given that they study
+    Total students who study = 60
+    Students study and passed = 40
+    P(Pass|Study) = 40/60 = 0.67 = 67%
+
+    An institute wants to understand the relationship between students study habits 
+    and exam results.
+
+    Before knowing study habit -> Chance of passing = 50%
+    After knowing study habit -> chance of passing = 67%
+
+    The probability changed because we got new information.
+
+    This is Conditional Probability.
+    meaning - probability after some condition is already true.
+
+    given that |
+    P(Pass|Study) = probability of passing, given that | the student studies.
+
+
+    Conditional probability tells us how chances change when we learn something new.
+
+
+Assignment:
+        Office Employees, training and promotion
+
+        company wants to understand whether attending a skill-training program increases 
+        the chancesof getting a promotion.
+
+        HR collects data from 100 employees
+
+        Understand basic probability
+        Learn conditional probability
+        See how additional information changes decision-making
+
+    Given:
+        who attended training                   70
+        who got promoted                        40
+        who attended training and got promoted  30
+
+

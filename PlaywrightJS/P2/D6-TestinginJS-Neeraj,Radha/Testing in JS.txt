@@ -1,0 +1,63 @@
+Unit Testing Basics
+Overview of JEST and MOCHA
+Why Testing Matters
+
+Testing in JavaScript
+    What is Unit Testing?
+        Testing individual units (functions, methods) in isolation
+        Verify that a unit of code behaves as expected under various conditions
+
+        function add(a,b)
+        {
+            return a+b
+        }
+
+        Test Case:
+            expect add(3,2) to return 5
+            expect add(-1,1) to return 0
+
+        Benefits:
+            Catches bugs early
+            Makes code easier to refactor
+
+        Why do you think unit testing is often neglected in small projects?
+
+    Jest and Mocha
+        Jest ?
+            Built by Facebook
+            All-inone: test runner, assertion library, mocking
+            Common in React and modern JS projects
+
+        In the VSCode Terminal,
+
+            $ npm init -y
+            $ npm install --save-dev jest
+
+            sum.js
+                function sum(a,b)
+                {
+                    return a+b;
+                }
+                module.exports = sum;
+
+            sum.test.js
+                const sum = require('./sum')
+                test('adds 1+2 to equal 3', ()=>{
+                    expect( sum(1,2) ).toBe(3);        
+                })
+
+            Terminal:
+                $ npx jest
+
+            Example:
+                PS C:\vat\SW\CO\PlaywrightJS\D6-TestinginJS\jestprj> npx jest
+                PASS  ./sum.test.js
+                √ adds 1+2 to equal 3 (5 ms)
+                                                                                                                    
+                Test Suites: 1 passed, 1 total
+                Tests:       1 passed, 1 total
+                Snapshots:   0 total
+                Time:        1.029 s
+                Ran all test suites.
+
+        Assignment : sub.js, mul.js, div.js

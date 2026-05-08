@@ -1,0 +1,498 @@
+Random Forest Classification
+
+Random Forest is one of the key Algorithms behind these systems: 
+    netflix recommends movies,
+    banks detect fraud,
+    companies predict customer behavior
+
+The best part ? it is highly accurate, easy to use, and works incredibly well even on 
+complex datasets.
+
+
+You will understand exactly how Random Forest works, why its so effective, and you will
+build your own prediction model using Python
+
+Topic Introduction
+    Before understanding RF, let's understand a Decision Tree
+
+    A Decision Tree works exactly like how humans make decisions.
+
+
+Random Forest is a machine learning model that makes decision by asking many decision 
+trees for their opinion and taking a vote
+
+What is a decision tree ?
+    flowchart:
+        is the temperature > 30 C? 
+            yes -> is it sunny?
+            No -> is it raining?
+
+            Each question splits the data until a final decision is made
+
+        One tree can be too sensitive and make mistakes if the data changes slightly
+
+
+    Problem with a Single Decision Tree
+        A single tree can sometimes become too sensitive
+        Even a tiny change in data can completely change its structure.
+
+        This is called Overfitting.
+        It memorizes the training data rather that learning the patterns.
+        That makes predictions unrealiable.
+
+
+    What does forest mean ?
+        Random Forest solves this problem beautifully 
+        instead of trusting one tree, Random Forest builds many decision trees.
+            each trees:
+                Sees a random subset of the data
+                Uses a random subset of features
+            
+            So every tree is a little different
+            Since every tree is different, they make independent predictions.
+
+
+    How does it make predictions ? or How Random Forest Predicts
+        Classification (e.g. Spam or not spam)
+            Each tree votes , and the majority wins
+        
+        Regression ( predicting house price)
+            each tree predicts a number -> take the average
+            Final Prediction = Average
+
+
+        100 doctors, each doctor examines limited information
+        each gives an opinion
+        if 95 doctor agree, you trust that diagnosis.
+
+        That's exactly how RF works.
+        Many weak models combine into one strong model.
+
+Learning Objectives
+    Understand Decision Trees
+    Explain Random Forest Concept
+    Know why randomness improves accuracy
+    Build a Random Forest model
+    Evaluate model performance
+    Make predictions on new data
+    Identify real-world use cases
+
+
+
+
+    Why randomness helps
+        Randomness makes trees:
+            Less similar to each other
+            Less likely to overfit
+            more robust to noise
+        
+        many weak trees together - strong model
+            each doctor has limited information
+            most doctors agree -> reliable diagnosis
+
+        Works well out of the box
+        handles complex data
+        Less overfitting than single trees
+        works for classification and regression
+
+    Disadvantages
+        Harder to interpret than one tree
+        Slower and larger than simple models
+
+    Random Forest = many random decision trees + voting = better predictions
+
+
+
+Business Problem Statement
+    A company wants to predict whether a customer will buy a product based on:
+        Age
+        Income
+    
+    This helps the marketing team target the right customers.
+
+    Our gola is to build ML model that predicts:
+        0=will not buy
+        1=will buy
+
+
+
+Predict whether a person will buy a product based on:
+    Age
+    Income
+
+    This is a classification problem (Yes/No)
+
+    Install and import libraries
+
+    // Pandas ? used for data manipulation
+    import pandas as pd
+
+    # Splits data into training and testing sets
+    from sklearn.model_selection import train_test_split
+
+    # measures model performance
+    from sklearn.metrics import accuracy_score
+
+    # Implements the Random Forest algorithm
+    from sklearn.ensemble import RandomForestClassifier
+
+    #RandomForestClassifier ? Random Forest Model
+    #train_test_split ? splits data into training and test data
+    #accuracy_score ? measures how good the model is
+
+
+    # Create a tiny dataset
+    data = {
+        "Age": [25, 30, 35, 40, 45, 50],
+        "Income":[30000, 40000, 50000, 60000, 70000, 80000 ],
+        "Bought":[0,0,0,1,1,1]
+    }
+
+    # convert to DataFrame
+    df = pd.DataFrame(data)
+    df.head(5)
+
+    '''
+    Age	Income	Bought
+    25	30000	0
+    30	40000	0
+    35	50000	0
+    40	60000	1
+    45	70000	1
+    '''
+
+
+    # Separate Features and Target
+    # X is Input Features
+    # y is Output label
+
+    X = df[["Age","Income"]]
+    y = df['Bought']
+
+    #Features:
+    #    Age
+    #    Income
+
+    # Target: Bought
+
+
+    # Split Dataset
+    # 80% data Training
+    # 20% Testing
+
+    X_train, X_test, y_train, y_test = train_test_split(X,y, test_size=0.2, random_state=42)
+
+
+    print(X_train)
+    print(y_train)
+
+
+    # Create Random Forest Model
+    model = RandomForestClassifier(
+            n_estimators=10,
+            random_state=22
+    )
+
+    '''
+        n_estimators=10, ? 
+        More trees usually improve accuracy but increase computation time
+        10 different trees will be created, number of trees, more trees result, 
+        but slower
+
+        random_state=22 ? ensures same results every run
+    '''
+
+    # Train the Model
+    model.fit(X_train, y_train)
+    '''
+        What happens internally ?
+            Creates multiple trees
+            Each tree sees random rows
+            Each tree learns independently
+    '''
+
+
+    # Make Predictions
+    y_pred = model.predict(X_test)
+
+    ''' Prediction Process
+    # each tree makes a prediction
+    # Random Forest votes
+    # maority wins
+    '''
+
+    # Evaluate Accuracy
+    accuracy = accuracy_score(y_test, y_pred)
+    print(accuracy)
+
+    # Predict New Customer
+    new_person = [[37,55000]]
+    prediction = model.predict(new_person)
+
+    print(prediction)
+
+    # Interpretation:
+    # 0 => will NOT buy
+    # 1 => will buy
+
+    if prediction[0] == 1:
+        print("Customer will buy the product")
+    else:
+        print("Customer will not buy the product")
+
+    Advantages of Random Forest
+        High Accuracy
+        Handles complex relationships
+        Reduces overfitting
+        Works with missing values
+        Suitable for large datasets
+        Supports classification and regression
+
+    Disadvantages
+        Harder to interpret
+        Slower than simple models
+        Requires more memory
+
+    Real-World Applications
+        Fraud Detection
+        Disease Prediction
+        Customer Churn
+        Recommendation Systems
+        Stock Analysis
+        Marketing Campaigns
+
+
+When Should You Use Random Forest?
+    Solving Classification problems    
+    Working with Tabular data
+    When accuracy matters
+    interpretability is less important
+
+What we accomplished Today
+    Today we successfully:
+        Understand Decision Trees
+        Learned why Random forest is needed
+        Built a Random Forest Classifier
+        Evaluated model accuracy
+        Predicted new customer behavior
+
+    Random Forest is:
+        Many Decision Trees + Randomness + Voting = Powerful Predictions
+
+    Note: It is one of the best all-purpose machine learning algorithms.
+
+    Whenever you need strong performance on structured data, 
+    Random Forest should be one of your first choices.
+
+
+    Creates many decision trees
+    each tree,
+        sees random data
+        make prediction
+
+    Final answers:
+        classification: majority vote
+        regression: average
+    
+1. What is Random Forest?
+    Random Forest is an ensemble machine learning algorithm that combines multiple decision trees and makes predictions using majority voting (classification) or averaging (regression).
+
+2. Why is Random Forest suitable for fraud detection?
+    Because it handles complex patterns, reduces overfitting, works well with noisy data, and provides high accuracy.
+
+3. What does n_estimators represent?
+    It specifies the number of decision trees in the forest.
+    Example:
+        RandomForestClassifier(n_estimators=100)
+4. How does Random Forest reduce overfitting?
+    By training multiple trees on random subsets of data and features, making the model less dependent on any single tree.
+
+5. What is the difference between Bagging and Random Forest?
+    Bagging uses random samples of data.
+    Random Forest uses random samples of both data and features.
+
+6. Which evaluation metrics are important for fraud detection?
+    Accuracy
+    Precision
+    Recall
+    F1-Score
+    Confusion Matrix
+
+    Recall is especially important because missing fraudulent transactions is costly.
+
+7. What is a Confusion Matrix?
+    It is a table that shows:
+
+    True Positives
+    True Negatives
+    False Positives
+    False Negatives
+
+    Used to evaluate classification performance.
+
+8. Why is Recall important in fraud detection?
+    Recall measures how many actual fraud cases were correctly identified.
+
+    Higher recall means fewer fraudulent transactions are missed.
+
+9. How can Random Forest handle imbalanced datasets?
+    By using:
+        class_weight='balanced'
+        Oversampling techniques like SMOTE
+        Undersampling
+
+10. What are the advantages of Random Forest?
+    High accuracy
+    Robust
+    Less overfitting
+    Handles missing values
+    Works with large datasets
+
+
+
+
+1. Random Forest is primarily a:
+A) Clustering Algorithm
+B) Ensemble Learning Algorithm
+C) Sorting Algorithm
+D) Dimensionality Reduction Technique
+
+2. Random Forest consists of multiple:
+A) Neural Networks
+B) Regression Models
+C) Decision Trees
+D) Support Vector Machines
+
+3. In classification, Random Forest uses:
+A) Averaging
+B) Majority Voting
+C) Gradient Descent
+D) Normalization
+
+4. What parameter controls the number of trees?
+A) max_depth
+B) n_estimators
+C) random_state
+D) criterion
+
+5. Which library contains RandomForestClassifier?
+A) NumPy
+B) Pandas
+C) Scikit-learn
+D) Matplotlib
+
+6. Which metric is most important in fraud detection?
+A) Accuracy
+B) Recall
+C) Mean Absolute Error
+D) R-Squared
+
+7. Random Forest helps reduce:
+A) Underfitting
+B) Overfitting
+C) Standardization
+D) Encoding
+
+8. What does each tree train on?
+A) Complete data only
+B) Random subset of data and features
+C) Test data
+D) Single feature only
+
+9. Which method is used for model training?
+A) train()
+B) fit()
+C) learn()
+D) execute()
+
+10. Which method makes predictions?
+A) predict()
+B) forecast()
+C) classify()
+D) estimate()
+
+11. Fraud detection is a:
+A) Regression Problem
+B) Classification Problem
+C) Clustering Problem
+D) Reinforcement Learning Problem
+
+12. Which of the following is NOT an advantage of Random Forest?
+A) High Accuracy
+B) Robustness
+C) Easy Interpretation
+D) Less Overfitting
+
+13. Random Forest can be used for:
+A) Classification Only
+B) Regression Only
+C) Both Classification and Regression
+D) Neither
+
+14. What does random_state ensure?
+A) Faster Training
+B) Reproducible Results
+C) Better Accuracy
+D) Lower Memory Usage
+
+15. Which real-world application commonly uses Random Forest?
+A) Fraud Detection
+B) Video Editing
+C) Operating Systems
+D) Web Hosting
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+MCQ Answers
+1. B
+2. C
+3. B
+4. B
+5. C
+6. B
+7. B
+8. B
+9. B
+10. A
+11. B
+12. C
+13. C
+14. B
+15. A
+
+
+
+
+
+
+
+
+
+
+
+
+

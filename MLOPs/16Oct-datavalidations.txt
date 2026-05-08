@@ -1,0 +1,82 @@
+Data Validation and Cleaning Automation.
+
+You can not train a model on messy data - missing values, weird characters, inconsistent date formats.
+
+Dirty, incomplete, or invalid data leads to poor model performance
+
+ That’s why we must validate and clean our data — and in production ML systems, 
+ we do it automatically.
+
+Data Validation:
+  - Checking whether incoming data meets predefined rules or expectations. 
+
+Data Cleaning:
+  -  Fixing or removing incorrect, duplicate, missing, or inconsistent data.
+
+Automation:
+  -  Using scripts or tools to ensure validation/cleaning happens 
+  without manual intervention.
+
+ Automated validation & cleaning is the quality control for your ML factory.  
+
+ > Common Validation and Cleaning Rules
+
+    Schema check : Column 'price' must be float, not string
+    Range check : Age must be between 0 and 120
+    Null check : 'user_id' cannot be null
+    Categorical check :'gender' must be 'M', 'F', or 'Other'
+    Format check : Email must match regex pattern
+    Outlier detection : Remove values 3 std deviations from mean
+    Duplicate check : Remove repeated rows
+
+
+> Automation Tools & Libraries
+
+Python Libraries:
+    pandas
+    great_expectations
+
+Workflow Tools:
+    Apache Airflow
+    Prefect
+    Kedro
+    MLflow
+
+
+Add validation with great_expectations
+
+
+import great_expectations as ge
+# Convert DataFrame to GE DataFrame
+ge_df = ge.from_pandas(df)
+
+
+ge_df.expect_column_values_to_not_be_null('user_id')
+ge_df.expect_column_values_to_be_between('age', min_value=0, max_value=120)
+ge_df.expect_column_values_to_match_regex('email', r"[^@]+@[^@]+\.[^@]+")
+ge_df.expect_column_values_to_be_in_set('gender', ['M', 'F', 'Other'])
+
+results = ge_df.validate()
+
+
+print("\nValidation Results:")
+print(results)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

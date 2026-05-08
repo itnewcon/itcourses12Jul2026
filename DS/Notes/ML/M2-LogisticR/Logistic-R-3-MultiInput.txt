@@ -1,0 +1,68 @@
+Multi-Input Logistic Regression
+
+Loan Approval Based on Income + Credit Score
+1 = Approved
+0 = Rejected
+
+Multi input Logistic Regression learns from multiple features together.
+
+loan_multi_input.csv
+Income,CreditScore,Approved
+20000,580,0
+25000,600,0
+30000,610,0
+40000,650,1
+50000,700,1
+60000,720,1
+45000,650,1
+35000,620,0
+
+
+Learning Objective:
+    How to work with multipel features
+    Shape of X changes
+    Better accuracy using more information
+
+Step 1: Import libraries and Load dataset
+
+Step 2: Split X and y (input and output)
+    X should have 2 columns
+    y has approval result
+    X is 2D and y is 1D
+
+Step 3: Train Logistic Regression Model
+    The model learns from both inputs together
+
+Step 4: Predict a new case
+    Customer earning 45000 with credit score 680
+
+Step 5: Confusion Matrix
+    How well model is doing
+
+Step 6: Display Confusion Matrix
+        # Display Confusion Matrix
+        disp = ConfusionMatrixDisplay(confusion_matrix=cm,
+                                    display_labels=["Rejected", "Approved"])
+        disp.plot()
+        plt.title("Confusion Matrix - Loan Approval (Multi Input)")
+        plt.show()
+Step 6: Income vs Approved
+
+Step 7: CreditScore vs Approved
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,54 @@
+1. What is the difference between cp and mv command?
+
+Answer:
+cp copies files from one location to another, while mv moves files or renames them.
+
+2. What does rm command do?
+
+Answer:
+The rm command deletes files and directories. It permanently removes them from the system.
+
+3. How do you delete a directory in Linux?
+
+Answer:
+Using:
+
+rm -r directory_name
+
+
+This removes directory and its contents.
+
+4. What is the use of cat command?
+
+Answer:
+The cat command displays the content of files. It is commonly used to quickly read configuration and log files.
+
+5. Why is less preferred over cat for large files?
+
+Answer:
+Because less allows viewing file content page by page, while cat prints the entire file at once.
+
+6. What is the difference between head and tail?
+
+Answer:
+Head shows the first lines of a file, while tail shows the last lines.
+
+7. What is tail -f used for in DevOps?
+
+Answer:
+Tail -f is used for real-time log monitoring. It continuously displays new log entries as they are written.
+
+8. Why are log files important in DevOps?
+
+Answer:
+Log files help identify system errors, performance issues, and security problems. They are essential for troubleshooting production issues.
+
+9. What happens if you run rm accidentally?
+
+Answer:
+Files are permanently deleted and usually cannot be recovered unless backup exists.
+
+10. Give a real-world DevOps example using file commands.
+
+Answer:
+A DevOps engineer may copy configuration files using cp, move logs using mv, delete old logs using rm, and monitor logs using tail -f.

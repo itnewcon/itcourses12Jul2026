@@ -1,0 +1,199 @@
+KAFKA PROJECT
+
+Real-Time Order Processing System using Apache Kafka
+
+Problem Statement:
+    in real world applications like Amazon, Flipkart, Swiggy, Zomato orders are placed continuously
+
+    these orders must be :
+        captured in real time
+        sent to multiple systems (billing, notifications, analytics)
+        Processed independently without slowing down the system.
+
+    Traditional approach fails because:
+        One system crash affects others
+        Databases are slow for real-time streaming
+
+        Kafka solves this problem using real-time event streaming.
+
+Learning Objectives:
+    By the end of this project, you will learn:
+    What is a real-time event ?
+    How Kafka works internally
+    How to start Kafka from scratch
+    How to build a Producer
+    How to build a Consumer
+    How data flows inside Kafka
+    How this project maps to real industry use cases.
+
+What tools and technologies
+    Java Kafka CLI
+    Apache Kafka 
+    Windows OS
+    Command Prompt
+
+Step 1: Donwnload and Extract Kafka
+    c:\vat\kafka
+
+    make sure you have kraft inside config
+    C:\vat\kafka\config\kraft
+    
+    make sure create "data" folder inside kafka
+    C:\vat\kafka\data
+
+    make sure you open kraft\server.properties
+    logs.dir modify
+    log.dirs=C:\\vat\\kafka\\data
+
+Step 2:Start Kafka (KRaft Mode - No Zookeeper)
+    Kafka doesn't require Zookeeper
+
+    Open CMD in Admin Mode
+        cd c:\vat\kafka
+    
+    
+    Generate Kafka Cluster ID
+        bin\windows\kafka-storage.bat random-uuid
+        [ copy the generated UUID - Lw31yRB8SvmH5e3sEUYLeQ]
+
+    Format Kafka Storage 
+        bin\windows\kafka-storage.bat format -t <PASTE UUID HERE> -c config\kraft\server.properties
+        Example: c:\vat\kafka>bin\windows\kafka-storage.bat format -t 88pwYsUeRkqMwT1WQ6deBQ -c config\kraft\server.properties
+                Formatting metadata directory C:\vat\kafka\data with metadata.version 3.9-IV0.
+
+        this will create : C:\vat\kafka\data\meta.properties
+
+    Start Kafka Server
+        bin\windows\kafka-server.bat config\server.properties
+        [ Example:
+                C:\vat\kafka>bin\windows\kafka-server-start.bat  config\kraft\server.properties
+
+        ]
+        [Kafka is now running on]        
+        localhost:9092
+    
+        IF KAFKA DOESN"T START BECAUSE OF FILE LOCKING
+        Open CMD as Adminstrator
+            c:\vat\kafka>tasklist | findstr java
+
+            c:\vat\kafka>taskkill /F /IM java.exe
+            SUCCESS: The process "java.exe" with PID 6064 has been terminated.
+
+
+
+            delete all contents inside data folder
+            after then it will throw error :
+                java.lang.RuntimeException: No readable meta.properties files found.
+                meta.properties
+                    This file is created only when storage is formatted
+                    Your data directory is empty → Kafka refuses to start
+                    This is NOT a bug. This is how KRaft works.
+
+                Why this happened
+                    You did one of these (correctly):
+                    Deleted C:\vat\kafka\data
+
+                    Cleaned Kafka logs to fix file-lock issues
+                    But after deleting logs, KRaft storage must be formatted again.
+
+                    Generate Cluster UUID
+                    Format Kafka storage
+                        bin\windows\kafka-storage.bat format ^
+                        -t <UUID> ^
+                        -c config\kraft\server.properties
+
+                        C:\vat\kafka\data\meta.properties
+
+                    Start Kafka again
+                        Kafka Server started
+
+Step 3:Create Kafka Topic (Order Events)
+    Open new command prompt
+        cd c:\vat\kafka
+        bin\windows\kafka-topics.bat --create --topic order-events --bootstrap-server localhost:9092 --partitions 1 --replication-factor 1
+        [ Topic create successfully]
+
+        Example:
+            c:\vat\kafka>bin\windows\kafka-topics.bat --create --topic order-events --bootstrap-server localhost:9092 --partitions 1 --replication-factor 1
+            Created topic order-events.
+
+
+        Verify Topic Creation
+            bin\windows\kafka-topics.bat --list --bootstrap-server localhost:9092
+
+            Example:
+                c:\vat\kafka>bin\windows\kafka-topics.bat --list --bootstrap-server localhost:9092
+                order-events
+
+Step 4: Understanding Data Flow
+    Order App -> Producer -> Kafka Topic -> Consumer -> Processing
+
+    Every order = Event
+    Kafka stores events safely
+    Consumers read events independently.
+
+Step 5: Start Kafka Consumer (Order Processor)
+    bin\windows\kafka-console-consumer.bat --topic order-events --from-beginning --bootstrap-server localhost:9092
+    [ This consumer will listen for orders ]
+
+    Example:
+        C:\Users\kccvi>cd c:\vat\kafka
+        c:\vat\kafka>bin\windows\kafka-console-consumer.bat --topic order-events --from-beginning --bootstrap-server localhost:9092
+
+Step 6: Start Kafka Producer (Order Generator)
+    Open another command prompt
+        cd c:\vat\kafka
+        bin\windows\kafka-console-producer.bat --topic order-events --bootstrap-server localhost:9092
+        [ Type messages Orders]
+        OrderID:101, Product:Mobile, Price:15000
+        OrderID:102, Product:Laptop, Price:55000
+        OrderID:103, Product:Headphones, Price:2000
+
+
+        Example:
+            C:\Users\kccvi>cd c:\vat\kafka
+
+            c:\vat\kafka>bin\windows\kafka-console-producer.bat --topic order-events --bootstrap-server localhost:9092
+            >OrderID:101, Product:Mobile, Price:15000
+
+Step 7: Observe Real-Time Magic
+    Consumer window immediately shows:
+        OrderID:101, Product:Mobile, Price:15000
+        OrderID:102, Product:Laptop, Price:55000
+        OrderID:103, Product:Headphones, Price:2000            
+        [ Real-time streaming achieved ]
+
+How Kafka works internally 
+    1. Producer sends event
+    2. Kafka broker writes it to disk
+    3. Message gets offset (0,1,2..)
+    4. Consumer reads using offset
+    5. Data remains in Kafka (not deleted immediately)
+
+Optional - Next level
+    Add Mutliper Consumers
+        Billing Service
+        Notification Service
+
+        Both read the same order independently...
+    
+Project Description
+    Real-Time Order Processing System using Apache Kafka
+        Designed a real-time event-driven system using Apache Kafka
+        Implemented Kafka Producers and Consumers to process live order data
+        Used Kafka topics, partitions, and offsets for message streaming
+        Achieved fault-tolerent and scalable event processing
+        Gained hands-on experience with Kafka Kraft mode (without Zookeeper)
+
+Interview
+    I built a real time order streaming system where producers publish order events to Kafka topics
+    and consumers process them independently using offsets.
+
+
+
+
+
+
+
+
+

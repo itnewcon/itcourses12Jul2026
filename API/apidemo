@@ -1,0 +1,75 @@
+API testing using Postman
+    Developer
+    Tester
+    DevOps Engineer
+    Beginner 
+
+    API Knowledge is mandatory
+
+    Client requests URL -> Server knows endpoints [ functionalities ] -> Output JSON/ XML
+
+    When you use Mobile apps, payment apps, eCommerce websites, Login with OTP
+
+    Everything works through APIs behind the scenes
+
+Learning Objectives
+    What is API
+    What is Postman
+    How API communication works
+
+    How frontend talks to backend
+
+What is API ?
+    API stands for : Application Programming Interface
+
+    https://www.google.com  [ Server returns html content -> browser will render ]
+    https://www.mydomain.com/getusers/0   [ Server gives pure data ]
+
+    You - Client
+    Kitchen - Server [ gets the database ]
+    Waiter - API
+
+    This waiter is API
+
+        Client -> Frontend (React, Angular, Flutter, Mobile App)
+        Server -> Backend (Java, Python, .Net, Node)
+        API -> Communication bridge between C and S
+
+
+    Now moder applications use:
+        web service that follows REST architecture principles and uses HTTP methods
+        REST APIs - works with JSON
+        HTTP methods:
+            GET  Read
+            POST Create
+            PUT  Update
+            DELETE Delete
+
+
+        {
+            "id":101,
+            "name":"Venu",
+            "role":"Admin"
+        }
+
+What is Postman ?
+    How do we test APIs
+    API Testing tool
+    Used by Developers and Testers
+    Hepls send HTTP request
+    Shows response in JSON format
+
+    Instead of writing frontend code, we directly test backend APIs using Postman
+    Save time and helps debugging
+
+API Fundamentals
+Postman Basics
+HTTP Methods - CRUD
+Advanced Concepts
+Automation
+Real Project
+    End-toEnd API Testing Project
+    CRUD Operations
+
+
+

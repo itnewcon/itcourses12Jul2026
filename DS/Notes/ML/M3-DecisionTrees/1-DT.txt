@@ -1,0 +1,324 @@
+Introduction ML
+    Types of ML
+        Supervised Learning
+        Unsupervised Learning
+        Reinforcement Learning
+    
+Supervised Learning
+    Simple Linear Regression
+        Regression Basics
+        Line Equation
+        Cost Function
+           y = mx + b
+        
+        Example:
+            House Price prediction
+                X - input - features
+                X -> input = sqft 
+                y -> output   = price of the house         
+
+    Multiple Linear Regression
+        Multiple Features
+        Coeffitcients Interpretation
+        Assumptions
+
+        House Price prediction
+         y = b0 + b1X1 + b2X2 + ... + bnXn
+
+
+    Logistic Regression
+        Classification Basics
+        Sigmoid Function
+        Decision Boundary
+
+
+Decision Tree
+    the game 20 questions ?
+        is it alive ?
+        it it an animal ?
+        can it fly ?
+
+    Each answer narrows down possibilites.
+
+    That is exactly how a Decision Tree works.
+
+    It asks a sequence of questions until it reaches a final decision.
+
+
+to build your own Decision Tree model to predict whether a Titanic Passenger survived or not.
+
+Learning Objectives
+    Understand how Decision Trees work
+    Identify tree components
+    Understand information Gain
+    Build a Titanic Survival Prediction model.
+    Evaluate Decision Tree Performance ( Testing Model Accuracy )
+
+
+Bank Deciding whether to approve a loan.
+    is salary > 50 K ?
+    credit score > 700 ?
+    has previous loan been repaid ?
+
+    Approve Loan ?
+    Reject Loan 
+
+    That's Decision Tree
+
+
+Medical Diagnosis
+Employee hiring
+Fraud Detection
+Email Spam Detection
+
+
+What is Decision Tree ?
+    DT is a Supervised Learning Algorithm used for:
+        Classification
+        Regression
+
+    We focus on Classification
+
+Tree Structure
+    Root Node
+        The first question
+
+    Decision Node
+        Intermediate questions
+    
+    Leaf Node
+        Final Prediction
+    
+    Branch
+        Answer Path
+
+Example Tree
+                       Age < 30 ?
+        Yes                                  No
+        Student ?                            Income > 50 K ?
+            Yes   => Buy                        Yes  => Buy
+            No    => Don't Buy                  No   => Don't Buy
+
+
+    What happens if the first question is bad ?
+    The entire tree becomes less accurate
+
+    Choosing the best question is critical
+
+
+How Decision Tree Learns
+    1. Start with all data
+    2. Find best feature
+    3. Split data
+    4. Repeat recursively
+    5. Stop when pure
+
+    If all Passengers in a node survived:
+        No further split needed
+
+        That node becomes a Leaf Node
+
+Gini Index
+    Measures Impurity
+
+    Pure node -> Gini = 0
+    Mixed node -> Higher
+
+    Gini = 1 - ( sum of all i = 1 to n   pi2)
+
+    Suppose:
+        8 survived
+        2 died
+
+        P(Survived) =  0.8
+        P(Died) = 0.2
+
+    Gini becomes:    1 - ( sqr(0.8) + sqr(0.2) )
+                  = 0.32
+
+                  Lower is Better
+
+    What is Gini for a perfectly pure node ? 0
+
+Entropy
+    Measures disorder
+        Entropy =  - Sum of all 1 to n Pi log2(pi)  
+
+    Think of messy room.
+        Everything organized -> Low entropy
+        Toys everywhere -> High entropy
+
+    Decision Tree wants cleaner rooms
+
+Information Gain
+    Reduction in impurity after splitting
+        Information Gain = Entropy(Parent) - Weighted Entropy(Children)
+
+    Goal : Choose the split with highest Information Gain
+
+
+
+Hands-On Project: Titanic Survival Prediction
+
+    python -m venv venv
+    ./venv/Scripts/activate
+    pip install pandas scikit-learn matplotlib seaborn
+
+    Step 1 : Import Libraries
+        import pandas as pd
+        import matplotlib.pyplot as plt
+
+        from sklearn.model_selection import train_test_split
+        from sklearn.tree import DecisionTreeClassifier, plot_tree
+        from sklearn.metrics import accuracy_score, confusion_matrix, classification_report
+
+
+    Step 2 : Load Dataset
+        # titanic.csv
+
+        df = pd.read_csv("titanic.csv")
+        df.head()
+
+    Step 3 : Explore Data
+       print(df.shape)
+       print(df.info())
+       print(df.describe())
+       print(df.isnull().sum())
+
+        which columns have missing values ?
+            Age
+            Cabin
+            Embarked
+    
+    Step 4 : Select Important Features
+        # 100 records of titanic person
+        # 80 records healthy but 79 records are survived people
+        # 20 records unhealthy [null values, age missing, fare missing, gender] 
+        # for the people who lost their lifes
+        # Gender - M-0  F-1
+        df = df [ ['Pclass', 'Gender', 'Age', 'Fare', 'Survived'] ]
+        df.head()
+
+    Step 5 : Handle Missing Values
+        df['Age'] = df['Age'].fillna(df['Age'].median())
+
+    Step 6 : Convert Categorical Data
+        df["Gender"] = df["Gender"].map({ 'male':0, 'female':1})
+
+        Why encode "Gender" ?
+            ML models understand numbers, not text
+
+    
+    Step 7 : Define Features and Target
+        X = df[ ['Pclass','Gender','Age','Fare']]
+        y = df['Survived']
+
+    Step 8 : Train - Test split
+        X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42 )
+
+        # 80% training
+        # 20% testing
+        Never test on training data
+        That would be like checking your own exam paper
+
+    Step 9 : Train model
+        model = DecisionTreeClassifier(
+            criterion = 'gini',
+            max_depth = 4,
+            random_state=42
+        )
+        model.fit(X_train, y_train)
+
+    Step 10 : Make Prediction
+        y_pred = model.prediction(X_test)
+
+    Step 11 : Evaluate Model
+        print("Accuracy:", accuracy_score( y_test, y_pred ))
+        print(confusion_matrix(y_test, y_pred))
+        print(classification_report(y_test, y_pred))
+
+        if accuracy is 82% then :
+        Out of 100 passengers, model predicts correctly for 82
+
+    "Gender" becomes the most important feature ?
+    because women had higher survival rates
+
+
+
+Discussion
+    Passenger Details:
+        First Class
+        Female
+        Age 25
+        Fare 100
+
+        will she survive ?
+
+
+Overfitting ?
+    if tree becomes too deep
+        memorizes data
+        performs poorly on new data
+
+    Contorl using:
+        max_depth
+        min_samples_split
+
+        max_depth=2
+        max_depth=4
+
+        Compare accuracy. which performs better ?
+
+    
+Assignment:
+    Build a Decision Tree model using:
+        Iris Dataset
+        Predict flower species
+
+    Tasks:
+        Load data
+        Split data
+        Train model
+        Visualize tree
+        Calculate accuracy
+
+Recap ?
+    Today we learned
+
+    Tree structure
+    Gini Index
+    Entropy
+    Information Gain
+    Titanic Prediction
+    Tree Visualization
+
+
+
+titanic.csv
+    Pclass,Gender,Age,Fare,Survived
+    1,female,29
+
+dictionary data
+    data = {
+        'PassengerId': [1,2,3,4,5,6,7,8,9,10],
+        'Pclass': [1,3,1,3,2,1,3,2,1,3],
+        'Gender': [
+            'female','male','female','male','female',
+            'male','male','female','female','male'
+        ],
+        'Age': [29, 35, None, 2, 40, 54, None, 27, 19, 32],
+        'Fare': [211.34, 7.25, 71.28, 21.07, 30.50, 51.86, 8.05, 26.00, 86.50, 15.50],
+        'Survived': [1,0,1,1,1,0,0,1,1,0]
+    }
+
+    df = pd.DataFrame(data)
+
+
+
+
+
+
+
+
+
+

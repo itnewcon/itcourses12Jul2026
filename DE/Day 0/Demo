@@ -1,0 +1,478 @@
+In today's session we will understand,
+    What Data Engineering really is
+    How DE work with data
+    Diff DEngineer , DScientis and DAnalyst
+    How real companies use it
+    Course Structure and modules
+    What tools are used
+    And finally... live hands-on demo
+
+Data Engineering ? Collecting, Cleaning, Processing and Delivering
+
+Why Data Engineering is important ?
+
+    Every company generates massive data from:
+        Mobile Apps
+        Websites - ip, country, city, timezone
+        Transactions - databases, sql
+        Social Media
+        
+
+    Swiggy/ Amazon/ Flipkart
+        millions of users
+        orders every second
+        payments
+        delivery tracking
+        reviews  -  ML that can go through all reviews give you insights +ve, -ve
+
+    Raw Data has no value:
+        We must:
+            1. Collect Data [ server logs, android apps, customer care, databases ]
+            2. Store Data
+            3. Clean Data
+            4. Transform Data
+            5. Make it available for analysis.
+
+    DE : the professionals who build this data infrastructure are called DE
+
+    Where does this data go ?
+        Not Excel
+        Not Manual
+    
+Difference between Data Engineer, Data Scientist, and Data Analyst
+
+    Data Engineers build pipelines to handle this data
+            Collect Data from different systems
+            Build ETL pipelines
+            Store data in data Warehouse
+            Process large datasets using Spark
+
+            Tools: Python, SQL, Apache Spark, Hadoop, Kafka, 
+            Airflow, Cloud Platforms
+
+        They prepare the data for others to use.
+
+    Data Analyst: focuses on business insights
+                    Analyze business data
+                    Create dashboards
+                    Generate reports
+                    Identify trends
+
+                    Tools: SQL, Excel, Power BI, Tableu, Python
+
+    Data Scientist -> Chef (make decisions)
+        A DS focuses on predictive models and AI.
+            Machine Learning Models
+            Predictive Analytics
+            AI solutions
+
+            Python, TensorFlow
+            Scikit-learn, Statistics
+
+            Which customers are likely to purchase next ?
+
+
+    Summarize Roles:
+        Data Engineer -> Builds data pipelines
+        Data Analyst -> Analyzes data
+        Data Scientist -> Builds prediction models        
+
+    
+    data Engineer -> Kitchen Builder (brings ingredients, maintain kitchen)
+
+    Server logs, sql (databases), 3rd party systems, customer care, sensors, 
+    delivery parteners,
+    restaurent
+
+    real time, batch monthly, weekly, yearly, daily, hourly
+
+    Without data engineers, data scientist can not work.
+
+    DE build the data pipelines
+        responsibilities:
+            Collect data from different sources
+            Build ETL pipelines
+            Store data in data Warehouses
+            process large dataset Using Spark
+
+        Tools:
+            Python
+            SQL
+            Apache Spark
+            Hadoop
+            Kafka - producers, consumers, topics
+            Cloud Platform
+            Airflow
+            Zookeeper
+
+            They prepare the data for others to use
+
+    Data Engineering Architecture
+        Data Sources -> Ingestion -> Processing -> Storage -> Analytics
+
+    Data Sources
+        MySQL
+        CSV files
+        APIs
+        Logs
+        IoT devices
+
+    Ingestion
+        Batch (daily reports)
+        Streaming (real-time data)
+    
+    Processing
+        Cleaning
+        Transforming
+        Aggregation
+    
+    Storage
+        Data Lake
+        Data Warehouse
+
+    Analytics
+        PowerBI
+        Tableu
+        Machine Learning
+
+    D E focuses on speed, accuracy, and scalability
+    DE -> Builds data pipelines
+    DA -> Analyzes data
+    DS -> Builds prediction models
+
+    Programming     ->  Python, SQL
+    Big Data        ->  Hadoop, Spark, PySpark
+    Databases       -> MySQL, PostgreSQL
+    Cloud           -> AWS/ Azure/ GCP
+    Orchestration   -> Airflow
+    Visualization   -> PowerBI, Tableu
+
+
+
+
+Learning Objectives of this course
+    understand Data Engineering architecture
+    build data pipelines
+    process large data using Apache Spark
+    Work with ETL and ELT pipelines
+    Build data lakes and data Warehouses
+    Work with real-time streaming data
+    Deploy pipelines using cloud platforms
+    Work with production-level data engineering projects
+
+    This course focuses on hands-on practical implementation
+    Almost 70-80 % practical implementation
+
+
+
+Course Modules Overview
+
+Module 1 — Python for Data Engineering
+    In this module you will learn:
+        Python fundamentals
+        File handling
+        Data processing using Python
+        Working with APIs
+        JSON and CSV data handling
+
+    Outcome:
+        You will learn how to collect and preprocess data using Python
+
+Module 2 — SQL and Database Systems
+
+    Topics include:
+
+        SQL queries
+        Joins
+        Aggregations
+        Data modeling
+        Indexing
+        Query optimization
+
+        Outcome:
+
+        You will learn how to store and query structured data efficiently.
+
+Module 3 — Big Data Fundamentals
+    Here we introduce Big Data concepts.
+
+    Topics include:
+        What is Big Data
+        Hadoop ecosystem
+        HDFS
+        Distributed storage
+        MapReduce
+
+    Outcome:
+        You will understand how large-scale data is stored and processed
+
+Module 4 — Apache Spark & PySpark
+    This is one of the most important modules.
+
+    Topics include:
+        Spark architecture
+        RDD
+        DataFrames
+        PySpark transformations
+        PySpark actions
+        Spark SQL
+
+    Outcome:
+        You will learn how to process millions of records efficiently.
+    
+Module 5 — Data Pipelines & ETL
+
+    Topics include:
+        ETL vs ELT
+        Data pipelines
+        Workflow orchestration
+        Apache Airflow
+        Scheduling pipelines
+
+    Outcome:
+        You will learn how to automate data processing pipelines.
+
+Module 6 — Data Lakes & Data Warehouses
+    Topics include:
+        Data Lake architecture
+        Data warehouse design
+        Star schema
+        Snowflake schema
+        Lakehouse architecture
+
+    Outcome:
+    You will learn modern enterprise data architecture.
+
+Module 7 — Real-Time Data Processing
+    Topics include:
+        Streaming data
+        Apache Kafka
+        Spark Streaming
+        Event-driven pipelines
+
+    Outcome:
+        You will build real-time data pipelines.
+
+Module 8 — Cloud Data Engineering
+    Topics include:
+        AWS / Azure Data services
+        Cloud storage
+        Data pipeline deployment
+        Managed Spark clusters
+
+    Outcome:
+        You will learn industry cloud-based data engineering solutions.
+
+Module 9 — Capstone Project
+    Final project includes:
+        Data ingestion
+        Data transformation
+        Spark processing
+        Data warehouse storage
+        Dashboard creation
+
+    Outcome:
+        You will build a complete end-to-end Data Engineering pipeline.
+
+Why PySpark is Important?
+    Handles huge data - PB, TB, EB
+    Faster than Python
+    Used in 90% data companies
+
+Hands On Example
+
+Objectives:
+    Load Data
+    Perform transformation
+    Show result
+
+Roles in Data Engineering
+    Junior Data Engineer
+    Data Engineer
+    Senior Data Engineer
+    Big Data Engineer
+    Cloud Data Engineer
+
+Why Companies Hire Data Engineers?
+    Data is increasing every second
+    AI & ML depend on clean data
+    Automation needs pipelines
+
+No Data Engineer = No AI
+
+
+
+    from pyspark.sql import SparkSession
+        # SparkSession ? is the entry point to using Spark with PySpark
+            # it allows us to create DataFrame, Run SparkSQL, Manage the Spark application
+            # Every PySpark program starts by creating a SparkSession.
+
+    # Create Spark Session
+        # SparkSession.builder ? starts building a Spark session configuration
+        # .appName ? Sets the name of your Spark application, name appears in Spark UI, Logs
+        # .getOrCreate() ? If a Spark session already exists → reuse it. -> Otherwise → create a new one.
+        # spark = ? The result is stored in the variable spark.
+        
+    spark = SparkSession.builder \
+        .appName("VS Code First PySpark App") \
+        .getOrCreate()  
+
+    # 3. Create Sample Data
+        # list of [  ]  of 3 tuples  ()
+        # Each tuple represents one row of data:
+            # id → integer
+            # name → string
+            # score → integer
+
+    data = [
+        (1, "Vishal", 90),
+        (2, "Amit", 85),
+        (3, "Neha", 95)
+    ]
+
+    # Define Column Names
+    columns = ["id", "name", "score"]
+
+    # Create a Spark DataFrame
+        # converts your data into Spark DataFrame
+        # A Spark DataFrame is:
+        #  Distributed
+        #  Immutable
+        #  Similar to a table in a database or a Pandas DataFrame
+
+    df = spark.createDataFrame(data, columns)
+
+    # Display the DataFrame
+    # shows default 20 rows
+
+    df.show()
+
+    '''
+    id      name    score
+    1       Vishal  90
+    2       Amit    85
+    3       Neha    95
+    '''
+
+    # Stop session
+    spark.stop()
+
+    '''
+    Shuts down the Spark session.
+    Frees:
+        Memory
+        CPU resources
+        Good practice to always stop Spark when your job is done.
+    '''
+
+
+This demonstrates how Spark processes data in parallel.
+Even if the dataset has millions of rows, Spark handles it efficiently
+
+
+Software Requirements
+    To learn this course you need:
+        Software:
+            Python
+            Jupyter Notebook
+            Apache Spark
+            Hadoop
+            Docker
+            VS Code
+            Cloud account (AWS or Azure)
+
+
+Career Opportunities
+    After completing this course you can apply for roles like:
+        Data Engineer
+        Big Data Engineer
+        ETL Developer
+        Data Platform Engineer
+        Analytics Engineer
+        Cloud Data Engineer
+
+Career Growth
+
+    Typical career path:
+
+        Junior Data Engineer
+        ↓
+        Data Engineer
+        ↓
+        Senior Data Engineer
+        ↓
+        Data Architect
+
+        Data Engineers are highly demanded worldwide.
+
+What You Will Achieve After This Course
+
+    After completing this course you will be able to:
+
+        Build real data pipelines
+        Process big data using Spark
+        Work with distributed data systems
+        Build ETL pipelines
+        Deploy pipelines in cloud
+        Work on industry-level projects
+
+        This will help you become job-ready in Data Engineering
+
+
+
+In this course we focus on:
+    Strong fundamentals
+    Real-world projects
+    Hands-on implementation
+
+
+
+
+
+
+
+
+Data ?
+    Raw, unprocessed facts and observations with no inherent meaning or context
+    can be numbers, text, images, audio, sensor readings, logs
+    often messy, unstructured, and requires cleaning
+
+    csv file with timestamps and temperatures 
+    a list of customer purchase amounts
+    clickstream logs from a website
+
+    producers -> who uses app  order food - 101 pizza
+    consumers -> restaurants - 101 pizza 
+
+Information ?
+    Data has been processed, organized or structured to provided meaning or usefulness
+
+    who, what, when, how many ?
+    involves summarization, filtering, formatting or grouping
+    data cleaning, and descriptive statistics
+
+    raw data has been transformed into something interpretable
+
+Intelligence ?
+    Actionable understanding derived from information - typically through analysis, modeling organized
+    interpretation - that supports decision making.
+
+    uses ML, statistical modeling, pattern detection and domain expertise.
+
+    Enables predictions, recommendations, and strategic actions.
+
+
+
+    Data Engineers are the ones responsible for collecting, cleaning, storing and preparing
+    that data so that Data Scientist and ML models can make sense of it.
+
+    Data Scientist analyze data
+    Data Engineers make that data usable.
+
+    30% coding
+    30 data modeling
+    20 architecture
+    tools + pipelines
+    
+        
+    

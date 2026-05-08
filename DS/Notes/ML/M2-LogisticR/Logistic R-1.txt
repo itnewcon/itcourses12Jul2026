@@ -1,0 +1,144 @@
+What is Logistic Regression?
+    Logistic Regression is used when the output is YES or NO
+    Logistic Regression predicts categories (0 or 1)
+
+    Examples:
+        Email -> Spam or Not Spam
+        Student -> Pass or Fail
+        Customer -> Buy or Not Buy
+        Patient -> Disease Yes or No
+
+        No -> 0
+        Yes -> 1
+
+    
+    Predict whether a student will PASS or FAIL
+        Study hours
+
+    
+Learning Objectives
+    when to use Logistic Regression
+    know the difference between Linear vs Logistic Regression
+    Build a classification model
+    Predict YES/NO type outputs
+    probability based prediction
+
+Step 1: Dataset understanding
+
+    StudyHours      Result
+    1               0
+    2               0
+    3               0
+    4               1    
+    5               1
+    6               1
+
+    Input -> StudyHours
+    Output -> Pass(1) or Fail(0)
+
+Step 2: Why NOT Linear Regression ?
+    Can output be 2.5 or -1  -> NO
+
+    So we need a model that gives output between 0 and 1
+
+    Logistic Regression does exactly that.
+
+
+Step 3: Logistic Function
+    LR uses an S shaped curve (sigmoid)
+
+    output is always between 0 and 1
+    we convert probability to class
+        > 0.5  ->  Pass (1)
+        < 0.5 -> Fail (0)
+
+Step 4: ML Workflow
+    CSV -> DataFrame -> X & y -> Model -> Prediction
+
+    only algorith changes.
+
+Step 5: Dataset
+    StudyHours,Result
+    1,0
+    2,0
+    3,0
+    4,1    
+    5,1
+    6,1
+
+import pandas as pd
+import matplotlib.pyplot as plt
+from sklearn.linear_model import LogisticRegression
+
+#Step 1: Load Dataset
+df = pd.read_csv("")
+print("Dataset:")
+df.head(5)
+
+X
+y
+
+X.shape
+y.shape
+
+model = LogisticRegression()
+model.fit(X,y)
+
+print("\n Model trained successfully")
+
+probability = model.predict_proba([[3.5]])
+print("Prediction (0=Fail, 1=Pass):",prediction[0])
+
+scatter StudyHours vs Result
+
+
+
+import pandas as pd
+import matplotlib.pyplot as plt
+from sklearn.linear_model import LogisticRegression
+
+df = pd.read_csv("")
+df.head(5)
+
+X = df[["StudyHours"]]
+y = df["Result"]
+
+print("\nShape of X:",x.shape)
+print("\nShape of y:",y.shape)
+
+model=LogisticRegression()
+model.fit(X,y)
+
+probability = model.predict_proba([[3.5]])
+print("probability of passing:",probability)
+# [[0.30, 0.70]]
+# predict()
+
+prediction = model.redict([[3.5]])
+print("Prediction (0:Fail, 1:Pass)", prediction[0])
+
+plt.scatter(df["StudyHours"],df["Result"])
+ptl.xlabel("Study Hours")
+ptl.ylabel("Result (0=Fail, 1=Pass)")
+plt.title("Logistic Regression - Pass/Fail")
+plt.show()
+
+
+Linear Regression   Logistic Regression
+Number              Category
+House Price         Pass/Fail
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

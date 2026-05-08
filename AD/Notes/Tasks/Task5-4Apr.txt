@@ -1,0 +1,11 @@
+Create a user account named hr_user1.
+Create another user hr_user2.
+Assign a strong password to users.
+Force users to change password at next login.
+Disable a user account.
+Enable the disabled user account again.
+Reset password for a user.
+Unlock a locked user account.
+Delete a test user account.
+Restore a deleted user using AD Recycle Bin.
+Move a user from one OU to another.

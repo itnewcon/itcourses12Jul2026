@@ -1,0 +1,391 @@
+Perfect 👏 — now I’ll give you a **clean, from-scratch, no-assumption, step-by-step guide** for:
+
+# 🚀 Process Multiple Files Using ForEach
+
+in **Azure Data Factory**
+
+👉 If you follow this exactly, it will work every time.
+
+---
+
+# 🟢 PART 0 — WHAT YOU ARE BUILDING
+
+👉 Goal:
+
+Process multiple files using ONE pipeline
+
+Example files:
+
+```
+sales.csv
+sales2.csv
+```
+
+👉 Instead of:
+
+* ❌ 2 pipelines
+
+👉 We use:
+
+* ✅ ForEach loop
+
+---
+
+# 🟢 PART 1 — PREREQUISITES (DO FIRST)
+
+## Step 1 — Open Portal
+
+Go to:
+👉 Microsoft Azure Portal
+
+---
+
+## Step 2 — Open Data Factory
+
+* Search your Data Factory
+* Click it
+* Click **Launch Studio**
+
+---
+
+## Step 3 — Check Storage
+
+Make sure you already have:
+
+### Container:
+
+```
+inputfiles
+```
+
+### Files inside:
+
+```
+sales.csv
+sales2.csv
+```
+
+👉 If not → upload them first
+
+---
+
+# 🟢 PART 2 — CREATE DATASET
+
+## Step 4 — Create Dataset
+
+👉 Click **Author (✏️)**
+👉 Click **+ → Dataset**
+
+Select:
+
+👉 Azure Blob Storage → Delimited Text
+
+---
+
+## Step 5 — Fill Details
+
+* Name:
+
+```
+Dataset_ForEach
+```
+
+* Linked Service:
+
+```
+LS_BlobStorage
+```
+
+* Container:
+
+```
+inputfiles
+```
+
+* Directory:
+  👉 Leave EMPTY
+
+* File:
+  👉 Leave EMPTY ⚠️
+
+👉 Click **Create**
+
+---
+
+## Step 6 — Add Dataset Parameter
+
+Open dataset → **Parameters tab**
+
+Create:
+
+```
+Name: fileName
+Type: String
+```
+
+---
+
+## Step 7 — Use Parameter in File Name
+
+Go to:
+
+👉 Connection tab → File name → Add dynamic content
+
+Paste:
+
+```
+@dataset().fileName
+```
+
+👉 Click OK
+👉 Save
+
+---
+
+# 🟢 PART 3 — CREATE PIPELINE
+
+## Step 8 — Create Pipeline
+
+👉 Click **+ → Pipeline**
+
+Rename:
+
+```
+Assignment3_ForEach_Pipeline
+```
+
+---
+
+# 🟢 PART 4 — ADD FOREACH LOOP
+
+## Step 9 — Drag ForEach
+
+👉 Left panel → Activities
+
+Search:
+
+```
+ForEach
+```
+
+👉 Drag it to canvas
+
+---
+
+## Step 10 — Configure ForEach Items
+
+Click **ForEach → Settings**
+
+👉 Items → Add dynamic content
+
+Paste:
+
+```
+@createArray('sales.csv','sales2.csv')
+```
+
+👉 Click OK
+
+---
+
+# 🟢 PART 5 — ADD COPY INSIDE LOOP
+
+## Step 11 — Enter ForEach Box
+
+👉 Double-click the ForEach box
+👉 OR click **pencil/edit icon**
+
+---
+
+## Step 12 — Add Copy Activity
+
+👉 Click **+ inside ForEach**
+👉 Add **Copy Data**
+
+Rename:
+
+```
+Copy_Multiple_Files
+```
+
+---
+
+# 🟢 PART 6 — CONFIGURE SOURCE
+
+## Step 13 — Set Source
+
+Click **Copy_Multiple_Files → Source tab**
+
+* Dataset:
+
+```
+Dataset_ForEach
+```
+
+---
+
+## Step 14 — Map Current File (VERY IMPORTANT)
+
+In dataset parameter:
+
+👉 Click **Add dynamic content**
+
+Paste:
+
+```
+@item()
+```
+
+👉 Click OK
+
+---
+
+# 🟢 PART 7 — CONFIGURE SINK (OUTPUT)
+
+## Step 15 — Create Sink Dataset
+
+👉 Go to **Sink tab → + New**
+
+Choose:
+
+👉 Azure Blob → Delimited Text
+
+Fill:
+
+* Name:
+
+```
+Output_ForEach
+```
+
+* Linked Service:
+
+```
+LS_BlobStorage
+```
+
+* Container:
+
+```
+outputfiles
+```
+
+* File name:
+
+```
+output.csv
+```
+
+👉 Click Create
+
+⚠️ Ignore schema error
+
+---
+
+# 🟢 PART 8 — RUN PIPELINE
+
+## Step 16 — Click Debug
+
+👉 Click **Debug**
+
+(No parameter needed here)
+
+---
+
+# 🎉 WHAT WILL HAPPEN
+
+Loop runs:
+
+### Run 1:
+
+```
+sales.csv
+```
+
+### Run 2:
+
+```
+sales2.csv
+```
+
+👉 Each file processed automatically
+
+---
+
+# 🟢 PART 9 — VERIFY OUTPUT
+
+Go to:
+
+👉 Storage → `outputfiles`
+
+You will see:
+
+```
+output.csv
+```
+
+---
+
+# 🧠 FINAL UNDERSTANDING
+
+| Concept      | Meaning       |
+| ------------ | ------------- |
+| ForEach      | Loop          |
+| @createArray | List of files |
+| @item()      | Current file  |
+
+---
+
+# 🚨 COMMON ERRORS (VERY IMPORTANT)
+
+## ❌ Error 1 — Wrong expression
+
+✔ Use:
+
+```
+@createArray('sales.csv','sales2.csv')
+```
+
+---
+
+## ❌ Error 2 — Files missing
+
+✔ Make sure both exist in:
+
+```
+inputfiles
+```
+
+---
+
+## ❌ Error 3 — Forgot @item()
+
+✔ Must be:
+
+```
+@item()
+```
+
+---
+
+# 🎉 YOU COMPLETED
+
+✔ Multi-file processing
+✔ Loop logic
+✔ Real-world ETL pattern
+
+---
+
+# 🚀 NEXT LEVEL (VERY IMPORTANT)
+
+Say:
+
+👉 **“next level”**
+
+I’ll teach:
+
+🔥 Dynamic file names (date-based)
+🔥 Process ALL files automatically (Get Metadata + ForEach)
+🔥 Real project architecture
+
+You’re now at **real Data Engineer level** 🚀

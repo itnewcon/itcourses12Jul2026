@@ -1,0 +1,101 @@
+GroupBy, Aggregations & Joins ( Core DE Skills )
+    Perform aggregations (sum, avg, count, max, min)
+    Group data like real business reports
+    Join multiple datasets
+    Understand INNER / LEFT joins clearly
+
+
+Project Folder
+    activate venv
+        venv\Scripts\activate
+
+    Create Spark Session
+        from pyspark.sql import SparkSession
+        from pyspark.sql.functions import col, sum, avg, count, max, min
+
+        spark = SparkSession.builder \
+            .appName("Day3 PySpark Aggregations & Joins") \
+            .getOrCreate()
+
+        orders_data = [
+            (1, 101, "Pune", 2500, "Completed"),
+            (2, 102, "Mumbai", 4000, "Completed"),
+            (3, 103, "Bangalore", 1500, "Cancelled"),
+            (4, 101, "Pune", 3500, "Completed"),
+            (5, 101, "Pune", 3500, "Cancelled"),
+            (6, 104, "Delhi", 2000, "Completed"),
+            (7, 102, "Mumbai", 1000, "Cancelled")
+        ]
+
+        orders_cols = ["order_id", "customer_id", "city", "amount", "status"]
+        orders_df = spark.createDataFrame(orders_data, orders_cols)
+        orders_df.show()
+
+
+        customers_data = [
+            (101, "Rahul"),
+            (102, "Anita"),
+            (103, "Suresh"),
+            (105, "Neha")
+        ]
+
+        customers_cols = ["customer_id", "customer_name"]
+
+        customers_df = spark.createDataFrame(customers_data, customers_cols)
+        customers_df.show()
+
+
+        # Aggregations
+        orders_df.count()   # total order count
+        orders_df.select(sum("amount"))  # Total revenue
+        orders_df.select(avg("amount"))  # Average order value
+
+
+        # Revenue by City
+        orders_df.groupBy("city") \
+            .sum("amount") \
+            .withColumnRenamed("sum(amount),"total_revenue") \
+            .show()
+
+        # Orders Count by status
+        orders_df.groupBy("status").count().show()
+
+        # Why Joins ?
+        # Data never comes in one table
+
+        # 1. Inner Join
+        inner_join_df = orders_df.join(
+            customers_df,
+            on="customer_id",
+            how="inner"
+        )     
+
+        inner_join_df.show()
+        # Only matching customer_id
+        # Missing customers are removed
+
+        # LEFT JOIN
+        left_join_df = orders_df.join(
+            customers_df,
+            on="customer_id",
+            how="left"
+        )
+        left_join_df.show()
+        # All orders kept
+        # Missing customer_name = NULL
+
+        # Total Revenue per Customer
+        orders_df.join(customers_df, "customer_id", "left") \
+            .groupBy("customer_name") \
+            .sum("amount") \
+            .withColumnRenamed("sum(amount)", "total_spent") \
+            .show()
+
+        # Filter After Join
+        orders_df.join(customers_df, "customer_id", "left") \
+            .filter(col("status") == "Completed") \
+            .groupBy("customer_name") \
+            .sum("amount") \
+            .show()
+
+        spark.stop()

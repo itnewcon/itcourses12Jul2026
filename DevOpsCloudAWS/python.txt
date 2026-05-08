@@ -1,0 +1,20 @@
+Contact Book
+Bank Account Simulation
+Student Record Management
+Shopping Cart Program
+Library Management
+Voting System
+Quiz Application
+Expense Tracker
+Inventory Management
+
+Employee Record System
+Attendance System
+CSV Data Analyzer
+Billing System
+Stock Management using CSV
+Sales Report Generator
+
+ATM Machine Simulation
+Car Rental System
+

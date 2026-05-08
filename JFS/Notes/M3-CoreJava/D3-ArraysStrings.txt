@@ -1,0 +1,65 @@
+Java : Arrays and Strings
+
+arrays and strings are fundamental data structures used to store and manipulate collections of data
+
+marks = [10, 20, 30, 40, 50]
+          0   1   2   3   4
+
+An array is a data structure that holds a fixed number of values of a single type. 
+Arrays are objects, and they are indexed starting from 0.
+
+Array Declaration and Initialization:
+    To declare an array, you need to specify the type of the elements and use square brackets ([]) after the type.
+    Syntax:
+        type[] arrayName;  // Declaration
+
+    You can initialize the array in two ways: static initialization [ when you know the elements]
+    and dynamic initialization (when you don’t know the elements initially).
+
+
+    Static Initialization (with known values):
+        int[] numbers = {1, 2, 3, 4, 5};
+
+    Dynamic Initialization (when the array size is known but not the elements):
+        int[] numbers = new int[5];  // An array of 5 integers
+
+    Accessing Array Elements:
+        You can access elements in an array using their index.
+                    // x 0    1   2   3   4
+        int[] numbers = {10, 20, 30, 40, 50};
+        System.out.println(numbers[0]);  // Outputs: 10
+        System.out.println(numbers[4]);  // Outputs: 50
+
+    Modifying Array Elements:
+        You can modify the value of an array element by assigning a new value to a specific index.
+            numbers[2] = 100;
+            System.out.println(numbers[2]);  // Outputs: 100
+    
+    Array Length:
+        The length of an array can be found using the .length property.
+        System.out.println(numbers.length);  // Outputs: 5
+
+            
+        public class ArraysDemo
+        {
+            public static void main(String[] args) {
+                int[] numbers = {10, 20, 30, 40, 50};
+
+                for(int x = 0; x < 5; x++)
+                {
+                    System.out.println(numbers[x]);
+                }
+            }
+        }
+        /*
+            PS C:\code> javac ArraysDemo.java
+            PS C:\code> java ArraysDemo
+            10
+            20
+            30
+            40
+            50
+        */
+
+    
+

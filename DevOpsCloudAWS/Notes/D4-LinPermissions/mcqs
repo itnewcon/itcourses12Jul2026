@@ -1,0 +1,100 @@
+1. Which command is used to change file permissions in Linux?
+
+A. chown
+B. chmod
+C. change
+D. perm
+
+2. What does permission value 7 represent?
+
+A. Read + Write
+B. Read + Execute
+C. Read + Write + Execute
+D. Execute only
+
+3. Which permission allows a user to modify a file?
+
+A. Read
+B. Write
+C. Execute
+D. Delete
+
+4. What does ‘r’ stand for in Linux permissions?
+
+A. Run
+B. Read
+C. Remove
+D. Rename
+
+5. Which command shows file permissions?
+
+A. ls
+B. ls -l
+C. pwd
+D. chmod
+
+6. Who is represented by ‘u’ in Linux permissions?
+
+A. Universal users
+B. User (Owner)
+C. Unknown users
+D. Utility users
+
+7. What does chmod 600 mean?
+
+A. Everyone full access
+B. Only owner read & write
+C. Only execute permission
+D. Only group access
+
+8. Which command shows the current logged-in user?
+
+A. user
+B. who
+C. whoami
+D. current
+
+9. Which command is used to create a new user?
+
+A. newuser
+B. add
+C. adduser
+D. createuser
+
+10. Why are permissions important in Linux?
+
+A. To increase file size
+B. To control access and security
+C. To improve internet speed
+D. To install software
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1. B
+2. C
+3. B
+4. B
+5. B
+6. B
+7. B
+8. C
+9. C
+10. B
+
+
+
+
+

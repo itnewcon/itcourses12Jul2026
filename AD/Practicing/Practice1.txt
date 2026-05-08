@@ -1,0 +1,22 @@
+Assignment 1: Client–Server Understanding
+    Problem Statement:
+        Explain the difference between:
+        Standalone computer
+        Client–Server model
+        Domain environment
+        Give one real-life company example.
+
+Assignment 2: Why Active Directory?
+    Problem Statement:
+        List 5 problems faced without Active Directory and how AD solves them.        
+
+
+Assignment 3:Why Not Workgroup?
+    Problem Statement:
+        Your company has 50 computers using Workgroup.
+        List 5 technical problems and explain how AD fixes each.
+
+Assignment 4:Server Roles
+    Problem Statement:
+        List any 5 Windows Server roles and explain AD DS role.
+        

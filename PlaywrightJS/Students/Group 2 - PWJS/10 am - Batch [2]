@@ -1,0 +1,48 @@
+Neeraj, Rishabh, Hansu
+
+Phase 1: JavaScript Essentials for Automation
+    Day 1: JavaScript Introduction
+        Variables, data types, operators, conditionals
+        Hands-on: calculator functions
+14 Feb
+
+    Day 2: Functions & Arrays 
+        Function declarations, arrow functions, arrays
+        Objects and object manipulation
+
+21 Feb - Completed
+    Day 3: String & Loop Handling 
+        String methods, loops (for, while, forEach)
+        Hands-on: palindrome & word counter program
+
+    Day 4: Advanced JS Concepts
+        Promises, async/await, callbacks
+        Error handling & debugging
+
+    Day 5: DOM & OOP Basics
+        DOM API, event listeners, fetch API basics
+        Classes, inheritance, modules
+
+
+Phase 2: Testing Foundation 
+    Day 6: Testing in JavaScript
+        Unit testing basics, Jest/Mocha overview
+        Why testing matters in automation
+
+    Day 7: Test Structure & Assertions
+        Writing test cases, assertions
+        Test organization
+
+
+    Day 8: Preparing for Playwright
+        Node.js project setup, NPM basics
+        Installing Playwright
+
+
+
+
+
+
+Neeraj Batch
+11 Jan - Sun - D1 - Introduction
+17 Jan - 

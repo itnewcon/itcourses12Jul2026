@@ -1,0 +1,220 @@
+Null hypothesis
+Alternative hypothesis
+Type I error
+Type II error
+p-value
+Critical value
+How we decide to reject or fail to reject a hypothesis
+
+WHICH TEST should I use for my hypothesis?
+knowing which test to apply - that's real data science
+
+Z-test
+t-test
+chi-square test
+ANOVA
+
+By the end of this session,
+  for this problem, i need this test.
+
+
+How many of you have ever been confused about which test to use ?
+
+
+Part 2:
+    WHY DO DIFFERENT TESTS EXIST?
+
+    Different problems → Different tests
+
+    we choose a tool based on the job, in statistics we choose a test based on data characteristics
+
+    What kind of data do we have ?
+    - numeric
+    - categorical
+
+    How many groups are we comparing
+        - 1 group ?
+        - 2 groups
+        - 3 or more
+
+    Do we know the population standard deviation?
+        – Known? → Z-test
+        – Unknown? → t-test
+
+    What is the sample size?
+        – Large sample (n ≥ 30)
+        – Small sample (n < 30)
+
+    Each problem has a correct tool
+
+    Why can’t we use one test for everything?
+    using the wrong test can give wrong decisions.
+
+PART 3 — Z-TEST
+        A z test is used when :
+            Sample size is large n>=30
+            population std is Known
+            data is numerical ( contnuous )
+
+        Hospitals
+        Agriculture
+        Quality Control
+        Engineering
+
+        Biscuits 50 gm
+
+        you take samples
+            n = 50 Biscuits (large)
+            sample mean = 48.5
+            population SD = 4 grams
+
+        Is this sample evidence strong enough to doubt the company’s claim?
+
+
+        we write
+        H0 = 50
+        H1 not equal 50
+
+            sample > 30
+            SD is given
+
+        We use a Z-test.
+
+
+        Z-tests help you continuously  ensure product quality.
+
+
+    Q1: Why didn’t we use a t-test here?
+    Q2: If the population SD was unknown, which test would we use?
+    Q3: If sample size was 20 instead of 50, and SD was unknown, which test?
+
+
+    Average body temperature of adults is 98.6 F
+        n = 40 patients
+        mean = 98.1 F
+        SD is known 0.7 F
+
+        which test ?
+
+    A company claims the average packet of chips weighs 30g.
+    You collect a sample of 45 packets (mean = 28.8g).
+    Population SD = 3g.”
+
+Part 4: t-Test
+
+you want to check if this new method of teaching actually improves student marks
+
+But...
+you don't have the marks of ALL student in India (the population)
+you only have marks of your 25 students ( sample )
+
+Population standard deviation ?
+no chance you know that
+
+you use a t-test
+
+A t-test is used when:
+    sample size is small n < 30
+    p SD is NOT known
+    data type is numeric
+    we are comparing means.
+
+t-test works great for:
+    comparing student marks
+    comparing salaries
+    helthcare experiments
+    A/B testing when sample is small
+
+Student marks
+old method avg marks = 70
+using sample of 25 students under new method -> mean = 75
+sample SD = 10
+
+is the improvement real or just luck ?
+H₀: μ = 70 (no improvement)
+H₁: μ > 70 (improvement)
+
+
+we apply the one sample t-test.
+
+why t-test and not Z-test here ?
+because of sd of the population is unknown + sample is small
+
+Types of t-tests
+
+    One-sample t-test
+        compare sample mean with a known value
+        compare class's avg with schools avg.
+
+    Two-sample (Independent) t-test
+        2 different groups
+            boys vs girls marks
+
+    Paired t-test
+        same person is measured twice...
+            weight before vs after diet
+
+1. If I test weight before and after diet for the SAME 10 people, which test?
+2. If I compare marks of boys and girls?
+   is same person ? no
+   different groups ? yes boys girls
+Q3: Why can’t we use one hypothesis test for every problem?
+Q4: What are the key factors used to decide which statistical test to use?
+Q5: When do we use a Z-test?
+Q6: Why is Z-test not suitable for small sample sizes?
+Q7: When do we use a t-test?
+Q8: What type of t-test is used for “Before vs After” measurements on same people?
+Q9: If I want to compare salary levels between IT and Non-IT employees, 
+which test should I use?
+Q10: Why do we use t-test instead of Z-test when population SD is unknown?
+
+1 What is the MOST important reason different hypothesis tests exist?
+A. Because tests look different
+B. Because different situations need different statistical tools
+C. To make exams difficult
+D. Because statisticians invented too many
+
+2 Z-test is typically used when:
+A. Sample size < 30
+B. Population SD is unknown
+C. Population SD is known
+D. Data is categorical
+
+3 Which of the following is a requirement for using the Z-test?
+
+A. Numeric data
+B. Categorical data
+C. Paired data
+D. Frequency counts
+
+4. A company knows the population SD of biscuit weight 
+and wants to test if the sample mean differs. Which test?
+A. t-test
+B. Chi-square
+C. Z-test
+D. ANOVA
+
+5. When is a t-test used?
+A. When sample size is large
+B. When population SD is known
+C. When sample size is small or SD is unknown
+D. To compare frequencies
+
+6. A teacher compares the marks of 20 students before and after a new teaching method.
+ Which t-test?
+A. One-sample
+B. Independent
+C. Paired
+D. Z-test
+
+7. Comparing average height of boys vs girls requires:
+A. Paired t-test
+B. Independent t-test
+C. ANOVA
+D. Z-test
+
+8. Which of the following is NOT a type of t-test?
+A. One-sample
+B. Paired
+C. Two-sample (Independent)
+D. Frequency t-test

@@ -1,0 +1,34 @@
+Access Modifiers in Java
+    Java provides access modifiers that control the visibility of class members (fields and methods) to other classes.
+
+    class A
+    {
+        private int x;
+        public int y;
+
+        public void set_x()
+        {
+            x = 100;
+        }
+    }
+
+    ob1
+    -------
+        x = 100
+        y = 200
+    -------
+
+    class Demo
+    {
+        public static void main(String[] args)
+        {
+            A ob1 = new A();
+            ob1.x = 100;  // NO private
+            ob1.y = 200;  // public
+            
+            ob1.set_x();
+            
+        }
+    }
+
+    

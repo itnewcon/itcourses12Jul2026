@@ -1,0 +1,227 @@
+Hypothesis Testing
+
+Example:
+    Hypothesis testing as a court trial.
+    We are trying to decide: is there enough evidence to support a certain claim ?
+
+What is a Hypothesis ?
+    in Hypothesis testing, we always set up 2 competing statements.
+
+    1. Null Hypothesis Ho
+        This is the default assumption
+        It says: Nothing interesting is happening
+        The drug has no effect
+        Battery life = 10 hours
+        Average weight of Pizza = 300 gm
+
+    2.  Alternative Hypothesis (H1)
+        This is what we want to test for,
+        It says: Somehing is happening
+
+        Battery life not 10 hours
+        The drug has an effect
+        The average weight for pizza is not 300 gm
+
+    H0 = The defendent is innocent
+    H1 = The defendent is guilty
+
+    Court only declare someone "guilty" if evidence is strong enough
+    Similarly, we only reject Ho when evendence strongly support H1
+
+To evaluate these claims scientifically, we start by constructing 2 types of Hypothesis
+
+Null Hypothesis : baseline assumption
+
+Null Hypothesis : innocent until proven guilty
+                  we start by assuming innocence true and reject if have strong evidence
+
+If a bag chips claims contains 30g, what is the null Hypothesis ?
+The average weight is 30g                  
+
+
+In the courtroom, which Hypothesis gets the benefit of the doubt ?
+
+if a company claims a bulb last 2000 hours, what is the null Hypothesis ?
+
+
+Alternative Hypothesis ?
+    it is the statement we want to test for 
+    it represents a change, effect or difference
+
+    Battery life not 10 hours
+    medicine doesn't have an effect
+
+    H1 -> prosecutor saying:
+        I believe the defendent is quilty, and i will bring evidence.
+
+If a bakery claims their cookies weigh 50g, but you suspect they weigh less, H1?
+H1:  <50g
+
+Types of Alternative Hypothesis
+
+2 tailed test
+right tailed test - new method of teaching increase score
+left tailed test - used when we suspect a decrease
+
+If i want to test whether a medicine reduces a blood pressure ?
+left tailed
+
+Company claims the average battery life is 10 hours
+  H0: u = 10 hours
+  H1: u != 10 hours
+
+The company claims the batter lasts 10 hours
+We collected data and tested this claim  
+
+import numpy as np
+import scipy.stats as stats
+import matplotlib.pyplot as plt
+
+np.random.seed(42)
+battery_life = np.random.normal(loc=9.5, scale=1, size=50)
+battery_life[:10]
+
+plt.hist(battery_life, bins=10, color='skyblue')
+plt.title("Sample Battery Life")
+plt.xlabel("Batter Life (Hours)")
+plt.ylabel("Frequency")
+plt.show()
+
+test_results = stats.ttest_1samp(battery_life, popmean=10)
+test_results
+
+Our t-statistics is -5.49, meaning the sample mean is far below the claimed 10 hours
+The p-value is 0.00000139, meaning
+
+    if the true average batterly life really were 10 hours, the chance of getting 
+    a sample like ours is almost zero
+
+    So we reject the null Hypothesis.
+    The data strongly suggests the true battery life is less than 10 hours.
+
+The battery company’s claim of 10 hours is not supported by the data.
+The actual battery life is significantly lower.
+
+suppose the output says p-value 0.01
+true average battery life were actually 10 hours, the chance of getting this sample 
+is only one 1%
+
+
+What is null Hypothesis usually ?
+
+whether a value is greater that the claim, what type of test ?
+
+Why do we start by assuming Ho is true ?
+
+In python how do we test if the mean equals a claimed value ?
+ stats.ttest_1samp(sample, popmean=value)
+
+
+
+company says:
+"Our battery lasts 10 hours!"
+
+t-stastics = -5.49 mean ?
+
+If the claim were true, batter times should be close to 10
+
+But our batteries are not close - far below 10
+
+you are thinking jumping from 0 to 10
+but landed at -5.49, that means ?
+    you landed opposite side
+    you completely missed the target
+
+Our batteries are nowhere near 10
+they are much lower.
+
+
+p-value ? 0.00000139 mean ?
+
+"what is the chance that our results happened if the batter really lasted 10 hours"
+
+almost zero chance.
+
+if the battery truly last 10 hours,
+
+
+When do we say the companys claim true ?
+
+t value is close to 0 -> battery results are close to 10 hours
+p value is big  > 0.05
+
+ if p-value is 0.40 -> big -> claim is believable
+    p-value is 0.25 -> still good
+    p-value is 0.07  -> acceptable
+    p-value is 0.98  -> perfect match
+
+A company claims their average battery life is 10 hours. In hypothesis testing, 
+what is the null hypothesis (H₀)?
+A) The battery life is more than 10 hours
+B) The battery life is less than 10 hours
+C) The battery life is exactly 10 hours
+D) The battery life is not 10 hours
+
+Ans: C) The battery life is exactly 10 hours
+
+
+What is the alternative hypothesis (H₁) in the same battery example 
+if we are checking for any difference?
+A) Battery life = 10 hours
+B) Battery life ≠ 10 hours  correct
+C) Battery life > 10 hours
+D) Battery life < 10 hours
+
+What does a t-statistic close to 0 indicate?
+A) The sample mean is far from the claimed mean
+B) The sample mean is close to the claimed mean
+C) The sample size is very small
+D) The p-value is always tiny
+
+A small p-value (e.g., 0.0001) indicates:
+A) Strong evidence against H₀
+B) Strong evidence in favor of H₀
+C) The test was done incorrectly
+D) Nothing can be concluded
+
+A large p-value (e.g., 0.45) indicates:
+A) We reject H₀
+B) We fail to reject H₀ - correct
+C) H₁ is definitely true
+D) H₀ is definitely false
+
+Battery.
+claim is 10 hours lasts - null hypothesis
+
+p value - 0.00000139  meaining -> claim is false
+p value - 0.45 meaning -> claim is true [ we failed to prove it last long 10 hours]
+
+Which of the following is a two-tailed test?
+A) H₀: μ = 100, H₁: μ ≠ 100 correct
+B) H₀: μ = 100, H₁: μ > 100
+C) H₀: μ = 100, H₁: μ < 100
+D) None of the above
+
+In hypothesis testing, the significance level α = 0.05 means:
+A) There is a 5% chance of rejecting H₁
+B) There is a 5% chance of rejecting H₀ when H₀ is true correct
+C) H₀ will always be rejected
+D) The t-statistic must be 0.05
+
+What does “fail to reject H₀” mean?
+A) H₀ is proven true
+B) H₀ is probably false
+C) There is not enough evidence to reject H₀ - correct
+D) H₁ is rejected
+
+Which t-statistic value is most likely to give a small p-value?
+A) –0.3
+B) 0.1
+C) –5.5  correct 
+D) 0
+
+Analogy: Null Hypothesis is like:
+A) Prosecutor in a court
+B) Defendant “innocent until proven guilty”
+C) Lottery ticket
+D) Measuring tape

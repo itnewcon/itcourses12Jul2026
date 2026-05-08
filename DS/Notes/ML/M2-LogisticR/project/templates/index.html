@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My First ML Project</title>
+    </head>
+    <body>
+        <h1> WELCOME TO MY PROJECT </h1>
+        <h2> You can predict your marks here... </h2>
+
+        <form action="/predict" method="post">
+            <label>Enter Study Hours:</label>
+            <input type="number" name="hours" required> <br> <br>
+
+            <!-- <label>Enter Attendance:</label>
+            <input type="number" name="attendance" required> <br> <br>
+            -->
+            <button type="submit">Predict</button>
+
+           
+        </form>
+            {% if prediction_text %}
+                <h3>{{ prediction_text }}</h3>
+                <p>{{ prob_text }}</p>
+            {% endif %}
+    </body>
+</html>

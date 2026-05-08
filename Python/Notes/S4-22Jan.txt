@@ -1,0 +1,83 @@
+choice = int( input("Enter month:"))
+
+if choice >= 3 and choice <= 6:
+    print("SUMMER")
+elif choice >=7 and choice <= 10:
+    print("RAINY")
+elif ( choice >= 11 and choice <= 12 ) or (choice >=1 and choice <= 2):
+    print("WINTER")
+else:
+    print("Invalid Month, Try again...")
+
+
+1 to 7 days
+
+6 or 7 -> weekend
+1 to 5 -> weekdays
+
+
+
+
+
+
+
+
+
+      #     0        1
+fruits = ["Apple","Mango",100,"Orange"]
+
+print(fruits[0])
+fruits[0] = "Banana"
+
+print(fruits) 
+
+# insert last
+fruits.append("Kiwi")
+print(fruits)
+
+# insert at position 2
+fruits.insert(2,"Pineapple")
+print(fruits)
+
+
+# copy from new_fruits to fruits
+new_fruits=["Grapes","Guava"]
+fruits.extend(new_fruits)
+
+# remove
+fruits.remove("Kiwi")
+print(fruits)
+
+# pop
+fruits.pop()  // last
+fruits.pop(2) // remove 2nd position
+print(fruits)
+
+# clear
+fruits.clear()
+print(fruits)
+
+# print all
+fruits = ["Apple","Mango",100,"Orange"]
+
+for x in fruits:
+    print(x)
+
+# count "Apple" in fruits
+print( fruits.count("Apple") )
+    
+# sort
+fruits.sort()
+print(fruits)
+
+# reverse list
+fruits.reverse()
+print(fruits)
+
+
+
+
+
+
+
+

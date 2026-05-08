@@ -1,0 +1,64 @@
+1. What are Linux file permissions?
+
+Answer:
+Linux file permissions control who can read, write, or execute a file. They help secure system files and data.
+
+2. Explain read, write, and execute permissions.
+
+Answer:
+Read (r) → View file content
+Write (w) → Modify file
+Execute (x) → Run file/program
+
+3. What is chmod command?
+
+Answer:
+chmod is used to change file or directory permissions in Linux.
+
+Example:
+
+chmod 777 file.txt
+
+4. What are numeric permissions in Linux?
+
+Answer:
+Numeric permissions use numbers:
+Read = 4
+Write = 2
+Execute = 1
+
+Example:
+7 = 4+2+1 = rwx
+
+5. What is the difference between chmod 777 and chmod 600?
+
+Answer:
+777 → Everyone full access
+600 → Only owner can read and write
+
+6. What is the purpose of Linux users and groups?
+
+Answer:
+They help control access to files and system resources for security and multi-user environments.
+
+7. What does whoami command do?
+
+Answer:
+It displays the username of the currently logged-in user.
+
+8. Why is giving 777 permission risky?
+
+Answer:
+Because it allows anyone to read, write, and execute the file, which can cause security risks.
+
+9. How do DevOps engineers use permissions in real projects?
+
+Answer:
+They secure configuration files, restrict log access, and allow only required execution permissions for applications.
+
+10. What is the difference between user, group, and others?
+
+Answer:
+User → File owner
+Group → Set of users
+Others → Everyone else

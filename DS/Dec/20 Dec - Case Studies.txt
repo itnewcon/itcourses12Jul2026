@@ -1,0 +1,225 @@
+Applying hypothesis testing using real case studies
+    hypothesis testing
+    Z-test, T-test
+    Chi-square
+    ANOVA
+    A/B Testing
+    Non-parametric test
+
+Given a dataset, can i decide which test to use and WHY ?
+    1. What is the goal ?
+        compare means?
+        compare proportions?
+        check relationships?
+
+    2. Type of data?
+        Numeric (height, time, marks)
+        Categorical(yes/no, male/femalre)
+    
+    3. How many groups?
+        1 group
+        2 groups
+        3 or more groups
+
+    4. Independent or paired?
+        Different people?
+        Same people before-after?
+    
+    5. Normal or non-normal?
+        Small data?
+        Outliers?
+
+    Tests are NOT chosen by name.
+    Tests are chosen by situation
+
+
+Case Study 1 
+    coaching institute claims;
+        average student score is 75 marks
+        you randomly pick 20 students
+
+        72, 74, 78, 70, 76,
+        73, 71, 77, 79, 74,
+        75, 72, 68, 80, 76,
+        74, 73, 75, 77, 78
+
+    Step 1: Understand the Problem 
+        What is beinge compared ?
+            sample mean vs claimed mean
+
+        How many groups ?
+            one group
+        
+        Sample size ?
+            20 (small)
+
+        Population SD known ?
+            No
+
+        Test Chosen ?
+            T-test 
+            because n<30
+                    population sd is unknown
+
+    Step 2: hypotheses
+        H0 : 75
+        H1 : it is not 75
+    
+    Step 3: Code
+        from scipy.stats import ttest_1samp
+        scores=[72,74,78,70,76,73,71,77,79,74,75,72,68,80,76,74,73,75,77,78]
+        stat, p = ttest_1samp(scores,75)
+        print(stat,p)
+
+    Step 4: Interpretation
+        p-value < 0.05 -> claim is doubtful
+        p-value > 0.05 -> Claim looks reasonable
+
+
+
+
+    claim 75 marks
+    doubts this claim, collect 10 students marks
+    72, 70, 78, 74, 76, 71, 73, 77, 69, 75
+
+    What is the claim ?
+        average = 75
+        statement about the population mean
+
+    Do we have full data of all students ?
+        no, only 10 students
+        so this is sample data
+
+    What kind of data is this ?
+        Numeric
+
+    How many groups are we comparing ?
+        One group
+
+    Do we know population sd ?
+        no
+
+    Sample size ?
+        10
+
+Deciding the test ?
+    Whenever,
+        numerica data
+        one sample
+        comparing sample mean with a claimed mean
+        population SD unknown
+        small sample
+
+        we use t_test
+
+              Why NOT
+    Z-test  - population SD not known, small sample
+    ANOVA   - comparing 3+ groups
+    Chi-square- Data is not Categorical
+    Mann-Whitney-Only one group
+    Wilcoxon    - no before, after pairs
+
+
+Forming hypothesis  
+    we translate the problem into hypothesis
+    Null Hypthesis H0
+        average marks = 75
+    Alternative
+        not 75
+    
+    sd = 3 approx
+    on average student scores vary by about 3 marks from the mean.
+
+    each value - mean  
+    72, 70, 78, 74, 76, 71, 73, 77, 69, 75
+
+    72 - 73.5 = 1.5
+    70 - 73.5 = 3.5
+
+    SE = 3.03 / 3.16 
+    0.96
+
+Apply t-statistic
+    t = ( 73.5 - 75 ) / ( 3 / sqrt(10) )
+    t = -1.5 / 0.96
+    t = -1.56
+
+    This t-value tells us how far our sample mean is from the claimed mean,
+    measured in standard error units
+
+
+    the institute is telling the truth
+    the real average is actually 75
+
+    p-value always starts by trusting the companys claim
+
+    High -p-value >=0.05   Fail to reject H0
+        This difference is very common
+        it can easily happen just by chance
+
+        nothing suspicious
+        claim looks reasonable
+
+
+    Low p-value(<0.05)  - reject H0
+        this difference is very rare   
+        it almost never happens if the claim is true.
+
+        something is wrong
+        claim is doubtful
+
+
+    73.5
+    1.5 marks lower
+
+    how likeryl is it that we would randomly get sample mean as low as 73.5
+
+    marks differ by 1.5,
+    statistics use standard error,
+     sd = 3
+     size = 10
+     serror = 0.95
+
+     t = -1.58 [ how far we are from the claim ]
+
+
+CREATE A ‘NORMAL RANGE’ IN YOUR MIND
+
+    Using standard deviation and sample size (already calculated earlier), we found:
+
+    Standard Error ≈ 0.97
+
+    This tells us:
+
+    “Normally, sample averages fluctuate by about ±1 mark”
+
+    So:
+
+    Range	Meaning
+    74 to 76	Very normal
+    73 to 77	Still possible
+    71 or 79	Rare
+    68 or 82	Very rare
+
+    Our observed mean = 73.5
+
+    This is slightly low, but not shocking.
+
+
+
+p-value ?
+        mean 75
+        how often do we see t = -1.58 or beyond
+
+        t 1.58
+        degrees of freedom = 9
+
+        probability 0.14
+
+        this is the p-value
+
+        there is a 14 percent chance of getting a sample like ours
+
+        if p-value <0.05 - reject claim
+        >0.05 -> do not reject claim
+

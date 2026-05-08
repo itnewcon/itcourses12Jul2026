@@ -1,0 +1,149 @@
+Step 1 - Check Flutter Installation
+    flutter --version
+
+        
+    ┌─────────────────────────────────────────────────────────┐
+    │ A new version of Flutter is available!                  │
+    │                                                         │
+    │ To update to the latest version, run "flutter upgrade". │
+    └─────────────────────────────────────────────────────────┘
+    Flutter 3.41.2 • channel stable • https://github.com/flutter/flutter.git
+    Framework • revision 90673a4eef (5 weeks ago) • 2026-02-18 13:54:59 -0800
+    Engine • hash d96704abcce17ff165bbef9d77123407ef961017 (revision 6c0baaebf7) (1 months
+    ago) • 2026-02-18 19:22:23.000Z
+    Tools • Dart 3.11.0 • DevTools 2.54.1
+
+    This means Flutter is installed
+
+
+Step 2 - Run
+    flutter doctor
+
+    This shows:
+        ✔ Flutter status
+        ✔ Android toolchain
+        ✔ Chrome
+        ✔ VS Code
+        ✔ Connected devices
+
+    Example:
+        PS C:\vat\SW\CO\Flutter-Project\Phase-2\S15-FirebaseLogin\FireLogSign> flutter doctor
+        Doctor summary (to see all details, run flutter doctor -v):
+        [√] Flutter (Channel stable, 3.41.2, on Microsoft Windows [Version 10.0.26100.8037], locale en-IN)
+        [√] Windows Version (Windows 11 or higher, 24H2, 2009)
+        [√] Android toolchain - develop for Android devices (Android SDK version 36.1.0)
+        [√] Chrome - develop for the web
+        [√] Visual Studio - develop Windows apps (Visual Studio Build Tools 2019 16.11.47)
+        [√] Connected device (3 available)
+        [√] Network resources
+
+
+Part 2 - Install Required Extensions in VS Code
+    Install:
+        Flutter
+        Dart
+
+STEP 3 – Create New Flutter Project
+    Ctrl + Shift + P
+
+    Type:
+        Flutter: New Project
+    Select:
+        Application
+    Enter Project Name:
+        my_first_app
+    Choose Folder → Click Select
+        Wait ⏳
+
+    Flutter will create project automatically.
+    
+STEP 4 – Open Project
+
+    VS Code will open project like:
+
+    my_first_app/
+    ├── lib/
+    ├── android/
+    ├── ios/
+    ├── pubspec.yaml             
+
+STEP 5 – Run Your First App
+    Option 1 – Run Button
+        Click:
+            Run ▶
+    Option 2 – Terminal
+        flutter run 
+
+STEP 6 – Select Device
+    Option A – Android Emulator
+        Open Android Studio
+        Start Emulator
+    Option B – Chrome (Easiest)
+        flutter run -d chrome
+    Option C – Real Mobile
+        Connect phone via USB
+        Enable Developer Mode + USB Debugging
+
+STEP 7 – First App Output
+    You will see:
+
+    Flutter Demo Counter App
+
+
+PART 3 – Firebase Setup (STEP BY STEP)
+    Step 1 – Go to Firebase Console
+        Open: https://console.firebase.google.com
+
+    Step 2 – Create Project
+        ✔ Click Add Project
+        ✔ Enter project name
+        ✔ Disable Google Analytics (optional)
+
+    Step 3 – Add Android App
+            ✔ Click Android icon
+            ✔ Enter package name
+            (Find in android/app/src/main/AndroidManifest.xml)
+
+            NO: android/app/build.gradle.kts
+                com.example.logsignfire
+
+        Example:
+        com.example.myapp
+    Step 4 – Download google-services.json
+            ✔ Download file
+            ✔ Place in:
+
+        android/app/
+    Step 5 – Configure Gradle
+        Open:
+        android/build.gradle
+
+        Add:
+            classpath 'com.google.gms:google-services:4.3.15'
+
+        Open:
+            android/app/build.gradle
+
+        Add:
+            apply plugin: 'com.google.gms.google-services'
+    Step 6 – Add Flutter Dependencies
+
+        Open:
+        pubspec.yaml
+
+            Add:
+
+            firebase_core: ^2.0.0
+            firebase_auth: ^4.0.0
+            cloud_firestore: ^4.0.0
+
+        Run:
+            flutter pub get
+
+
+
+
+
+
+
+        

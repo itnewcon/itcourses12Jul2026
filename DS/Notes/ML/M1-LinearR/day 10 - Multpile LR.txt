@@ -1,0 +1,48 @@
+
+!pip install scikit-learn
+
+it finds a relationship like:
+    price = m x area + b
+
+Step 1: Collecting Data - Dictionary
+    import numpy as np
+    from sklearn.linear_model import LinearRegression
+
+    data ={
+        "area" =[],
+        "price"=[]
+    }
+
+Step 2: Convert Dictionary
+    X = 2D array [ Independent Variable ]
+    y = 1D array [ Dependent Variable ]
+
+Step 3: Train Model
+    model = LinearRegression()
+    model.fit(X,y)
+
+    We just trained ML Model
+
+Step 4: Make Prediction
+    predicted_price = model.predict([[1100]])
+    print("Predicted Price:", predicted_price[0], " lakhs")
+
+    One Input -> Simple Linear Regression
+    Straight line prediction
+    Easy, Fast, Powerful
+
+
+House Prediction ( Multiple Inputs )
+    Input:
+        Area (sq.ft)
+        Number of Bedrooms
+        House Age 
+
+    Step 1:
+
+
+
+
+
+
+    

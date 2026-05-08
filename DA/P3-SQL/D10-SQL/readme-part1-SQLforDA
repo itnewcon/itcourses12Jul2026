@@ -1,0 +1,129 @@
+SQL for Data Analytics
+
+Learning Objectives
+    1. Understand what SQL is and why analysis use it
+    2. Retrieve data using SELECT queries
+    3. Filter, sort and summarize data
+    4. Perform analytics-style queries
+    5. Think like a data analyst using SQL
+
+Excel is great for small data.
+But companies store millions of records in databases.
+
+To talk to databases, we use SQL - Structured Query Language
+
+If Excel is a calculator.
+SQL is a search engine for data.
+
+What is SQL ?  CRUD
+    SQL is used to:
+        Read data from databases
+        Analyze data
+        Generate reports
+    Used by:
+        Data Analysts
+        Business Analysts
+        Data Scientists
+
+    
+SQL Environment
+    MySQL/ PostgreSQL/ SQL Server
+    Online tools SQLite
+
+    SQL syntax remains almost the same.
+
+Download MySQL Server.
+Install it - root  root
+
+Create Databae: 
+    > Create database myexpenses;
+    > use myexpenses;
+
+Table: expenses
+
+    CREATE TABLE expenses(
+        expense_id INT,
+        expense_date DATE,
+        category VARCHAR(50),   
+        sub_category VARCHAR(50),
+        amount INT,
+        payment_mode VARCHAR(20)
+    );
+
+    Insert Data:
+        INSERT INTO expense VALUES(1,'2024-01-01', 'Rent', 'House Rent', 12000, 'Cash'),
+        (2, '2024-01-02', 'Utilities', 'Electricity', 1800, 'Online'),
+        (3, '2024-01-03', 'Groceries', 'Monthly Grocery', 4500, 'Cash'),
+        (4, '2024-01-04', 'Utilities', 'Internet', 1200, 'Online'),
+        (5, '2024-01-05', 'Utilities', 'Mobile Bill', 800, 'UPI'),
+        (6, '2024-01-06', 'Transport', 'Fuel', 2500, 'Cash'),
+        (7, '2024-01-07', 'Entertainment', 'Movies', 1200, 'Card'),
+        (8, '2024-01-08', 'Healthcare', 'Medical', 1500, 'Cash'),
+        (9, '2024-01-09', 'Food', 'Dining Out', 2200, 'Card'),
+        (10, '2024-01-10', 'Shopping', 'Clothes', 4000, 'UPI'),
+        (11, '2024-01-11', 'Entertainment', 'OTT Subscription', 1800, 'Card'),
+        (12, '2024-01-12', 'Groceries', 'Vegetables', 2000, 'Cash'),
+        (13, '2024-01-13', 'Transport', 'Cab', 1200, 'UPI'),
+        (14, '2024-01-14', 'Healthcare', 'Pharmacy', 900, 'Cash'),
+        (15, '2024-01-15', 'Food', 'Snacks', 700, 'Cash');
+
+    Core SQL for Data Analytics
+        1. SELECT - View Data
+            SELECT * 
+            FROM expenses;
+
+            SELECT is like opening an Excel sheet
+
+        2. SELECT Specific Columns  
+            SELECT expense_date, category, amount 
+            FROM expenses;
+
+        3. WHERE - filter data
+            SELECT *
+            FROM expenses
+            WHERE amount > 3000;            
+
+            Which expenses are high?
+
+        4. Order By - Sorting
+            SELECT *
+            FROM expenses
+            ORDER BY amount DESC;
+
+        5. AGGREGATE FUNCTIONS
+            Total Expense:
+                SELECT SUM(amount) AS total_expense 
+                FROM expenses;
+
+            Average expense:
+                SELECT AVG(amount) 
+                FROM expenses;
+
+            Maxium Expense:
+                SELECT MAX(amount)
+                FROM expenses;
+
+        6. Group By - Analyst Heart
+            SELECT category, SUM(amount) as total_spent
+            FROM expenses
+            GROUP BY category;
+
+            THIS IS PIVOT TABLE IN SQL
+
+
+        7. HAVING – Filter Groups
+            SELECT category, SUM(amount) AS total_spent
+            FROM expenses
+            GROUP BY category
+            HAVING SUM(amount) > 3000;             
+
+        Q1. Display all Cash expenses
+        Q2. Show expenses between 1000 and 3000
+        Q1. Total expense per payment mode
+        Q2. Top 3 highest expenses
+        Q1. Highest spending category?    
+        Q2. Where can we reduce spending?         
+
+        Excel teaches you to analyze.
+        SQL teaches you to analyze big data.
+        With SQL, you’ve entered the real analytics world.

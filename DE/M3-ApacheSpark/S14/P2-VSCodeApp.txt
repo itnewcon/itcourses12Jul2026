@@ -1,0 +1,66 @@
+Java Download 11
+
+Set Environment Variable
+    java --version
+
+
+any folder you will create, and open in vscode
+    file->Open Folder -> Choose workspace
+PS C:\vat\StudentsWorkspace\courses\DE\M3\S14\project> mkdir project
+PS C:\vat\StudentsWorkspace\courses\DE> cd .\M3\S14\project\
+PS C:\vat\StudentsWorkspace\courses\DE\M3\S14\project> 
+
+Create Project Folder Finished
+
+Create VE
+    python -m venv venv
+
+activate VE
+    project> .\venv\Scripts\activate 
+    (venv) \project>
+
+Install PySpark inside venv
+    project> pip install pyspark==3.5.0    
+
+Create Your First .py File
+    first_pyspark.py
+        from pyspark.sql import SparkSession
+
+        # Create Spark Session
+        spark = SparkSession.builder 
+            .appName("VS Code First PySpark App") 
+            .getOrCreate()
+
+        data = [
+            (1, "Vishal", 90),
+            (2, "Amit", 85),
+            (3, "Neha", 95)
+        ]
+
+        columns = ["id", "name", "score"]
+
+        df = spark.createDataFrame(data, columns)
+
+        df.show()
+
+        # Stop session
+        spark.stop()
+    python first_pyspark.py
+
+    You have now run PySpark inside VSCode           
+
+if you want to remove old venv
+    # Delete old venv
+    rmdir /s /q venv
+
+if you want to remove pyspark
+    Step 2: Reinstall matching PySpark
+        Inside your virtual environment:
+            pip uninstall pyspark -y
+            pip install pyspark==3.5.0
+
+            (3.5.0 is stable and works well with Java 11)
+        Verify:
+            pip show pyspark
+
+            

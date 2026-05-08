@@ -1,0 +1,71 @@
+MCQ 1
+What is Apache Kafka?
+
+A. Relational Database
+B. Distributed Event Streaming Platform
+C. Programming Language
+D. Data Visualization Tool
+
+MCQ 2
+Kafka was originally developed at which company?
+A. Google
+B. Amazon
+C. LinkedIn
+D. Facebook
+
+
+MCQ 3
+In Kafka, a topic is:
+A. Database table
+B. Logical channel for messages
+C. Programming function
+D. Server
+
+MCQ 4
+What is the purpose of partitions in Kafka?
+A. Security
+B. Backup
+C. Parallel processing
+D. Compression
+
+MCQ 5
+Which component sends data to Kafka?
+A. Consumer
+B. Broker
+C. Producer
+D. Partition
+
+MCQ 6
+Which component reads data from Kafka?
+A. Broker
+B. Producer
+C. Consumer
+D. Zookeeper
+
+MCQ 7
+What is an offset in Kafka?
+A. Topic name
+B. Unique message position inside partition
+C. Consumer ID
+D. Broker IP
+
+MCQ 8
+What is a consumer group?
+A. Multiple producers
+B. Multiple brokers
+C. Group of consumers sharing workload
+D. Kafka cluster
+
+MCQ 9
+Kafka stores messages in:
+A. Tables
+B. Topics
+C. Filesystem only
+D. Python objects
+
+MCQ 10
+In Kafka 3+, which mode removes ZooKeeper?
+A. Mirror mode
+B. KRaft mode
+C. Cluster mode
+D. Batch mode

@@ -1,0 +1,136 @@
+Time Series Forecasting Components of Time Series (Trend, Seasonality)
+ARIMA, SARIMA
+
+Learning Objectives
+    What is Time Series Forecasting
+    Components (Trend, Seasonality, Noise)
+    ARIMA (when used)
+    SARIMA( extension of ARIMA with seasnality)
+
+    understand what Time Series data is
+    Identify Trend, Seasonality, Noise
+    understand when to use ARIMA
+    understand when to use SARIMA
+
+What is Time Series Data
+    Time series = Data collected over time
+
+    Jan -> 100
+    Feb -> 120
+    Mar -> 150
+
+    Stock price per day
+    Temperature per hour
+    Website traffic per minute
+
+What is Time Series Forecasting ?
+    predict future values using past time data
+
+    if last 12 months sales known -> next month sales
+
+Components of Time series
+    Trend
+        Long term direction
+        sales increasing every year
+
+        2019 -> 2020 -> 2021 -> 2022
+
+    Seasonality
+        Repeating pattern at fixed interval
+
+        ice cream sales in summer increases
+        online sales increases during festivals
+        hotel bookings increase in holidays
+
+    Noise Random Variation
+        Random flucutations
+        Cannot be predicted
+            Sudden market crash
+            Natural disaster
+            Viral social trend
+
+
+    Real data = trend + seasonality + noise    
+
+
+ARIMA Model
+    What is ARIMA ?
+        statistical model used for time series forecasting
+
+        AR = Auto regression
+        I   = Integrated
+        MA = Moving Average
+
+    ARIMA Parameters
+        ARIMA(p, d, q)
+            p -> past values
+            d -> Differencing level
+            q -> Past errors used
+
+        AR -> uses past values
+        I -> Makes data stationary
+        MA -> Uses past errors
+
+
+Hands-On
+    pip install pandas matplotlib statsmodels
+
+    import pandas as pd
+
+    data = {
+        "Month":pd.date_range(start="2023-0101", periods=12, freq="M")
+        "Sales":[100,120,130,150,170,200,220,210,190,180,160,170]
+    }        
+
+    df = pd.DataFrame(data)
+    df.set_index("Month",inplace=True)
+    print(df)
+
+
+
+    from statsmodels.tsa.arima.model import ARIMA   # import ARIMA class
+    # AutoRegressive Integrated Moving Average, time series forecasting
+
+    import matplotlib.pyplot as plt # visualization
+
+    model = ARIMA(df['Sales'],order=(1,1,1))   # p=1 1prev value; d=1 differencing steps;
+    # q = 1 1 previous forecast error to improve predictions
+    model_fit = model.fit()  # it contains the trained model
+
+    forecast = model_fit.forecast(steps=3)   # forecast next 3 steps
+                                             # if your data is monthly -> Predicts next 3 months
+                                        
+
+    print("Forecast:")
+    print(forecast)
+
+    plt.plot(df['Sales'],label="Original")
+    plt.plot(forecast, label="Forecast")
+    plt.legend()
+    plt.show()
+
+Takes historical sales data
+Trains an ARIMA(1,1,1) model
+Forecast next 3 periods
+Prints predictions
+Plots historical + forecasted values
+
+
+We use ARIMA because your data is time-dependent
+logistic and linear regression are not designed to handle time dependency properly
+
+
+LR -> Observations are independent, not time dependency, no autocorrelation
+
+Time series data
+    Trend over time
+    Seasonality
+    Autocorrelation today depends on yesterday
+
+
+ARIMA is designed for time series
+    Autoregression AR
+    Differencing I
+    Moving Average MA
+
+

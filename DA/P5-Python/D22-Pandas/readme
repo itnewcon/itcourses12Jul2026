@@ -1,0 +1,90 @@
+Pandas Introduction
+    We are entering the real DA programming world    
+    When data becomes very large - millions of rows - excel is not enough
+
+So today we learn pandas, which is a powerful data analysis library built for python.
+
+Pandas = tool to read, clean, analyze and manipulate data easily
+
+Learning Objectives:
+    Understand what Pandas is
+    Understand DataFrame concept
+    Load CSV files
+    Explore dataset structure
+    View top and bottom data rows
+    Check dataset summary
+
+
+What is Pandas?
+    Pandas is used for:
+        Reading data files (CSV, Excel)
+        Cleaning data
+        Filtering data
+        Analysis
+        Preparing data for visualization
+
+What is DataFrame?
+    DataFrame = Table (Like Excel Sheet)
+
+    | Name | Age | Salary |
+    | ---- | --- | ------ |
+    | Amit | 25  | 30000  |
+    | Neha | 28  | 45000  |
+
+
+    Rows → Records
+    Columns → Feature
+
+
+Hands-On
+    1. Install Virtual Environment
+        python -m venv venv
+    
+    2. Activate VENV
+        PS C:\vat\SW\CO\DA\D22\prj> .\venv\Scripts\activate
+
+        venv shows before prompt meaning it is activated
+        (venv) PS C:\vat\SW\CO\DA\D22\prj> 
+
+    3. Install Libraries
+        (venv) PS C:\vat\SW\CO\DA\D22\prj> python -m pip install pandas
+
+    4. Program - mypractical.py
+        import pandas as pd
+
+        data = pd.read_csv('abc.csv')
+
+        # show first 5
+        print( data.head(5) )
+
+        # last five
+        # print( data.tail(5) )
+
+        print( data.info() )
+
+        print( data.describe() )
+
+    5. Explanation
+        View Top Rows
+            data.head()
+            Default → First 5 rows
+
+        View Last Rows
+            data.tail()
+
+        Dataset Info
+            data.info()
+
+            Shows:
+                Column names
+                Data types
+                Null values
+
+        Dataset Statistics
+            data.describe()
+
+            Shows:
+                Average
+                Min
+                Max
+                Count   

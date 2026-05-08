@@ -1,0 +1,68 @@
+Goal of Lab 
+    Now we will setup our lab environment
+    This will be your practice environment for entire course
+
+Step 1 - Azure Login
+    Open your browser and and go to:
+        https://portal.azure.com
+            Email
+            Password
+            Login
+
+Step 2 - Understand Azure Dashboard
+    once logged in, you will see:
+        Home Dashboard
+        Search bar on top
+        Menu on left side
+
+        This is your cloud control panel                
+
+Step 3 - Create Resource Group
+    Now we create our first Resource,
+        What is Resource Group ?
+            Resource Group = Container for all resources.
+
+            It is like a folder that holds all your cloud resources.
+
+        
+            Steps:
+                In search bar -> type Resource Group
+                Click Resource Groups
+                Click Create
+
+                Fill Details:
+                    Subscription -> Default
+                    Resource Group Name -> PrintLab-RG
+                    Region -> Choose Nearest
+
+                Click Review + Create
+                Click Create
+
+            Done! You created your first Azure resource
+
+        Why do we need grouping ?
+            Easy management
+            Easy deletion
+            Cost control
+
+
+    Lab environment Overview
+        Upcoming sessions:
+
+        Inside this Resource Group, we will create:
+            Windows Server (Print Server) - Virtual machines
+            Windows 11 Client
+            Active Directory
+            Cloud Print Setup
+
+        This will become your complete enterprise lab.
+
+        Azure
+            Print Server (Windows Server)
+            Client Machine (Windows 11)
+            Cloud Print Services
+
+        This will simulate a real enterprise environment.
+
+
+

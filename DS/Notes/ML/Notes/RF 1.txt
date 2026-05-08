@@ -1,0 +1,118 @@
+Random Forest is a machine learning model that makes decision by asking many decision trees
+for their opinion and taking a vote
+
+What is a decision tree ?
+    flowchart:
+        is the temperature > 30 C? 
+            yes -> is it sunny?
+            No -> is it raining?
+
+            Each question splits the data until a final decision is made
+
+        One tree can be too sensitive and make mistakes if the data changes slightly
+
+    What does forest mean ?
+        instead of trusting one tree, Random Forest builds many trees.
+            each trees:
+                Sees a random subset of the data
+                Uses a random subset of features
+            
+            So every tree is a little different
+
+    How does it make predictions ?
+        Classification (e.g. Spam or not spam)
+            Each tree votes , and the majority wins
+        
+        Regression ( predicting house price)
+            each tree predicts a number -> take the average
+
+    Why randomness helps
+        Randomness makes trees:
+            Less similar to each other
+            Less likely to overfit
+            more robust to noise
+        
+        many weak trees together - strong model
+            each doctor has limited information
+            most doctors agree -> reliable diagnosis
+
+        Works well out of the box
+        handles complex data
+        Less overfitting than single trees
+        works for classification and regression
+
+    Disadvantages
+        Harder to interpret than one tree
+        Slower and larger than simple models
+
+    Random Forest = many random decision trees + voting = better predictions
+
+
+Predict whether a person will buy a product based on:
+    Age
+    Income
+
+    This is a classification problem (Yes/No)
+
+    Install and import libraries
+
+    import pandas as pd
+    from sklearn.model_selection import train_test_split
+    from sklearn.metrics import accuracy_score
+    from sklearn.ensemble import RandomForestClassifier
+
+    RandomForestClassifier ? Random Fores Model
+    train_test_split ? splits data into training and test data
+    accuracy_score ? measures how good the model is
+
+
+    Create a tiny dataset
+    data = {
+        "Age": [25, 30, 35, 40, 45, 50],
+        "Income":[30000, 40000, 50000, 60000, 70000, 80000 ],
+        "Bought":[0,0,0,1,1,1]
+    }
+
+    df = pd.DataFrame(data)
+    df.head(5)
+
+    X = df[["Age","Income"]]
+    y = df['Bough']
+
+    X_train, X_test, y_train, y_test = train_test_split(X,y, test_size=0.2, random_state=42)
+
+    model = RandomForestClassifier(
+            n_estimators=10,
+            random_state=22
+    )
+
+    n_estimators=10, ? 10 different trees will be created, number of trees, more trees result, but slower
+
+    model.fit(X_train, y_train)
+
+    y_pred = model.predict(X_test)
+    # each tree makes a prediction
+    # Random Forest votes
+    # maority wins
+
+    accuracy = accuracy_score(y_test, y_pred)
+
+    new_person = [[37,55000]]
+    prediction = model.predict(new_person)
+
+    0 will NOT buy
+    1 will buy
+
+    Creates many decision trees
+    each tree,
+        sees random data
+        make prediction
+    Final answers:
+        classification: majority vote
+        regression: average
+    
+When Should You Use Random Forest?
+    Classification problems    
+    Tabular data
+    When accuracy matters
+

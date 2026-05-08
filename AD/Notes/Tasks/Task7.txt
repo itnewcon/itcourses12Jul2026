@@ -1,0 +1,15 @@
+Join a Windows client machine to the domain.
+Verify domain join status.
+Move computer object to IT OU.
+Rename computer inside domain.
+Remove computer from domain.
+Rejoin computer to domain.
+Create computer account manually in AD.
+Reset computer account.
+Identify computer objects in AD.
+Disable computer account.
+Enable computer account again.
+Verify domain controller name.
+Check domain functional level.
+List domain controllers in domain.
+Verify domain authentication.

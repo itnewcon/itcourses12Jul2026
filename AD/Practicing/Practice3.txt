@@ -1,0 +1,48 @@
+Assignment 1: New Employee User Creation
+    Problem Statement:
+        A new employee joins the HR department.
+
+        You need to:
+            Create a domain user account
+            Set an initial password
+            Force the user to change password at first login
+            Write the steps you would follow in Active Directory.
+
+Assignment 2: Disabled User Account
+    Problem Statement:
+        An employee has resigned but may rejoin after 3 months.
+
+        Answer:
+            Should you delete or disable the user account?
+            Why?
+            What risks are involved if the account is not handled properly?
+
+Assignment 3: Password Reset Scenario
+    Problem Statement:
+        A user forgot their domain password and is unable to log in.
+
+        Explain:
+            How an administrator resets the password
+            What options should be selected during reset
+            How security is maintained during this process
+
+Assignment 5: User vs Group
+    Problem Statement:
+        A trainee is confused between User accounts and Groups.
+
+        Explain:
+            Difference between user and group
+            Real-life example where group usage is helpful
+
+Assignment 6: Desktop Restriction Policy
+
+    Problem Statement:
+        HR users should:
+        Not access Control Panel
+        Not change system settings
+
+        Explain:
+            How Group Policy helps
+            Where this policy should be applied
+
+

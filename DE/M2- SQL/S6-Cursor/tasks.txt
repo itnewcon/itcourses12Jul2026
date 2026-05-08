@@ -1,0 +1,176 @@
+Example 1: Print Student Names
+    DECLARE @name VARCHAR(50);
+
+    DECLARE student_cursor CURSOR FOR
+    SELECT name FROM students;
+
+    OPEN student_cursor;
+
+    FETCH NEXT FROM student_cursor INTO @name;
+
+    WHILE @@FETCH_STATUS = 0
+    BEGIN
+        PRINT @name;
+
+        FETCH NEXT FROM student_cursor INTO @name;
+    END;
+
+    CLOSE student_cursor;
+    DEALLOCATE student_cursor;
+
+
+Example 2: Print Name + Message
+    DECLARE @name VARCHAR(50);
+
+    DECLARE student_cursor CURSOR FOR
+    SELECT name FROM students;
+
+    OPEN student_cursor;
+
+    FETCH NEXT FROM student_cursor INTO @name;
+
+    WHILE @@FETCH_STATUS = 0
+    BEGIN
+        PRINT 'Student Name: ' + @name;
+
+        FETCH NEXT FROM student_cursor INTO @name;
+    END;
+
+    CLOSE student_cursor;
+    DEALLOCATE student_cursor;
+
+    Output:
+        Student Name: Rahul
+        Student Name: Amit
+
+Example 3: Cursor with Multiple Columns
+    Table:
+
+    students(id, name, marks)
+    DECLARE @name VARCHAR(50);
+    DECLARE @marks INT;
+
+    DECLARE student_cursor CURSOR FOR
+    SELECT name, marks FROM students;
+
+    OPEN student_cursor;
+
+    FETCH NEXT FROM student_cursor INTO @name, @marks;
+
+    WHILE @@FETCH_STATUS = 0
+    BEGIN
+        PRINT @name + ' scored ' + CAST(@marks AS VARCHAR);
+
+        FETCH NEXT FROM student_cursor INTO @name, @marks;
+    END;
+
+    CLOSE student_cursor;
+    DEALLOCATE student_cursor;
+
+    Output:
+        Rahul scored 85
+        Amit scored 90
+
+Example 4: Update Data Using Cursor
+
+    Increase marks by 5 for each student
+
+        DECLARE @id INT;
+        DECLARE @marks INT;
+
+        DECLARE student_cursor CURSOR FOR
+        SELECT id, marks FROM students;
+
+        OPEN student_cursor;
+
+        FETCH NEXT FROM student_cursor INTO @id, @marks;
+
+        WHILE @@FETCH_STATUS = 0
+        BEGIN
+            UPDATE students
+            SET marks = @marks + 5
+            WHERE id = @id;
+
+            FETCH NEXT FROM student_cursor INTO @id, @marks;
+        END;
+
+        CLOSE student_cursor;
+        DEALLOCATE student_cursor;
+
+    Used when row-by-row update is needed.
+
+
+Example 5: Conditional Logic (Pass/Fail)
+    DECLARE @name VARCHAR(50);
+    DECLARE @marks INT;
+
+    DECLARE student_cursor CURSOR FOR
+    SELECT name, marks FROM students;
+
+    OPEN student_cursor;
+
+    FETCH NEXT FROM student_cursor INTO @name, @marks;
+
+    WHILE @@FETCH_STATUS = 0
+    BEGIN
+        IF @marks >= 40
+            PRINT @name + ' is PASS';
+        ELSE
+            PRINT @name + ' is FAIL';
+
+        FETCH NEXT FROM student_cursor INTO @name, @marks;
+    END;
+
+    CLOSE student_cursor;
+    DEALLOCATE student_cursor;
+
+Example 6: Count Total Students Using Cursor
+    DECLARE @name VARCHAR(50);
+    DECLARE @count INT = 0;
+
+    DECLARE student_cursor CURSOR FOR
+    SELECT name FROM students;
+
+    OPEN student_cursor;
+
+    FETCH NEXT FROM student_cursor INTO @name;
+
+    WHILE @@FETCH_STATUS = 0
+    BEGIN
+        SET @count = @count + 1;
+
+        FETCH NEXT FROM student_cursor INTO @name;
+    END;
+
+    CLOSE student_cursor;
+    DEALLOCATE student_cursor;
+
+    PRINT 'Total Students: ' + CAST(@count AS VARCHAR);
+
+Example 7: Delete Records Using Cursor
+    Delete students with marks < 40
+
+    DECLARE @id INT;
+    DECLARE @marks INT;
+
+    DECLARE student_cursor CURSOR FOR
+    SELECT id, marks FROM students;
+
+    OPEN student_cursor;
+
+    FETCH NEXT FROM student_cursor INTO @id, @marks;
+
+    WHILE @@FETCH_STATUS = 0
+    BEGIN
+        IF @marks < 40
+        BEGIN
+            DELETE FROM students WHERE id = @id;
+        END
+
+        FETCH NEXT FROM student_cursor INTO @id, @marks;
+    END;
+
+    CLOSE student_cursor;
+    DEALLOCATE student_cursor;
+
+    

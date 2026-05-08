@@ -1,0 +1,57 @@
+Installed and Created Project suite
+Started creating a new Project
+Chosen the correct project type
+Reached the scripting language selection
+
+
+We have learned:
+    Automation testing fundamentals
+    TestComplete interface
+    Object Spy
+    Project Creation
+
+    Name Mapping ? makes our automation reliable, reusable, and easy to maintain.
+
+Learning Objectives
+    Understand what NM is
+    Know why it is important
+    Create mapped objects
+    Assign friendly aliases
+    Modify existing mappings
+    Use mapped objects in automation
+
+What is Name Mapping ?
+    Name Mapping is a feature that assigns user-friendly names to application objects.
+
+Why Name Mapping Matters
+    Improves readability
+    Simplifies maintenance
+    Reduces failures
+    Encourages reusability
+
+    One update can fix dozens of tests.
+
+What are aliases ?
+    Aliases are meaningful names assigned to mapped objects.
+        NotepadWindow
+        Editor
+        SaveButon
+
+Create Name Mapping
+    Launch TC -> New Project Suite 
+
+    Create New Project  
+
+    Language Chosen : Python
+
+    Project Structure:
+        NotepadAutomation1
+            KeywordTests
+            NameMapping
+            Scripts
+
+    Open Notepad
+        Win+R
+        notepad
+
+    Open Name Mapping       

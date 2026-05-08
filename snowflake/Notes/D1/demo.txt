@@ -1,0 +1,107 @@
+
+Cloud technologies
+Data Engineering
+Data Analytics
+Database Adminstration
+
+What snowflake is
+Why companies are moving to snowflake
+What snowflake admin does real job
+what you will learn in this course
+career opportunities snowflake.
+
+Banking transactions
+e-commerce orders
+customer mobile app usage
+healthcare records
+insurance claims
+
+companies need
+    fast reports
+    business insights
+    predictions
+    dashboards
+
+    Physical servers
+    manual scaling - vertical upgrade hardware
+    high maintenance cost
+    slow performance
+
+    cloud data warehouse
+        no hardware setup
+        pay only for usage
+        easy scaling
+        global access
+
+    Snowflake is cloud native data warehouse
+
+What is Snowflake ? cloud paltform
+    Data Storage
+    Data Processing
+    Data Analytics
+    Data Sharing
+    Data Engineering Workloads
+
+Why Snowflake is famous in industry
+    separation of storage and compute
+    auto scaling
+    high performance
+    built-in security
+    multi cloud support
+
+    AWS
+    Azure
+    GCP
+
+
+    Snowflake Fundamentals
+    Compute
+    Data management
+    Security and Access Control
+    Data Loading and Integration
+    Automation
+    Monitoring and Cost optimization
+
+Snowflake Web UI
+SQL worksheets
+Cloud storage integration
+Monitoring dashboards
+Query profile tools
+Browser and Internet
+
+
+Create Snowflake Environment
+Mange User and Security
+Load Data from Multiple sources
+Monitor Query performance
+Control cost usage
+Automate data pipelines
+Work on real production scenarios
+
+Snowflake Administrator
+Cloud Data Engineer
+Analytics Engineer
+
+
+Junior -> Admin -> Senior -> Architect -> Cloud Data Architect
+
+
+
+
+No cluster maintenance
+No hardware management
+Automatic scaling
+Lower operational overhead
+faster Analytics
+
+snowflake keeps the admin mindset, removes infrastructure headeaches
+
+Cloud Migration Knowledge
+
+SnowPro Core Certification
+
+Salary groth
+
+Career stability
+
+

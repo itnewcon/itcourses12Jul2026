@@ -1,0 +1,56 @@
+
+Step 1: Create Project Folder
+    Open Terminal (Command Prompt / VS Code Terminal):
+        mkdir my-typescript-project
+        cd my-typescript-project
+
+STEP 2: Initialize Node Project
+    Inside VS Code terminal:
+        npm init -y
+    This creates:
+        package.json
+    This file manages project dependencies.
+
+STEP 3: Install TypeScript & Tools
+    Run:
+        npm install typescript ts-node @types/node --save-dev
+
+STEP 4: Create TypeScript Config File
+    Run:
+        npx tsc --init
+    This creates:
+        tsconfig.json
+    No need to modify for beginners.
+
+STEP 5: Create Source Folder (Recommended Structure)
+    Create a folder:
+        src
+    Inside src, create:
+        index.ts
+    Final structure:
+        my-typescript-project
+        ├─ node_modules
+        ├─ src
+        │ └─ index.ts
+        ├─ package.json
+        ├─ tsconfig.json
+
+
+STEP 7: Run the Project
+    You have TWO options.
+    OPTION 1 (Recommended): Run Using ts-node
+        npx ts-node src/index.ts
+        You should see:
+        Hello, Vishal
+        Addition: 15
+
+    OPTION 2: Compile then Run
+        Compile TypeScript → JavaScript
+            npx tsc
+
+        This generates a .js file (usually inside dist or same folder).
+        Then run:
+            node src/index.js
+
+
+

@@ -1,0 +1,154 @@
+Day 1: Introduction to Interview Process & Resume Building
+    Topics Covered
+        Types of interview rounds
+        How companies hire Data Analysts
+        Resume screening process
+        Common rejection reasons
+        ATS-friendly resume tips
+    Hands-On
+        Resume review
+        Profile improvement suggestions
+        LinkedIn optimization checklist
+    Mock Questions
+        Tell me about yourself.
+        Walk me through your resume.
+        Why Data Analytics?
+        
+Day 2: SQL Interview Preparation - Basic Level
+    Topics Covered
+    SELECT, WHERE, ORDER BY
+    GROUP BY, HAVING
+    Aggregate Functions
+    NULL Handling
+    Practice Questions
+    Find top-selling products.
+    Calculate monthly revenue.
+    Identify duplicate records.
+    Interview Focus
+    Writing clean SQL queries
+    Explaining query logic
+Day 3: SQL Interview Preparation - Advanced Level
+Topics Covered
+Joins (Inner, Left, Right, Full)
+Subqueries
+CTEs
+Window Functions
+Practice Questions
+Second highest salary
+Running total
+Rank employees department-wise
+Mock Interview
+Live SQL coding round
+Day 4: Excel Interview Mastery
+Topics Covered
+VLOOKUP/XLOOKUP
+INDEX MATCH
+Pivot Tables
+Conditional Formatting
+Dashboards
+Hands-On
+Sales dashboard creation
+Data cleaning exercise
+Interview Questions
+Difference between VLOOKUP and INDEX MATCH
+How to remove duplicates?
+Day 5: Python for Data Analytics Interviews
+Topics Covered
+Lists, Dictionaries, Tuples
+Functions
+Pandas Basics
+NumPy Overview
+Coding Practice
+Filter data
+Handle missing values
+Group and aggregate
+Interview Questions
+Difference between list and tuple
+Why use Pandas?
+Day 6: Statistics for Data Analysts
+Topics Covered
+Mean, Median, Mode
+Variance, Standard Deviation
+Correlation vs Covariance
+Probability Basics
+Business Applications
+Customer behavior analysis
+Sales forecasting concepts
+Interview Questions
+When would you use median over mean?
+Day 7: Power BI / Tableau Interview Preparation
+Topics Covered
+Dashboard Design Principles
+DAX Basics
+Calculated Columns vs Measures
+Data Modeling
+Hands-On
+KPI dashboard discussion
+Interview Questions
+Star Schema vs Snowflake Schema
+What is DAX?
+Day 8: Case Study Round - Data Analytics
+Topics Covered
+Business Problem Solving
+KPI Identification
+Root Cause Analysis
+Practice Cases
+E-commerce sales drop
+Customer churn increase
+Marketing campaign analysis
+Day 9: Project Explanation Mastery
+Topics Covered
+How to explain projects professionally
+STAR methodology
+Handling follow-up questions
+Structure
+Problem Statement
+Dataset
+Approach
+Insights
+Business Impact
+Day 10: Data Science Fundamentals for Interviews
+Topics Covered
+Machine Learning Basics
+Supervised vs Unsupervised Learning
+Regression vs Classification
+Model Evaluation Metrics
+Interview Questions
+What is overfitting?
+Explain bias-variance tradeoff.
+Day 11: Machine Learning Practical Interview Questions
+Topics Covered
+Linear Regression
+Logistic Regression
+Decision Trees
+Random Forest
+Scenario Questions
+Which algorithm would you choose and why?
+Day 12: Behavioral & HR Interview Preparation
+Topics Covered
+STAR Framework
+Leadership Questions
+Conflict Resolution
+Salary Negotiation
+Practice Questions
+Tell me about a challenge you faced.
+Why should we hire you?
+Day 13: Mock Technical Interview
+Activities
+SQL Coding Round
+Python Coding Round
+Statistics Questions
+Dashboard Questions
+Feedback
+Strengths
+Areas for improvement
+Day 14: Final HR + Technical Mock Interview
+Activities
+Complete interview simulation
+Resume-based questions
+Project discussion
+HR round
+Final Deliverables
+Personalized feedback
+Improvement roadmap
+Placement strategy

@@ -1,0 +1,428 @@
+DevOps with Cloud (AWS) – Day-Wise Syllabus with Hands-On
+
+Duration: 60 Days
+Daily Duration: 1.5 – 2 Hours
+Level: Beginner → Advanced
+Outcome: Industry-ready DevOps Engineer
+
+> PHASE 1: FOUNDATION (Days 1–10)
+Day 1 – DevOps Introduction
+    Theory
+        What is DevOps?
+        Problems in Traditional SDLC
+        Agile vs DevOps
+        DevOps Lifecycle
+        DevOps Engineer Role
+    Hands-On
+        DevOps lifecycle mapping activity
+        Toolchain overview demo
+
+Day 2 – Linux Basics
+    Theory
+        Linux OS overview
+        Linux file system
+        Shell & Terminal
+    Hands-On
+        pwd, ls, cd, mkdir, rmdir, touch
+
+Day 3 – Linux File Operations
+    Theory
+        Files & directories
+        Text processing basics
+
+    Hands-On
+        cp, mv, rm, cat, less, head, tail
+
+Day 4 – Linux Permissions & Users
+    Theory
+        Users & groups
+        File permissions
+
+    Hands-On
+        chmod, chown, useradd, groupadd
+
+Day 5 – Linux Process & Services
+    Theory
+        Processes
+        Background & foreground jobs
+
+    Hands-On
+        ps, top, kill, systemctl
+
+Day 6 – Shell Scripting
+    Theory
+        Shell script structure
+        Variables & conditions
+
+    Hands-On
+        Backup script
+        Disk usage monitoring script
+
+Day 7 – Networking Basics
+    Theory
+        IP, DNS, Ports
+        TCP/IP
+        HTTP vs HTTPS
+
+    Hands-On
+        ping, curl, netstat, traceroute
+
+Day 8 – Cloud Computing Fundamentals
+    Theory
+        What is Cloud?
+        IaaS, PaaS, SaaS
+        AWS Overview
+
+    Hands-On
+        Create AWS Free Tier account
+        AWS Console tour
+
+Day 9 – AWS IAM
+    Theory
+        IAM Users, Groups, Roles
+        Security best practices
+
+    Hands-On
+        Create IAM user
+        Configure AWS CLI
+
+Day 10 – AWS EC2 Basics
+    Theory
+        EC2 concepts
+        AMI, instance types
+
+    Hands-On
+        Launch EC2
+        Connect using SSH
+
+> PHASE 2: AWS CORE SERVICES (Days 11–20)
+Day 11 – EC2 Deep Dive
+
+    Hands-On
+        Install Apache/Nginx
+        Host a static website
+        Security Group configuration
+
+Day 12 – AWS Storage
+    Theory
+        EBS vs S3
+    Hands-On
+        Attach EBS to EC2
+        Create S3 bucket & upload files
+
+Day 13 – AWS VPC
+
+Theory
+
+VPC, Subnets, IGW, Route Tables
+
+Hands-On
+
+Create custom VPC
+
+Public subnet EC2 deployment
+
+Day 14 – Load Balancer & Auto Scaling
+
+Hands-On
+
+Create ALB
+
+Auto Scaling Group
+
+Test traffic distribution
+
+Day 15 – AWS RDS
+
+Theory
+
+Relational databases on AWS
+
+Hands-On
+
+Create MySQL RDS
+
+Connect EC2 → RDS
+
+Day 16 – AWS S3 Static Website
+
+Hands-On
+
+Host static website on S3
+
+Public access & permissions
+
+Day 17 – CloudWatch
+
+Hands-On
+
+Enable EC2 monitoring
+
+Create alarms
+
+Day 18 – AWS Security
+
+Hands-On
+
+Security Groups vs NACL
+
+IAM roles for EC2
+
+Day 19 – AWS CLI & Automation
+
+Hands-On
+
+Launch EC2 using CLI
+
+S3 operations via CLI
+
+Day 20 – AWS Mini Project
+
+Project
+
+EC2 + S3 + Load Balancer setup
+
+> PHASE 3: VERSION CONTROL & CI/CD (Days 21–30)
+Day 21 – Git Basics
+
+Hands-On
+
+git init, add, commit, status
+Day 22 – GitHub
+
+Hands-On
+
+Create repo
+
+Push code
+
+Branching
+
+Day 23 – Git Advanced
+
+Hands-On
+
+Merge conflicts
+
+Pull requests
+
+Day 24 – Maven
+
+Hands-On
+
+Build Java app
+
+Generate WAR/JAR
+
+Day 25 – CI/CD Concepts
+
+Hands-On
+
+CI/CD flow diagram
+
+Jenkins intro
+
+Day 26 – Jenkins Installation
+
+Hands-On
+
+Install Jenkins on EC2
+
+Setup plugins
+
+Day 27 – Jenkins Jobs
+
+Hands-On
+
+Freestyle job
+
+Git + Maven build
+
+Day 28 – Jenkins Pipeline
+
+Hands-On
+
+Jenkinsfile
+
+Declarative pipeline
+
+Day 29 – Webhooks
+
+Hands-On
+
+GitHub → Jenkins auto trigger
+
+Day 30 – CI/CD Project
+
+Project
+
+Complete CI/CD pipeline
+
+> PHASE 4: CONTAINERS & ORCHESTRATION (Days 31–45)
+Day 31 – Docker Basics
+
+Hands-On
+
+Docker install
+
+Run containers
+
+Day 32 – Docker Images
+
+Hands-On
+
+Dockerfile
+
+Build custom image
+
+Day 33 – Docker Hub
+
+Hands-On
+
+Push & pull images
+
+Day 34 – Docker Compose
+
+Hands-On
+
+Multi-container app
+
+Day 35 – Kubernetes Intro
+
+Hands-On
+
+Minikube setup
+
+kubectl commands
+
+Day 36 – Pods & Deployments
+
+Hands-On
+
+Create deployment
+
+Scale pods
+
+Day 37 – Services
+
+Hands-On
+
+NodePort
+
+LoadBalancer
+
+Day 38 – ConfigMaps & Secrets
+
+Hands-On
+
+App configuration
+
+Day 39 – Auto Scaling
+
+Hands-On
+
+HPA setup
+
+Day 40 – Rolling Updates
+
+Hands-On
+
+Rollout & rollback
+
+Day 41–45 – Kubernetes Project
+
+Project
+
+Full microservice deployment
+
+Auto scaling + monitoring
+
+> PHASE 5: AUTOMATION, MONITORING & SECURITY (Days 46–60)
+Day 46 – Terraform Basics
+
+Hands-On
+
+Create EC2 using Terraform
+
+Day 47 – Terraform Advanced
+
+Hands-On
+
+VPC using Terraform
+
+State management
+
+Day 48 – Ansible Basics
+
+Hands-On
+
+Inventory & playbooks
+
+Day 49 – Ansible Roles
+
+Hands-On
+
+App deployment automation
+
+Day 50 – Monitoring Basics
+
+Hands-On
+
+Prometheus setup
+
+Day 51 – Grafana
+
+Hands-On
+
+Dashboard creation
+
+Day 52 – Log Management
+
+Hands-On
+
+Application logs monitoring
+
+Day 53 – DevSecOps
+
+Hands-On
+
+SonarQube
+
+Trivy scan
+
+Day 54–58 – Final DevOps Project
+
+Project
+
+Git → Jenkins → Docker → Kubernetes → AWS
+
+Infrastructure via Terraform
+
+Config via Ansible
+
+Day 59 – Interview Preparation
+
+Hands-On
+
+Real interview questions
+
+Production scenarios
+
+Day 60 – Resume & Career Guidance
+
+Hands-On
+
+DevOps resume
+
+Mock interview
+
+Career roadmap
+
+END RESULT
+
+After this course, learners can:
+✔ Build CI/CD pipelines
+✔ Deploy apps on AWS
+✔ Use Docker & Kubernetes confidently
+✔ Automate infra with Terraform & Ansible
+✔ Crack DevOps interviews

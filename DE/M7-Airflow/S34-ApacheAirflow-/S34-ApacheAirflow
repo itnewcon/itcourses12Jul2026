@@ -1,0 +1,188 @@
+Apache Airflow
+    Airflow is the industry standard for scheduling, monitoring, and managing data pipelines.
+
+Learning Objectives
+    Understand Airflow architecture
+    create your first DAG
+    use common operators
+    work with sensors
+    execute workflows end-to-end
+
+Airflow ?
+    it is an open-source platform used to author, schedule, and monitor workflows as code.
+
+    Instead of manually running scripts, airflow automates everything
+
+    Task 1 ->  Task 2  -> Task 3    
+
+Why Airflow ?
+    Python-based
+    Scalable
+    Extensible
+    Excellent UI
+    Strong Community adoption
+    Perfect for ETL and Data Engineering
+
+Airflow Architecture    
+    Airflow consists of several core components.
+
+        Web Server
+
+        Schedular
+
+        Executor
+
+        Workers
+
+        Metadata DB
+
+
+    Web Server:
+        Provides graphical interface
+        Monitor DAGs
+        Trigger workflows
+        View logs
+
+    Scheduler
+        Detects new DAGs
+        Determines task execution timing
+        Queues tasks
+
+    Executor
+        Runs tasks
+        Decides where tasks execute
+    
+        Types include:
+            SequentialExecutor
+            LocalExecutor
+            CeleryExecutor
+            KubernetesExecutor
+
+    Workers
+        Execute Individual tasks
+        Used in distributed setups
+
+    Metadata Database
+        Stores:
+            DAG definitions
+            Task states
+            Execution history
+            User information
+
+        Supported databases include PostgreSQL and MySQL
+
+    Airflow Workflow Lifecycle
+        DAG File
+            Scheduler Parses
+                    Task Queued
+                        Executor Assigns
+                            Worker Executes
+                                Metadata Updated
+    
+    What is DAG ?
+        DAG defines your workflow
+        A -> B -> C -> D
+        
+        D - Directed
+        Acyclic
+        Graph
+
+        Each node is a task.
+
+    Creating First DAG
+        from airflow import DAG
+        from airflow.opertors.python import PythonOperator
+        from datetime import datatime
+
+        def greet():
+            print("Hello from Apache Airflow")
+
+        with DAG(
+            dag_id = 'first_dag',
+            start_date=datetime(2026,1,1),
+            schedule='@daily',
+            catcup=False
+        ) as dag:
+
+            task1 = PythonOperator(
+                task_id="greeting_task",
+                python_callable=greet
+            )
+
+
+    pip install apache-airflow
+    airflow standalone
+
+    http://localhost:8080
+
+
+    Operators define tasks
+
+    PythonOperator - execute Python code
+            from airflow.operators.python import PythonOperator
+
+            def process_data():
+                print("Processing data...")
+
+            task = PythonOperator(
+                task_id='process_task',
+                python_callable=process_data
+            )
+
+
+    BashOperator   - run shell commands
+        from airflow.operators.bash import BashOperator
+
+        task = BashOperator(
+            task_id='list_files',
+            bash_command='ls -la'
+        )
+
+
+
+
+    EmailOperator  - send emails
+    SQLExecuteQueryOperators - Execute SQL
+
+
+
+    Task Dependencies
+        task1 >> task2 >> task3
+
+    Parallel Execution
+        task1 >> [ task2 , task3]
+
+
+    from airflow import DAG
+    from airflow.operators.bash import BashOperator
+    from airflow.sensors.filesystem import FileSensor
+    from datetime import datetime
+
+    with DAG(
+        dag_id='etl_pipeline',
+        start_date=datetime(2025, 1, 1),
+        schedule='@daily',
+        catchup=False
+    ) as dag:
+
+        wait_file = FileSensor(
+            task_id='wait_for_file',
+            filepath='/tmp/data.csv'
+        )
+
+        extract = BashOperator(
+            task_id='extract_data',
+            bash_command='python extract.py'
+        )
+
+        transform = BashOperator(
+            task_id='transform_data',
+            bash_command='python transform.py'
+        )
+
+        load = BashOperator(
+            task_id='load_data',
+            bash_command='python load.py'
+        )
+
+        wait_file >> extract >> transform >> load

@@ -1,0 +1,381 @@
+Java generics: Autoboxing, Templates, and Type Erasure
+    What is Autoboxing?
+
+    Autoboxing is the automatic conversion of a primitive type into its corresponding wrapper class.
+
+    Primitive	Wrapper
+    int	        Integer
+    double	    Double
+    char	    Character
+    boolean	    Boolean
+
+    Why is it Needed?
+
+        Generics work only with objects, not primitive types.
+
+        List<int> numbers = new ArrayList<>(); // invalid
+
+        List<Integer> numbers = new ArrayList<>(); // correct
+
+        import java.util.*;
+
+        public class AutoBoxingDemo {
+            public static void main(String[] args) {
+                List<Integer> numbers = new ArrayList<>();
+
+                numbers.add(10);   // int → Integer
+                numbers.add(20);
+                numbers.add(30);
+
+                System.out.println(numbers);
+            }
+        }
+
+
+    Unboxing
+
+        Java automatically converts wrapper objects back to primitives.
+        Integer num = 100;
+        int value = num;   // Unboxing
+
+        System.out.println(value);
+
+Templates
+        Java's version of templates is called Generics.
+
+        A generic class can work with any data type.  
+        
+        Generic Class Syntax
+            class Box<T> {
+                private T value;
+
+                public void set(T value) {
+                    this.value = value;
+                }
+
+                public T get() {
+                    return value;
+                }
+            }
+
+        public class Main {
+            public static void main(String[] args) {
+                Box<String> box = new Box<>();
+
+                box.set("Hello Java");
+                System.out.println(box.get());
+            }
+        }    
+
+        Box<Integer> intBox = new Box<>();
+        intBox.set(500);
+
+        Box<Double> doubleBox = new Box<>();
+        doubleBox.set(99.99);
+
+        System.out.println(intBox.get());
+        System.out.println(doubleBox.get());
+
+
+Using Templates:
+    Generic classes can be reused for multiple data types
+
+        public class Main {
+            public static void main(String[] args) {
+                Box<String> name = new Box<>();
+                name.set("Yuvan");
+
+                Box<Integer> age = new Box<>();
+                age.set(25);
+
+                System.out.println(name.get());
+                System.out.println(age.get());
+            }
+        }
+
+
+            Benefits
+            Reusability
+            Type safety
+            No explicit casting
+            Cleaner code
+
+    Generic Method
+        public static <T> void printData(T data) {
+            System.out.println(data);
+        }   
+            
+        public class GenericMethodDemo {
+            public static <T> void display(T value) {
+                System.out.println(value);
+            }
+
+            public static void main(String[] args) {
+                display("Java");
+                display(100);
+                display(99.99);
+            }
+        }
+
+
+    Type Erasure
+        What is Type Erasure
+            Java removes generic type information during compilation.
+
+            At runtime, generic types are replaced with Object.
+        
+            List<String> list = new ArrayList<>();
+            
+            After compilation, it becomes roughly:
+            List list = new ArrayList();
+
+
+            import java.util.*;
+
+            public class TypeErasureDemo {
+                public static void main(String[] args) {
+                    List<String> list1 = new ArrayList<>();
+                    List<Integer> list2 = new ArrayList<>();
+
+                    System.out.println(list1.getClass() == list2.getClass());
+                }
+            }
+
+            true // Both are simply ArrayList at runtime.
+
+
+
+
+        Example:    
+            class Container<T> {
+                private T data;
+
+                public Container(T data) {
+                    this.data = data;
+                }
+
+                public T getData() {
+                    return data;
+                }
+            }
+
+            public class Main {
+                public static void main(String[] args) {
+                    Container<Integer> c1 = new Container<>(100);
+                    Container<String> c2 = new Container<>("Java");
+
+                    System.out.println(c1.getData());
+                    System.out.println(c2.getData());
+
+                    // Autoboxing
+                    Integer x = 50;
+                    int y = x;
+
+                    System.out.println(y);
+                }
+            }
+
+
+            
+Collection Interface
+    The Collection interface is the root interface of the Java Collections Framework.
+        It represents a group of objects.
+            Collection
+            ├── List
+            ├── Set
+            └── Queue     
+            
+    Common Methods
+    Method	    Description
+    add()	    Adds an element
+    remove()	Removes an element
+    size()	    Returns number of elements
+    contains()	Checks existence
+    clear()	    Removes all elements
+    isEmpty()	Checks if empty  
+    
+
+Collection Interface
+    import java.util.*;
+
+    public class CollectionDemo {
+        public static void main(String[] args) {
+            Collection<String> fruits = new ArrayList<>();
+
+            fruits.add("Apple");
+            fruits.add("Banana");
+            fruits.add("Mango");
+
+            System.out.println("Collection: " + fruits);
+            System.out.println("Size: " + fruits.size());
+            System.out.println("Contains Apple? " + fruits.contains("Apple"));
+
+            fruits.remove("Banana");
+
+            System.out.println("After Remove: " + fruits);
+        }
+    }    
+
+
+Wildcards
+        Wildcards allow flexibility when working with Generics
+
+        The wildcard symbol is:
+            ?
+
+        any type
+
+        List<?> list;
+
+        This can reference any type of List
+
+
+        Unbounded Wildcard
+            import java.util.*;
+
+            public class WildcardDemo {
+                public static void printList(List<?> list) {
+                    for (Object obj : list) {
+                        System.out.println(obj);
+                    }
+                }
+
+                public static void main(String[] args) {
+                    List<Integer> nums = Arrays.asList(10, 20, 30);
+                    List<String> names = Arrays.asList("Java", "Python");
+
+                    printList(nums);
+                    printList(names);
+                }
+            }
+
+
+
+java.util.List ADT
+    List is an Abstract Data Type.
+    It defines behavior but not implementation.
+
+    Features:
+        Ordered
+        Allows duplicates
+        Index-based access            
+
+        Common Implementations
+            ArrayList
+            LinkedList
+            Vector
+
+        import java.util.*;
+
+        public class ListDemo {
+            public static void main(String[] args) {
+                List<String> languages = new ArrayList<>();
+
+                languages.add("Java");
+                languages.add("Python");
+                languages.add("Java");
+
+                System.out.println(languages);
+                System.out.println("Element at index 1: " + languages.get(1));
+            }
+        }
+
+
+List ADT as Java Interface
+    List<String> list = new ArrayList<>();            
+        Why?
+            Flexibility
+            Loose coupling
+            Easy implementation swapping
+
+
+
+Switching Implementations
+    List<String> list = new ArrayList<>();
+
+    Later, you can easily change to:
+
+    list = new LinkedList<>();
+        No code changes elsewhere.
+
+        import java.util.*;
+
+        public class InterfaceDemo {
+            public static void main(String[] args) {
+                List<String> list = new ArrayList<>();
+                list.add("A");
+                list.add("B");
+
+                System.out.println(list);
+
+                list = new LinkedList<>();
+                list.add("X");
+                list.add("Y");
+
+                System.out.println(list);
+            }
+        }
+
+
+Iterators
+    An Iterator is used to traverse collections safely.
+        Why Iterator?
+            Works with all collections
+            Safe removal during iteration
+            Uniform access
+
+        import java.util.*;
+
+        public class IteratorDemo {
+            public static void main(String[] args) {
+                List<String> list = new ArrayList<>();
+
+                list.add("Java");
+                list.add("Python");
+                list.add("C++");
+
+                Iterator<String> itr1 = list.iterator();
+
+                while (itr1.hasNext()) {
+                    System.out.println(itr1.next());
+                }
+
+                
+                Iterator<String> itr2 = list.iterator();
+
+                while (itr2.hasNext()) {
+                    if (itr2.next().equals("Python")) {
+                        it2r.remove();
+                    }
+                }
+
+            }
+        }
+
+
+        Hands-On: Iterator Remove
+            import java.util.*;
+
+            public class IteratorRemoveDemo {
+                public static void main(String[] args) {
+                    List<String> list = new ArrayList<>(
+                        Arrays.asList("Java", "Python", "C++")
+                    );
+
+                    Iterator<String> itr = list.iterator();
+
+                    while (itr.hasNext()) {
+                        String lang = itr.next();
+
+                        if (lang.equals("Python")) {
+                            itr.remove();
+                        }
+                    }
+
+                    System.out.println(list);
+                }
+            }
+
+
+
+

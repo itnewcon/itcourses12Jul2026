@@ -1,0 +1,91 @@
+Normalization and scaling
+
+Learning Objectives:
+    Understand why scaling is required
+    Apply different scaling techniques
+    Choose the correct scaler for a model
+    Implement scaling using scikit-learn
+
+Why Scaling is Important
+    Different features may have different ranges
+
+    age - 20 to 100
+    salary - 30000 to 5,00,000
+
+    Salary dominates calculations.
+    Many algorithms depend on distance calculations.
+
+    model becomes biased toward salary larger values
+
+
+Types of Scaling Methods
+    Min-Max Scaling 
+    Standardization
+
+
+    Transform data into a range 0 to 1
+
+    [10, 20, 30, 40, 50]
+    [        0.5       ]
+
+    for value 30
+        30-10(min) / (50(max)-10(min)) = 0.5
+    for value 10
+
+    Python Example:
+
+    from sklearn.preprocessing import MinMaxScaler
+
+    scaler = MinMaxScaler()
+
+    df["Salary_scaled"] = scaler.fit_transform(df[["Salary"]])
+
+
+    When to Use
+        Best for:
+            Neural Networks
+            Image data
+            Deep Learning
+
+
+
+Standardization (Z-Score Scaling)
+    Transforms data to have:
+
+    Mean = 0
+    Standard Deviation = 1
+
+
+
+    10,20,30
+
+    Mean = 20
+    Value 30
+
+    Z = X(value) - mean / std
+    30 - 20 / std
+
+    from sklearn.preprocessing import StandardScaler
+
+    scaler = StandardScaler()
+    print(df['Salary'].std())
+    df["Salary_scaled"] = scaler.fit_transform(df[["Salary"]])
+
+    When to Use
+
+        Most common for:
+            Logistic Regression
+            SVM
+            LR
+
+Easy Way to Remember
+    Min-Max
+    squeezes data into 0–1
+
+    Standardization
+    shifts data around mean = 0            
+
+
+
+
+    

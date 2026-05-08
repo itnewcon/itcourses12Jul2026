@@ -1,0 +1,114 @@
+Part 1: object
+    Students
+        name string
+        id int
+        age int
+        email string
+        class string
+        grade string
+        gender char
+
+
+    let student = {
+        name: "ABC",
+        age: 15,
+        grade: "10th"
+    }  
+
+    console.log(student.name);  //  "ABC"
+    console.log(student.age);  // 15
+
+    this object stores data as Key-Value pairs.
+
+
+    student.subject = "Math";   // add
+    student.age = 16;           // modify
+    delete student.grade;       // remove key grade
+    console.log(student)
+
+    We can add,update and delete anytime.
+
+
+Nested objects - object within object
+    let person = {
+        name: "Raj",
+        address: {
+            city: "Delhi",
+            pincoe: 400001,
+            country: "India"
+        },
+        email: "raj@gmail.com"
+    }
+
+    console.log(person.name)
+    console.log(person.address.city)
+
+    // only key
+    for( let key in person )
+    {
+        console.log(key);       // name  address  email
+    }
+
+    // only values for keys
+    for( let key in person )
+    {
+        console.log( person[key] );   // "Raj", raj@gmail.com
+    }
+
+
+    // only type
+    for( let key in person )
+    {
+        console.log(typeof person[key]);   // String   Number
+    }
+
+    Example:
+
+    let person = {
+        name: "Raj",
+        address: {
+            city: "Delhi",
+            pincoe: 400001
+        },
+        email: "raj@gmail.com"
+    }
+
+
+
+    for(let key in person )
+    {
+        if(typeof person[key] === 'object')   
+        {
+            for( let iKey in person[key] )
+            {
+                console.log("Key:"+key+" : "+person[key][iKey]);
+            }
+        }else{  
+            console.log("Key:"+key+" : "+person[key]);
+        }
+    }
+
+
+
+
+
+
+    for( let key in person )   // name, address
+    {
+        if(typeof person[key] === 'object')
+        {
+                for( let innerkey in person[key] )  // city, pin
+                {
+                    console.log(person[key][innerkey]);   
+                }
+        }else{
+            console.log(person[key])
+        }
+    }
+
+
+
+
+
+
+

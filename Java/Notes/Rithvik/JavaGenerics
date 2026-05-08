@@ -1,0 +1,264 @@
+Java Collections become truly powerful when combined with Generics
+
+What is an Object-Based Collection?
+    Before generics, collections could store any type of object.
+
+    ArryaList list = new ArryaList();
+
+    list.add("Java");
+    list.add(100);
+    list.add(45.67);
+
+    The collection accepts everything because every class in Java inherits from
+    object
+
+
+Problem with Object-Based Collections
+    Since everything is stored as Object, type safety is lost.
+
+    ArrayList list = new ArrayList();
+    list.add("Java");
+    list.add(100);
+
+    String str = (String) list.get(1);
+
+    The compiler won't stop you. The crash happens at runtime.
+
+Why does this happen ?
+    Internally Java treats elements like this:
+        Object obj = list.get(1);
+        String str = (String) obj;
+
+        Trying to convert an Integer into a String is not going to end well.
+
+
+import java.util.*;
+
+public class ObjectCollectionDemo{
+    public static void main(String[] args)
+    {
+        ArrayList list = new ArrayList();
+
+        list.add("Java");
+        list.add(101);
+        list.add(99.5);
+
+        for( Object obj : list)
+        {
+            System.out.println(obj);
+        }
+    }
+}
+
+    Output:
+    Java
+    101
+    99.5
+
+What Are Generics?
+    Generics allow us to specify the type of data a collection can store.
+
+        ArrayList<String> list = new ArryList<>();
+
+        Now this list accepts only Strings.
+
+    Benefits of Generics
+        Compile-time type checking
+        No explicit casting required
+        Better readability
+        Safer code
+        Fewer runtime errors
+
+
+Hands-On:   Generic Collection
+    import java.util.*;
+
+    public class GenericDemo{
+        public static void main(String args[])
+        {
+                ArrayList<String> languages = new ArrayList<>();
+
+                languages.add("Java");
+                languages.add("Python");
+                languages.add("C++");
+                // languages.add(100);  // compilation error
+
+                for (String lang : languages) {
+                    System.out.println(lang.toUpperCase());
+                }
+        }
+    }
+
+    JAVA
+    PYTHON
+    C++
+
+
+    Object vs Generic Collection
+    Feature	            Object-Based	Generic
+    Type Safety	        No	            Yes
+    Casting Required	Yes	            No
+    Runtime Errors	    Possible	    Rare
+    Readability	        Lower	        Higher
+
+
+
+Hands-On : Generic Map
+    import java.util.*;
+
+    public class StudentDemo {
+        public static void main(String[] args) {
+            Map<Integer, String> students = new HashMap<>();
+
+            students.put(101, "John");
+            students.put(102, "Alice");
+            students.put(103, "Bob");
+
+            for (Map.Entry<Integer, String> entry : students.entrySet()) {
+                System.out.println(entry.getKey() + " - " + entry.getValue());
+            }
+        }
+    }
+
+Summary
+    Object-based collections store elements as Object.
+    They are flexible but unsafe.
+    Generics provide type safety.
+    Modern Java development always uses Generics.    
+
+
+1. What is an Object-Based Collection in Java?
+
+An Object-Based Collection stores elements as Object, allowing different data types in the same collection.
+
+2. What was the major drawback of collections before Generics?
+
+They lacked type safety and required explicit type casting.
+
+3. What is Java Generics?
+
+Generics allow specifying the type of elements a collection can store.
+
+List<String> list = new ArrayList<>();
+4. Why are Generics important?
+
+They provide compile-time type checking and eliminate runtime type errors.
+
+5. What problem does explicit casting create?
+
+It can cause ClassCastException at runtime.
+
+6. What is the Diamond Operator?
+
+The diamond operator (<>) lets Java infer generic types automatically.
+
+List<Integer> nums = new ArrayList<>();
+7. Which Java version introduced Generics?
+
+Java 5.
+
+8. What is the best practice when declaring collections?
+Program to the interface, not the implementation.
+List<String> list = new ArrayList<>();
+
+9. Can primitive data types be used directly with Generics?
+No, wrapper classes must be used.
+List<Integer> numbers = new ArrayList<>();
+
+10. What are the advantages of Generics?
+Type safety
+No casting
+Better readability
+Fewer runtime errors    
+
+
+
+1. Which Java version introduced Generics?
+A) Java 1.4
+B) Java 5
+C) Java 6
+D) Java 8
+
+2. Before Generics, collections stored elements as:
+A) String
+B) Integer
+C) Object
+D) Serializable
+
+3. Which exception commonly occurs in Object-Based Collections?
+A) NullPointerException
+B) ArithmeticException
+C) ClassCastException
+D) IOException
+
+4. Which syntax correctly declares a Generic List?
+A) List list = new ArrayList();
+B) List<String> list = new ArrayList<>();
+C) ArrayList<> list = new ArrayList();
+D) List<> list = new ArrayList<String>();
+
+5. What is the primary benefit of Generics?
+A) Faster execution
+B) Compile-time type safety
+C) Reduced memory usage
+D) Automatic sorting
+
+6. Which operator was introduced in Java 7?
+A) Arrow Operator
+B) Diamond Operator
+C) Scope Resolution Operator
+D) Lambda Operator
+
+7. Which declaration follows best practice?
+A) ArrayList<String> list = new ArrayList<>();
+B) List<String> list = new ArrayList<>();
+C) LinkedList<String> list = new LinkedList<>();
+D) Both A and B
+
+8. Which wrapper class is used for int in Generics?
+A) Int
+B) Integer
+C) Number
+D) Long
+
+9. Which statement is invalid?
+A) List<Integer> nums = new ArrayList<>();
+B) List<int> nums = new ArrayList<>();
+C) Set<String> names = new HashSet<>();
+D) Map<Integer, String> map = new HashMap<>();
+
+10. Generics help eliminate:
+A) Loops
+B) Type casting
+C) Imports
+D) Inheritance
+
+11. Which collection can store mixed data types without Generics?
+A) Generic Collection
+B) Object-Based Collection
+C) Typed Collection
+D) Primitive Collection
+
+12. What does <> represent?
+A) Empty Constructor
+B) Diamond Operator
+C) Generic Block
+D) Lambda Expression
+
+13. Which keyword is used to create an object?
+A) create
+B) init
+C) new
+D) object
+
+14. What is the output type of list.get(0) in List<String>?
+A) Object
+B) String
+C) int
+D) Generic
+
+15. Which is a valid Generic Map declaration?
+A) Map<int, String> map = new HashMap<>();
+B) Map<Integer, String> map = new HashMap<>();
+C) Map<String> map = new HashMap<>();
+D) HashMap<> map = new Map<>();

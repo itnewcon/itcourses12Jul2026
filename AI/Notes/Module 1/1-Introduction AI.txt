@@ -1,0 +1,100 @@
+Part 1 - Introduction
+    Your phone unlocks by seeing your face
+    Your watch tells you your heart rate
+    Google Maps guides you to the fastest route
+    Netflix recommends your favorite movie
+
+    All this happens because...
+        AI is already living with us.
+
+
+    Do you think AI can ever be smarter than humans?
+
+Part 2 - Simple Definition
+    What does Intelligence mean ?
+    Human Intelligence =
+        1. Learning from experience
+        2. Making decisions
+        3. Solving problems
+
+    Artificial Intelligence = Teaching machines to learn, think and make decisions like humans.
+
+    A normal computer is like a robot without brain.
+    AI gives the computer a brain-like ability.
+
+    Calculator just calculates -   AI figures out patterns
+    You tell the system rules  -   System learns rules from data
+
+
+    Teaching a kid: Show many cat photos -> kid learns what a cat look like
+    Same with AI - more data - more learning
+
+Part 3 - Real world AI Examples
+    We use AI every single day - sometimes without realizing.
+
+    1. Google photos - recoginzes your friends and groups their photos
+    2. YouTube/Netflix - recommends content you might like.
+                      leanrs from what you watch
+    3. Face Unlock and Fingerprint unlock - Learns your face, even when hairstyle change.
+    4. ChatGPT - Responds intelligently to questions
+
+    Which apps do YOU use that seem smart?
+
+Part 4 - How AI works ?
+    AI learns through 3 steps,
+        Data -> Learn pattern -> Make Decision
+
+    Example:
+        To recognize cats:
+            1. Give thousands of cat pictures -> Data
+            2. AI learns shapes, colors, ears -> training [ model.fit() ]
+            3. New picture -> "This looks like a cat!" [ 80% cat, 20% dog ] -> Prediction[cat] model.predict()
+    Conclusion: AI learns by itself from experience, not by manual rules.
+
+        AI is like child: show examples -> practice -> improve
+
+Part 5 - AI vs Traditional Programming
+    Traditional programming - recipe
+        Add onion -> Add salt -> result
+        machine just follow steps
+
+        Rules -> Data -> Output
+        Works only in known scenario
+        No learning
+
+    AI is like Chef
+        Taste -> learn -> improve recipe next time
+        Data -> Output -> Learns Rules
+        Adapts and improves
+        Continuous Learning
+
+        If you give rules for identifying cat, what if cat wears sunglasses.
+
+Part 6 - Branches of AI 
+    AI
+        ML (Learning) - learns from data - predicting prices
+        CV (vision) - understand images - self driving cars
+        NLP (Language) - understand text/speech - google assistant
+        Robotics (Movement) - acts physically - warehouse robots moving products
+
+Part 7 - Why AI Matters ?
+    AI supports:
+        1. Healthcare (detect disease early)
+        2. Agriculture (predict crop health)
+        3. Banking (Fraud detection)
+        4. Education (personalized learning)
+
+Part 8 - Summary
+    AI = Machines learning like humans
+    Uses data + experience
+    Everywhere in daily life            
+    Multiple branches solving real-world problems
+
+    Humans created AI. Now AI is helping humans go beyond human limits
+        
+
+
+
+
+
+

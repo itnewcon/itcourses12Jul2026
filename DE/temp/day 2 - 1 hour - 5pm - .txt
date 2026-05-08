@@ -1,0 +1,153 @@
+DAY 2 – Descriptive Statistics 
+(Mean, Median, Mode, Range, Variance, Standard Deviation)
+
+Descriptive Statistics  - the art of summarizing data
+
+    what is the mean? what is the spread? are there outliers?
+
+    working at Swiggy as DE - you have deliver time data for 1 lakh orders:
+        What is the average delivery time yesterday?
+        were there delays ?
+        any unusual spikes ?
+
+        before dashboards, before ML models...
+
+        it gives the first look at the health of your data.
+        
+2. Measures of Central Tendency
+    what is typical in the data.
+    We learn Mean, Median, Mode today.
+
+    A. Mean ? Average
+        add all values
+        divide by how many values.
+
+        you track your daily step count for 7 days.
+        5200, 6300, 7000, 8100, 5600, 9000, 4000
+
+        how active were you this week ?
+
+        Why do companies track average delivery time?
+
+    B. Median (Middle Value)
+        middle value when data is sorted.
+
+        50, 60, 51, 53, 61, 58, 57, 55, 56, 1000
+
+        If 10 deliveries took:
+
+            25, 27, 26, 28, 30, 900, 29, 27, 25, 29
+
+            Mean useless: 
+            So we use median...
+            25, 25, 26, 27, 27,   28, 29, 29, 30, 900
+            27+28 =  /2 = 27.5 median
+
+    C. Mode (Most Frequent Value)
+        Mode = the value that appears most often
+        most common mobile brand purchased in amazon dataset
+        most common payment method in zomato
+
+        mode tells you what is popular.
+         25, 25, 26, 27, 27, 27, 28, 29, 29, 30, 900
+
+
+3. Measures of Spread (Variability)
+    how spread out the data is.
+
+    If two students both have an average score of 70:
+        Student A scores: 70, 70, 70   
+        Student B scores: 40, 90, 80   
+
+        Both have the mean ? 70
+        But their constistency is different.
+
+    A. Range
+        Range = Highest - Lowest Value.
+                300 -   9 = 291
+        sensor values:
+            10, 11, 9, 12, 300
+
+        Range: 300 - 9 = 291
+            Huge!
+            This warns the data engineer:
+                something is wrong with the sensor.  
+
+
+    B. Variance & Standard Deviation
+       mean is there, how spread out your data is around the mean.
+       variance = average of squared distance from the mean
+       SD = square root of variance
+
+       smaller SD => stable, consistent data
+       higher SD = unstable data, more variation             
+
+
+    Bus arrival times:
+
+    Company A (low SD):
+        10, 11, 10, 9, 10  Reliable!
+
+     Company B (high SD):
+        50, 10, 7, 30, 3   Not reliable!
+
+
+
+
+
+Google - Google Colab -> new notebook
+
+
+    import numpy as np  
+    import statistics as stats
+
+    data = [32, 30, 28, 29, 33, 31, 300]   # one outlier
+
+    np.mean(data)
+
+
+
+Plot a histogram
+    import matplotlib.pyplot as plt
+
+    plt.hist(data)
+    plt.title("Delivery Time Distribution")
+    plt.xlabel("Time (min)")
+    plt.ylabel("Frequency")
+    plt.show()
+
+    what do you obverve from this Distribution ?
+
+
+
+4. Why a data engineer cares
+    In production pipelines, this matters because:
+    Aggregations (like mean) can be misleading on unclean data
+    Monitoring dashboards using averages can show false spikes
+    ML features become skewed and degrade model performance
+    SLAs/thresholds may trigger false alerts
+
+    This is why data engineers ensure:
+        outlier detection
+        robust statistics (median, trimmed mean)
+        anomaly filtering
+        validation rules
+
+5. Median (robust to outliers)
+    np.median(data)
+    28, 29, 30, 31, 32,  33,  300
+
+    Result: 31, which reflects the true center of the data.    
+
+    Trimmed mean (ignores extremes)
+
+
+    import numpy as np  
+    import statistics as stats
+
+    data = [33, 32, 30, 28, 29, 33, 31, 34, 27, 300]   # one outlier
+
+    from scipy import stats
+    stats.trim_mean(data, 0.1) 
+
+    print(data)

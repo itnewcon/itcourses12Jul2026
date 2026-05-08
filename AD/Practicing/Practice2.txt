@@ -1,0 +1,54 @@
+Assigments on Active Directory Architecture and Components
+
+    1. Problem Statement:
+        A company has 30 computers where every system has a separate username and password.
+        Explain:
+            What problem users face daily
+            How using a domain will solve this issue
+
+    2. Problem Statement:
+        Your manager asks:
+
+        “Why can’t we continue with workgroup instead of domain?”
+
+        Write any 5 technical reasons to justify using Active Directory domain.
+
+    3. Problem Statement:
+        A new IT trainee asks:
+
+        “What exactly does a Domain Controller do?”
+        Explain the role of a Domain Controller in simple words with a real-life example.        
+
+    4. Problem Statement: AD Database (NTDS.dit)
+        An administrator accidentally deletes the NTDS.dit file.
+
+        Answer:
+            What is NTDS.dit
+            What data is stored in it
+            What will happen if it is lost
+
+    
+    5. Problem Statement: Tree Structure
+            A company has offices in:
+                India
+                USA
+                UK
+
+            Design a domain tree structure suitable for this company and explain why you chose it.
+
+    6. Problem Statement:
+        Users from Domain A are unable to access files in Domain B.
+
+        Explain:
+            What is a trust relationship
+            Why trust is required
+            What happens if trust is broken
+
+    7. Problem Statement:
+        A startup with 20 employees plans to expand globally.
+
+        Answer:
+            Which setup is better initially: single domain or multi-domain?
+            When should the company move to multi-domain?
+            Why?
+

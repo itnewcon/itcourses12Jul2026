@@ -1,0 +1,10 @@
+EmployeeID,Name,Department,Salary,Experience
+101,Amit,IT,40000,2
+102,Neha,HR,,3
+103,Ravi,Finance,50000,5
+104,Sneha,IT,45000,
+105,Arjun,Sales,30000,1
+105,Arjun,Sales,30000,1
+106,Karan,it,38000,2
+107,Priya,HR ,42000,4
+108,,Finance,52000,6

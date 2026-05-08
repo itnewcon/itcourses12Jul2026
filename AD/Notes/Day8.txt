@@ -1,0 +1,90 @@
+Login Scripts & Drive Mapping
+
+We controlled user actions using GPO
+
+Today, we'll automate work using login scripts.
+
+When a user logs in, some tasks happen automatically - like mapping shared folders.
+
+Learning objectives:
+    Understand what login scripts are
+    Create a shared folder
+    Map network drives automatically
+    assign login scripts using Group Policy
+
+PART 1: LOGIN SCRIPTS
+    What is a login scripts ?
+        login script is a small program that runs automatically when a user logs in.
+
+    Map a network drive
+    display a welcome message
+    set printers
+    run commands silently
+
+    Why not ask users to map drives manually ?
+    Human error, time waste, inconsistency
+
+PART 2: DRIVE MAPPING
+    In companies every department has a shared folder:
+        HR documents
+        Finance files
+        Project data
+
+        Drive mapping gives easy access like H: drive
+
+    
+Goal: Map HR Shared folder automatically when HR user logs in
+
+    1. Login to Domain Controller
+    2. Create folder:
+    C:\HR-Share
+    3. Right-click -> Properties
+    4. Go to Sharing tab
+    5. Click Advanced Sharing
+    6. Check:
+            Share this folder
+
+    7. Share name:
+    HRShare
+    8. Click Permissions
+    9. Remove Everyone
+    10. Add : HR_Group
+    11. Give:
+        Read/ Change
+    12. Ok    
+
+Step 2: NTFS Permissions
+    Go to Security tab
+    Add: HR_Group
+    Allow: Modify, Read, Write
+    Apply and Ok
+
+Step 3: Create Login Script
+    \\company.local\SYSVOL\company.local\scripts
+
+    hr_drive_map.bat
+        @echo off
+        net use H: \\YOURDCNAME\HRShare /persistent:yes
+
+Step 4: Assign login script using GPO
+    Open Group Policy Management
+    Edit GPO: HR_Login_script
+
+    Navigate    
+        User Configuration
+            Windows Settings
+            Scripts (Login/Logoff)
+            Logon
+
+    Add Script
+        Add-> Browse -> hr_drive_map.bat
+        Ok -> Apply
+
+    Test on HR Client
+        Login as HR user
+        Run: gpupdate /force
+
+        Open This PC
+        Drive H: appears
+
+

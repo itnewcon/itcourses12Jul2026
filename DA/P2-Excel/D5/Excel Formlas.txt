@@ -1,0 +1,65 @@
+Excel Formulas and Functions
+
+Learning Objectives
+    Understand what formulas and functions are
+    Perform calculations using Excel formulas
+    Use commonly used Excel functions in data analytics
+    Apply formulas to real-life datasets
+    Avoid basic calculation mistakes
+
+We have entered data, formmatted it and sorted it.
+But data analytics really starts when we calculate and analyze data.
+
+    Excel formulas and functions help us:
+        Calculate totals
+        Find averages
+        Identify minimum and maximum values
+        Count records
+        Make decisions from data
+
+    Formula vs Function
+        Formula ? A manual calculation written by us    =B2 + B3
+            we write logic
+
+        Function ? Predefined formula provided by Excel
+            =SUM(B2:B9)
+            excel already knows logic
+        
+        Commonly Used Excel Functions
+            SUM - Total Marks / Expenses
+                =SUM(B2:B9)
+
+            AVERAGE – Average Monthly Expense
+                =Average(B2:B9)
+
+            MAX – Highest Expense
+                =MAX(B2:B9)
+
+            MIN – Lowest Expense
+                =MIN(B2:B9)
+
+            COUNT – Count Numeric Values
+                =COUNT(B2:B9)
+
+            COUNTA – Count Non-Empty Cells
+                =COUNTA(A2:A9)
+
+                text + numbers
+
+                IF – Logical Decision Making
+                    =IF( B2 > 3000, "HIGH","LOW")    
+            
+                B       C
+                1000    LOW
+                5000    =IF( B2 > 3000, "HIGH","LOW")
+                        HIGH
+
+                        This is how analytics tools make decisions
+
+
+            Conditional Counting
+                =COUNTIF(D2:D11, ">=3000")
+
+            Conditional Sum
+                =SUMIF(C2:C11,"Cash",D2:D11)
+                

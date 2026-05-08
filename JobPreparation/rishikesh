@@ -1,0 +1,129 @@
+Round 1: Introduction
+    My name is ____ 
+    I am FSD with experience React, Next.js, TS, Node.js and MongoDB
+
+    I completed a 6 month internship at Foss workshop
+    I worked on frontend and backend development, API integration, and performance optimization.
+
+    I have completed 1 year FSD program from ____
+    where i built multiple real-world projects using React, Vite, and Tailwind CSS
+
+    i am currently looking entry-level opportunity where i can grow my skills and 
+    contribute to the team
+
+
+Round 2: React
+    What is React and Why is it used ?
+        React is a JS library to build UI, especially SPA
+        it is a component based and uses a virtual DOM to improve performance and maintainability
+
+    What is difference between state and props ?
+        props are used to pass data from parent to child components and can not be modified
+
+        State is used to manage data within a component and can change over time using hooks like useState
+
+    What are hooks? name some commonly used hooks.
+        Hooks are functions that allow functional components to use state and 
+        lifecycle features
+
+        Common hooks include useState, useEffect, useContext and useRef
+
+    Explain useEffect with an Example
+        useEffect is used to perform side effects like API calls or updating the DOM
+        I use useEffect to fetch data from an API when the component loads
+
+    How did you handle forms in your projects ?
+        I handled forms using controlled components, managed input state using useState, and implemented form validation to ensure correct user input.
+
+    how can you handle form in more precise way through controlled components like username, name, email and passwword?
+    I handle forms using controlled components by storing each input value in React state.
+
+        for fields like username, name, email, and password, i use the useState hook and bind control over the form data
+
+        this approach helps with realtime validation, form submission handling and better control over user input.
+
+            const [formData, setFormData] = useState({
+            username: '',
+            name: '',
+            email: '',
+            password: ''
+            });
+
+            const handleChange = (e) => {
+            const { name, value } = e.target;
+            setFormData({ ...formData, [name]: value });
+            };
+
+            <input
+            type="text"
+            name="username"
+            value={formData.username}
+            onChange={handleChange}
+            />
+
+    what is lazy loading and reconcillation in react
+        Lazy loading is a technique used to load components only when they are needed instead of loading everything at once.
+
+        In React, we use React.lazy() and Suspense to dynamically import components, which improves performance and reduces initial load time.
+
+        Reconcillation is the process by which React updates the DOM efficiently. it will only update only the changed parts in the real DOM
+        compare old vs new virtual DOM
+
+
+
+    Virtual DOm is lightweight copy of the real DOM that react keeps in memory
+
+    when the state or props change, React create a new Virtual DOM, compares it with the preivous one using algorithm and updates only changed part in the real DOM
+
+    function Counter() {
+  const [count, setCount] = React.useState(0);
+
+    return (
+        <div>
+        <h1>{count}</h1>
+        <button onClick={() => setCount(count + 1)}>Increment</button>
+        </div>
+    );
+    }
+    When the button is clicked, only the <h1> value changes. React updates only that part of the DOM.
+
+    What is lifecycle in react ?
+        special methods in React that allow us to control what happens at different stages of a components life, such as when it is created, updated or removed from the DOM
+
+        In modern react, lifecycle behavior is mostly handled using hooks useEffect hook
+    
+
+    Stages ?
+        
+        it refers to different stages a component goes through from creation to removal from the UI
+
+        React components mainly have 3 lifecycle stages: Mounting, Updating and Unmounting
+
+        Mounting ?
+            Component is created
+                this stage happens when component is created and added to the DOM for the first time
+
+                we usually perform tasks like API calls or initial setup during this stage
+
+            Updating (Component is Changed)
+                this stage occurs when a component updates due to change in state or props
+                Rect re-renders the component to reflect the updated data
+
+            Unmounting
+                Component is removed from the DOM    
+
+MongoDB
+    What is MongoDB ?
+        it is a NoSQL database that stores data in JSON like documents and is flexible and scalable
+
+    Difference between SQL and MongoDB ?
+        SQL database use tables and fixed schemas
+        MongoDB uses collections and flexible document-based schemas
+
+Tell me about your software billing system project
+    built using React and Tailwind CSS
+    included form validation, billing logic and user-friendly UI for managing billing information      
+
+    Managing form validation and state was challenging initially, but i solved it through better state management and debugging
+    
+                  

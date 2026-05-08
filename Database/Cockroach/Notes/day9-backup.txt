@@ -1,0 +1,31 @@
+Topic : Backup and Restore
+
+Learning Objectives:
+    Understand why backups are mandatory
+    Full vs Incremental backups
+    Restore data
+    Verify backups
+
+High availability protects from server failure
+Backkup protects from human mistakes
+
+Types of Backups ?
+    1. Full Backup
+        Complete copy of data
+        Slower
+        Bigger size
+    2. Incremental Backup
+        Stores only changes
+        faster
+        smaller
+
+    We take one full backup, then inremental backups daily
+
+mkdir c:\crdb_backup
+open powershell
+    DBeaver
+        Backup Database default
+        To 'nodelocal://1/db_backup_full';    
+
+        nodelocal://1 ? node 1 storage
+        

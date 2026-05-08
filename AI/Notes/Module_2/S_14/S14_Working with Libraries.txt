@@ -1,0 +1,157 @@
+Topic: Working with Libraries (NumPy, Pandas, Matplotlib)
+
+Till now, we have written Python code from scratch.
+
+Do AI engineers write everything from zero?
+The answer is — NO.
+
+They use powerful Python libraries.
+
+And today, we are learning the three most important libraries for AI:
+    NumPy
+    Pandas
+    Matplotlib
+
+Working with Libraries: NumPy, Pandas, Matplotlib
+
+Learning Objectives
+    By the end of this session, you will:
+        Understand what libraries are
+        Learn why AI depends on NumPy, Pandas, Matplotlib
+        Perform basic operations using each library
+        Visualize data like a real AI engineer
+
+
+Part 1 - What is a Python Library?
+    Do we build a house from raw bricks or use ready-made tools?
+
+    We use:
+        Cement
+        Tools
+        Machines
+
+    A library is a collection of ready-made code.
+
+    A Python library is a set of pre-written functions and classes that help us perform tasks easily.
+
+Part 2 - Numpy - Numerical Computing
+    What is NumPy?
+        NumPy is used for numbers, array, and mathematical operations.
+
+        AI works heavily with numbers
+
+    Before you run program make sure you install library numpy:
+        PS C:\code> py -m venv venv
+                    venv\Scripts\activate
+        PS C:\code> py -m pip install numpy
+
+    Creating a NumPy Array
+        import numpy as np
+
+        arr = np.array([10, 20, 30, 40])    
+        print(arr)
+
+        Faster than Python list
+
+    AI Example:
+        Image pixels
+        Weight matrices
+        Model calculations
+
+
+    Why not use lists for everything?
+    NumPy is faster and optimized.
+
+Part 3 - Pandas - Data Handling and Analysis
+    What is Pandas?
+        Pandas is used to store, clean, and analyze data.   
+
+    Creating a DataFrame
+
+        import pandas as pd
+
+        data = {
+            "Name" : ["Amit", "Neha", "Raj"],
+            "Marks": [65, 30, 85]
+        } 
+
+        df = pd.DataFrame(data)
+        print(df)
+
+    AI Example:
+        df["Results"] = df["Marks"] >= 40
+        df.head()
+
+    Accessing Data:
+        print(df["Marks"])
+
+    Data Cleaning Example:
+        df.fillna(0, inplace=True)
+
+Part 4 - Matplotlib – Data Visualization
+    Is it easier to understand numbers or graphs?
+    Graphs are easier
+
+    What is Matplotlib?
+        Matplotlib is used to visualize data using graphs and charts.
+
+    Simple line Graph
+        import matplotlib.pyplot as plt
+
+        x = [1, 2, 3, 4]
+        y = [10, 20, 25, 30]
+
+        plt.plot(x, y)
+        plt.show()
+
+
+    AI EXample:
+        accuracy = [ 60, 70, 80, 90]
+        epochs = [1, 2, 3, 4]
+
+        plt.plot(epochs, accuracy)
+        plt.show()
+
+Part 5 - Why These Libraries are Important for AI
+    Library	    Purpose
+    NumPy	    Fast calculations
+    Pandas	    Data handling
+    Matplotlib	Data visualization
+
+    Together they form the foundation of AI development.
+
+
+Part 6 - AI Use Case
+    Student Performance Analysis
+        import pandas as pd
+        import matplotlib.pyplot as plt
+
+        data = {
+            "Student": ["A", "B", "C"],
+            "Marks": [50, 70, 90]
+        }
+
+        df = pd.DataFrame(data)
+
+        x = df["Student"]
+        y = df["Marks"]
+
+        plt.bar(x,y)
+        plt.show()
+
+        Explain:
+            Pandas stores data
+            Matplotlib visualizes it
+            AI insights become clear
+
+    Where do you think graphs are used in AI?
+        accuracy, loss, trends, comparison
+
+Part 7 - Summary
+    Libraries save time
+    NumPy handles numbers
+    Pandas handles data
+    Matplotlib shows insights visually
+    AI heavily depends on these tools     
+
+    

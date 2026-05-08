@@ -1,0 +1,264 @@
+We will add in DT:
+    Accuracy and Confusion Matrix
+    Flask Web App
+    Real Dataset CSV based
+
+    dtapp
+Part 1 : Accuracy and Confusion Matrix
+    Why do we need this ?
+        After training model, we must answer,
+            How good is my model ?
+            How many prediction are correct or wrong ?
+
+
+    Example:
+        
+        from sklearn.tree import DecisionTreeClassifier
+        from sklearn.preprocessing import LabelEncoder
+        from sklearn.metrics import accuracy_score, confusion_matrix
+
+        import pandas as pd        
+        import seaborn as sns
+        import matplotlib.pyplot as plt
+
+        data = {
+                'Age': ['<=30', '<=30', '31-40', '>40', '>40'],
+                'Income': ['High', 'High', 'Medium', 'Low', 'Low'],
+                'Student': ['No', 'Yes', 'No', 'Yes', 'No'],
+                'Buys_Computer': ['No', 'No', 'Yes', 'Yes', 'No']
+        }
+
+        df = pd.DataFrame(data)
+
+        label_encoders = {}
+        for column in df.columns:
+            le = LabelEncoder()
+            df[column] = le.fit_transform(df[column])
+            label_encoders[column]=le
+
+        X = df[['Age','Income','Student']]
+        y = df['Buys_Computer']
+
+        model = DecisionTreeClassifier()
+        model.fit(X,y)
+
+        y_pred = model.predict(X)
+
+        accuracy = accuracy_score(y,y_pred)
+        print("Accuracy:",accuracy)   // 0.8  : 80% predictions are correct
+
+        cm = confusion_matrix(y,y_pred)
+        print("Confusion Matrix:\n",cm)  // [ [2,1]    2 times predicted NO correctly
+                                         //   [0,2] ]  2 times predicted YES correctly
+
+        sns.heatmap(cm, annot=True, fmt='d', cmap='Blues')
+        plt.xlabel("Predicted")
+        plt.ylabel("Actual")
+        plt.title("Decision Tree - Confusion Matrix")
+        plt.show()
+
+
+
+Part 2 - Flask Web App
+    Take Age, Income, Student from UI
+    Predict Buy/ Not Buy
+    Show result on Web App
+
+
+    project/
+        venv/
+        templates/
+            index.html
+        static/
+        train_model.py
+        app.py
+        model.pkl
+
+
+    Create a project folder dtapp
+    Open Terminal:
+        Create env:
+            python -m venv venv
+        
+        Activate venv:
+            .\venv\Scripts\activate
+        
+        Install all libraries:
+            py -m pip install flask pandas scikit-learn numpy matplotlib seaborn
+
+
+    Example:
+    PS C:\dtapp> python -m venv venv
+    PS C:\dtapp> .\venv\Scripts\activate    
+    (venv) PS C:\dtapp> py -m pip install flask pandas scikit-learn numpy matplotlib seaborn
+
+    Machine Learning
+        train_model.py
+            import pandas as pd
+            import pickle
+            from sklearn.tree import DecisionTreeClassifier
+            from sklearn.preprocessing import LabelEncoder
+            from sklearn.metrics import accuracy_score, confusion_matrix
+            import seaborn as sns
+            import matplotlib.pyplot as plt
+
+            # STEP 1: Load Dataset
+            df = pd.read_csv("computer_sales.csv")
+            print("\nOriginal Dataset:")
+            print(df)
+
+            # STEP 2: Label Encoding (Text → Numbers)
+            label_encoders = {}
+
+            for column in df.columns:
+                le = LabelEncoder()
+                df[column] = le.fit_transform(df[column])
+                label_encoders[column] = le
+
+            print("\nEncoded Dataset:")
+            print(df)
+
+            # STEP 3: Separate Inputs and Output
+            X = df[['Age', 'Income', 'Student']]   # Features
+            y = df['Buys_Computer']                # Target
+
+            print("\nShape of X:", X.shape)  # 2D
+            print("Shape of y:", y.shape)   # 1D
+
+            # STEP 4: Create Decision Tree Model
+            model = DecisionTreeClassifier(criterion="entropy")
+            model.fit(X, y)
+
+            print("\nModel Training Completed")
+
+            # STEP 5: Predictions
+            y_pred = model.predict(X)
+
+            # STEP 6: Accuracy
+            accuracy = accuracy_score(y, y_pred)
+            print("\nAccuracy:", accuracy)
+
+            # STEP 7: Confusion Matrix
+            cm = confusion_matrix(y, y_pred)
+            print("\nConfusion Matrix:\n", cm)
+
+            # STEP 8: Plot Confusion Matrix
+            sns.heatmap(cm, annot=True, fmt='d', cmap='Blues')
+            plt.title("Decision Tree - Confusion Matrix")
+            plt.xlabel("Predicted")
+            plt.ylabel("Actual")
+            plt.savefig("confusion_matrix.png")
+            plt.close()
+
+            print("\nConfusion Matrix saved as confusion_matrix.png")
+
+            # STEP 9: Save Model & Encoders
+            pickle.dump(model, open("model.pkl", "wb"))
+            pickle.dump(label_encoders, open("label_encoders.pkl", "wb"))
+
+            print("\nmodel.pkl and label_encoders.pkl saved successfully!")
+
+        run c:\dtapp> py .\train_model.py
+        model.pkl and label_encoders.pkl saved successfully!
+        will generate model.pkl and label_encoders.pkl
+
+    Flask Webapp - the same project folder dtapp
+
+    app.py
+
+        from flask import Flask, render_template, request
+        import pandas as pd
+        import pickle
+
+        # Initialize Flask app
+        app = Flask(__name__)
+
+        # Load trained model & encoders
+        model = pickle.load(open("model.pkl", "rb"))
+        label_encoders = pickle.load(open("label_encoders.pkl", "rb"))
+
+        @app.route("/", methods=["GET", "POST"])
+        def home():
+            prediction = ""
+
+            if request.method == "POST":
+                # Get form values
+                age = request.form["age"]
+                income = request.form["income"]
+                student = request.form["student"]
+
+                # Create DataFrame
+                input_df = pd.DataFrame([[age, income, student]],
+                                        columns=["Age", "Income", "Student"])
+
+                # Encode input using saved encoders
+                for col in input_df.columns:
+                    le = label_encoders[col]
+                    input_df[col] = le.transform(input_df[col])
+
+                # Prediction
+                result = model.predict(input_df)
+
+                # Decode output
+                final_prediction = label_encoders["Buys_Computer"].inverse_transform(result)
+
+                prediction = final_prediction[0]
+
+            return render_template("index.html", prediction=prediction)
+
+        if __name__ == "__main__":
+            app.run(debug=True)
+
+    templates/index.html
+        <!DOCTYPE html>
+        <html>
+
+        <head>
+            <title>Decision Tree Prediction</title>
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+        </head>
+
+        <body class="container mt-5">
+
+            <h2 class="text-center">Decision Tree – Buy Computer Prediction</h2>
+
+            <form method="post" class="mt-4">
+
+                <label>Age</label>
+                <select name="age" class="form-control" required>
+                    <option value="<=30">
+                        <=30< /option>
+                    <option value="31-40">31-40</option>
+                    <option value=">40">>40</option>
+                </select>
+
+                <label class="mt-3">Income</label>
+                <select name="income" class="form-control" required>
+                    <option value="Low">Low</option>
+                    <option value="Medium">Medium</option>
+                    <option value="High">High</option>
+                </select>
+
+                <label class="mt-3">Student</label>
+                <select name="student" class="form-control" required>
+                    <option value="Yes">Yes</option>
+                    <option value="No">No</option>
+                </select>
+
+                <button class="btn btn-primary mt-4">Predict</button>
+            </form>
+
+            {% if prediction %}
+            <div class="alert alert-success mt-4 text-center">
+                <strong>Prediction:</strong> {{ prediction }}
+            </div>
+            {% endif %}
+
+        </body>
+
+        </html>
+
+    c:\dtapp>  py app.py
+        * Running on http://127.0.0.1:5000
+
+        Visit the link,

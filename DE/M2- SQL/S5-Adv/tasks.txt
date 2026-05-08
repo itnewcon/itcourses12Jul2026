@@ -1,0 +1,91 @@
+Common Tables (Use for all tasks)
+    -- Students table
+    CREATE TABLE students (
+        id INT,
+        name VARCHAR(50),
+        course_id INT
+    );
+
+    -- Courses table
+    CREATE TABLE courses (
+        course_id INT,
+        course_name VARCHAR(50)
+    );
+
+    -- Employees table (for self join)
+    CREATE TABLE employees (
+        emp_id INT,
+        emp_name VARCHAR(50),
+        manager_id INT
+    );
+
+LEFT JOIN Tasks
+
+    LEFT JOIN = “Give all records from LEFT table + matching from RIGHT”
+    Task 1: Show all students with their course names
+        Even if student has no course
+        Expected columns:
+            student name
+            course name
+    Task 2: Find students who are NOT assigned to any course
+        Hint:
+            Look for NULL in right table
+    Task 3: Show total students per course
+        Include courses with 0 students
+
+    Task 4: Show students and mark “No Course” if not assigned
+        Use:
+        ISNULL() (SQL Server) OR IFNULL() (MySQL)
+
+RIGHT JOIN Tasks
+    RIGHT JOIN = “Give all records from RIGHT table + matching from LEFT”
+
+    Task 5: Show all courses with students
+    Even if no student is enrolled
+
+    Task 6: Find courses with NO students
+    Opposite of LEFT JOIN task
+
+    Task 7: Count students in each course
+    Include courses with 0 count
+
+    Task 8: Display course name and student name (if exists)
+    Show NULL if no student
+
+SELF JOIN Tasks
+    SELF JOIN = Join table with itself
+    Task 9: Show employee and their manager name
+        Columns:
+            Employee Name
+            Manager Name
+
+    Task 10: Find employees who have NO manager
+        (Top-level boss)
+
+    Task 11: Show employee-manager pairs
+        Example:
+            Rahul → Amit
+            Priya → Rahul
+    Task 12: Count how many employees each manager has
+    Task 13: Find employees who report to same manager
+
+    Group employees under same manager
+
+Interview Level
+    Task 14: Students + Courses + Count
+        Show:
+            Course name
+            Number of students
+            Include courses with 0 students
+
+    Task 15: Multi-Join
+        Show:
+            Student name
+            Course name
+            Manager of instructor (if you extend schema)
+
+Quick Understanding
+    Join Type	Meaning
+    LEFT JOIN	All from left + match
+    RIGHT JOIN	All from right + match
+    SELF JOIN	Same table join

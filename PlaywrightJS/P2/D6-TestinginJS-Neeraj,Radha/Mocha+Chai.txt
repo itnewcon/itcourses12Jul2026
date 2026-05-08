@@ -1,0 +1,88 @@
+Using Mocha+Chai
+
+project folder open in vscode
+terminal open
+
+Install Mocha and Chai
+    $ npm init -y       ? package.json
+    $ npm install --save-dev mocha chai
+
+    mocha ? test runner
+    chai ? assertion library, node_modules folder
+
+Add Test Script to package.json
+    "scripts":
+    {
+        "test":"mocha"
+    }
+
+
+
+
+    it allows you to run tests using : npm test
+Create your files
+    fizzbuzz.js
+        function fizzBuzz(n){
+            if(n%15 == 0) return "FizzBuzz";
+            if(n%3 == 0) return "Fizz";
+            if(n%5 == 0) return "Buzz";
+
+            return n;
+        }
+
+        module.exports = fizzBuzz;
+
+    test/fizzbuzz.test.js
+        mocha prefers tests in a test folder
+
+        const fizzBuzz = require('../fizzBuzz');
+        const {expect} = require('chai');
+
+        // describe ? test group
+        // it ? individual test
+        // expect ? assertion from chai
+        describe('FizzBuzz Tests', ()=>{
+            
+            it('should return Fizz', ()=>{
+                expect(fizzBuzz(6)).to.equal("Fizz");
+            });
+
+            it('should return FizzBuzz', ()=>{
+                expect(fizzBuzz(15)).to.equal("FizzBuzz");
+            });
+
+
+            it('should return Buzz', ()=>{
+                expect(fizzBuzz(10)).to.equal("Buzz");
+            });
+
+
+            it('should return 7', ()=>{
+                expect(fizzBuzz(7)).to.equal(7);
+            });
+
+
+        });
+
+
+// make sure you create fizzbuzz.js
+// make sure you create file test/fizzbuzz.test.js
+// make sure fizzbuzz.js import correctly ? const fizzBuzz = require('../fizzbuzz');
+
+PS C:\vat\StudentsWorkspace\courses\PlaywrightJS\Day6-TestinginJS\mochaproject> npm test
+
+> mochaproject@1.0.0 test
+> mocha
+
+
+
+  FizzBuzz Tests
+    ✔ should return Fizz
+    ✔ should return Fizz
+    ✔ should return Fizz
+    ✔ should return Fizz
+
+
+  4 passing (15ms)
+
+

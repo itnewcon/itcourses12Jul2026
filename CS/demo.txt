@@ -1,0 +1,353 @@
+
+This the Fastest-growing and most critical fields in technology today.
+
+Every day, organizations around the world face cyber threats - data breaches and 
+Ransomware attacks to phising and Identity theft.
+
+Over the course of this program, you will learn:
+    how to protect systems,
+    secure networks,
+    Identify Vulnerability
+    respond to cyber threats
+
+
+Learning Objectives
+    By the end of this progra, you will be able to:
+        understand core CS concepts and principles
+        Identify common cyber threats and attack vectors
+        Secure networks, systems, and applications
+        perform Vulnerability assessments and penetration testing
+        Monitor security best practices in real-wold environments
+        prepare for leading industry certifications and job roles.
+
+        
+What is CyberSecurity ?
+    CS is the practice of protecting systems, networks and data from cyber attacks
+
+    These attacks can include:
+        Hacking
+        Data theft
+        Identity Fraud
+        Malware attacks
+
+    CS = Protecting your digital life
+
+    Its primary goal is to ensure 3 key principles: CIA
+        Confidentiality - information is accessible only to authorized users
+        Integrity - Data remains accurate and unaltered
+        Availability - Systems and data accessible whenever needed
+
+Why Learn Cyber Security ?
+    There are several good reasons:
+        Massive global demand for skilled professionals
+        Excellent salary packages
+        Strong career growth Opportunities
+        Job security across industries
+        Opportunity to protect organizations from cyber threats
+        Exciting hands-on technical challenges
+
+    CS is one of the few careers where learning never stops and that's what makes it so
+    rewarding.
+
+Purpose of This Course
+    This course is designed to transform beginners into confident CS professionals
+        By the end of this program, you will:
+            Understand core security concepts
+            Identify vulnerabilities and threats  
+            Secure networks, systems, and applications
+            Perform ethical hacking techniques                          
+            Respond to security incidents
+            Prepare for globally recognized certifications
+            Become job-ready for the cybersecurity industry
+
+Course Module Overview
+    In this module we build a strong foundation
+    We cover:
+        What is CS ?
+        Types of Hackers (White hat, Black hat, Grey hat)
+        Types of Attacks (Phishing, Malware, Ransomware)
+        CIA Triad (Confidentaility, Integrity, Availability)
+
+Module 1: Introduction to Cyber Security
+    Goal
+        Build a strong foundation and understand the cybersecurity landscape.
+    What We Will Cover
+        What is Cyber Security?
+        Importance of Information Security
+        CIA Triad (Confidentiality, Integrity, Availability)
+        Types of Cyber Attacks
+        Security Domains and Career Paths
+        Current Threat Landscape
+    Hands-On
+        Understanding real-world cyber incidents
+        Identifying common attack types
+
+Module 2: Networking Fundamentals for Security
+    Goal
+        Understand how systems communicate, because hacking and security 
+        both rely heavily on networking.
+    What We Will Cover
+        OSI Model and TCP/IP
+        IP Addressing and Subnetting
+        Common Protocols (HTTP, HTTPS, FTP, DNS, SMTP)
+        Ports and Services
+        Firewalls and Routers
+    Hands-On
+        Network packet analysis using Wireshark
+        Port scanning basics
+
+Module 3: Operating System Security
+    Goal
+        Master Linux, the operating system used extensively in cybersecurity.
+    
+    What We Will Cover
+        Windows Security Fundamentals
+        Linux Security Basics
+        User and Permission Management
+        File System Security
+        System Hardening Techniques
+    
+    Hands-On
+        Managing users and permissions
+        Hardening Windows and Linux systems
+
+Module 4: Threats, Vulnerabilities, and Attacks
+    
+    What We Will Cover
+        Malware Types
+        Phishing and Social Engineering
+        Ransomware
+        Password Attacks
+        Web Application Attacks
+    
+    Hands-On
+        Malware behavior analysis
+        Phishing email identification
+
+Module 5: Ethical Hacking and Penetration Testing
+    Goal
+        Think like an attacker to defend like a professional.
+    
+    What We Will Cover
+        Penetration Testing Lifecycle
+        Reconnaissance
+        Scanning
+        Enumeration
+        Exploitation
+        Post Exploitation
+        Reporting
+        Tools Covered
+        Nmap
+        Metasploit
+        Burp Suite
+        Nikto
+    
+    Hands-On
+        Perform vulnerability scanning
+        Simulated penetration testing
+
+Module 6: Network Security
+    Goal
+        Protect enterprise networks from internal and external threats.
+    
+    What We Will Cover
+        Firewalls
+        IDS/IPS
+        VPN
+        Network Segmentation
+        Secure Network Design
+    
+    Hands-On
+        Configure firewall rules
+        Detect suspicious traffic
+
+Module 7: Web Application Security
+    
+    Goal
+        Identify and prevent web application vulnerabilities.
+    
+    What We Will Cover
+        OWASP Top 10
+        SQL Injection
+        Cross-Site Scripting (XSS)
+        Cross-Site Request Forgery (CSRF)
+        Authentication Vulnerabilities
+    
+    Hands-On
+        Testing vulnerable web applications
+        Exploiting common flaws safely
+
+Module 8: Security Operations Center (SOC)
+    Goal
+        Prepare for real-world SOC Analyst roles.
+    
+    What We Will Cover
+        SOC Roles and Responsibilities
+        Log Analysis
+        SIEM Fundamentals
+        Incident Detection
+        Threat Intelligence
+        Tools Covered
+        Splunk
+        ELK Stack
+        Microsoft Sentinel
+    
+    Hands-On
+        Analyze security logs
+        Detect suspicious events
+
+Module 9: Digital Forensics and Incident Response
+    Goal
+        Investigate cybercrimes and collect legal evidence.
+    
+    What We Will Cover
+        Incident Response Lifecycle
+        Evidence Collection
+        Chain of Custody
+        Memory and Disk Analysis
+        Root Cause Analysis
+    
+    Hands-On
+        Investigating security incidents
+        Forensic analysis basics
+
+Module 10: Cloud Security
+    Goal
+        Secure modern cloud infrastructures.
+    
+    What We Will Cover
+        AWS Security Fundamentals
+        Azure Security Basics
+        IAM
+        Security Groups
+        Cloud Threats and Mitigation
+    
+    Hands-On
+        Secure cloud resources
+        Configure access controls
+
+Module 11: Governance, Risk, and Compliance (GRC)
+    
+    What We Will Cover
+        Security Policies
+        Risk Management
+        Compliance Standards
+        ISO 27001
+        GDPR
+        PCI DSS
+    
+    Hands-On
+        Risk assessment exercises
+        Policy creation
+
+Module 12: Capstone Project
+    What We Will Cover
+        Real-World Security Assessment
+        Vulnerability Identification
+        Risk Analysis
+        Remediation Planning
+        Final Presentation
+    
+Certifications you can Pursue:
+    Globally recognized certifications include:
+        CompTIA Security+
+        Certified Ethical Hacker (CEH)
+        CompTIA CySA+
+        Certified SOC Analyst (CSA)   
+
+        eJPT (Junior Penetration Tester)
+        CISSP (for experienced professionals)
+        OSCP (Advanced Penetration Testing)
+
+You can become:
+        Cyber Security Analyst 
+        Ethical Hacker
+        Penetration Tester
+        Security Consultant
+        SOC Analyst
+
+Software and Tools Covered
+        Kali Linux
+        Nmap
+        Wireshark
+        Matasploit
+        Burp Suite
+        Splunk
+        Nessus
+        OpenVAS
+        SIEM Platforms
+        AWS Security Tools
+
+Career Perspectives
+    Popular Job Roles
+        Security Analyst
+        SOC Analyst
+        Penetration Tester
+        Ethical Hacker
+        Security Engineer
+        Incident Responder
+        Cloud Security Engineer
+        Security Consultant
+        Threat Hunter
+        Security Architect    
+
+Industry Demand
+    Extremely high demand globally
+    Excellent salary packages
+    Opportunities across all industries
+    Remote and international roles available
+
+Certifications You can pursue
+    CompTIA Security+
+    CEH
+    CISSP
+    CISM
+    OSCP
+    AWS Security Speciality
+
+
+Why choose CS ?
+    One of the highest paying IT careers
+    Constant innovation and learning
+    Global job Opportunities
+    Strong job security
+    Opportunity to protect organizations and individuals
+
+Who Should Join This Course?
+    Students
+    Freshers
+    Network Engineers
+    System Administrators
+    Software Developers
+    IT Support Professionals
+    Anyone interested in cybersecurity
+
+    No prior cybersecurity experience is required.
+
+
+Our Training Approach:
+    CS is more than just a career - it's a mission
+        100% Practical Learning
+        Live Demonstrations
+        Real-World Case Studies
+        Hands-On Labs
+        Assignments
+        Resume Preparation
+        Interview Questions
+        Placement Assistance
+
+        We focus on making you industry-ready.
+        
+
+Wheter a website is reachable or not, check it using command:
+    ping www.google.com
+
+Conclusion
+
+    Cyber Security is not just a career; it is a mission to protect the digital world.    
+    As cyber threats continue to grow, the demand for skilled professionals will only increase. 
+    This is the perfect time to start your journey.
+
+    If you're passionate about technology, problem-solving, and continuous learning, 
+    Cyber Security can be an outstanding career choice.
+

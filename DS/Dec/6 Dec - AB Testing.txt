@@ -1,0 +1,302 @@
+Learning Objective:
+    How companies test TWO versions of something
+    How Facebook, Amazon, Netflix decide what change is better
+    What to do when data is not normal
+
+Part 1 - A/B Testing
+    A/B TESTING ?
+        A/B Testing means comparing two version to see which one performs better.
+
+        Version A -> Old version (Control)
+        Version B -> New version (Treatment)
+        
+    E-Commerce Website
+        run online shopping app.
+            Button color = Blue
+            New Idea: change to Green
+
+        Will green increase sales ?
+        
+            So we run A/B testing:
+            A   Blue    5%
+            B   Green   7%
+        
+        is this real or just luck ?
+
+        This is where A/B Testing + Statistics comes in.
+
+Where A/B Testing is Used ?
+    App UI changes.
+    Website layout
+    Email subject lines
+    Price discounts
+    Netflix thumbnails
+    Marketing ads
+
+
+        50% OFF Today
+        Limited Time Discount
+
+    A/B testing decides.
+
+Steps of A/B Testing
+    1. Define the Goal
+        more clicks
+        more sign-ups
+        more purchases
+    2. Create two versions
+        A = Old
+        B = New
+    3. Split Users Randomly
+        50% -> A
+        50% -> B
+
+    4. Collect Data
+        Clicks
+        Purchases 
+        Time spent
+    5. Perform Hypothesis Testing 
+        
+    Now we apply Statistics.
+
+Hypothesis in A/B Testing
+    Null Hypothesis H0
+        Version A and Version B perform SAME
+    Alternate Hypothesis H1
+        Version B performs BETTER than A
+
+    Then we check p-value.
+
+    if p -value is very small, what do we do ?
+        reject the null Hypothesis
+    
+    New version works better.
+
+
+Food Delivery App
+    A food app tests delivery message:
+        A: Order Now
+        B: Get food in 30 minutes.
+
+        A => 2000 orders
+        B -> 2600 orders
+
+
+    This is data-driven decision making.
+
+    Companies don't trust opinions.
+    They trust DATA.
+
+
+
+Part 2 - WHEN A/B Testing can FAIL
+    Too small sample size.
+    Test stopped too early.
+    Users not reandomly split.
+    External factors.
+
+PART 3 — NON-PARAMETRIC TESTS
+    We assumed data is :
+        Normally distributed
+        Clean
+        Balanced
+
+        real life data is messy.
+
+        Sometimes:
+            Data is skewed
+            Outliers exist
+            Small sample size
+            Ordinal data
+
+        t-test and ANOVA FAIL
+
+        So, we use : 
+            Non-Parametric Tests
+
+    Parametric:
+        Needs normal data
+        Mean based
+        Powerful but strict
+
+    Non-Parametric
+        No assumption
+        Rank based
+        Flexible and safe
+
+
+MANN-WHITNEY U TEST
+    alternative to independent t-test.
+
+    Used when:
+        2 independent groups
+        Data is not normal
+    
+    We want to compare salaries of:
+        Company A employees
+        Company B employees
+
+        But,
+            Data is skewed
+            Few very high salaries
+
+        So instead of t-test:
+            Use Mann-WHITNEY test.
+        
+        Is Mann-Whitney used for 3 groups? NO only two groups.
+
+        Two food delivery apps compare delivery times
+            A    20, 22, 25, 28, 100
+                
+            B    15, 18, 20, 22, 24
+               
+        Is this data normal?
+
+            NO ( 100 is outlier )
+
+        What NOT to do
+            Independent t-test
+            (Mean will get spoiled by 100)
+
+        What to do instead
+            Mann-Whitney Test
+                - two independent groups
+                - no normal data
+
+        What Mann-Whitney ACTUALLY does
+            We don't compare values.
+            We convert values into ranks.
+
+        15(1), 18(2), 20(3), 20(4), 22(5), 22(6), 24(7), 25(8), 28(9), 100(10)
+
+        App B mostly has lower ranks
+        Meaning faster delivery.
+
+        Conlusion: App B is better.
+
+    
+    it doesn't tell you which group is better directly
+
+    When dataset is large:
+        we do not decide based on "looking at values"
+        we decide using
+        1. MWUS
+        2. p-value
+        3. Median comparison
+
+        Step 1: Combine and rank
+            in small daat, you manually ranked values.
+
+            in large data (1000s of row)
+                python ranks all values together.
+                Rank 1 - lowest
+                Highest - rank n
+
+            Sum of ranks ( this is the key )
+                sum of ranks of App A
+                sum of ranks of App B
+
+            App with lower average raks.
+                faster delivery
+
+            App with higher average ranks
+                slower delivery
+
+            lower ranks mean smaller delivery times.
+
+        Calculate U Statistic 
+            for large datasets:
+                U value Calculated internally
+                then converted to a p-value.
+
+        Decision using p-value
+            p-value < 0.05  => Performance difference is REAL
+            p-value >= 0.05 => Difference could be random.
+
+
+        App A => Median 26 min
+        App B => Median 21 min
+
+        Lower median faster App
+
+
+        Check 2: compare mean ranks
+            App a   620 
+            App B   410
+
+            Lower mean rannks : faster
+            APP B performs better.
+
+    Mann-Whitney test gives p-value
+        p values < alpha => difference is real
+        compare:
+            medians => generally faster
+            mean ranks => consistently faster
+
+            lower values better performance
+            
+            if one app has lower median and lower mean that app is better.
+
+        by testing rank differences
+        the group with lower median and mean rank performs better.
+
+
+1. What is the primary purpose of A/B testing?
+A. To check data normality
+B. To compare two versions to improve business performance
+C. To calculate population variance
+D. To remove outliers
+
+2. In A/B testing, version A is usually called:
+A. Experiment
+B. Treatment
+C. Control
+D. Alternate
+
+3. In an A/B test, users should be split in which way?
+A. Based on age
+B. Randomly
+C. Based on purchase history
+D. Based on location
+
+4. Which metric is MOST commonly measured in business A/B testing?
+A. Mean
+B. Conversion rate
+C. Variance
+D. Median
+
+5. If p-value = 0.03 and α = 0.05, what should the business do?
+A. Fail to reject H₀
+B. Reject H₀ and apply the change
+C. Increase sample size
+D. Ignore results
+
+6. When are parametric tests like t-test NOT suitable?
+    A. When data is normal
+    B. When sample size is large
+    C. When data has outliers or is skewed
+    D. When mean is known
+
+7. What is the biggest problem with using mean in skewed data?
+    A. Mean becomes zero
+    B. Mean ignores data
+    C. Mean gets affected by extreme values
+    D. Mean always equals median
+
+8. Which of the following is a reason to use non-parametric tests?
+    A. Data is categorical only
+    B. Data does not follow normal distribution
+    C. Sample size is infinite
+    D. Mean equals median
+
+9. Non-parametric tests are mainly based on:
+    A. Means
+    B. Standard deviation
+    C. Ranks
+    D. Variance
+
+10. Which data situation MOST needs a non-parametric test?
+    A. Large normal dataset
+    B. Data with extreme outliers
+    C. Normally distributed data
+    D. Equal group sizes

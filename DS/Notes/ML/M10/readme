@@ -1,0 +1,82 @@
+Bag of Words and TF-IDF [ term freq. - inverse doc freq. ]
+
+convert raw human language into numbers that machine learning models can understand
+
+What BoW is and why NLP needs it.
+what TF-IDF is and when it performs better than BoW
+Convert text into numerical vectors using Python
+
+The food was good and the service was good
+The food was terrible
+
+the  2   1
+food 1   1
+was  2   1
+good 2   0
+service 1 0
+terrible 0 1
+
+
+documents=[
+    "The food was good and the service was good",
+    "The food was terrible"
+]
+
+vectorizer=CountVectorizer()   # converts text to a matrix of word counts.
+bow_matrix = vectorizer.fit_transform(documents)    # learns vocabulary -> counts words
+
+df_bow = pd.DataFrame(bow_matrix.toarray(), columns=vectorizer.get_feature_names_out() )
+
+print(df_bow)
+
+
+
+   and  food  good  service  terrible  the  was
+0    1     1     2        1         0    2    2
+1    0     1     0        0         1    1    1
+
+    Creates vocabulary from all unique words
+    Counts how many times each word appears
+    Converts it into a matrix
+    Displays it as a table using pandas
+
+
+TF - IDF 
+
+    BoW treats all words equally - the, is, was
+    Some words carry more meaning
+        movie reviews - excellent than the
+        medical text - diabetes is more than patient
+
+    TF-IDF helps us identify important words
+
+    TF = How often a word appears
+    IDF = How rare a word is across all documents
+
+    Final score = TF * IDF
+    word is important if it appears frequently but not everywhere
+
+    The food was good and the service was good  
+    The food was terrible
+
+        food appears in both reviews -> not very special - low TF-IDF
+        good appears only in R1 -> more special - higher TF-IDF
+        terrible appears only in R2 -> high TF-IDf
+
+        TF-IDF highlights unique and meaningful words.
+    
+
+from sklearn.feature_extraction.text import TfidfVectorizer
+import pandas as pd
+
+documents = [
+    "The food was good and the service was good",
+    "The food was terrible"
+]
+
+tfidf = TifdfVectorizer()  # converts text to TF-IDF scores [ not just counting ]
+tfidf_matrix = tidf.fit_transform(document) # learns vocabulary and its importance
+                                            # values close to 1 highly important
+df_tfidf = pd.DataFrame(tfidf_matrix.toarray(), columns=tfidf.get_feature_names_out())
+print(df_tfidf)
+

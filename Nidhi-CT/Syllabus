@@ -1,0 +1,58 @@
+WEEK 1: BASICS OF AUTOMATION
+    Day 1
+        Theory: What is Automation Testing
+        Hands-on: Install & open TestComplete, explore UI
+
+    Day 2
+        Theory: Manual vs Automation
+        Hands-on: Identify UI panels (Project Explorer, Object Browser)
+
+    Day 3
+        Theory: Benefits & Challenges
+        Hands-on: Use Object Spy on basic apps
+
+    Day 4
+        Theory: Automation lifecycle
+        Hands-on: Explore sample projects
+
+    Day 5
+        Theory: Introduction to TestComplete
+        Hands-on: Create Project Suite
+
+    Day 6
+        Theory: Project vs Project Suite
+        Hands-on: Create Project
+
+    Day 7
+        Revision + Q&A
+        Hands-on: Recreate project from scratch
+
+
+
+WEEK 2: RECORDING & OBJECT HANDLING
+    Day 8
+        Theory: Recording basics
+        Hands-on: Record Notepad test
+
+    Day 9
+        Theory: Playback
+        Hands-on: Run recorded test
+
+    Day 10
+        Theory: Recording modes
+        Hands-on: Try different recording options
+
+    Day 11
+        Theory: Object hierarchy
+        Hands-on: Inspect objects via Object Spy
+
+    Day 12
+        Theory: Object properties
+        Hands-on: Identify properties
+
+    Day 13
+        Theory: Name Mapping
+        Hands-on: Create Name Mapping
+
+    Day 14
+        Revision + Practice

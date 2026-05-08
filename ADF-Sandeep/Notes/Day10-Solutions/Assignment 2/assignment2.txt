@@ -1,0 +1,221 @@
+Assignment 2 — Date-Based Dynamic File
+    Goal
+        Automatically pick today’s file
+
+    Step 1 — Update Pipeline Parameter
+        Go to parameter → Default value:
+        @concat('sales_', formatDateTime(utcNow(),'yyyyMMdd'), '.csv')
+        
+    Step 2 — Upload File
+        Example:
+            sales_20260404.csv
+
+    Step 3 — Run
+        Click Debug
+        Pipeline automatically picks today's file
+
+Perfect  — let’s continue exactly like before, from scratch, beginner level, step-by-step.
+
+Now we build Assignment 2: Date-Based Dynamic File
+
+
+
+Assignment 2 — Date-Based Dynamic Pipeline
+
+
+
+# Step 0 — What we are building
+
+“Students, in real companies, file names change daily like:
+
+sales_20260401.csv
+sales_20260402.csv
+
+We cannot change pipeline daily 
+
+So we create pipeline that automatically picks today’s file ✅”
+
+
+
+STEP 1 — Open ADF
+    1. Go to [https://portal.azure.com]
+             (https://portal.azure.com)
+    2. Open Data Factory
+    3. Click Launch Studio
+
+STEP 2 — Create Pipeline
+    1. Click Author
+    2. Click + → Pipeline
+
+
+    #Rename:
+    `Assignment2_Date_Pipeline`
+
+
+
+STEP 3 — Create Pipeline Parameter
+    Why we need it?
+        To hold dynamic file name
+
+    Create:
+        1. Click empty canvas
+        2. Go to Parameters tab
+        3. Click + New
+
+    #Fill:
+        * Name → `fileName`
+        * Type → String
+
+    # IMPORTANT (This is new concept)
+    In Default Value, paste:
+
+        text id="ppr18n"
+        @concat('sales_', formatDateTime(utcNow(),'yyyyMMdd'), '.csv')
+
+    Say:
+        “This will generate today’s file name automatically”
+
+    # Example
+        If today = 11 April 2026
+
+    Output:
+        text
+        sales_20260411.csv
+
+STEP 4 — Create Dataset
+    1. Click → Dataset
+    2. Select:
+
+    Azure Blob Storage → Delimited Text
+
+    #Fill:
+    * Name → `Dataset_Date_File`
+    * Linked Service → your storage
+    * Container → `inputfiles`
+
+    Click OK
+
+
+STEP 5 — Add Dataset Parameter
+    1. Open dataset
+    2. Go to Parameters tab
+    3. Click + New
+
+    #Fill:
+    * Name → `fileName`
+
+
+STEP 6 — Use Dynamic File Name
+    1. Go to Connection tab
+    2. In File name → click Add dynamic content
+
+    #Paste:
+        text id="bqf5jl"
+        @dataset().fileName
+
+    Click OK
+
+
+    Say:
+        “Dataset will now take dynamic file name”
+
+
+
+STEP 7 — Add Copy Activity
+    1. Go back to pipeline
+    2. Drag Copy Data activity
+
+    #Rename:
+    `Copy_Date_File`
+
+STEP 8 — Configure Source
+    1. Click Copy Activity
+    2. Go to Source tab
+    3. Select dataset:
+
+    `Dataset_Date_File`
+
+STEP 9 — Connect Pipeline to Dataset
+    VERY IMPORTANT STEP
+
+    You will see:
+        fileName parameter
+
+    Click Add dynamic content
+
+    Paste:
+        text id="m57vpb"
+        @pipeline().parameters.fileName
+
+    Say:
+        “Pipeline sends dynamic file name to dataset”
+
+
+
+STEP 10 — Prepare File in Storage
+    You MUST upload file matching today’s date
+
+    Example
+        If today is:
+        2026-04-11
+
+    Create file:
+        `sales_20260411.csv`
+
+    How to create
+        Open Notepad → paste:
+            csv id="3dc4ux"
+            id,name,price
+            1,Laptop,800
+            2,Phone,500
+
+    Save as:
+    sales_20260411.csv
+
+    Upload to container `inputfiles`
+
+
+STEP 11 — RUN PIPELINE
+    Click:
+        Debug
+
+    Pipeline will automatically pick:
+    today’s file
+
+    FINAL FLOW
+        text id="rkz7zf"
+        Date → Dynamic Name → Pipeline → Dataset → File
+
+
+RESULT
+    ✔ No manual file change
+    ✔ Fully automatic
+    ✔ Real industry logic
+
+    SIMPLE UNDERSTANDING
+    | Type    | Example            |
+    | Static  | sales.csv          |
+    | Dynamic | sales_YYYYMMDD.csv |
+
+
+COMMON ERRORS
+    File not uploaded
+    Wrong date format
+    Expression mistake
+
+YOU COMPLETED
+    Date-based dynamic pipeline (VERY IMPORTANT)
+
+
+
+NEXT STEP
+
+    Now you are ready for:
+
+    ✔ Assignment 3 (ForEach loop – multiple files)
+    ✔ Mini project (dynamic + trigger)
+    ✔ Interview questions
+
+
+
+Say: “Next Assignment 3” 

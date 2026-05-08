@@ -1,0 +1,39 @@
+Python range
+    The built-in range() function 
+    The range() function can be called with 1, 2, or 3 arguments
+        range(start, stop, step)
+
+    x = range(10)   [0,1,2,3,4,5,6,7,8,9]
+    print(x)
+    
+    range(3, 10)    [3,4,5,6,7,8,9]
+
+    range(3, 10, 2) returns a sequence of each number from 3 to 9, with a step of 2
+                    3, 5, 7  [next number is + 2 ]
+
+    for i in range(10):    #[0,1,2,3,4,5,6,7,8,9]
+        print(i)
+
+
+An array is a special variable, which can hold more than one value at a time.
+
+
+cars = ["Ford", "Volvo", "BMW"]
+x = cars[0]
+
+cars[0] = "Toyota"
+print(cars)
+
+x = len(cars)
+print(x)
+
+print x in cars:
+    print(x)
+
+cars.append("Honda")
+print(cars)
+
+#remove second element
+cars.pop(1)
+
+cars.remove("Volvo")

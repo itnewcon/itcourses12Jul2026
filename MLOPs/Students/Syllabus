@@ -1,0 +1,90 @@
+MLOps Full Cycle – Syllabus
+
+Module 1: Introduction to MLOps
+    What is MLOps? (ML + DevOps synergy)
+    Why MLOps is needed (challenges in production ML)
+    MLOps lifecycle overview
+    Key stakeholders (Data Scientists, ML Engineers, DevOps, Business)
+    Tools & Platforms (MLflow, Kubeflow, TFX, Airflow, Azure ML, AWS Sagemaker, GCP Vertex AI)
+
+Module 2: Data Engineering for MLOps
+    Data collection pipelines (batch, streaming)
+    Data validation & preprocessing automation
+    Data versioning tools (DVC, Delta Lake, LakeFS)
+    Feature stores (Feast, Tecton, Vertex AI Feature Store)
+    Handling data drift
+
+Module 3: Model Development Workflow
+    Reproducible ML development
+    Experiment tracking (MLflow, Weights & Biases, Neptune)
+    Model versioning and registry
+    Best practices: modular code, reproducible environments (Docker, Conda)
+    Hyperparameter tuning automation
+
+Module 4: CI/CD for ML
+    DevOps vs MLOps pipelines
+    Continuous Integration for ML:
+    Unit testing ML code
+    Data and model validation
+    Continuous Delivery & Deployment:
+    Automated training pipelines
+    Model packaging (Docker, ONNX, TorchServe, TensorFlow Serving)
+    Deployment strategies: REST APIs, batch inference, streaming, edge deployment
+
+Module 5: Model Deployment
+    Deployment environments (Cloud, On-Prem, Edge, Hybrid)
+    Serving models with:
+    Flask/FastAPI
+    TensorFlow Serving / TorchServe
+    Kubernetes (KFServing, Seldon, BentoML)
+    A/B testing & canary deployments
+    Handling scalability & latency
+
+Module 6: Monitoring & Observability
+    Monitoring infrastructure (logs, metrics, traces)
+    ML-specific monitoring:
+    Model accuracy monitoring
+    Drift detection (data & concept drift)
+    Bias and fairness monitoring
+    Tools: Prometheus, Grafana, EvidentlyAI, WhyLabs
+
+Module 7: Automation & Orchestration
+    Workflow orchestration:
+    Apache Airflow
+    Kubeflow Pipelines
+    MLflow Pipelines
+    Retraining pipelines (triggered by drift/data changes)
+    Scheduling automated experiments
+
+Module 8: Scaling MLOps
+    Distributed training (Horovod, PyTorch Lightning, TensorFlow Distributed)
+    Cloud-native ML pipelines (AWS Sagemaker, GCP Vertex AI, Azure ML)
+    Serverless ML deployment (AWS Lambda, GCP Cloud Run)
+    Cost optimization strategies
+
+Module 9: Security & Governance
+    Model governance & compliance (GDPR, HIPAA, Responsible AI)
+    Access controls & secrets management (Vault, KMS)
+    Model explainability & interpretability (SHAP, LIME, Captum)
+    Model documentation (Model Cards, Data Sheets)
+
+Module 10: Capstone Project
+    Students/teams implement a real-world MLOps pipeline:
+    Collect & preprocess data
+    Train a model with experiment tracking
+    Register and version models
+    Deploy model via API on Kubernetes/Cloud
+    Set up CI/CD pipeline for retraining
+    Monitor performance & retrain automatically
+
+Sample Capstone Ideas:
+    Predictive Maintenance (IoT sensor data)
+    Fraud Detection (financial transactions)
+    Customer Churn Prediction
+    Image Classification with Auto-retraining
+    NLP Sentiment Analysis with drift monitoring
+    Duration & Structure
+
+Total Duration: 50–60 hours (can be 8–12 weeks)
+    Balance: 50% practical, 50% theory
+    Tools Covered: MLflow, DVC, Airflow, Kubeflow, Docker, Kubernetes, Prometheus, Evidently, FastAPI, Cloud ML platforms

@@ -1,0 +1,62 @@
+Learning objective,
+    What java is and why it is so popular
+    Know where java is used real life
+    Understand java works internally
+    Learn basic java concepts
+    career opportunities with java
+    complete java course structure
+
+What is Java ?
+    A programming language
+    A platform
+    And a technology
+
+    used to build software applications that can run on any device
+
+
+linked list is a way to store data node by node
+
+array - need to know how many numbers 
+
+node - 1 seat   1 seat   1 seat  ... 1 seat
+
+dynamically creates memory for a block [10 [node2] ]   [ 20 [node3]]   [ 30 [node4]] [40 null]
+
+    Node
+       - Data the value
+       - reference address of the next node
+
+       size is dynamic
+       elements are not stored continuous memory
+
+       10 -> 20 -> 30 -> 40 -> null
+
+       easy insert and delete
+       no fixed size
+       queues, stacks, undo/redo, music playlists
+
+       import java.util.*;
+
+       public class Demo
+       {
+          public static void main(String args[])
+          {
+              LinkedList<Integer> list = new LinkedList<>();
+              list.add(10);
+              list.add(20);
+              list.add(30);
+
+              System.out.println("Linked List elements: "+list);
+
+              list.addFirst(5);
+              list.addLast(40);
+              System.out.println("Linked List after adding elements: "+list);
+
+              list.remove(20);
+
+              System.out.println("Linked List removeing 20 element: "+list);
+
+
+          }
+       }
+

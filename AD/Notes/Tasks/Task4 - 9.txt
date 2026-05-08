@@ -1,0 +1,7 @@
+Open Active Directory Users and Computers console.
+Identify default containers (Users, Computers, Built-in).
+Create an Organizational Unit called HR.
+Create an Organizational Unit called IT.
+Create an Organizational Unit called Finance.
+Create an Organizational Unit called Sales.
+

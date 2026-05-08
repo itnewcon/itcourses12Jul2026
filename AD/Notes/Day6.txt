@@ -1,0 +1,170 @@
+Topic: Group Policy (GPO)
+
+    Till now we created users and groups manually
+    
+    That's where Group Policy comes in
+
+    GP is like a remote control for users and computers
+
+    If company wants all employees to follow the same rules, how will IT enforce it?
+    Using policies.
+
+Part 1 - What is Group Policy
+    GP allows IT admins to control user and computer settings centrally.
+
+    What GPO can do:
+        Block control panel
+        enforce password rules
+        disable USB
+        set wallpaper
+        restrict software
+
+    HR computers -> No Control Panel
+    Exam lab -> No USB
+    Office PCs -> Same wallpaper
+
+Part 2 - GPO Applies TO
+    GP does not apply directly to users or groups
+        It applies to:
+            Sites
+            Domains
+            OU
+
+    GPO applies where the user or computer object is located
+
+    if user is in HR OU, where should we link GPO?
+    HR OU
+
+Part 3 - Open Group Policy Management GPMC
+    Start
+    Group Policy Management
+    Open it
+
+    you will see:
+        Forest
+        Domains
+        Group Policy Objects
+
+Part 4 - Create a GPO (Block control panel)
+    HR users should not access control panel.
+    Step 1:
+        Forest -> Domains -> company.local
+        
+        RC -> Group Policy Objects
+        Click New
+            HR_BLOCK_ControlPanel
+        OK
+
+    Step 2: Edit GPO
+
+        Right-click HR_Block_ControlPanel
+
+        Click Edit
+
+    Step 3: Configure Policy
+
+        Navigate:
+            User Configuration
+            → Policies
+            → Administrative Templates
+            → Control Panel
+            → Prohibit access to Control Panel and PC settings
+
+
+            Double-click policy
+
+            Select Enabled
+
+            Click Apply → OK
+
+
+    5. LINK GPO TO HR OU (VERY IMPORTANT)
+        🔹 Steps:
+
+        Right-click HR OU
+
+        Click Link an Existing GPO
+
+        Select:
+
+        HR_Block_ControlPanel
+
+
+        Click OK
+
+        Now policy is linked
+
+
+    5. LINK GPO TO HR OU (VERY IMPORTANT)
+        🔹 Steps:
+
+        Right-click HR OU
+
+        Click Link an Existing GPO
+
+        Select:
+
+        HR_Block_ControlPanel
+
+
+        Click OK
+
+        Now policy is linked
+
+8. PRACTICAL 4 – PASSWORD POLICY
+    Password policy applies at DOMAIN level
+    Steps:
+        Right-click Default Domain Policy
+        Edit
+
+    Go to:
+        Computer Configuration
+        → Policies
+        → Windows Settings
+        → Security Settings
+        → Account Policies
+        → Password Policy
+
+
+    Explain:
+        Minimum length
+        Complexity
+        Expiry
+        ❗ Do not change too much in lab
+
+9. IMPORTANT GPO CONCEPTS (BEGINNER)
+    🔹 GPO Processing Order (Simple)
+    Local → Site → Domain → OU
+
+
+    (LSDoU)
+
+    Explain:
+
+    “Closest OU policy wins.”
+
+    🔹 Enable vs Disable vs Not Configured
+    Setting	Meaning
+    Enabled	Rule applied
+    Disabled	Rule blocked
+    Not Configured	No effect
+
+DAY 5 ASSIGNMENT
+    1️ Create GPO to:
+
+    Block Command Prompt
+
+    Path:
+
+    User Config → Admin Templates → System → Prevent access to Command Prompt
+
+    2️ Apply it to IT OU
+    3️ Test with IT user
+
+DAY 5 SUMMARY (SCRIPT)
+
+📖 Closing Script:
+
+“Today we learned how IT controls users without touching their computers.
+Using Group Policy, one admin can manage hundreds of systems.
+This is why Active Directory is powerful and used in every corporate environment.”        

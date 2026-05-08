@@ -1,0 +1,122 @@
+Outlier Detection and Uniform Distribution
+
+
+student scores way above or way below everyone else
+you have spotted outlier.
+
+uniform distribution - think of fairness
+
+What is an Outlier ?
+
+ 45, 48, 52, 49, 47, 100
+
+ 100 - thats an outlier [ unusual ]
+
+
+Why do Outliers Matter ?
+    change Analysis
+
+    average salary, every one earns around 10 lakhs, one CEO earns 1 crore.
+
+    in company 10 people working, 9 people earns 5 lacs and 1 CEO earns 1 crore.
+
+    average -> everyone is rich  -> 80 lacs
+
+    So, if we don't handle outliers properly, we might draw wrong conclusions.
+
+
+Ways to Detect Outliers
+
+    Part 1 : Detect Outliers - using Visualization ( Boxplot / Scatter Plot ) 
+
+    outlier - data point that doesn't fit in
+
+
+    Outliers can:
+    - mess up average
+    - confuse models
+    - reveal something intersting
+
+    Boxplots
+    Scatterplots
+
+
+only 4 records, remove it,
+
+
+Part 2: Detecting Outliers using the IQR method
+    Interquartile range -> how spread out the middle 50% of our data is
+
+ score = [ 10, 12, 13, 12, 11,13, 14, 50 ]
+
+Step 2: Sort the data,
+
+    sorted = [ 10, 11, 12, 12, 13, 13, 14, 50]
+
+
+Step 3: Find Q1 - Q3
+    these are checkpoints, divide your data into quarters
+    Q1 25th percentile - seperates the first 25% of data
+    Q3 75th percentile - seperates the first 75% of data
+
+    we have 8 numbers,
+
+    Half of 8 is 4, so the median is between the 4th and 5th
+
+     10, 11, 12, 12 | 13, 13, 14, 50
+
+    Median (12+13) / 2 => 12.5
+
+    Now we find Q1 and Q3,
+        Lower Half  [ 10, 11, 12, 12 ]
+            Q1 = middle of these => 11.5 [ 11 for simplicity]
+
+        Upper Half  [ 13, 13, 14, 50 ]
+            Q3 = middle of these = between 13 and 14 => 13.5 ( round to 13 )
+
+    Q1 = 11
+    Q3 = 13
+
+Step 4: Calculate the IQR,
+    IQR = Q3 - Q1 = 13 - 11 = 2
+    it means your most data is packed within a range of 2 points
+
+Step 5: Set the cutoff points 
+    find which values are too far away.
+
+    Lower cutoff = Q1 - 1.5 * IQR
+    Upper cutoff = Q3 + 1.5 * IQR
+
+    Lower = 8
+    Upper = 16
+
+    10, 11, 12, 12 | 13, 13, 14, 50
+
+    any number you find below 8 ? NO
+    any number you find above 16 ? 50 is considered an outlier
+
+lower cutoff ? anyone scoring below 8 is unusually low 
+upper cutoff ? anyone scoring above 16 is unusually high
+
+everythin between 8 and 16 is normal or expected
+everything outside that range is an outlier
+
+we have lower half and upper half, we have Q1, Q2, Q3 and Q4.
+
+
+Q1 -> marks where the lowest 25% end   -> 11
+Q2 -> median (middle of data) ->  12.5
+Q3 -> marks where the highest 75% begin -> 13
+Q4 -> 100% -> highest value -> 50
+
+lower and upper cutoffs are boundaries to detect outliers
+
+Q1 -> first quarter of students stop
+Q2 -> is halfway mark
+Q3 -> where top quarter begins
+Q4 is very top score.
+
+IQR shows how tightly packed the middle students are
+IQR is between Q1 and Q3 - middle of 50% of you data
+
+

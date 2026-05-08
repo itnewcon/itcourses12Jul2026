@@ -1,0 +1,32 @@
+x = 30
+y = 20
+
+if x  >  y :
+    print("x is greater")
+else:
+    print("y is greater")
+
+
+x = 11
+
+r = x % 2
+
+if r == 0:  
+    print("EVEN")
+else:
+    print("ODD")
+
+
+
+
+
+x = 4
+
+if x == 1:
+    print("ONE")
+elif x == 2:
+    print("TWO")
+elif x == 3:
+    print("THREE")
+else:
+    print("TRY AGAIN")

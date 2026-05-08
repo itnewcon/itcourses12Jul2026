@@ -1,0 +1,63 @@
+Security and User Management in CockroachDB
+
+Learning Objective
+    Why db Security important
+    Roles and Privileges
+    Create Users and roles
+    Grant and revoke permissions
+
+It was a permission problem
+    applications users be db admins ? No
+
+Database Security Answers 4 big questions
+    1. Who are you ?  Authentication
+    2. What can you do ? Authorization RBAC
+    3. Is data safe in transit ? Encryption
+    4. Who did what and when ? Audit logs    
+
+Authentication  
+    username + password
+    In secure mode -> TLS certificates
+    insecure mode -> password only
+
+RBAC ? Roles-Based Access Control
+    RBAC means assigning permissions to roles
+    and roles to users.
+
+Create users 
+    CREATE USER admin_user WITH PASSWORD  'admin123';
+    CREATE USER app_user WITH PASSWORD 'app123';
+
+Create Roles
+    CREATE ROLE admin_role;
+    CREATE ROLE app_role;
+
+Grant Privileges to Roles
+    Admin Role (Full Access)
+        GRANT ALL ON DATABASE school TO admin_role;
+        GRANT ALL ON ALL TABLES IN SCHEMA public TO admin_role;
+
+    App Role (Limited Access)
+        GRANT SELECT, INSERT, UPDATE
+        ON ALL TABLES IN SCHEMA public  
+        TO app_role;
+
+        // NO DELETE NO DROP
+
+        Application user  should only do what the app needs.
+
+Assign Roles to Users
+    GRANT admin_role TO admin_user;
+    GRANT app_role TO app_user;
+
+Test Permissions
+    Login as app_user
+        DELETE FROM students WHERE students_id=1;
+        permission denied
+    
+    SELECT * FROM students;
+        it works
+
+    SELECt works and DELETE fail
+    RBAC is working correctly.
+

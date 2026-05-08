@@ -1,0 +1,51 @@
+Abstraction and Encapsulation are two fundamental Object-Oriented Programming (OOP) concepts
+
+Abstraction is the concept of hiding the complex implementation details of a system 
+and exposing only the necessary and relevant parts. 
+
+Car is manufactured - car body hides details like gear system, break mechanism, 
+    engine mechanism.
+
+    This allows the user to interact with a simplified interface rather 
+    than dealing with all the complexities behind the scenes.
+
+Abstract Class: A class that cannot be instantiated directly.     
+     It is meant to be subclassed by other classes.
+     It can contain abstract methods (without implementation) 
+        class A
+        {
+            abstract void add();
+        }
+
+        class B extends A
+        {
+            @override
+            void add()
+            {
+
+            }
+        }
+     and non-abstract methods (with implementation).
+
+
+        
+        abstract class Animal {
+            abstract void sound();  // Abstract method
+            void sleep() {           // Regular method
+                System.out.println("The animal is sleeping.");
+            }
+        }
+
+        class Dog extends Animal {
+            void sound() {   // Implementing abstract method
+                System.out.println("Woof");
+            }
+        }
+
+        public class Main {
+            public static void main(String[] args) {
+                Animal dog = new Dog();  // Animal is an abstract class
+                dog.sound();  // Calls the Dog's sound method
+                dog.sleep();  // Calls the non-abstract method
+            }
+        }

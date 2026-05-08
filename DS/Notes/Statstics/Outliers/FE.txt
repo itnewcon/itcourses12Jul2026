@@ -1,0 +1,107 @@
+What is Feature Engineering?
+FE means creating new input variables (features) from existing data to improve model performance.
+
+
+Age	Salary
+25	30000
+30	40000
+35	50000
+
+You can create new features like:
+
+Age	Salary	Age²
+25	30000	625
+30	40000	900
+35	50000	1225
+
+
+
+Part 2 - Creating New Features
+    Sometimes raw data is not enough. We derive new meaningful variables.
+
+Dataset:
+Height  Weight  BMI
+
+BMI = weight / (height/100)^2
+
+import pandas as pd
+data = {
+    "Height":[170,165, 180],
+    "Weight":[65,55,75]
+}
+
+df = pd.DataFrame(data)
+df["BMI"] = df["Weight"] / (df["Height"] / 100) ** 2
+print(df)
+
+
+Output:
+
+Height	Weight	BMI
+170	    65	    22.49
+165	    55	    20.20
+180	    75	    23.15
+
+This new feature may improve prediction.
+
+
+
+Polynomial Features
+
+Sometimes relationships are not linear.
+
+y = x²
+
+Linear models can not capture this easily
+
+So we create Polynomial features.
+
+
+x	x²	x³
+2	4	8
+3	9	27
+
+
+from sklearn.preprocessing import PolynomialFeatures
+import numpy as np
+
+X = np.array([[2],[3],[4]])
+
+poly = PolynomialFeatures(degree=2)
+X_poly = poly.fit_transform(X)
+print(X_poly)
+
+
+[1 2 4]
+[1 3 9]
+[1 4 16]
+
+Column 1  - BIAS
+X - Original features
+x² - Polynomial Feature
+
+y = a + bx
+
+y = ax²
+
+Polynomial features solve this by creating new columns like x², x³.
+
+
+
+
+
+
+
+
+Where Polynomial Features Are Used
+
+Common real-world uses:
+    House price prediction
+    Stock price modeling
+    Population growth prediction
+    Physics formulas
+    Polynomial regression problems
+
+
+
+

@@ -1,0 +1,104 @@
+1 What is the primary purpose of software testing?
+
+A. To increase code length
+B. To find defects and ensure quality
+C. To delay project release
+D. To reduce developer workload
+
+2. Which of the following is an example of verification?
+
+A. Checking if the product meets user needs
+B. Reviewing requirement documents
+C. Testing UI design with customers
+D. Running the application in production
+
+3 Manual testing is best suited for:
+
+A. Regression testing of 1000 test cases
+B. Performance testing
+C. Exploratory testing
+D. Parallel execution
+
+4 Which is an advantage of automation testing?
+
+A. Requires no coding skills
+B. Cannot be integrated with CI/CD
+C. Faster execution of repetitive tests
+D. Always cheaper than manual testing
+
+5 Unit testing is mainly performed by:
+
+A. Business analysts
+B. End users
+C. Developers
+D. Clients
+
+6 Integration testing checks:
+
+A. Individual functions
+B. Interaction between modules
+C. User acceptance
+D. UI alignment
+
+7 Regression testing ensures:
+
+A. New features are added
+B. Old functionality still works after changes
+C. Application performance improves
+D. Database is optimized
+
+8 Smoke testing is performed to:
+
+A. Test application under heavy load
+B. Verify core functionalities are working
+C. Replace regression testing
+D. Perform security audit
+
+9 In the Automation Pyramid, which layer has the maximum number of tests?
+
+A. UI tests
+B. API tests
+C. Unit tests
+D. Performance tests
+
+10 Why should UI tests be fewer in number?
+
+A. They are unnecessary
+B. They are the fastest tests
+C. They are slow and expensive to maintain
+D. They cannot detect bugs
+
+11 Which testing type validates business requirements?
+
+A. Unit Testing
+B. Integration Testing
+C. Acceptance Testing
+D. Regression Testing
+
+12 Which scenario is best candidate for automation?
+
+A. One-time usability testing
+B. Frequently repeated regression suite
+C. UI color validation
+D. Ad-hoc testing
+
+13 Performance testing mainly focuses on:
+
+A. Code readability
+B. Application speed and scalability
+C. UI layout
+D. Requirement gathering
+
+14 What happens if a project has too many UI tests?
+
+A. Faster execution
+B. Increased stability
+C. High maintenance and slow runs
+D. Lower cost
+
+15 Automation pyramid was popularized by:
+
+A. Kent Beck
+B. Mike Cohn
+C. James Gosling
+D. Guido van Rossum

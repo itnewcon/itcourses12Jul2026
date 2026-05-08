@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hierarchical Clustering</title>
+</head>
+    <body>
+        <h2>Student Clustering</h2>
+
+        <form method="post">
+            Study Hours:
+            <input type="number" step="any" name="study_hours" required><br><br>
+
+            Attendance:
+            <input type="number" step="any" name="attendance" required><br><br>
+
+            <button type="submit">Find Cluster</button>
+        </form>
+
+        {% if cluster is not none %}
+            <h3>Student belongs to Cluster: {{ cluster }}</h3>
+        {% endif %}
+    </body>
+</html>

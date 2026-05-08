@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","6579","should show error on wrong credentials","","2026-04-05","passed","2026-04-05","Login Form","tests\login.spec.js","",""
+"","9775","should show success on correct credentials","","2026-04-05","passed","2026-04-05","Login Form","tests\login.spec.js","",""

@@ -1,0 +1,117 @@
+CI/CD ?
+
+What is CI/CD ?
+    CI/CD = Automatically building, testing, and deploying your code whenever you push to GitHub.
+
+    Code Change -> Git Push -> Auto Deploy -> Live App
+
+    No manual upload. No copy-paste
+
+
+CI - Continuous Integration
+    You write code
+    Push to GitHub
+    Code is Automatically checked and built
+
+    Example:
+        git push origin main
+
+    Code integrated safely
+    errors are detected early
+
+CD - Continuous Deployment
+    After successful build
+    App is Automatically deployed to server
+
+    No manual server setup
+    Faster release
+
+CI/CD Flask and Render Project
+    Push code to GitHub
+    Render detects change
+    Render installs libraries
+    Renders restarts app
+    This is CI/CD
+
+Real CI/CD Tools
+    GitHub Actions   - Automate tests and builds
+    Jenkins         -  Enterprise CI/CD
+    GitLab CI       -  Built-in CI
+    Render          -  Auto deployment
+    AWS CodePipeline   - AWS CI/CD    
+
+CI/CD is a DevOps practice where code is automatically built, tested, and deployed whenever changes are pushed to the repository
+
+Plaform     AWS         vs Render           vs Heroku
+Feature     Hard        -   Easy            -   Easy
+Setup Time  Hours       -   Minute          -   Minutes
+Free Tier   Limited     -  Yes              -   Limited
+Best from   Enterprise  -   Students        -   Students
+UI          Complex     -   Clean           -   Simple
+DevOps      Required    -   Not Required    -   Minimal
+
+
+AWS (Amazon Web Services)
+    industry standard
+    used by big companies
+
+    EC2
+    S3
+    IAM
+    Load Balancer
+    Security Groups
+
+    Production systems
+    scalable apps
+
+Render
+    Free
+    Simple UI
+    GitHub based deployment
+    No server knowledge needed
+
+    Students
+    ML demo app
+    interviews
+
+Heroku
+    Simple
+
+    Quick prototypes
+
+Start with Render -> Learn AWS later    
+
+    Render for deploying flask app because it provides git based CI/CD and simple deployment.
+
+    large scale AWS is more suitable.
+
+Summary
+    CI/CD automates deployment.
+    Render is beginner-friendly and ideal for demos.
+    AWS is powerful but complex.
+    Deployment experience improves interview confidence.    
+
+Dataset
+   ↓
+Train ML Model
+   ↓
+Save model (model.pkl)
+   ↓
+Flask Web App
+   ↓
+GitHub
+   ↓
+Azure Cloud
+   ↓
+Live Web App
+
+
+
+
+Python          ML Backend
+Pandas          Data Handling
+Scikit-learn    ML model
+Flask           Web App
+GitHub          Code Storage
+Render          Hosting
+Azure App Service   Hosting

@@ -1,0 +1,11 @@
+class Arith
+{
+    private int x,y;
+
+
+}
+
+class ArithDemo
+{
+    
+}

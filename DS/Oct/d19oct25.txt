@@ -1,0 +1,277 @@
+Discrete vs Continuous Variable and Levels of Measurement
+
+understanding what type of data you are working with is the first step to asking 
+the right question and choosing the right tools.
+
+Learning Objectives
+   Discrete vs Continuous Variable
+      Define Discrete and Continuous variable
+      identify real-life examples of each
+      how variables influence data collection, visualization and analysis
+      classify variables accurately
+
+    
+   Levels of Measurement ( Nominal, Ordinal, Interval, Ratio )
+        4 levels of measurement used in statistics
+        differentiate between qualitative and quantitative data
+        how the level of measurement affects which statistical tool and charts you can use
+        classify variables correctly with examples
+
+
+How many siblings do you have ? 2 or 3 siblings  countable
+Whats your height ?  163.3 cm  measurable
+
+Discrete ?
+    countable, whole numbers only
+    no of students, cars, pets
+
+    number of people in classroom
+    number of cars in a parking lot
+
+
+Continuous ?
+    measurable, can include decimal
+    height, weight, temperature    
+    your body temperature 98.6 F
+    distance you ran  3.60 km
+
+
+Students -> can't say 2.5 students -> Discrete
+Study_Hours -> 2.5 hours -> Continuous
+
+Can a variable be both discrete and Continuous ?
+    No, variable is either countable or measurable not both
+    however, age can be counted in years -> discrete
+
+    how old are you ? 26 years old 
+
+Is money discrete or Continuous ?
+    10.50 $  0.50 its a 50 INR
+
+Can height ever be discrete variable ?     
+    height Continuous can be measure in fine detail 170.2 cm
+
+
+Number of teeth in your mouth : D
+Time you spent doing homework : C
+Distance from school to homw : C
+Number of whatsapp message you have received : DataFrame
+Weight of your backpack : C
+Number of classes attended today : D
+Your shoe size : D
+
+Why do you think its important to know whether a variable is discrete or Continuous in
+statistics or data science.
+ - it help you choose the right graph or charts
+ - it determines the type of statistical test
+ - it impacts how we visualize or model data
+
+
+Part  4 : Levels of Measurement
+ - understand the four levels of measurement in statistics
+ - distinguish between qualitative and quantitative variables
+ - classify real-world data correctly as nominal, ordinal, interval or ratio
+ - how the type of data affects analysis, graphs, and statistical methods
+
+
+organizing survey, you collect peoples gender, education level, their rating of your 
+service, their salary, the city they live in
+
+Can you treat all that data the same way ?
+    No, each variable is at a different level of measurement and each level tells
+    you what kind of analysis/chats you can use
+
+The 4 levels of measurement
+
+Nominal :  Categories only, no order or ranking  : gender, city  :  qualitative
+           Names only - no order
+           just names or labels - colors, gender, city
+
+Ordinal :  Order matters, but not the difference
+           Categories with meaningful order
+           no measurable difference between them  : Rating (Poor-Good-Excellent) : qualitative
+            Rankings - 1st, 2nd, 3rd place
+
+Interval : Ordered,  no true zero, quantitative
+           Equal intervals between values but no true zero 
+            Temperature -10 below 0
+            Temperature +20 above 0
+            Temperature is 0 ZERO DOESN"T MEAN NONE
+             is not  "no heat"  - you can go below 0
+            -30 temperature 
+            -200
+            temperature is 0  ->
+
+            NO TRUE ZERO
+
+            Share Market ? Interval or Ratio  - doest it have zero 
+            0$ -> NONE
+            you can do investment - -10000$ [ negative investment ]
+
+
+Ratio :  Ordered, equal intervals and a true zero point   - qunatitative
+         age 0 1 2 
+         height 0 1 2 
+         weight 0 1 2 3
+         salary 0 100000
+
+X company -> 0     1 share is 1200 
+                   10 shares  12000
+                              +200 profit
+                              -300 loss
+                   sold all 10 shares 
+                   persona ashutosh has 0 shares in the company apple and 
+                   invested 0 $          
+
+100 r 200 r  -> Orderd
+200 r 300 r -> equal interval +10   +20
+
+True Zero Exists
+ stock can be wort 0r - company has zero value - no money, no price, no value
+ 
+ this true zero point is what separates ratio from interval data
+
+ 0C -> where water can freeze
+
+if zero means nothing exist its ratio
+if zero is just a starting point, its interval
+
+
+
+
+is zero required in interval data ?
+  YES, 
+
+
+dates you can go below zero
+ 500 BC
+ 1000 BC  
+
+
+ what date zero does it mean not time ?
+
+ zero doesn't mean 'NO TIME'
+ temperature zero doesn't mean 'NO HEAT'
+
+
+Blood Group - Nominal -  A, B , AB, - > NO ORDER
+Rating- Poor Excellent -  Ordinal - > not measurable
+Temperature - Interval - can go below zero: 
+Monthly income - Ratio - 0 income - no income
+
+
+What is the difference between interval and ratio ?
+- ordered, numeric values with equal spacing
+- interval lacks a true zero
+- ratio has a true zero point ( 0 income no income )
+
+Why is a rating from 1 to 5 stars ordinal?
+  5 is better than 4, we can't say its exactly 1 unit better
+
+Can we calculate the average of nominal or ordinal data?  
+   for nominal data, you can't but you can count frequencies
+   for ordinal, its risky - you can the median
+
+
+
+Levels of measurements help you decide ?
+    what type of analysis is possible
+    what graphs you can use
+    whether you can calculate mean, median or mode
+
+    Nominal -> Ordinal -> Interval -> Ratio
+
+
+what are the 4 levels of measurement in statstics ?
+  nominal - no order
+  ordinal - logical order, but no consistent difference
+  interval - ordered, equal spacing, no true zero
+  ratio - ordered, equal spacing, true zero
+
+
+Poor < Fair < Good < Very Good < Excellent
+
+ 1 + 2 + 3 + 4 + 5  /  5 =  3  GOOD
+
+
+1 Vanilla
+2 Chocolate
+3 Strawberry
+4 Mango
+5 Mint
+               2.5  =  Strawberry
+
+
+1. Which of the following is an example of a nominal variable?
+
+A) Age
+B) Temperature in Celsius
+C) Blood Type
+D) Test Score
+
+
+2. Which level of measurement allows for meaningful ratios 
+(e.g., "twice as much")?
+
+A) Nominal
+B) Ordinal
+C) Interval
+D) Ratio
+
+
+3. What type of variable is “Rating a product from 1 to 5 stars”?
+
+A) Nominal
+B) Ordinal
+C) Interval
+D) Ratio
+
+
+4. Which of the following variables is measured on an interval scale?
+
+A) Age
+B) Temperature in Kelvin
+C) Temperature in Celsius
+D) Number of siblings
+
+5. Which level of measurement is the most limited in terms of statistical analysis?
+
+A) Nominal
+B) Ordinal
+C) Interval
+D) Ratio
+
+6. What type of variable is “Height in centimeters”?
+
+A) Ordinal
+B) Nominal
+C) Interval
+D) Ratio
+
+7. Which level of measurement is used for calendar years (e.g., 1990, 2020)?
+
+A) Ordinal
+B) Interval
+C) Ratio
+D) Nominal
+
+8. In which level of measurement is the mean not meaningful?
+
+A) Ratio
+B) Interval
+C) Ordinal
+D) All of the above
+
+9. A variable that classifies students by their favorite subject is:
+
+A) Nominal
+B) Ordinal
+C) Interval
+D) Ratio
+
+10. A company surveys employees about their education level (High School, Bachelor, Master, PhD). This is an example of:
+
+A) Nominal
+B) Ordinal
+C) Interval
+D) Ratio

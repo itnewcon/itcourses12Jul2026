@@ -1,0 +1,20 @@
+Install Active Directory Domain Services role on Windows Server.
+Promote the server to a Domain Controller.
+Create a new domain named company.local.
+Open Active Directory Users and Computers console.
+Identify default containers (Users, Computers, Built-in).
+Create an Organizational Unit called HR.
+Create an Organizational Unit called IT.
+Create an Organizational Unit called Finance.
+Create an Organizational Unit called Sales.
+Create a user account named hr_user1.
+Create another user hr_user2.
+Assign a strong password to users.
+Force users to change password at next login.
+Disable a user account.
+Enable the disabled user account again.
+Reset password for a user.
+Unlock a locked user account.
+Delete a test user account.
+Restore a deleted user using AD Recycle Bin.
+Move a user from one OU to another.

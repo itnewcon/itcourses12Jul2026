@@ -1,0 +1,92 @@
+Before we start,
+    you must be logged in as:
+        COMPANY/Administrator
+
+    Open AD Users and Computers (ADUC)
+        Start
+        Active Directory Users and Computers
+        Open
+            Your domain name
+            Folders - Users, Computers
+
+Practical 2 -Create organizational units
+
+    Create OU - HR
+        1. RC -> domain name
+        2. New -> Organizational Unit
+        3. Name: HR
+        4. OK
+
+    Repeat Steps to Create:
+        IT
+        Sales
+        
+Practical 3 - Create a USER
+    1. Click HR OU
+    2. RC -> New -> User
+    3. Fill details:
+
+    Field
+        First name -> omar
+        Last name ->
+        User logon name -> omar.hr
+
+        Next
+
+        Set Password:
+            Admin@123
+            Uncheck User must change password
+            Check Password never expires
+        Next -> Finish
+
+Practical 4 - Create a Group
+    1. RC HR OU
+    2. New -> Group
+    3. Group name
+        HR_GROUP
+    4. Group scope: Global
+    5. Group type: Security
+    6. Click OK
+
+Practical 5 - Add USER to GROUP
+    1. Double-click HR_GROUP
+    2. Go to Members tab
+    3. Click Add
+    4. Type: omar.hr
+    5. Click Check Names
+    6. Click Ok
+
+    Now Omar is HR member
+
+Practical 6 - Disable User Account
+    1. RC omar.hr
+    2. Click Disable Account
+
+    you will see down arrow on user icon
+        employee left company -> account blocked
+    
+Practical 7 - Enable User Account
+    1. RC omar.hr
+    2. Click Enable Account
+
+    User active again
+
+Practical 8: Reset User Password
+    1. RC omar.hr
+    2. Click Reset Password
+        New Password: Admin@123
+    3. Confirm Password
+    4. Click OK
+
+
+Practical 9: Verify using powershell
+    Open Powershell
+        Get-ADUser omar.hr
+
+        if details appear - SUCCESS
+
+Practical 10: Create user using powershell
+    NEW-ADUser -Name "omar it" -SamAccountName  omar.it -AccountPassword (ConvertTo-SecureString "Admin@123" -AsPlainText -Force) -Enabled $true
+
+
+

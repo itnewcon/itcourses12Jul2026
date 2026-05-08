@@ -1,0 +1,98 @@
+how to work with async code, promises and how to handle errors.
+
+web interaction and programming principles.
+    Control the web page with DOM
+    Handle user actions with event listeners
+    Fetch data from the web using Fetch API
+    Understand Object-Oriented Programming (OOP) to write scalable code    
+
+DOM in JS ?
+    DOM stands for Document Object Model
+
+    programming interface provided by the browser, that allows JS to interact
+    with and manipulate HTML and CSS content dynamically.
+
+    Dom like a tree-like structure
+    <html>
+        <head>
+            <title>
+        <body>
+            <div>
+                <h1>
+                <ul>
+                    <li> </li>
+                    <li> </li>
+
+    JS can read, modify, add, or remove these nodes in real time
+
+    ashwathy/html/example1.html
+        <!DOCTYPE html>
+        <html>
+        <body>
+            <h1 id="title" class="abc">Hello World</h1>
+        </body>
+        </html>
+
+    JS to access and change the content
+
+    document.getElementById("title").innerText = "Welcome to DOM!";
+    document.getElementById("title").style.color= "blue";
+
+    This changes the <h1> text from "Hello World" to "Welcome to DOM!" without refreshing the page
+
+<html>
+  └── <body>
+        └── <h1> → "Hello World"
+JavaScript sees this like:
+    document → html → body → h1 → text
+
+
+Change content (innerText, innerHTML)
+Change styles (style.color, classList)
+Handle events (onclick, addEventListener)
+Create or remove elements (createElement, removeChild)
+Read attributes (getAttribute, setAttribute)
+
+
+document.getElementById()
+    Selects an element by its ID
+
+document.querySelector()
+    Selects the first matching element
+
+element.innerText
+    Gets or sets the text inside an element
+
+element.innerHTML
+    Gets or sets HTML content inside an element
+
+element.style
+    Accesses or modifies inline styles
+
+element.classList.add()
+    Adds a class to an element
+
+element.addEventListener()
+    Attaches an event to an element
+
+
+
+        <button id="btn">Click Me</button>
+
+        document.getElementById("btn").addEventListener("click", () => {
+            alert("Button clicked!");
+            document.body.style.backgroundColor = "lightblue";
+
+        });
+
+
+    Change Background on Click
+        document.body.addEventListener("click", () => {
+        document.body.style.backgroundColor = "lightblue";
+        });
+
+
+
+
+
+

@@ -1,0 +1,104 @@
+Manual Testing = Human does testing
+
+
+
+Step 1 – Open Eclipse & Create Project
+    Open Eclipse
+    Click:
+        File → New → Java Project
+
+    Name:
+        SeleniumDemo
+        Click Finish
+
+Step 2 – Add Selenium JAR Files
+    Download from:
+        https://www.selenium.dev/downloads/
+
+            Then:
+
+        Right-click project → Build Path → Configure Build Path
+        Go to Libraries tab
+
+    Click:
+
+        Add External JARs
+        Select:
+        All Selenium .jar files
+        Also add files inside /lib folder
+        Click Apply → Close        
+
+Step 3 – Add ChromeDriver
+    Download ChromeDriver:
+        https://chromedriver.chromium.org/downloads
+        https://googlechromelabs.github.io/chrome-for-testing/
+
+    Extract and copy path, e.g.:
+        C:\drivers\chromedriver.exe        
+
+Step 4 – Create Java Class
+
+    Right-click project → default package
+        New → Class
+
+    Name:
+        FirstTest
+    Check:
+        ✔ public static void main
+        Click Finish
+
+Step 5 - Write Code
+    import org.openqa.selenium.WebDriver;
+    import org.openqa.selenium.chrome.ChromeDriver;
+
+    public class FirstTest {
+
+        public static void main(String[] args) {
+
+            // Step 1: Set ChromeDriver path
+            System.setProperty("webdriver.chrome.driver", "C:\\drivers\\chromedriver.exe");
+
+            // Step 2: Launch browser
+            WebDriver driver = new ChromeDriver();
+
+            // Step 3: Open Google
+            driver.get("https://www.google.com");
+
+            // Step 4: Print Google title, <head> <title> </title> </head>
+            System.out.println("Google Title: " + driver.getTitle());
+        
+
+            // Step 7: Close browser properly
+            driver.quit();
+        }
+    }
+
+
+Step 6 – Run the Program
+    Right-click file
+
+    Click:
+        Run As → Java Application
+
+Expected Output
+
+    Console will show:
+        Google Title: Google
+        Flipkart Title: Online Shopping Site for Mobiles, Electronics...
+
+    Browser will:
+        Open Chrome
+        Go to Google
+        Then Flipkart
+        Then close        
+
+Common Errors + Fix
+        Error: Chrome not opening
+            Check ChromeDriver version matches your Chrome browser
+
+        Error: Path issue
+            Use double backslashes:
+            C:\\drivers\\chromedriver.exe
+        
+        Error: JAR not added
+        Recheck Build Path        

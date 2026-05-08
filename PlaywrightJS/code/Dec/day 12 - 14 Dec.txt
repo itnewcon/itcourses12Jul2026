@@ -1,0 +1,63 @@
+OOP: Classes and Objects
+    class is a blueprint, and an object is the actual product built usinig it.
+
+    class Person
+    {
+        constructor(name,age)
+        {
+            this.name = name;
+            this.age = age;
+        }
+
+        greet()
+        {
+            console.log(`Hello, my name is ${this.name}`);
+        }
+
+    }
+
+    const p1 = new Person("Ravi",30);
+    p1.greet();
+
+
+Inheritance & Modules
+
+    // base class, parent class
+    class Animal
+    {
+        speak()
+        {
+            console.log("Animal speaks");
+        }
+    }
+
+    // derived class/ child class
+    class Dog extends Animal
+    {
+        bark()
+        {
+            console.log("Dog barks");
+        }
+    }
+
+    cons pet = new Dog();
+    pet.speak();  // inherited
+    pet.bark();   // own
+ 
+    Assignment:
+        Create a base class called Vehicle with:
+        A constructor that takes brand and year
+        A method drive() that logs: "Vehicle is driving"
+        Create a subclass called Car that extends Vehicle, with:
+        An additional method honk() that logs: "Car honks"
+        Create a subclass called Bike that extends Vehicle, with:
+        An additional method kickStart() that logs: "Bike kick-started"
+        Create objects of both Car and Bike and call all their methods.
+
+
+Modules
+    when we split the code into separate files (modules)
+    export and import, we can organize code better.
+    
+
+

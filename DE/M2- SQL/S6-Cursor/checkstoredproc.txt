@@ -1,0 +1,14 @@
+Method 1: Using GUI
+Follow these steps:
+
+Open SSMS
+    Connect to your server
+Expand:
+    Databases
+         → Your Database (DemoDB)
+            → Programmability
+                → Stored Procedures
+
+        You will see list like:
+            dbo.GetAllOrders
+            dbo.GetHighOrders

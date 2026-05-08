@@ -1,0 +1,96 @@
+When the number of features (dimensions) in a dataset increases, 
+machine learning models become harder to train and less effective.
+
+House Dataset
+Price prediction using:
+
+Size
+Bedrooms
+Bathrooms
+Age
+Location
+Distance to school
+Distance to hospital
+Crime rate
+Income level
+Pollution index
+
+Now imagine 1000 features.
+
+Problems happen.
+
+
+Problems caused by high dimensions
+    More computation
+        training becomes slow
+    Data becomes sparse
+        Points become far from each other.
+    Overfitting
+        model memorizes noise instead of learning pattern
+    Visualization impossible
+        Humans can visualise 2D or 3D
+
+
+    dimensionality reduction is reduce features but keep important information
+        PCA
+    
+    Variance ?
+        how much data spreads
+        high variance = values spread
+        low variance = values close
+
+    
+PCA does : finds directions where data varies the most.
+    these direction are called principal components
+    Height
+    Weight
+
+    reduce to :
+        PC1, PC2
+
+        PC1  70%
+        PC2  20%
+        PC3  5%
+
+        So we keep PC1 and PC2 because it explain 90% variance
+
+Apply PCA
+
+from sklearn.decomposition import PCA
+from sklearn.datasets import load_iris
+import matplotlib.pyplot as plt
+
+# Load dataset - for 3 flowers - setosa versicolor and virginica
+data = load_iris()   # petal lw, sepal lw  {features: 4}
+X = data.data
+y = data.target  // class labels
+
+print(y)  # 0 - setosa   1- versicolor  2 virginica
+
+print(data.target_names)  # flower types
+
+pca = PCA(n_components=2)  # reduced 2
+
+X_pca = pca.fit_transform(X)
+print(X_pca[:5])
+
+plt.scatter(X_pca[:,0], X_pca[:,1], c=y)
+
+plt.xlabel("Principal Component 1")
+plt.ylabel("Principal Component 2")
+
+plt.title("PCA Visualization")
+
+plt.show()
+
+Now we can visualize high dimensional data in 2D.
+
+
+Advantages of PCA
+Reduces number of features
+Faster Training
+Removes noise
+Helps visualization
+Reduces overfitting
+
+100MB data but after PCA 10 MB but still keeping most details

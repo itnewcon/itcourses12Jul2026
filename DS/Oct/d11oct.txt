@@ -1,0 +1,138 @@
+What is Clustering ?
+
+1000 students -> 10 classes (100 students in each class)
+you will be talking to every student in randomly chosen classes out of 10 classes
+
+
+1. Divide the school into classes (clusters)
+2. Randomly choose a few classes.
+3. Talk to every student in those selected classes.
+
+That is cluster sampling.
+
+you talk to every 10th student from 1000 students
+
+
+When to use Cluster Sampling ?
+- when the population is too big or spread out.
+- when its too expensive or slow to go one by one
+- great for surveys in hospitals, cities, schools/colleges
+
+std1 - A
+std2 - A
+std3 - A
+std4 - A
+std5 - A
+
+std10 - B
+std20 - B
+std30 - B
+std40 - B
+std50 - B
+
+
+std11 - C
+std21 - C
+std31 - C
+std41 - C
+std51 - C
+
+
+std11 - D
+std21 - D
+std31 - D
+std41 - D
+std51 - D
+
+get unique classes (clusters)
+
+[ A, B, C, D ]
+
+we will choose 2 classes - randomly
+
+selected clusters - [ A, D ]
+
+
+std1 - A
+std2 - A
+std3 - A
+std4 - A
+std5 - A
+
+std11 - D
+std21 - D
+std31 - D
+std41 - D
+std51 - D
+
+We didn't sample students -
+we sampled groups!
+
+
+Cluster Sampling is a method where we divide the population into groups (clusters)
+
+
+Ashutosh
+
+100 patients are scattered
+
+- in a hospital we have 4 groups ( clusters ) 
+  1st group is patient age 1 to 25, 2nd group is patient age 26 to 50,
+  3rd group is patient age 51 to 75, 4th group is 76 onwards
+
+  we have this cluster, we don't have time, 
+  you have to do survey of 100 people in 4 clusters divided by age.
+
+  can i apply the list of disease tests to the particular group based on the sampling
+  techniques
+
+
+
+
+import pandas as pd # handling data
+import random  # randomly pick clusters
+
+
+data = {
+    'StudentID': list( range(1,21)),
+    'Class' : ['A','A','A','A','A','B','B','B','B','B','C','C','C','C','C','D','D','D','D','D']  
+}
+
+df = pd.DataFrame(data)
+print(df)
+
+
+# Cluster Sampling
+# Unique Classes (clusters)
+classes = df['Class'].unique().tolist()
+# print(classes)
+# Randomly choose 2 classes (clusters)
+selected_clusters = random.sample(classes,2)
+print(selected_clusters)
+
+
+# Take all students from the selected clusters
+cluster_sample = df[df['Class'].isin(selected_clusters)]   # A,B,C,D isin( [B,D] )  -> if yes True/False
+print(cluster_sample)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
