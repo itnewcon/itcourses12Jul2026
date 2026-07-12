@@ -9,7 +9,7 @@ What is a Locator?
 
 Locator Strategies
     CSS Selectors
-        await page.fill('input[name="email"]', 'abc@gmail.com');   // <input type="email"
+        await page.fill('input[name="email"]', 'abc@gmail.com');   // <input type="email" name="email"
         await page.fill( input[name="password"],'abc123')
         await page.click('button#login');       // <button id="login"
 

@@ -1,0 +1,410 @@
+What happens when code breaks at 2 AM ?
+    That is exactly why DevOps exists.
+    how real companies build, test, deploy, and maintain applications.
+
+DevOps is a combination of:
+    Dev + Ops
+    Development + Operations
+
+    It is a culture, practice, and set of tools that help organizations 
+    deliver software faster, with better quality and reliability.
+
+By the end of this session, you will understand:
+    • What DevOps is.
+    • Why companies are adopting DevOps.
+    • What tools are used in real projects.
+    • What skills industries expect.
+    • Career opportunities available.
+    • How this course will help you become job ready.
+
+Before DevOps:
+    Developers wrote code.
+    Operations teams deployed it.
+    Communication gaps caused delays.
+
+With DevOps:
+    Everyone collaborates.
+    Automation is used extensively.
+    Releases become faster and more stable.
+
+Benefits:
+    • Faster delivery
+    • Reduced deployment failures
+    • Better collaboration
+    • Increased automation
+    • Continuous improvement
+    • Higher customer satisfaction
+
+Part 1 - Why this course matters ?
+    Today every company needs - Startups, MNCs, Product companies 
+        faster delivery
+        stable applications
+        less downtime
+        automation instead of manual work
+
+    Earlier companies
+        Developers, Testers, Operations team - they worked seprately and that caused the problems
+
+    DevOps is the solution to those problems.
+
+Part 2 - Traditional Software Development problems
+    Imagine this situation,
+        Developer writes code
+        Tester tests it
+        Operations team delpoys it
+
+        Sounds simple,
+            Developer says:
+                My code works on my system
+        
+            Tester says:
+                it fails in testing
+        
+            Operations says:
+                it works in staging but not in production.
+
+        Result ?
+            Blame game
+            Delays
+            Late-night calls
+            Angry clients
+        
+    This model is called Traditional SDLC
+
+    Dev -> Test -> Ops (Disconnected)
+
+
+Part 3 - Then Agile came.
+        Agile improved:
+            Faster development
+            Frequent releases
+            Continuous feeback
+
+        But still...
+            Deployment was mostly manual
+            Infrastructure was handled separately
+            Production issues still happened
+
+        So agile helped development speed...
+        but deployment and operations were still painful.
+
+Part 4 - So what is DevOps ?
+    DevOps is not tool
+    DevOps is not a programming language.
+
+    DevOps is a culture + practices + tools
+
+    DevOps = Development + Operations
+
+    DevOps means:
+        Developers and Operations work together
+        Automation instead of manual work
+        Faster, safer deployments    
+
+    Interview 
+        DeveOps is a practice where:
+            Code is automatically built
+            Automatically tested
+            Automatically deployed
+            Continuously monitored
+
+
+Why Should Anyone Learn DevOps?
+    most demanded skills in the technology industry
+
+    Reasons to learn DevOps:
+        High Demand
+            Almost every company is adopting DevOps.
+        Excellent Salary Packages
+            DevOps professionals are among the highest-paid IT professionals.
+        
+        Multiple Career Paths
+            You can work in development, cloud, automation, SRE, security, 
+            and platform engineering.
+        
+        Future-Proof Skills
+            Automation and cloud technologies continue to grow.
+        
+        Hands-On Career
+            You build real systems instead of only theoretical knowledge.
+
+
+What we will cover ?
+    M1 - Linux Administration for DevOps
+        Create users
+        Confgure permissions
+        Write shell scripts
+        Automate tasks
+    M2 - Networking fundamentals
+        Test connectivity
+        Configure ports
+        DNS resolution
+        Network troubleshooting
+
+    M3 - Git and GitHub
+        Create repositories
+        Push code
+        Create branches
+        Merge code
+
+    M4 - Jenkins CI/CD
+        Install jenkins
+        Create pipelines
+        Automate Deployments
+
+    M5 - Docker Containerization
+        Build images
+        Run containers
+        Deploye applications
+
+    M6 - Kubernetes
+        Pods
+        Deployments
+        Services
+        ConfigMaps
+        Secrets
+        Helm
+
+    M7 - AWS Cloud
+        All Services
+        Deply and Manage Infrastructure in AWS Cloud
+
+    M8 - Azure Cloud
+         Same services
+
+    M9 - Terraform
+        Create EC2 using Terraform
+        Automate Infrastructure
+
+    M10 - Ansible Automation
+        Automate Server Setup
+        Configure applications
+
+    M11 - Monitoring and Logging
+        CloudWatch
+        Prometheus
+        Grafana
+        Azure Monitor
+
+    M12 - DevSecOps
+        Scan Docker images
+        Secure pipelines
+
+    Project 1 – CI/CD Pipeline
+    Project 2 – Dockerized Application Deployment
+    Project 3 – Kubernetes Production Deployment
+    Project 4 – AWS Infrastructure Automation
+    Project 5 – Azure DevOps Deployment
+    Project 6 – Monitoring Solution
+
+Industry Expectations
+    Companies expect DevOps Engineers to:
+        • Understand Linux.
+        • Use Git confidently.
+        • Build CI/CD pipelines.
+        • Work with Docker and Kubernetes.
+        • Understand cloud platforms.
+        • Automate infrastructure.
+        • Troubleshoot effectively.
+        • Communicate with teams.
+        • Learn continuously.
+
+    The most important skill is not remembering commands.
+    It is the ability to solve problems.
+
+Tools Covered
+    Linux
+    Git
+    GitHub
+    Maven
+    Jenkins
+    Docker
+    Docker Compose
+    Kubernetes
+    Terraform
+    Ansible
+    AWS
+    Prometheus
+    Grafana
+
+Practical Exercises
+    • Linux command practice
+    • Git branching exercises
+    • GitHub collaboration
+    • Jenkins pipeline creation
+    • Docker image building
+    • Docker Compose setup
+    • Kubernetes deployments
+    • Terraform provisioning
+    • Ansible playbooks
+    • AWS deployment exercises
+    • Monitoring dashboard creation
+    • Troubleshooting scenarios
+
+Job Roles and Opportunities
+After completing this course, you can apply for roles such as:
+    • DevOps Engineer
+    • Junior DevOps Engineer
+    • Site Reliability Engineer (SRE)
+    • Cloud Engineer
+    • Platform Engineer
+    • Release Engineer
+    • Build and Release Engineer
+    • Infrastructure Engineer
+    • CI/CD Engineer
+    • Automation Engineer
+    • DevSecOps Engineer
+    • Kubernetes Administrator
+
+Certifications to Consider
+    AWS Certified Cloud Practitioner
+    AWS Certified Solutions Architect Associate
+    AWS Certified DevOps Engineer Professional
+    Docker Certified Associate
+    Certified Kubernetes Application Developer (CKAD)
+    Certified Kubernetes Administrator (CKA)
+    HashiCorp Terraform Associate
+    Red Hat Certified System Administrator (RHCSA)
+    Microsoft Azure Administrator Associate
+    Google Associate Cloud Engineer
+
+
+Overall Course Outcome
+By the end of this course, you will be able to:
+    • Work comfortably with Linux.
+    • Manage source code using Git.
+    • Build CI/CD pipelines.
+    • Create Docker containers.
+    • Deploy applications on Kubernetes.
+    • Automate infrastructure.
+    • Use cloud services.
+    • Monitor applications.
+    • Implement DevOps best practices.
+    • Build real-world projects confidently.
+
+Conclusion:
+    DevOps is not just a set of tools.
+    It is a mindset of collaboration, automation, and continuous improvement.
+
+    
+
+
+Part 5 - DevOps LifeCycle
+    1. plan
+    2. Code
+    3. build
+    4. test
+    5. release
+    6. deploy
+    7. operate
+    8. monitor
+
+    DevOps is a Continuous cycle, not a one-time process
+
+    1. Plan
+        Requirement discussion
+        Tools: Jira
+
+    2. Code
+        Developers write code
+        Tools: Git, GitHub
+
+    3. Build
+        Convert code into executable
+        Tools: Maven
+    
+    4. Test
+        Automated testing
+        Tools: Selenium, Playwright
+
+    5. Release
+        Ready for deployment
+    
+    6. Deploy
+        Application goes live
+        Tools: Jenkins, Docker, Kubernetes
+    
+    7. Operate
+        Application running in production
+        Tools: AWS
+    
+    8. Monitor
+        Logs and Performance
+        Tools: CloudWatch, Prometheus
+
+        We will learn each tool step by step.
+
+Part 6 - What does a DevOps Engineer Do ?
+    A DevOps Engineer:
+        Writes automation scripts
+        creates CI/CD pipelines
+        Manages cloud Infrastructure
+        Monitors applications
+        Fixes production issues
+
+    They don't just write code
+    They make code work in real life
+
+Part 7 - DevOps Toolchain
+    Stage               Tool
+    Code            -   Git, GitHub
+    Build           -   Maven
+    CI/CD           -   Jenkins
+    Container       -   Docker
+    Orchestration   -   Kubernetes
+    Cloud           -   AWS
+    IaC             -   Terraform
+    Config          -   Ansible
+    Monitoring      -   Prometheus, Grafana
+
+Part 8 - Summary
+    DevOps is 
+        Practical
+        Tool-oriented
+        High-paying
+        In-demand
+
+    Traditional Flow
+        Developer writes code
+        Sends code to tester
+        Tester tests manually
+        Ops team deploys manually
+        Application crashes
+
+        Developer → Tester → Operations
+
+    DevOps
+        Code pushed to GitHub
+        Jenkins automatically builds
+        Tests run automatically
+        App packaged using Docker
+        Deployed to Cloud (AWS)
+        Monitoring enabled
+
+        Git → Jenkins → Docker → AWS → Monitor
+
+        This automation is DevOps
+
+    Tools we will use later:
+        | Purpose      | Tool       |
+        | ------------ | ---------- |
+        | Code Storage | GitHub     |
+        | Automation   | Jenkins    |
+        | Containers   | Docker     |
+        | Cloud        | AWS        |
+        | Monitoring   | CloudWatch |
+
+        You just need to know WHY we use them.
+
+    Map Tools (Together)
+            Plan    → Jira
+            Code    → Git, GitHub
+            Build   → Maven
+            Test    → Selenium
+            Deploy  → Jenkins, Docker
+            Operate → AWS
+            Monitor → CloudWatch
+
+            This is the heart of DevOps
+
+        

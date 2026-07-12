@@ -1,0 +1,148 @@
+No problem. Follow these exact steps slowly. We will fix the "user account is not authorized for remote login" error.
+
+You currently have:
+
+company\student1
+
+but this user is not allowed to use Remote Desktop yet.
+
+We will add permission.
+
+Step 1 — Login to Win11client as Administrator
+
+Connect to your Windows 11 VM using RDP.
+
+Login with:
+
+company\Administrator
+
+OR if domain admin doesn't work:
+
+.\Administrator
+
+Enter password.
+
+You should reach Windows desktop.
+
+Step 2 — Open Computer Management
+
+Press:
+
+Windows Key
+
+Type:
+
+Computer Management
+
+Open it.
+
+Step 3 — Open Local Groups
+
+On left side expand:
+
+System Tools
+
+Then:
+
+Local Users and Groups
+
+Then click:
+
+Groups
+
+You will see many groups.
+
+Step 4 — Open Remote Desktop Users Group
+
+Find:
+
+Remote Desktop Users
+
+Double click it.
+
+A window opens.
+
+Step 5 — Add Student User
+
+Click:
+
+Add
+
+A box opens.
+
+In the box type:
+
+company\student1
+
+Click:
+
+Check Names
+
+It should underline the username.
+
+Then click:
+
+OK
+
+Then:
+
+Apply
+
+Then:
+
+OK
+
+Done.
+
+Step 6 — Verify User Added
+
+Open CMD.
+
+Run:
+
+net localgroup "Remote Desktop Users"
+
+You should see:
+
+company\student1
+
+listed.
+
+Step 7 — Log Out
+
+Click:
+
+Start
+→ Profile Icon
+→ Sign Out
+Step 8 — Login With Student User
+
+At login screen choose:
+
+Other User
+
+Username:
+
+company\student1
+
+Password:
+
+Welcome@123
+
+Login.
+
+If "Local Users and Groups" Is Missing
+
+Run:
+
+lusrmgr.msc
+
+and press Enter.
+
+That opens the same screen.
+
+After Step 6, tell me:
+
+Did company\student1 appear in Remote Desktop Users?
+
+That tells us if permissions were added correctly.

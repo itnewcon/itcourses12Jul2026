@@ -1,0 +1,126 @@
+DAY 55 – End-to-End Deep Learning Project
+
+    🎯 Project Options:
+
+    Image Classification App
+    Sentiment Analysis Web App
+    Face Mask Detection
+    Spam Detection System
+
+    📘 Theory
+
+    Full DL lifecycle
+    Model saving & loading
+
+    🛠 Hands-on
+
+    Data preprocessing
+    Model building
+    Training
+    Evaluation
+    Save model (.h5 / .pt)
+
+    📝 Assignment
+
+    Upload project to GitHub
+    Write README with:
+    Problem statement
+    Approach
+    Results
+
+
+DAY 56 – Introduction to Generative AI
+
+📘 Theory
+
+What is Generative AI?
+Generative vs Discriminative models
+Examples:
+Text generation
+Image generation
+Code generation
+Foundation Models
+Transformer overview (high-level)
+
+Industry Players:
+
+OpenAI
+Google DeepMind
+Anthropic
+
+🛠 Hands-on
+
+Explore AI tools:
+ChatGPT
+Gemini
+Claude
+Compare outputs for same prompt
+
+📝 Assignment
+
+Write comparison report of 3 models
+
+
+
+DAY 58 – Large Language Models (LLMs)
+
+📘 Theory
+
+What is LLM?
+Parameters
+Pretraining vs Fine-tuning
+Temperature
+Top-k / Top-p sampling
+
+🛠 Hands-on
+
+Install transformers library
+Load small pretrained model
+Generate text
+
+📝 Assignment
+
+Change temperature and compare outputs
+
+
+DAY 59 – Prompt Engineering Basics
+
+📘 Theory
+
+Zero-shot prompting
+Few-shot prompting
+Role prompting
+Chain-of-Thought prompting
+System vs User prompts
+
+🛠 Hands-on
+
+Build:
+AI Teacher
+AI Code Reviewer
+AI Interviewer
+
+📝 Assignment
+
+Create 10 optimized prompts
+
+
+
+
+DAY 60 – OpenAI API Integration
+
+📘 Theory
+
+API concept
+Tokens & pricing
+API structure
+
+🛠 Hands-on
+
+Create API key
+Call LLM from Python
+Build basic chatbot
+
+📝 Assignment
+
+Build resume summary generator

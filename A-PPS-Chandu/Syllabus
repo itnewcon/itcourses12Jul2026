@@ -1,0 +1,378 @@
+Python Django Backend Developer with AI Integration
+Industry-Oriented 45-Day Training Syllabus
+
+Duration: 45 Days
+Mode: Theory + Hands-on + Mini Projects + Interview Preparation
+Goal: Become a Job-Ready Python Django Backend Developer with AI Integration Skills
+
+Phase 1: Advanced Python Core (Days 1–7)
+Day 1 – Advanced OOP Fundamentals
+Theory
+Classes and Objects Review
+Encapsulation
+Abstraction
+Inheritance
+Polymorphism
+Hands-on
+Employee Management System
+Banking System using OOP
+Day 2 – SOLID Principles
+Theory
+Single Responsibility Principle
+Open Closed Principle
+Liskov Substitution Principle
+Interface Segregation Principle
+Dependency Inversion Principle
+Hands-on
+Refactor Legacy Code
+Payment Processing System
+Day 3 – Decorators
+Theory
+Function Decorators
+Class Decorators
+Nested Decorators
+Real-world Use Cases
+Hands-on
+Login Tracking Decorator
+Execution Time Decorator
+Day 4 – Generators
+Theory
+Yield Keyword
+Generator Functions
+Generator Expressions
+Lazy Evaluation
+Hands-on
+Large File Reader
+Infinite Number Generator
+Day 5 – Async Programming
+Theory
+Async and Await
+Event Loop
+Coroutines
+Concurrent Tasks
+Hands-on
+Multiple API Calls
+Async Web Scraper
+Day 6 – Logging & Exception Handling
+Theory
+Logging Levels
+Custom Logging
+Exception Hierarchy
+Custom Exceptions
+Hands-on
+Application Logger
+Error Monitoring System
+Day 7 – Memory Management
+Theory
+Stack vs Heap
+Reference Counting
+Garbage Collection
+Memory Optimization
+Hands-on
+Memory Profiling
+Performance Analysis
+Phase 2: Django Core (Days 8–15)
+Day 8 – Django Introduction
+Theory
+Django Architecture
+MVT Pattern
+Project Structure
+Hands-on
+Install Django
+Create First Project
+Day 9 – Apps and URL Routing
+Theory
+Django Apps
+URL Dispatcher
+Views
+Hands-on
+Multi-App Project
+Day 10 – Models
+Theory
+Models
+Fields
+Relationships
+Hands-on
+Real Estate Database Design
+Day 11 – Templates
+Theory
+Template Engine
+Context Data
+Template Inheritance
+Hands-on
+Property Listing Pages
+Day 12 – Forms
+Theory
+Django Forms
+Validation
+Hands-on
+Property Registration Form
+Day 13 – ORM Deep Dive
+Theory
+QuerySets
+CRUD Operations
+Relationships
+Hands-on
+Complex ORM Queries
+Day 14 – ORM Optimization
+Theory
+select_related
+prefetch_related
+Query Analysis
+Hands-on
+Performance Tuning
+Day 15 – Middleware, Signals & Admin
+Theory
+Middleware
+Signals
+Admin Customization
+Hands-on
+Audit Logging System
+Customized Admin Dashboard
+Phase 3: Django REST Framework (Days 16–22)
+Day 16 – REST Fundamentals
+Theory
+REST Principles
+HTTP Methods
+Status Codes
+Hands-on
+Build First API
+Day 17 – Serializers
+Theory
+Serializers
+Model Serializers
+Hands-on
+Property Serializer
+Day 18 – ViewSets & Routers
+Theory
+APIView
+Generic Views
+ViewSets
+Hands-on
+Property CRUD API
+Day 19 – JWT Authentication
+Theory
+Tokens
+Authentication Flow
+Hands-on
+Login API
+Refresh Token API
+Day 20 – Permissions & Roles
+Theory
+User Roles
+Custom Permissions
+Hands-on
+Admin-Agent-Customer Access Control
+Day 21 – Pagination & Filtering
+Theory
+Pagination
+Search
+Ordering
+Filtering
+Hands-on
+Property Search API
+Day 22 – Throttling
+Theory
+Rate Limiting
+API Security
+Hands-on
+Public API Protection
+Phase 4: PostgreSQL & Redis (Days 23–27)
+Day 23 – PostgreSQL Fundamentals
+Theory
+Database Design
+Normalization
+Hands-on
+Real Estate Schema Design
+Day 24 – SQL Joins
+Theory
+Inner Join
+Left Join
+Right Join
+Full Join
+Hands-on
+Reporting Queries
+Day 25 – Indexing
+Theory
+Index Types
+Query Plans
+Hands-on
+Performance Optimization
+Day 26 – Transactions & Locking
+Theory
+ACID
+Locks
+Isolation Levels
+Hands-on
+Booking System Simulation
+Day 27 – Redis Caching
+Theory
+Cache Concepts
+Redis Integration
+Hands-on
+API Response Caching
+Phase 5: Backend Architecture (Days 28–32)
+Day 28 – Clean Architecture
+Theory
+Layers
+Separation of Concerns
+Hands-on
+Project Refactoring
+Day 29 – Service Layer Pattern
+Theory
+Business Logic Layer
+Hands-on
+Property Service Implementation
+Day 30 – Repository Pattern
+Theory
+Data Access Layer
+Hands-on
+Repository-Based CRUD
+Day 31 – DTO & Serializer Separation
+Theory
+DTO Design
+Mapping Layers
+Hands-on
+Clean API Structure
+Day 32 – Global Error Handling
+Theory
+Exception Middleware
+Standard Responses
+Hands-on
+Production-Level Error Framework
+Phase 6: Testing & Quality (Days 33–35)
+Day 33 – Unit Testing
+Theory
+Test Cases
+Assertions
+Hands-on
+Service Layer Testing
+Day 34 – API Testing
+Theory
+DRF Testing
+Integration Testing
+Hands-on
+Full API Test Suite
+Day 35 – Mocking & Code Quality
+Theory
+Mock Objects
+Linting
+Formatting
+Hands-on
+Pytest
+Mock API Calls
+Black & Flake8
+Phase 7: DevOps (Days 36–39)
+Day 36 – Linux Fundamentals
+Theory
+Linux Commands
+Processes
+Permissions
+Hands-on
+Ubuntu Server Setup
+Day 37 – Docker
+Theory
+Containers
+Docker Images
+Docker Compose
+Hands-on
+Containerize Django Application
+Day 38 – CI/CD Pipelines
+Theory
+GitHub Actions
+Build Automation
+Hands-on
+Automated Deployment Pipeline
+Day 39 – Nginx & Gunicorn
+Theory
+Reverse Proxy
+Application Server
+Hands-on
+Production Deployment Setup
+Phase 8: AWS Cloud (Days 40–43)
+Day 40 – EC2 Deployment
+Theory
+EC2 Basics
+Security Groups
+Hands-on
+Deploy Django App
+Day 41 – S3 Storage
+Theory
+Object Storage
+Hands-on
+Upload Property Images
+Day 42 – RDS
+Theory
+Managed PostgreSQL
+Hands-on
+Connect Django with RDS
+Day 43 – IAM & Security
+Theory
+Roles
+Policies
+Secrets Management
+Hands-on
+Secure Cloud Architecture
+Phase 9: Microservices (Days 44–45)
+Day 44 – Microservices Architecture
+Theory
+Monolith vs Microservices
+Service Boundaries
+API Gateway
+Hands-on
+Split Monolith into Services
+Day 45 – Messaging Systems
+Theory
+RabbitMQ Basics
+Event-Driven Architecture
+Hands-on
+Service Communication Demo
+Bonus Module: AI Integration (Weekend / Additional 5 Days)
+AI Day 1 – LLM Fundamentals
+What are LLMs
+GPT Architecture
+Use Cases
+Hands-on
+Using ChatGPT Effectively
+AI Day 2 – Prompt Engineering
+Prompt Patterns
+Chain of Thought
+Role Prompting
+Hands-on
+Real Estate AI Assistant
+AI Day 3 – OpenAI API Integration
+API Keys
+Chat Completions
+Function Calling
+Hands-on
+Django AI Chat Application
+AI Day 4 – Embeddings & Vector Search
+Embeddings
+Semantic Search
+Vector Databases
+Hands-on
+Property Search by Meaning
+AI Day 5 – LangChain Basics
+Chains
+Agents
+Tools
+Memory
+Hands-on
+AI Property Recommendation Agent
+Final Capstone Project (Industry Project)
+AI-Powered Real Estate Management Platform
+
+Features:
+
+User Authentication (JWT)
+Property Management APIs
+PostgreSQL Database
+Redis Cache
+Role-Based Access Control
+Docker Deployment
+AWS Hosting
+AI Property Search
+AI Chat Assistant
+Recommendation Engine
+CI/CD Pipeline
+Production Logging & Monitoring

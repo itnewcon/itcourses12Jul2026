@@ -1,0 +1,25 @@
+
+AWS Load Balancer
+
+Lab Objective
+
+    Internet Users
+
+        ALB
+
+    WS1     WS2
+    Apache  Apache
+
+
+
+Prerequisites
+    You must already have:
+
+    VPC                 -   devops-vpc
+    Public Subnet 1     -   public-subnet-1  [ floor - IT]   - 10.0.1.0
+    Public Subnet 2     -   public-subnet-2  [ floor - HR ]  - 10.0.2.0
+    Internet Gateway    -   devops-igw
+    Route Table         - Configured
+    Key Pair            - devops-key.pem
+
+    

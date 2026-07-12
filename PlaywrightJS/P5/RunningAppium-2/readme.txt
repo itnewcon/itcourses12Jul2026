@@ -93,8 +93,8 @@ Install Android Driver
 
     Open another terminal
         PS C:\vat\SW\CO\PlaywrightJS\P5\Installation\prj> adb devices
-        List of devices attached
-        emulator-5554   device
+            List of devices attached
+            emulator-5554   device
 
 
 PS C:\vat\SW\CO\PlaywrightJS\P5\Installation\prj> appium plugin install --source=npm appium-chromedriver

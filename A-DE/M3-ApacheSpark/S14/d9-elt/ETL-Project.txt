@@ -1,0 +1,143 @@
+ETL Project Perfomance Basics
+Today we will learn how to build a small real-world ETL pipeline using PySpark
+
+Learning Objectives
+    Build an end-to-end ETL pipeline
+    Read MULTIPLE datasets
+    Handle duplicates
+    Use joins + window functions together
+    Calculate business KPIs
+    Save clean data for reporting
+    Learn basic performance optimization
+
+Swiggy receives daily data:
+    Orders data (FACT)
+        Contains:
+            Order ID
+            Customer ID
+            Order Date
+            Order Amount
+            City
+
+    Customers data (DIMENSION)
+        Customer Data (DIMENSION Table)
+            Contains:
+                Customer ID
+                Customer Name
+
+Business wants:
+    Remove duplicate orders
+    Enrich orders with customer name
+    Find latest order per customer
+    Calculate total spending of Customers
+    Save clean data for analytics
+
+    project/
+    ├── data/
+    │   ├── orders.csv
+    │   └── customers.csv
+    │
+    ├── output/
+    │
+    └── day5_etl_project.py
+
+
+    DATABRICKS  
+        Catalog
+            Create
+                Add Data
+                    Upload File
+
+                    Upload: orders.csv
+
+                    data/orders.csv
+                    order_id,customer_id,order_date,amount,city
+                    1,101,2024-01-10,500,Pune
+                    2,102,2024-01-11,800,Mumbai
+                    3,101,2024-01-12,1200,Pune
+                    3,101,2024-01-12,1200,Pune
+                    4,103,2024-01-13,700,Delhi
+                    5,102,2024-01-14,400,Mumbai
+
+
+                    data/customers.csv
+                    customer_id,customer_name
+                    101,Rahul
+                    102,Anita
+                    103,Suresh
+                    104,Neha
+
+
+
+Create Notebook
+   Databricks: ETL_Project
+
+   Local machine: day5_etl_project.py
+
+from pyspark.sql import SparkSession
+from pyspark.sql.functions import col, sum, dense_rank
+from pyspark.sql.window import Window
+
+spark = SparkSession.builder \
+        .appName("")  \
+        .getOrCreate()
+
+print("Spark Session Started")
+
+# read data
+
+orders_df = spark.read \
+            .option("header",True) \
+            .option("inferSchema",True) \
+            .csv("data/orders.csv")
+
+# IN DATABRICKS
+orders_df = spark.read \
+            .option("header",True) \
+            .option("inferSchema",True) \
+            .csv("/Volumes/workspace/default/demo/ordersetl.csv")
+
+
+print("\nOrders data:")
+orders_df.show()
+
+# read customer data
+
+customer_df = spark.read \
+            .option("header",True) \
+            .option("inferSchema",True) \
+            .csv("data/customers.csv")
+
+# IN DATABRICKS
+    customer_df = spark.read \
+            .option("header",True) \
+            .option("inferSchema",True) \
+            .csv("/Volumes/workspace/default/demo/customers.csv")
+
+print("\n Customers data:")
+customer_df.show()
+
+
+orders_dedup = orders_df.dropDuplicates(["order_id"])
+print("\n After Removing Duplicates")
+orders_dedup.show()
+
+# join orders with customers (left join)
+
+orders_enriched = orders_dedup.join(
+    customers_df,
+    on="customer_id",
+    how="left"
+)
+
+print("\n Enriched Order Data")
+orders_enriched.show()
+
+# latest order per customer (Window)
+window_spec = Window.partitionBy("customer_id") \
+               .orderBy(col("order_date").desc())
+latest_orders = orders_enriched.withColumn("rank", dense_rank().over(window_spec)
+                ).filter(col("rank")==1)
+print("\n Latest Order per Customer")
+latest_orders.show()
+

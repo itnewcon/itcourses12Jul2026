@@ -1,0 +1,168 @@
+DATA MODELING – Can you do this ?
+Q1
+What is Data Modeling?
+    A. Writing SQL queries
+    B. Structuring data in tables properly
+    C. Deleting data
+    D. Designing UI
+
+Q2
+Why is data modeling important?
+    A. To increase storage
+    B. To slow down queries
+    C. To improve performance and consistency
+    D. To delete data
+
+Q3
+Normalization is used to:
+    A. Increase duplication
+    B. Remove redundancy
+    C. Delete tables
+    D. Speed up UI
+
+Q4
+Which of the following is a problem without normalization?
+    A. Faster queries
+    B. Data duplication
+    C. Less storage
+    D. Better performance
+
+Q5
+Denormalization is:
+    A. Removing data
+    B. Reducing tables
+    C. Adding duplication for performance
+    D. Deleting columns
+
+Q6
+Which is faster for reading data?
+    A. Normalized
+    B. Denormalized
+    C. Both same
+    D. None
+
+Q7
+OLTP systems are mainly used for:
+    A. Reporting
+    B. Transactions
+    C. Visualization
+    D. Data mining
+
+Q8
+OLAP systems are mainly used for:
+    A. Daily operations
+    B. Transactions
+    C. Analysis and reporting
+    D. Data entry
+
+Q9
+Which system is used for dashboards?
+    A. OLTP
+    B. OLAP
+    C. Both
+    D. None
+
+Q10
+Star schema contains:
+    A. Only one table
+    B. One fact table and multiple dimension tables
+    C. Only dimension tables
+    D. No tables
+
+Q11
+Snowflake schema is:
+    A. Less tables
+    B. Not normalized
+    C. More normalized and complex
+    D. Only one table
+
+Q12
+Which schema is easier to understand?
+    A. Snowflake
+    B. Star
+    C. Both same
+    D. None
+
+Q13
+Fact table stores:
+    A. Descriptive data
+    B. Numeric data (metrics)
+    C. Images
+    D. Text files
+
+Q14
+Dimension table stores:
+    A. Numeric values only
+    B. Descriptive information
+    C. Binary data
+    D. Logs
+
+Q15
+In e-commerce, “amount” belongs to:
+    A. Dimension table
+    B. Fact table
+    C. Both
+    D. None
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ANSWERS (ALL TOGETHER)
+
+1 → B
+2 → C
+3 → B
+4 → B
+5 → C
+6 → B
+7 → B
+8 → C
+9 → B
+10 → B
+11 → C
+12 → B
+13 → B
+14 → B
+15 → B

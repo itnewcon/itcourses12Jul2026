@@ -1,0 +1,362 @@
+Introduction to Deep Learning
+Learning Objectives
+    By the end of this session, you will be able to:
+        > Understand what Deep Learning is
+        > Differentiate Machine Learning and Deep Learning
+        > Understand Biological Neuron vs Artificial Neuron
+        > Learn real-world applications of Deep Learning
+        > Understand Computer Vision, NLP, and Speech AI
+        > Learn popular frameworks:
+            TensorFlow
+            Keras
+            PyTorch
+
+        > Install TensorFlow in VS Code
+        > Check GPU availability
+        > Build and train a simple Neural Network
+
+
+Topic Introduction
+Today we are entering one of the most exciting areas of Artificial Intelligence called Deep Learning.
+You use Deep Learning every day without realizing it.
+    When your phone unlocks using your face...
+    When YouTube recommends videos...
+    When Google Translate translates text...
+    When ChatGPT answers questions...
+
+Deep Learning is working behind the scenes.
+Machine Learning helped computers learn from data.
+
+Deep Learning takes this idea further by using Neural Networks 
+that mimic how the human brain works.
+
+Today we will understand these concepts from scratch 
+and build our first Neural Network."
+
+
+What is Deep Learning?
+    Definition
+        Deep Learning is a subset of Machine Learning 
+        that uses Artificial Neural Networks with multiple layers 
+        to learn patterns from data.
+
+        Input Data
+            ↓
+        Hidden Layers
+            ↓
+        Output Prediction
+
+    Example:
+        Input:
+            Image of Cat
+
+        Output:
+            Cat
+
+    The model automatically learns features like:
+        ✔ Eyes
+        ✔ Ears
+        ✔ Shape
+        ✔ Fur
+
+    without being explicitly programmed.
+
+
+Why Deep Learning?
+    Traditional Machine Learning:
+        Human creates features manually
+
+    Deep Learning:
+        Model learns features automatically
+
+    This makes Deep Learning powerful for:
+        ✔ Images
+        ✔ Videos
+        ✔ Audio
+        ✔ Language
+        ✔ Large datasets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Machine Learning vs Deep Learning
+    Machine Learning	            Deep Learning
+    Requires feature engineering	Learns features automatically
+    Works on smaller datasets	    Requires large datasets
+    Faster training	                Slower training
+    Less computational power	    Requires GPUs
+    Easier to understand	        More complex
+    Good for structured data	    Excellent for images, text, speech
+
+    Example
+    Machine Learning
+        Suppose we want to detect a cat.
+
+        Human provides:
+            Ear Size
+            Tail Length
+            Eye Shape
+
+        Model learns from those features.
+    
+    Deep Learning
+        Provide image directly:
+            Cat Image
+
+        Model learns everything automatically.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Biological Neuron vs Artificial Neuron
+    Biological Neuron
+        Human brain contains billions of neurons.
+
+        Structure:
+            Dendrites
+                ↓
+            Cell Body
+                ↓
+            Axon
+                ↓
+            Output Signal
+
+        Neurons communicate using electrical signals.
+
+    Artificial Neuron
+        Artificial Neural Networks are inspired by biological neurons.
+        Structure:
+            Inputs
+            ↓
+            Weights
+            ↓
+            Activation Function
+            ↓
+            Output
+
+    Example:
+        Study Hours
+        Attendance
+        Assignments
+            ↓
+        Neural Network
+            ↓
+        Pass / Fail
+
+    Components of Artificial Neuron
+        Inputs
+            x1
+            x2
+            x3
+
+    Example:
+        Marks
+        Attendance
+        Study Hours
+
+    Weights
+        Importance of each input.
+        Example:
+            Attendance = 0.2
+            Marks = 0.8
+
+        Marks may contribute more.
+
+    Activation Function
+        Determines whether neuron should activate.
+        Popular activation functions:
+            ReLU
+            Sigmoid
+            Tanh
+    Output
+        Final prediction.
+
+        Example:
+            Pass
+            Fail
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Real-World Applications
+1. Computer Vision
+    "Computer Vision allows computers to understand images and videos."
+
+    Examples:
+        ✔ Face Recognition
+        ✔ Object Detection
+        ✔ Medical Image Analysis
+        ✔ Self-driving Cars
+
+    Example:
+        Phone Face Unlock.
+
+2. Natural Language Processing (NLP)
+    "NLP allows computers to understand human language."
+
+    Examples:
+        ✔ Chatbots
+        ✔ Translation
+        ✔ Sentiment Analysis
+        ✔ Text Summarization
+
+    Example:
+        OpenAI ChatGPT
+
+3. Speech Processing
+    "Speech AI allows computers to understand and generate human speech."
+
+    Examples:
+        ✔ Voice Assistants
+        ✔ Speech Recognition
+        ✔ Voice Search
+
+    Example:
+        Google Assistant
+        Apple Siri
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Deep Learning Frameworks
+    TensorFlow
+        Developed by:
+            Google
+
+        Features:
+            ✔ Industry Standard
+            ✔ Production Ready
+            ✔ Large Community
+
+        Install:
+            pip install tensorflow
+
+    Keras
+        Built on TensorFlow.
+
+        Advantages:
+            ✔ Easy to Learn
+            ✔ Beginner Friendly
+            ✔ Less Code
+
+    PyTorch
+        Developed by:
+            Meta
+        Advantages:
+            ✔ Research Friendly
+            ✔ Flexible
+            ✔ Popular in AI Research
+
+
+
+
+
+
+Hands-On Practical 1 – Install TensorFlow
+    Step 1: Open VS Code
+        Open Terminal:
+        Terminal → New Terminal
+
+    Step 2: Check Python
+        python --version
+
+        Expected:
+            Python 3.x.x
+
+    Step 3: Create Virtual Environment
+        python -m venv dl_env
+
+    Step 4: Activate Environment
+        Windows: dl_env\Scripts\activate
+
+    Step 5: Install TensorFlow
+        pip install tensorflow
+
+    Step 6: Verify Installation
+        pip show tensorflow
+
+
+
+
+
+
+
+
+
+
+
+
+Hands-On Practical 2 – Check GPU Availability
+    Create file:
+        gpu_check.py
+
+    Code
+        import tensorflow as tf
+
+        print("TensorFlow Version:")
+        print(tf.__version__)
+
+        print("\nAvailable GPUs:")
+        print(tf.config.list_physical_devices('GPU'))
+
+    Run
+        python gpu_check.py
+
+    Expected Output
+
+    CPU Only:
+        []
+
+    GPU Available:
+        [PhysicalDevice(name='GPU:0')]

@@ -1,0 +1,395 @@
+NLP
+
+we worked with numbers and images
+we move to another exciting area of AI NLP
+it allows computers to understand, process, and generate human language
+
+computers can not directly understand words.
+they understand only numbers
+
+today we learn how to convert text into numbers that ML and Deep Learning models can
+understand.
+
+What is NLP ?
+    NLP is a branch of AI that enables computers to understand, analyze and generate
+    human language
+
+    Email spam detection
+
+NLP Workflow
+    Raw Text
+    ↓
+    Cleaning
+    ↓
+    Tokenization
+    ↓
+    Remove Stop Words
+    ↓
+    Stemming / Lemmatization
+    ↓
+    Vectorization
+    ↓
+    Machine Learning / Deep Learning
+    ↓
+    Prediction    
+
+Why Text Preprocessing?
+
+    Suppose we have:
+    I am learning Machine Learning.
+
+    Computer sees:
+    Letters
+    Characters
+    Spaces
+    Symbols
+
+    Machine cannot understand meaning.
+    We must clean and convert text into useful numerical features.
+
+
+Tokenization
+    Definition
+    Tokenization means splitting a sentence into individual words or tokens.
+
+    Example:
+    Sentence:
+    I love Deep Learning
+
+    Tokens:
+    ["I", "love", "Deep", "Learning"]
+
+
+pip install nltk
+
+tokens.py
+    from nltk.tokenize import word_tokenize
+    import nltk
+    nltk.download('punkt')
+
+    text = "I love learning Deep Learning."
+    tokens = word_tokenize(text)
+    print(tokens)
+
+
+
+Stop Words
+Definition
+    Stop words are common words that usually do not add significant meaning.
+
+    Examples:
+        is
+        am
+        the
+        a
+        an
+        of
+        to
+        in
+        for
+
+Sentence:
+    I am learning AI
+
+After removing stop words:
+    learning AI
+
+Practical
+    from nltk.corpus import stopwords
+    from nltk.tokenize import word_tokenize
+    import nltk
+
+    nltk.download('stopwords')
+    nltk.download('punkt')
+
+    text = "I am learning Artificial Intelligence"
+    tokens = word_tokenize(text)
+
+    stop_words = set(stopwords.words("english"))
+
+    filtered = []
+
+    for word in tokens:
+        if word.lower() not in stop_words:
+            filtered.append(word)
+
+    print(filtered)
+
+Output:
+    ['learning', 'Artificial', 'Intelligence']
+
+
+
+Stemming
+Definition
+Stemming removes prefixes or suffixes to produce the root form of a word.
+
+Examples:
+
+    Playing
+    Played
+    Player
+    ↓
+    Play
+
+Another example:
+    Studies
+    ↓
+    Studi
+
+    Notice that stemming may produce incomplete words.
+
+Practical
+    from nltk.stem import PorterStemmer
+
+    stemmer = PorterStemmer()
+
+    words = [
+        "playing",
+        "played",
+        "player",
+        "studies"
+    ]
+
+    for word in words:
+        print(word, "→", stemmer.stem(word))
+
+    Output:
+        playing → play
+        played → play
+        player → player
+        studies → studi
+
+
+Lemmatization
+    Definition
+    Lemmatization converts words into their meaningful dictionary form.
+
+    Examples:
+    Running
+    ↓
+    Run
+    Better
+    ↓
+    Good
+    Unlike stemming, lemmatization produces real words.
+
+Practical
+    from nltk.stem import WordNetLemmatizer
+    import nltk
+
+    nltk.download('wordnet')
+
+    lemmatizer = WordNetLemmatizer()
+
+    words = [
+        "running",
+        "studies",
+        "better"
+    ]
+
+    for word in words:
+        print(word, "→", lemmatizer.lemmatize(word))
+
+
+
+
+Bag of Words (BoW)
+    Definition
+        Bag of Words counts how many times each word appears in a document.
+
+    Example:
+    Sentence 1:
+        I love AI
+
+    Sentence 2:
+        AI loves Python
+
+    Vocabulary:
+        AI
+        love
+        loves
+        Python
+
+    Feature table:
+
+        Word	Sentence 1	Sentence 2
+        AI	    1	        1
+        love	1	        0
+        loves	0	        1
+        Python	0	        1
+
+Practical
+    from sklearn.feature_extraction.text import CountVectorizer
+
+    documents = [
+        "I love AI",
+        "AI loves Python"
+    ]
+
+    vectorizer = CountVectorizer()
+    X = vectorizer.fit_transform(documents)
+    print(vectorizer.get_feature_names_out())
+
+    print(X.toarray())
+
+
+
+
+
+
+
+
+TF-IDF
+    Definition
+    TF-IDF stands for:
+    Term Frequency – Inverse Document Frequency
+
+    It gives higher importance to unique words 
+    and lower importance to very common words.
+
+    Example:
+    Word:
+        Artificial
+    appears rarely.
+    High importance.
+
+    Word:
+        the
+    appears everywhere.
+    Low importance.
+
+    Practical
+        from sklearn.feature_extraction.text import TfidfVectorizer
+
+        documents = [
+            "I love AI",
+            "AI loves Python"
+        ]
+
+        vectorizer = TfidfVectorizer()
+        X = vectorizer.fit_transform(documents)
+        print(vectorizer.get_feature_names_out())
+        print(X.toarray())
+
+
+
+
+Hands-On Practical – Spam Detection Dataset
+
+Create file:
+
+spam_classifier.py
+Step 1 – Import Libraries
+import pandas as pd
+
+from sklearn.feature_extraction.text import TfidfVectorizer
+
+from sklearn.model_selection import train_test_split
+
+from tensorflow.keras.models import Sequential
+
+from tensorflow.keras.layers import Dense
+Step 2 – Create Dataset
+data = {
+    "message": [
+        "Congratulations! You won a free lottery",
+        "Meeting at 10 AM tomorrow",
+        "Claim your free gift now",
+        "Project deadline is today",
+        "Win cash prize now",
+        "Let's have lunch together",
+        "Exclusive offer just for you",
+        "Please submit your assignment"
+    ],
+    "label": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+    ]
+}
+
+df = pd.DataFrame(data)
+
+print(df)
+
+Label meaning:
+
+1 = Spam
+
+0 = Not Spam
+Step 3 – Convert Text to TF-IDF
+vectorizer = TfidfVectorizer()
+
+X = vectorizer.fit_transform(df["message"]).toarray()
+
+y = df["label"]
+Step 4 – Split Dataset
+X_train, X_test, y_train, y_test = train_test_split(
+    X,
+    y,
+    test_size=0.25,
+    random_state=42
+)
+Step 5 – Build ANN
+model = Sequential()
+
+model.add(
+    Dense(
+        16,
+        activation="relu",
+        input_shape=(X_train.shape[1],)
+    )
+)
+
+model.add(
+    Dense(
+        8,
+        activation="relu"
+    )
+)
+
+model.add(
+    Dense(
+        1,
+        activation="sigmoid"
+    )
+)
+Step 6 – Compile Model
+model.compile(
+    optimizer="adam",
+    loss="binary_crossentropy",
+    metrics=["accuracy"]
+)
+Step 7 – Train Model
+model.fit(
+    X_train,
+    y_train,
+    epochs=20,
+    validation_split=0.2
+)
+Step 8 – Evaluate Model
+loss, accuracy = model.evaluate(
+    X_test,
+    y_test
+)
+
+print("Accuracy:", accuracy)
+Step 9 – Predict New Message
+new_message = [
+    "Congratulations! You have won a free vacation"
+]
+
+new_vector = vectorizer.transform(new_message).toarray()
+
+prediction = model.predict(new_vector)
+
+if prediction[0][0] > 0.5:
+    print("Spam")
+else:
+    print("Not Spam")

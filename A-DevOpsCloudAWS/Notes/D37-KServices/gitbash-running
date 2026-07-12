@@ -1,0 +1,528 @@
+kccvi@yuvan MINGW64 ~/Downloads
+$ chmod devops-key-kspodservices.pem.pem
+chmod: missing operand after ‘devops-key-kspodservices.pem.pem’
+Try 'chmod --help' for more information.
+
+kccvi@yuvan MINGW64 ~/Downloads
+$ chmod 400 devops-key-kspodservices.pem
+chmod: cannot access 'devops-key-kspodservices.pem': No such file or directory
+
+kccvi@yuvan MINGW64 ~/Downloads
+$ chmod 400 devops-key-kspodservices.pem.pem
+
+kccvi@yuvan MINGW64 ~/Downloads
+$ ssh -i devops-key.pem ec2-user@16.112.109.254
+Warning: Identity file devops-key.pem not accessible: No such file or directory.
+The authenticity of host '16.112.109.254 (16.112.109.254)' can't be established.
+ED25519 key fingerprint is SHA256:Z9u2yJVzWykq7jF/XGeglIWtmVBZZTqK5bufgJHNGvI.
+This key is not known by any other names.
+Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
+Warning: Permanently added '16.112.109.254' (ED25519) to the list of known hosts.
+ec2-user@16.112.109.254: Permission denied (publickey,gssapi-keyex,gssapi-with-mic).
+
+kccvi@yuvan MINGW64 ~/Downloads
+$ ssh -i devops-key.pem ec2-user@16.112.109.254
+Warning: Identity file devops-key.pem not accessible: No such file or directory.
+ec2-user@16.112.109.254: Permission denied (publickey,gssapi-keyex,gssapi-with-mic).
+
+kccvi@yuvan MINGW64 ~/Downloads
+$ ssh -i devops-key-kspodservices.pem.pem ec2-user@16.112.109.254
+   ,     #_
+   ~\_  ####_        Amazon Linux 2023
+  ~~  \_#####\
+  ~~     \###|
+  ~~       \#/ ___   https://aws.amazon.com/linux/amazon-linux-2023
+   ~~       V~' '->
+    ~~~         /
+      ~~._.   _/
+         _/ _/
+       _/m/'
+Last login: Thu May 14 10:58:31 2026 from 18.60.252.250
+[ec2-user@ip-172-31-13-226 ~]$ sudo yum update -y
+Amazon Linux 2023 Kernel Livepatch repository                                    312 kB/s |  38 kB     00:00
+Dependencies resolved.
+Nothing to do.
+Complete!
+[ec2-user@ip-172-31-13-226 ~]$ sudo yum install docker -y
+Last metadata expiration check: 0:00:09 ago on Thu May 14 11:00:41 2026.
+Dependencies resolved.
+=================================================================================================================
+ Package                          Architecture     Version                           Repository             Size
+=================================================================================================================
+Installing:
+ docker                           x86_64           25.0.14-1.amzn2023.0.5            amazonlinux            46 M
+Installing dependencies:
+ container-selinux                noarch           4:2.245.0-1.amzn2023              amazonlinux            58 k
+ containerd                       x86_64           2.2.3-1.amzn2023.0.1              amazonlinux            24 M
+ iptables-libs                    x86_64           1.8.8-3.amzn2023.0.2              amazonlinux           401 k
+ iptables-nft                     x86_64           1.8.8-3.amzn2023.0.2              amazonlinux           183 k
+ libcgroup                        x86_64           3.0-1.amzn2023.0.1                amazonlinux            75 k
+ libnetfilter_conntrack           x86_64           1.0.8-2.amzn2023.0.2              amazonlinux            58 k
+ libnfnetlink                     x86_64           1.0.1-19.amzn2023.0.2             amazonlinux            30 k
+ libnftnl                         x86_64           1.2.2-2.amzn2023.0.2              amazonlinux            84 k
+ pigz                             x86_64           2.5-1.amzn2023.0.3                amazonlinux            83 k
+ runc                             x86_64           1.3.4-4.amzn2023.0.2              amazonlinux           3.9 M
+
+Transaction Summary
+=================================================================================================================
+Install  11 Packages
+
+Total download size: 75 M
+Installed size: 283 M
+Downloading Packages:
+(1/11): container-selinux-2.245.0-1.amzn2023.noarch.rpm                          1.5 MB/s |  58 kB     00:00
+(2/11): iptables-libs-1.8.8-3.amzn2023.0.2.x86_64.rpm                             13 MB/s | 401 kB     00:00
+(3/11): iptables-nft-1.8.8-3.amzn2023.0.2.x86_64.rpm                             5.1 MB/s | 183 kB     00:00
+(4/11): libcgroup-3.0-1.amzn2023.0.1.x86_64.rpm                                  2.6 MB/s |  75 kB     00:00
+(5/11): libnetfilter_conntrack-1.0.8-2.amzn2023.0.2.x86_64.rpm                   2.1 MB/s |  58 kB     00:00
+(6/11): libnfnetlink-1.0.1-19.amzn2023.0.2.x86_64.rpm                            1.0 MB/s |  30 kB     00:00
+(7/11): libnftnl-1.2.2-2.amzn2023.0.2.x86_64.rpm                                 2.4 MB/s |  84 kB     00:00
+(8/11): pigz-2.5-1.amzn2023.0.3.x86_64.rpm                                       2.9 MB/s |  83 kB     00:00
+(9/11): containerd-2.2.3-1.amzn2023.0.1.x86_64.rpm                                66 MB/s |  24 MB     00:00
+(10/11): runc-1.3.4-4.amzn2023.0.2.x86_64.rpm                                     27 MB/s | 3.9 MB     00:00
+(11/11): docker-25.0.14-1.amzn2023.0.5.x86_64.rpm                                 68 MB/s |  46 MB     00:00
+-----------------------------------------------------------------------------------------------------------------
+Total                                                                            104 MB/s |  75 MB     00:00
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Preparing        :                                                                                         1/1
+  Installing       : runc-1.3.4-4.amzn2023.0.2.x86_64                                                       1/11
+  Installing       : containerd-2.2.3-1.amzn2023.0.1.x86_64                                                 2/11
+  Running scriptlet: containerd-2.2.3-1.amzn2023.0.1.x86_64                                                 2/11
+  Installing       : pigz-2.5-1.amzn2023.0.3.x86_64                                                         3/11
+  Installing       : libnftnl-1.2.2-2.amzn2023.0.2.x86_64                                                   4/11
+  Installing       : libnfnetlink-1.0.1-19.amzn2023.0.2.x86_64                                              5/11
+  Installing       : libnetfilter_conntrack-1.0.8-2.amzn2023.0.2.x86_64                                     6/11
+  Installing       : iptables-libs-1.8.8-3.amzn2023.0.2.x86_64                                              7/11
+  Installing       : iptables-nft-1.8.8-3.amzn2023.0.2.x86_64                                               8/11
+  Running scriptlet: iptables-nft-1.8.8-3.amzn2023.0.2.x86_64                                               8/11
+  Installing       : libcgroup-3.0-1.amzn2023.0.1.x86_64                                                    9/11
+  Running scriptlet: container-selinux-4:2.245.0-1.amzn2023.noarch                                         10/11
+  Installing       : container-selinux-4:2.245.0-1.amzn2023.noarch                                         10/11
+  Running scriptlet: container-selinux-4:2.245.0-1.amzn2023.noarch                                         10/11
+  Running scriptlet: docker-25.0.14-1.amzn2023.0.5.x86_64                                                  11/11
+  Installing       : docker-25.0.14-1.amzn2023.0.5.x86_64                                                  11/11
+  Running scriptlet: docker-25.0.14-1.amzn2023.0.5.x86_64                                                  11/11
+Created symlink /etc/systemd/system/sockets.target.wants/docker.socket → /usr/lib/systemd/system/docker.socket.
+
+  Running scriptlet: container-selinux-4:2.245.0-1.amzn2023.noarch                                         11/11
+  Running scriptlet: docker-25.0.14-1.amzn2023.0.5.x86_64                                                  11/11
+  Verifying        : container-selinux-4:2.245.0-1.amzn2023.noarch                                          1/11
+  Verifying        : containerd-2.2.3-1.amzn2023.0.1.x86_64                                                 2/11
+  Verifying        : docker-25.0.14-1.amzn2023.0.5.x86_64                                                   3/11
+  Verifying        : iptables-libs-1.8.8-3.amzn2023.0.2.x86_64                                              4/11
+  Verifying        : iptables-nft-1.8.8-3.amzn2023.0.2.x86_64                                               5/11
+  Verifying        : libcgroup-3.0-1.amzn2023.0.1.x86_64                                                    6/11
+  Verifying        : libnetfilter_conntrack-1.0.8-2.amzn2023.0.2.x86_64                                     7/11
+  Verifying        : libnfnetlink-1.0.1-19.amzn2023.0.2.x86_64                                              8/11
+  Verifying        : libnftnl-1.2.2-2.amzn2023.0.2.x86_64                                                   9/11
+  Verifying        : pigz-2.5-1.amzn2023.0.3.x86_64                                                        10/11
+  Verifying        : runc-1.3.4-4.amzn2023.0.2.x86_64                                                      11/11
+
+Installed:
+  container-selinux-4:2.245.0-1.amzn2023.noarch               containerd-2.2.3-1.amzn2023.0.1.x86_64
+  docker-25.0.14-1.amzn2023.0.5.x86_64                        iptables-libs-1.8.8-3.amzn2023.0.2.x86_64
+  iptables-nft-1.8.8-3.amzn2023.0.2.x86_64                    libcgroup-3.0-1.amzn2023.0.1.x86_64
+  libnetfilter_conntrack-1.0.8-2.amzn2023.0.2.x86_64          libnfnetlink-1.0.1-19.amzn2023.0.2.x86_64
+  libnftnl-1.2.2-2.amzn2023.0.2.x86_64                        pigz-2.5-1.amzn2023.0.3.x86_64
+  runc-1.3.4-4.amzn2023.0.2.x86_64
+
+Complete!
+[ec2-user@ip-172-31-13-226 ~]$ sudo systemctl start docker
+[ec2-user@ip-172-31-13-226 ~]$ sudo systemctl enable docker
+Created symlink /etc/systemd/system/multi-user.target.wants/docker.service → /usr/lib/systemd/system/docker.service.
+[ec2-user@ip-172-31-13-226 ~]$ sudo usermod -aG docker ec2-user
+[ec2-user@ip-172-31-13-226 ~]$ exit
+logout
+Connection to 16.112.109.254 closed.
+
+kccvi@yuvan MINGW64 ~/Downloads
+$ ssh -i devops-key-kspodservices.pem.pem ec2-user@16.112.109.254
+   ,     #_
+   ~\_  ####_        Amazon Linux 2023
+  ~~  \_#####\
+  ~~     \###|
+  ~~       \#/ ___   https://aws.amazon.com/linux/amazon-linux-2023
+   ~~       V~' '->
+    ~~~         /
+      ~~._.   _/
+         _/ _/
+       _/m/'
+Last login: Thu May 14 10:59:07 2026 from 49.36.33.93
+[ec2-user@ip-172-31-13-226 ~]$ docker --version
+Docker version 25.0.14, build 0bab007
+[ec2-user@ip-172-31-13-226 ~]$ curl -LO "https://dl.k8s.io/release/$(curl -L -s https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl"
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100 58108k 100 58108k   0     0 103.1M     0  --:--:-- --:--:-- --:--:-- 103.1M
+[ec2-user@ip-172-31-13-226 ~]$ ls
+kubectl
+[ec2-user@ip-172-31-13-226 ~]$ chmod +x kubectl
+[ec2-user@ip-172-31-13-226 ~]$ sudo mv kubectl /usr/local/bin/
+[ec2-user@ip-172-31-13-226 ~]$ kubectl version --client
+Client Version: v1.36.1
+Kustomize Version: v5.8.1
+[ec2-user@ip-172-31-13-226 ~]$ exit
+logout
+Connection to 16.112.109.254 closed.
+
+kccvi@yuvan MINGW64 ~/Downloads
+$ ssh -i devops-key-kspodservices.pem.pem ec2-user@16.112.109.254
+   ,     #_
+   ~\_  ####_        Amazon Linux 2023
+  ~~  \_#####\
+  ~~     \###|
+  ~~       \#/ ___   https://aws.amazon.com/linux/amazon-linux-2023
+   ~~       V~' '->
+    ~~~         /
+      ~~._.   _/
+         _/ _/
+       _/m/'
+Last login: Thu May 14 11:03:29 2026 from 49.36.33.93
+[ec2-user@ip-172-31-13-226 ~]$ curl -LO https://storage.googleapis.com/minikube/releases/latest/minikube-linux-amd64
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100 128.6M 100 128.6M   0     0 16336k     0   0:00:08  0:00:08 --:--:-- 18452k
+[ec2-user@ip-172-31-13-226 ~]$ sudo install minikube-linux-amd64 /usr/local/bin/minikube
+[ec2-user@ip-172-31-13-226 ~]$ minikube version
+minikube version: v1.38.1
+commit: c93a4cb9311efc66b90d33ea03f75f2c4120e9b0
+[ec2-user@ip-172-31-13-226 ~]$ exit
+logout
+Connection to 16.112.109.254 closed.
+
+kccvi@yuvan MINGW64 ~/Downloads
+$ ssh -i devops-key-kspodservices.pem.pem ec2-user@16.112.109.254
+   ,     #_
+   ~\_  ####_        Amazon Linux 2023
+  ~~  \_#####\
+  ~~     \###|
+  ~~       \#/ ___   https://aws.amazon.com/linux/amazon-linux-2023
+   ~~       V~' '->
+    ~~~         /
+      ~~._.   _/
+         _/ _/
+       _/m/'
+Last login: Thu May 14 11:04:32 2026 from 49.36.33.93
+[ec2-user@ip-172-31-13-226 ~]$ minikube start --driver=docker
+* minikube v1.38.1 on Amazon 2023.11.20260511
+* Using the docker driver based on user configuration
+! Starting v1.39.0, minikube will default to "containerd" container runtime. See #21973 for more info.
+
+X Exiting due to RSRC_INSUFFICIENT_CONTAINER_MEMORY: docker only has 916MiB available, less than the required 1800MiB for Kubernetes
+
+[ec2-user@ip-172-31-13-226 ~]$ Connection to 16.112.109.254 closed by remote host.
+Connection to 16.112.109.254 closed.
+
+kccvi@yuvan MINGW64 ~/Downloads
+$ chmod 400 k8s.pem
+
+kccvi@yuvan MINGW64 ~/Downloads
+$ ssh -i k8s.pem ec2-user@18.60.117.60
+The authenticity of host '18.60.117.60 (18.60.117.60)' can't be established.
+ED25519 key fingerprint is SHA256:PcnHrNaj4TRT6FJ3jNGT977gCDsRssZGQsZcMTOZWxs.
+This key is not known by any other names.
+Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
+Warning: Permanently added '18.60.117.60' (ED25519) to the list of known hosts.
+   ,     #_
+   ~\_  ####_        Amazon Linux 2023
+  ~~  \_#####\
+  ~~     \###|
+  ~~       \#/ ___   https://aws.amazon.com/linux/amazon-linux-2023
+   ~~       V~' '->
+    ~~~         /
+      ~~._.   _/
+         _/ _/
+       _/m/'
+[ec2-user@ip-172-31-14-214 ~]$ sudo yum update -y
+Amazon Linux 2023 Kernel Livepatch repository                                    266 kB/s |  38 kB     00:00
+Last metadata expiration check: 0:00:01 ago on Thu May 14 11:24:46 2026.
+Dependencies resolved.
+Nothing to do.
+Complete!
+[ec2-user@ip-172-31-14-214 ~]$ sudo yum install docker -y
+Last metadata expiration check: 0:00:07 ago on Thu May 14 11:24:46 2026.
+Dependencies resolved.
+=================================================================================================================
+ Package                          Architecture     Version                           Repository             Size
+=================================================================================================================
+Installing:
+ docker                           x86_64           25.0.14-1.amzn2023.0.5            amazonlinux            46 M
+Installing dependencies:
+ container-selinux                noarch           4:2.245.0-1.amzn2023              amazonlinux            58 k
+ containerd                       x86_64           2.2.3-1.amzn2023.0.1              amazonlinux            24 M
+ iptables-libs                    x86_64           1.8.8-3.amzn2023.0.2              amazonlinux           401 k
+ iptables-nft                     x86_64           1.8.8-3.amzn2023.0.2              amazonlinux           183 k
+ libcgroup                        x86_64           3.0-1.amzn2023.0.1                amazonlinux            75 k
+ libnetfilter_conntrack           x86_64           1.0.8-2.amzn2023.0.2              amazonlinux            58 k
+ libnfnetlink                     x86_64           1.0.1-19.amzn2023.0.2             amazonlinux            30 k
+ libnftnl                         x86_64           1.2.2-2.amzn2023.0.2              amazonlinux            84 k
+ pigz                             x86_64           2.5-1.amzn2023.0.3                amazonlinux            83 k
+ runc                             x86_64           1.3.4-4.amzn2023.0.2              amazonlinux           3.9 M
+
+Transaction Summary
+=================================================================================================================
+Install  11 Packages
+
+Total download size: 75 M
+Installed size: 283 M
+Downloading Packages:
+(1/11): container-selinux-2.245.0-1.amzn2023.noarch.rpm                          1.3 MB/s |  58 kB     00:00
+(2/11): iptables-libs-1.8.8-3.amzn2023.0.2.x86_64.rpm                             13 MB/s | 401 kB     00:00
+(3/11): iptables-nft-1.8.8-3.amzn2023.0.2.x86_64.rpm                             5.6 MB/s | 183 kB     00:00
+(4/11): libcgroup-3.0-1.amzn2023.0.1.x86_64.rpm                                  2.6 MB/s |  75 kB     00:00
+(5/11): libnetfilter_conntrack-1.0.8-2.amzn2023.0.2.x86_64.rpm                   2.0 MB/s |  58 kB     00:00
+(6/11): libnfnetlink-1.0.1-19.amzn2023.0.2.x86_64.rpm                            1.0 MB/s |  30 kB     00:00
+(7/11): libnftnl-1.2.2-2.amzn2023.0.2.x86_64.rpm                                 3.2 MB/s |  84 kB     00:00
+(8/11): pigz-2.5-1.amzn2023.0.3.x86_64.rpm                                       3.7 MB/s |  83 kB     00:00
+(9/11): containerd-2.2.3-1.amzn2023.0.1.x86_64.rpm                                66 MB/s |  24 MB     00:00
+(10/11): runc-1.3.4-4.amzn2023.0.2.x86_64.rpm                                     25 MB/s | 3.9 MB     00:00
+(11/11): docker-25.0.14-1.amzn2023.0.5.x86_64.rpm                                 67 MB/s |  46 MB     00:00
+-----------------------------------------------------------------------------------------------------------------
+Total                                                                            104 MB/s |  75 MB     00:00
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Preparing        :                                                                                         1/1
+  Installing       : runc-1.3.4-4.amzn2023.0.2.x86_64                                                       1/11
+  Installing       : containerd-2.2.3-1.amzn2023.0.1.x86_64                                                 2/11
+  Running scriptlet: containerd-2.2.3-1.amzn2023.0.1.x86_64                                                 2/11
+  Installing       : pigz-2.5-1.amzn2023.0.3.x86_64                                                         3/11
+  Installing       : libnftnl-1.2.2-2.amzn2023.0.2.x86_64                                                   4/11
+  Installing       : libnfnetlink-1.0.1-19.amzn2023.0.2.x86_64                                              5/11
+  Installing       : libnetfilter_conntrack-1.0.8-2.amzn2023.0.2.x86_64                                     6/11
+  Installing       : iptables-libs-1.8.8-3.amzn2023.0.2.x86_64                                              7/11
+  Installing       : iptables-nft-1.8.8-3.amzn2023.0.2.x86_64                                               8/11
+  Running scriptlet: iptables-nft-1.8.8-3.amzn2023.0.2.x86_64                                               8/11
+  Installing       : libcgroup-3.0-1.amzn2023.0.1.x86_64                                                    9/11
+  Running scriptlet: container-selinux-4:2.245.0-1.amzn2023.noarch                                         10/11
+  Installing       : container-selinux-4:2.245.0-1.amzn2023.noarch                                         10/11
+  Running scriptlet: container-selinux-4:2.245.0-1.amzn2023.noarch                                         10/11
+  Running scriptlet: docker-25.0.14-1.amzn2023.0.5.x86_64                                                  11/11
+  Installing       : docker-25.0.14-1.amzn2023.0.5.x86_64                                                  11/11
+  Running scriptlet: docker-25.0.14-1.amzn2023.0.5.x86_64                                                  11/11
+Created symlink /etc/systemd/system/sockets.target.wants/docker.socket → /usr/lib/systemd/system/docker.socket.
+
+  Running scriptlet: container-selinux-4:2.245.0-1.amzn2023.noarch                                         11/11
+  Running scriptlet: docker-25.0.14-1.amzn2023.0.5.x86_64                                                  11/11
+  Verifying        : container-selinux-4:2.245.0-1.amzn2023.noarch                                          1/11
+  Verifying        : containerd-2.2.3-1.amzn2023.0.1.x86_64                                                 2/11
+  Verifying        : docker-25.0.14-1.amzn2023.0.5.x86_64                                                   3/11
+  Verifying        : iptables-libs-1.8.8-3.amzn2023.0.2.x86_64                                              4/11
+  Verifying        : iptables-nft-1.8.8-3.amzn2023.0.2.x86_64                                               5/11
+  Verifying        : libcgroup-3.0-1.amzn2023.0.1.x86_64                                                    6/11
+  Verifying        : libnetfilter_conntrack-1.0.8-2.amzn2023.0.2.x86_64                                     7/11
+  Verifying        : libnfnetlink-1.0.1-19.amzn2023.0.2.x86_64                                              8/11
+  Verifying        : libnftnl-1.2.2-2.amzn2023.0.2.x86_64                                                   9/11
+  Verifying        : pigz-2.5-1.amzn2023.0.3.x86_64                                                        10/11
+  Verifying        : runc-1.3.4-4.amzn2023.0.2.x86_64                                                      11/11
+
+Installed:
+  container-selinux-4:2.245.0-1.amzn2023.noarch               containerd-2.2.3-1.amzn2023.0.1.x86_64
+  docker-25.0.14-1.amzn2023.0.5.x86_64                        iptables-libs-1.8.8-3.amzn2023.0.2.x86_64
+  iptables-nft-1.8.8-3.amzn2023.0.2.x86_64                    libcgroup-3.0-1.amzn2023.0.1.x86_64
+  libnetfilter_conntrack-1.0.8-2.amzn2023.0.2.x86_64          libnfnetlink-1.0.1-19.amzn2023.0.2.x86_64
+  libnftnl-1.2.2-2.amzn2023.0.2.x86_64                        pigz-2.5-1.amzn2023.0.3.x86_64
+  runc-1.3.4-4.amzn2023.0.2.x86_64
+
+Complete!
+[ec2-user@ip-172-31-14-214 ~]$ sudo systemctl start docker
+[ec2-user@ip-172-31-14-214 ~]$
+[ec2-user@ip-172-31-14-214 ~]$ sudo systemctl enable docker
+Created symlink /etc/systemd/system/multi-user.target.wants/docker.service → /usr/lib/systemd/system/docker.service.
+[ec2-user@ip-172-31-14-214 ~]$ sudo usermod -aG docker ec2-user
+[ec2-user@ip-172-31-14-214 ~]$ exit
+logout
+Connection to 18.60.117.60 closed.
+
+kccvi@yuvan MINGW64 ~/Downloads
+$ ssh -i k8s.pem ec2-user@18.60.117.60
+   ,     #_
+   ~\_  ####_        Amazon Linux 2023
+  ~~  \_#####\
+  ~~     \###|
+  ~~       \#/ ___   https://aws.amazon.com/linux/amazon-linux-2023
+   ~~       V~' '->
+    ~~~         /
+      ~~._.   _/
+         _/ _/
+       _/m/'
+Last login: Thu May 14 11:24:22 2026 from 49.36.33.93
+[ec2-user@ip-172-31-14-214 ~]$ docker --version
+Docker version 25.0.14, build 0bab007
+[ec2-user@ip-172-31-14-214 ~]$ curl -LO "https://dl.k8s.io/release/$(curl -L -s https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl"
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100 58108k 100 58108k   0     0 414.3M     0  --:--:-- --:--:-- --:--:-- 417.2M
+[ec2-user@ip-172-31-14-214 ~]$ chmod +x kubectl
+[ec2-user@ip-172-31-14-214 ~]$ sudo mv kubectl /usr/local/bin/
+[ec2-user@ip-172-31-14-214 ~]$ kubectl version --client
+Client Version: v1.36.1
+Kustomize Version: v5.8.1
+[ec2-user@ip-172-31-14-214 ~]$ curl -LO https://storage.googleapis.com/minikube/releases/latest/minikube-linux-amd64
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100 128.6M 100 128.6M   0     0 13766k     0   0:00:09  0:00:09 --:--:-- 17102k
+[ec2-user@ip-172-31-14-214 ~]$ sudo install minikube-linux-amd64 /usr/local/bin/minikube
+[ec2-user@ip-172-31-14-214 ~]$ minikube version
+minikube version: v1.38.1
+commit: c93a4cb9311efc66b90d33ea03f75f2c4120e9b0
+[ec2-user@ip-172-31-14-214 ~]$ minikube start --driver=docker
+* minikube v1.38.1 on Amazon 2023.11.20260511
+* Using the docker driver based on user configuration
+! Starting v1.39.0, minikube will default to "containerd" container runtime. See #21973 for more info.
+
+X The requested memory allocation of 1913MiB does not leave room for system overhead (total system memory: 1913MiB). You may face stability issues.
+* Suggestion: Start minikube with less memory allocated: 'minikube start --memory=1913mb'
+
+* Using Docker driver with root privileges
+* Starting "minikube" primary control-plane node in "minikube" cluster
+* Pulling base image v0.0.50 ...
+* Downloading Kubernetes v1.35.1 preload ...
+    > preloaded-images-k8s-v18-v1...:  272.45 MiB / 272.45 MiB  100.00% 16.93 M
+    > gcr.io/k8s-minikube/kicbase...:  519.58 MiB / 519.58 MiB  100.00% 14.59 M
+* Creating docker container (CPUs=2, Memory=1913MB) ...
+* Preparing Kubernetes v1.35.1 on Docker 29.2.1 ...
+* Configuring bridge CNI (Container Networking Interface) ...
+* Verifying Kubernetes components...
+  - Using image gcr.io/k8s-minikube/storage-provisioner:v5
+* Enabled addons: default-storageclass, storage-provisioner
+* Done! kubectl is now configured to use "minikube" cluster and "default" namespace by default
+[ec2-user@ip-172-31-14-214 ~]$ kubectl get nodes
+NAME       STATUS   ROLES           AGE     VERSION
+minikube   Ready    control-plane   2m22s   v1.35.1
+[ec2-user@ip-172-31-14-214 ~]$ exit
+logout
+Connection to 18.60.117.60 closed.
+
+kccvi@yuvan MINGW64 ~/Downloads
+$ ssh -i k8s.pem ec2-user@18.60.117.60
+   ,     #_
+   ~\_  ####_        Amazon Linux 2023
+  ~~  \_#####\
+  ~~     \###|
+  ~~       \#/ ___   https://aws.amazon.com/linux/amazon-linux-2023
+   ~~       V~' '->
+    ~~~         /
+      ~~._.   _/
+         _/ _/
+       _/m/'
+Last login: Thu May 14 11:27:05 2026 from 49.36.33.93
+[ec2-user@ip-172-31-14-214 ~]$ kubectl create deployment my-nginx --image=nginx
+deployment.apps/my-nginx created
+[ec2-user@ip-172-31-14-214 ~]$ kubectl get deployments
+NAME       READY   UP-TO-DATE   AVAILABLE   AGE
+my-nginx   1/1     1            1           13s
+[ec2-user@ip-172-31-14-214 ~]$ kubectl get pods
+NAME                        READY   STATUS    RESTARTS   AGE
+my-nginx-575c69474d-q2m2r   1/1     Running   0          25s
+[ec2-user@ip-172-31-14-214 ~]$ kubectl expose deployment my-nginx --type=NodePort --port=80
+service/my-nginx exposed
+[ec2-user@ip-172-31-14-214 ~]$ kubectl get svc
+NAME         TYPE        CLUSTER-IP       EXTERNAL-IP   PORT(S)        AGE
+kubernetes   ClusterIP   10.96.0.1        <none>        443/TCP        3m31s
+my-nginx     NodePort    10.102.205.209   <none>        80:31015/TCP   11s
+[ec2-user@ip-172-31-14-214 ~]$ Read from remote host 18.60.117.60: Connection reset by peer
+Connection to 18.60.117.60 closed.
+client_loop: send disconnect: Connection reset by peer
+
+kccvi@yuvan MINGW64 ~/Downloads
+$ ssh -i k8s.pem ec2-user@18.60.117.60
+   ,     #_
+   ~\_  ####_        Amazon Linux 2023
+  ~~  \_#####\
+  ~~     \###|
+  ~~       \#/ ___   https://aws.amazon.com/linux/amazon-linux-2023
+   ~~       V~' '->
+    ~~~         /
+      ~~._.   _/
+         _/ _/
+       _/m/'
+Last login: Thu May 14 11:37:22 2026 from 18.60.252.250
+[ec2-user@ip-172-31-14-214 ~]$ kubectl get svc
+NAME         TYPE        CLUSTER-IP       EXTERNAL-IP   PORT(S)        AGE
+kubernetes   ClusterIP   10.96.0.1        <none>        443/TCP        16m
+my-nginx     NodePort    10.102.205.209   <none>        80:31015/TCP   12m
+[ec2-user@ip-172-31-14-214 ~]$ Read from remote host 18.60.117.60: Connection reset by peer
+Connection to 18.60.117.60 closed.
+client_loop: send disconnect: Connection reset by peer
+
+kccvi@yuvan MINGW64 ~/Downloads
+$ ssh -i k8s.pem ec2-user@18.60.117.60
+   ,     #_
+   ~\_  ####_        Amazon Linux 2023
+  ~~  \_#####\
+  ~~     \###|
+  ~~       \#/ ___   https://aws.amazon.com/linux/amazon-linux-2023
+   ~~       V~' '->
+    ~~~         /
+      ~~._.   _/
+         _/ _/
+       _/m/'
+Last login: Thu May 14 11:45:48 2026 from 49.36.33.93
+[ec2-user@ip-172-31-14-214 ~]$ kubectl get pods -o wide
+NAME                        READY   STATUS    RESTARTS   AGE   IP           NODE       NOMINATED NODE   READINESS GATES
+my-nginx-575c69474d-q2m2r   1/1     Running   0          19m   10.244.0.3   minikube   <none>           <none>
+[ec2-user@ip-172-31-14-214 ~]$ kubectl get svc
+NAME         TYPE        CLUSTER-IP       EXTERNAL-IP   PORT(S)        AGE
+kubernetes   ClusterIP   10.96.0.1        <none>        443/TCP        22m
+my-nginx     NodePort    10.102.205.209   <none>        80:31015/TCP   19m
+[ec2-user@ip-172-31-14-214 ~]$ minikube status
+minikube
+type: Control Plane
+host: Running
+kubelet: Running
+apiserver: Running
+kubeconfig: Configured
+
+[ec2-user@ip-172-31-14-214 ~]$ curl localhost:31015
+curl: (7) Failed to connect to localhost port 31015 after 0 ms: Could not connect to server
+[ec2-user@ip-172-31-14-214 ~]$ minikube ip
+192.168.49.2
+[ec2-user@ip-172-31-14-214 ~]$ minikube service my-nginx --url
+http://192.168.49.2:31015
+[ec2-user@ip-172-31-14-214 ~]$ curl $(minikube service my-nginx --url)
+<!DOCTYPE html>
+<html>
+<head>
+<title>Welcome to nginx!</title>
+<style>
+html { color-scheme: light dark; }
+body { width: 35em; margin: 0 auto;
+font-family: Tahoma, Verdana, Arial, sans-serif; }
+</style>
+</head>
+<body>
+<h1>Welcome to nginx!</h1>
+<p>If you see this page, nginx is successfully installed and working.
+Further configuration is required for the web server, reverse proxy,
+API gateway, load balancer, content cache, or other features.</p>
+
+<p>For online documentation and support please refer to
+<a href="https://nginx.org/">nginx.org</a>.<br/>
+To engage with the community please visit
+<a href="https://community.nginx.org/">community.nginx.org</a>.<br/>
+For enterprise grade support, professional services, additional
+security features and capabilities please refer to
+<a href="https://f5.com/nginx">f5.com/nginx</a>.</p>
+
+<p><em>Thank you for using nginx.</em></p>
+</body>
+</html>
+[ec2-user@ip-172-31-14-214 ~]$ kubectl port-forward service/my-nginx 8080:80 --address 0.0.0.0
+Forwarding from 0.0.0.0:8080 -> 80
+
+
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+Read from remote host 18.60.117.60: Connection reset by peer
+Connection to 18.60.117.60 closed.
+client_loop: send disconnect: Connection reset by peer
+
+kccvi@yuvan MINGW64 ~/Downloads

@@ -1,0 +1,268 @@
+1. Migration validation is performed to:
+
+A. Increase GPU speed
+B. Verify migrated environment works properly
+C. Install games
+D. Change desktop wallpaper
+
+2. Which component stores print jobs temporarily?
+
+A. BIOS
+B. Print Spooler
+C. DNS
+D. GPU
+
+3. Which tool is commonly used to manage printers in Windows Server?
+
+A. Paint
+B. Print Management
+C. Calculator
+D. Notepad
+
+4. Which virtual printer was used in practicals?
+
+A. HP LaserJet
+B. Canon MFP
+C. Microsoft Print to PDF
+D. USB Printer
+
+5. Which cloud platform was used in the lab?
+
+A. AWS
+B. Azure
+C. GCP
+D. VMware only
+
+6. RDP stands for:
+
+A. Remote Driver Port
+B. Remote Desktop Protocol
+C. Resource Deployment Package
+D. Routing Device Policy
+
+7. Which service handles print queues?
+
+A. DHCP
+B. DNS
+C. Spooler
+D. SNMP
+
+8. Which command restarts the spooler service?
+
+A. Restart-Printer
+B. Restart-Service Spooler
+C. Stop-Driver
+D. Restart-Queue
+
+9. Which file type was created during virtual printing?
+
+A. .jpg
+B. .pdf
+C. .mp4
+D. .iso
+
+10. Printer migration means:
+
+A. Deleting printers
+B. Moving printer configurations to another environment
+C. Formatting servers
+D. Updating GPU drivers
+
+11. Which component validates user authentication?
+
+A. Active Directory
+B. Paint
+C. Browser Cache
+D. GPU
+
+12. Which Azure service hosted the print server?
+
+A. Azure SQL
+B. Azure VM
+C. Azure CDN
+D. Azure Firewall
+
+13. Which option allows remote server connection?
+
+A. FTP
+B. RDP
+C. SMTP
+D. SNMP
+
+14. Which queue behavior indicates healthy printing?
+
+A. Jobs remain forever
+B. Jobs process and disappear
+C. Queue crashes
+D. Queue becomes offline
+
+15. Which issue commonly causes stuck print jobs?
+
+A. Wallpaper issue
+B. Spooler failure
+C. Mouse battery
+D. Browser history
+
+16. Which PowerShell command helps fix queue issues?
+
+A. Restart-Service Spooler
+B. Get-Wallpaper
+C. Start-Video
+D. Reset-GPU
+
+17. Which log tool helps analyze printing errors?
+
+A. Event Viewer
+B. MS Paint
+C. Disk Cleanup
+D. Taskbar
+
+18. Which log section contains print logs?
+
+A. Security Logs only
+B. PrintService Logs
+C. Gaming Logs
+D. Browser Logs
+
+19. Which authentication format was used in labs?
+
+A. DOMAIN\username
+B. user#domain
+C. printer@user
+D. localhost\printer
+
+20. Which enterprise feature blocks unauthorized printer access?
+
+A. Security groups
+B. Browser cache
+C. USB filtering
+D. Monitor settings
+
+21. Which migration issue may occur after import?
+
+A. Missing drivers
+B. Wallpaper corruption
+C. Mouse lag
+D. Audio issue
+
+22. Which tab shows printer driver information?
+
+A. Advanced
+B. Sharing
+C. Device Manager
+D. Network Adapter
+
+23. Which action verifies migrated printer functionality?
+
+A. Watching videos
+B. Test printing
+C. Formatting disk
+D. Restarting browser
+
+24. Which enterprise benefit comes from migration testing?
+
+A. Reduced downtime
+B. Better gaming
+C. Faster movies
+D. Improved wallpaper
+
+25. Which printer state indicates healthy printer?
+
+A. Offline
+B. Ready
+C. Error
+D. Unknown
+
+26. Which enterprise solutions use migration validation?
+
+A. PrinterLogic
+B. SAFEQ
+C. Equitrac
+D. All of the above
+
+27. Which Windows feature enabled virtual printing?
+
+A. Microsoft Print to PDF
+B. Hyper-V
+C. Disk Manager
+D. GPU Scheduler
+
+28. Which protocol is used for Windows remote access?
+
+A. RDP
+B. SMTP
+C. SNMP
+D. POP3
+
+29. Which enterprise scenario requires migration testing?
+
+A. Cloud migration
+B. Print server replacement
+C. Hybrid printing setup
+D. All of the above
+
+30. Successful migration means:
+
+A. Printers imported only
+B. Users can securely print successfully
+C. VM wallpaper changed
+D. Browser installed
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ANSWERS (ALL TOGETHER AT THE END)
+B
+B
+B
+C
+B
+B
+C
+B
+B
+B
+A
+B
+B
+B
+B
+A
+A
+B
+A
+A
+A
+A
+B
+A
+B
+D
+A
+A
+D
+B

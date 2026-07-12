@@ -1,0 +1,50 @@
+Day 1 — Introduction to ADF
+Day 2 — First Data Factory
+Day 3 — Linked Services & Datasets
+Day 4 — Integration Runtime
+Day 5 — Copy Activity
+Day 6 — Control Flow
+Day 7 — Triggers
+Day 8 — Parameters & Dynamic Content
+Day 9 — Mapping Data Flow
+Day 9 - 23Apr26 - 9:30 pm - Joined
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Introduction to Azure Data Factory
+Creating First Data Factory
+Linked Services & Datasets
+Integration Runtime
+Copy Activity & Data Movement
+Control Flow Activities
+Triggers & Scheduling
+Parameters & Dynamic Content
+Mapping Data Flows
+Monitoring & Debugging
+Real-World Scenarios
+
+
+
+
+
+
+
+
+
+

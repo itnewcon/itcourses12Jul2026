@@ -1,0 +1,243 @@
+1. In enterprise printing, Windows Server usually acts as:
+
+A. Client machine
+B. Print server
+C. Firewall only
+D. Browser
+
+2. Windows 11 machine usually acts as:
+
+A. Print server
+B. Domain controller
+C. Client
+D. Router
+
+3. Which protocol is commonly used for remote desktop access?
+
+A. HTTP
+B. FTP
+C. RDP
+D. SMTP
+
+4. Default RDP port is:
+
+A. 80
+B. 443
+C. 9100
+D. 3389
+
+5. Shared printers allow:
+
+A. Multiple users to print
+B. Internet browsing
+C. Gaming
+D. SQL backup
+
+6. Which virtual printer is commonly used for demos?
+
+A. Microsoft Print to PDF
+B. Paint
+C. Excel
+D. Chrome
+
+7. Which tool shows installed printers?
+
+A. Event Viewer
+B. Devices and Printers
+C. Registry Editor
+D. IIS Manager
+
+8. Which Azure service is used for Windows 11 lab machines?
+
+A. Blob Storage
+B. Azure SQL
+C. Azure Virtual Machine
+D. Azure CDN
+
+9. Which command opens shared printers from server?
+
+A. \SERVERNAME
+B. ping server
+C. tracert
+D. net use only
+
+10. Shared printers are managed centrally using:
+
+A. Print servers
+B. Browsers
+C. Routers
+D. Antivirus
+
+11. Which printer can be shared without physical hardware?
+
+A. Microsoft Print to PDF
+B. Physical LaserJet only
+C. Scanner only
+D. Webcam printer
+
+12. Which feature allows printer sharing in Windows?
+
+A. Printer Sharing
+B. Hyper-V
+C. IIS
+D. BitLocker
+
+13. A print queue stores:
+
+A. Passwords
+B. Print jobs
+C. VM backups
+D. DNS records
+
+14. What happens when a client connects shared printer?
+
+A. Driver installs
+B. Firewall disables
+C. VM shuts down
+D. Azure restarts
+
+15. Which component manages print jobs?
+
+A. Print Spooler
+B. DHCP
+C. DNS
+D. IIS
+
+16. What is the purpose of a print server?
+
+A. Centralized printer management
+B. Internet routing
+C. Database hosting
+D. Video streaming
+
+17. Which printer type is best for enterprise virtual labs?
+
+A. Shared PDF printer
+B. USB-only printer
+C. Bluetooth speaker
+D. Webcam device
+
+18. Dummy IP printers are useful for:
+
+A. Gaming
+B. Troubleshooting practice
+C. Audio editing
+D. Cloud storage
+
+19. TCP/IP printers use:
+
+A. Network communication
+B. USB only
+C. HDMI cable
+D. Bluetooth only
+
+20. Which command checks connectivity to print server?
+
+A. ping
+B. mkdir
+C. copy
+D. cls
+
+21. A print server helps reduce:
+
+A. Centralized management effort
+B. Printing control
+C. Network usage completely
+D. RAM usage only
+
+22. Which operating system is commonly used for enterprise print clients?
+
+A. Windows 11
+B. DOS
+C. Android TV
+D. BIOS
+
+23. Which Azure VM image is suitable for client setup?
+
+A. Windows 11 Pro
+B. Ubuntu only
+C. Kali Linux only
+D. DOS
+
+24. Which protocol is commonly used for shared folder and printer access?
+
+A. SMB
+B. SMTP
+C. SNMP
+D. POP3
+
+25. Shared printers help organizations by:
+
+A. Centralizing management
+B. Reducing repeated setup
+C. Simplifying deployment
+D. All of the above
+
+26. Which command can open a server share path?
+
+A. \ServerName
+B. ipconfig
+C. tasklist
+D. route print
+
+27. Which printing setup allows centralized queue monitoring?
+
+A. Client-server printing
+B. Standalone USB printing
+C. Offline mode only
+D. BIOS printing
+
+28. What happens if print spooler service stops?
+
+A. Printing fails
+B. VM accelerates
+C. Internet improves
+D. Drivers auto-update
+
+29. Virtual printers are useful because:
+
+A. No physical hardware needed
+B. Safe for labs
+C. Easy troubleshooting
+D. All of the above
+
+30. Enterprise printing labs on Azure mainly use:
+
+A. Virtual Machines
+B. Physical switches only
+C. Gaming servers
+D. Tape drives
+
+
+
+ANSWERS
+B
+C
+C
+D
+A
+A
+B
+C
+A
+A
+A
+A
+B
+A
+A
+A
+A
+B
+A
+A
+A
+A
+A
+A
+D
+A
+A
+A
+D
+A

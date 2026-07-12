@@ -21,7 +21,7 @@ PART 1: What is Automation Testing?
         Code gives result
 
     Human tests ONCE.
-    Automation tests FOREVER    
+    Automation tests FOREVER  - POM - modular, reusable APIs [ interfaces - hide complexities ]  
 
 PART 2: What is Playwright?
     Playwright is a modern automation tool by Microsoft
@@ -41,9 +41,14 @@ PART 3: Tools Required
 
 PART 4: HANDS-ON PRACTICAL
     Step 1- Install Python
-        CMD -> python --version
+
+        OPEN CMD
+        $ python --version
 
         Add python to PATH while installing
+
+        Google python download
+        after installing verify.
 
     Step 2 - Install VSCode
         Download and Install VS Code

@@ -1,0 +1,185 @@
+HANDS-ON (SQL OPTIMIZATION)
+STEP 
+    1: Open SSMS & Setup
+    1. Open SSMS
+    2. Connect to Server
+    3. Open New Query
+    
+    Create Database
+        > CREATE DATABASE OptimizationDB;
+
+    Use Database
+        > USE OptimizationDB;
+
+STEP 2: Create Tables
+    Orders Table
+        CREATE TABLE orders(
+            order_id INT IDENTITY(1,1),
+            customer_name VARCHAR(50),
+            city VARCHAR(50),
+            amount INT,
+            order_date DATE
+        );
+
+STEP 3: Insert Sample Data
+    Insert Data
+        INSERT INTO orders (customer_name, city, amount, order_date)
+        VALUES 
+        ('Rahul','Pune',300,'2024-01-01'),
+        ('Amit','Mumbai',700,'2024-01-02'),
+        ('Neha','Pune',1200,'2024-01-03'),
+        ('Priya','Delhi',200,'2024-01-04'),
+        ('Rohit','Mumbai',900,'2024-01-05'),
+        ('Anjali','Pune',1500,'2024-01-06');
+        
+    Check Data
+        SELECT * FROM orders;
+
+PART 1: INDEXING PRACTICE
+    Task 1: Slow Query
+
+    Run:
+        SELECT * 
+        FROM orders 
+        WHERE amount > 500;
+
+    Problem
+        Full table scan (slow for large data)
+
+    Solution: Create Index
+        CREATE INDEX idx_amount ON orders(amount);
+    
+    Run Again
+        SELECT * 
+        FROM orders 
+        WHERE amount > 500;
+
+    Index improves search speed
+
+PART 2: EXECUTION PLAN
+    Task 2: Check Execution Plan
+        Steps in SSMS:
+            Click "Include Actual Execution Plan" (or press Ctrl + M)
+        Run query:
+            SELECT * FROM orders WHERE amount > 500;
+        What You See
+            Before index → Table Scan 
+            After index → Index Seek 
+
+        Index Seek = faster
+        Table Scan = slower
+
+PART 3: SELECT * vs SELECT COLUMN
+    Task 3
+        Bad Query
+            SELECT * 
+            FROM orders;
+        Optimized Query
+            SELECT order_id, amount 
+            FROM orders;
+
+        Fetch only needed columns
+
+PART 4: FILTER EARLY
+    Task 4
+        Bad Query
+            SELECT * 
+            FROM orders;
+        Good Query
+            SELECT * 
+            FROM orders 
+            WHERE amount > 500;
+
+        Reduce data early
+
+PART 5: INDEX ON MULTIPLE COLUMNS
+    Task 5
+    Query
+        SELECT * FROM orders 
+        WHERE city = 'Pune' AND amount > 500;
+
+    Solution
+        CREATE INDEX idx_city_amount 
+        ON orders(city, amount);
+    
+    Composite index improves multi-condition queries
+
+PART 6: ORDER BY OPTIMIZATION
+    Task 6
+        Query
+            SELECT * 
+            FROM orders 
+            ORDER BY amount;
+            
+        Solution
+            CREATE INDEX idx_order_amount ON orders(amount);
+        
+        Index helps sorting
+
+PART 7: PARTITION-LIKE FILTERING
+    Task 7
+        Query
+            SELECT * FROM orders;
+            
+        Optimized
+            SELECT * FROM orders 
+            WHERE order_date >= '2024-01-01';
+
+    Scan less data
+
+FINAL PRACTICE TASKS
+    Task 1
+        Find high-value orders efficiently
+
+    Solution
+        CREATE INDEX idx_amount ON orders(amount);
+
+        SELECT order_id, amount 
+        FROM orders 
+        WHERE amount > 1000;
+
+    Task 2
+        Find orders by city fast
+
+        Solution
+            CREATE INDEX idx_city ON orders(city);
+
+            SELECT * FROM orders 
+            WHERE city = 'Mumbai';
+    Task 3
+        Optimize this query
+            SELECT * FROM orders 
+            WHERE city = 'Pune' AND amount > 500;
+        Solution
+            CREATE INDEX idx_city_amount 
+            ON orders(city, amount);
+    Task 4
+        Avoid SELECT *
+        Solution
+            SELECT customer_name, amount FROM orders;
+
+INTERVIEW QUESTIONS
+Q1
+What is indexing?
+Improves query performance
+
+Q2
+Index Seek vs Table Scan?
+Seek = fast
+Scan = slow
+
+Q3
+Why avoid SELECT *?
+Unnecessary data
+
+Q4
+What is composite index?
+Index on multiple columns
+
+FINAL SUMMARY
+    You learned:
+        How to run queries in SSMS
+        Create indexes
+        Use execution plan
+        Optimize queries
+        Improve performance

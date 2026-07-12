@@ -1,0 +1,157 @@
+Day 1 — Introduction to Azure Data Factory
+    Create Azure Free Account
+    Create Resource Group
+    Create Azure Data Factory Resource
+    Launch ADF Studio
+    Explore Author Hub
+    Explore Monitor Hub
+    Explore Manage Hub
+
+Day 2 — Creating Your First Pipeline
+    Create Empty Pipeline
+    Rename Pipeline
+    Add Wait Activity
+    Debug Pipeline
+    Publish Pipeline
+    Monitor Pipeline Run
+
+Day 3 — Linked Services & Datasets
+    Create Storage Account
+    Create Blob Container
+    Upload CSV File
+    Create Linked Service
+    Create Blob Dataset
+    Preview Dataset Data
+    Understand Schema
+
+Day 4 — Integration Runtime (IR)
+    Create Azure Integration Runtime
+    Understand Self-hosted IR
+    Install Self-hosted IR
+    Register Self-hosted IR
+    Test Connectivity
+
+Day 5 — Copy Activity & Data Movement
+    Copy Blob → Blob
+    Copy Blob → SQL
+    Copy SQL → Blob
+    Source Configuration
+    Sink Configuration
+    Column Mapping
+    Fault Tolerance Settings
+
+Day 6 — Control Flow Activities
+    Create Variables
+    Set Variable Activity
+    If Condition Activity
+    ForEach Activity
+    Until Activity
+    Dynamic Looping Pipeline
+    Nested Activities
+
+Day 7 — Triggers & Scheduling
+    Manual Trigger
+    Schedule Trigger
+    Daily Schedule Pipeline
+    Hourly Schedule Pipeline
+    Tumbling Window Trigger
+    Event-Based Trigger
+    Trigger Monitoring
+
+Day 8 — Parameters & Dynamic Content
+    Pipeline Parameters
+    Dataset Parameters
+    Global Parameters
+    Dynamic Content
+    Expressions
+    System Variables
+    Dynamic File Name Creation
+    Dynamic Folder Creation
+    Reusable Pipeline Creation
+
+Day 9 — Mapping Data Flows
+    Create Data Flow
+    Source Transformation
+    Derived Column
+    Filter Transformation
+    Select Transformation
+    Sort Transformation
+    Join Transformation
+    Aggregate Transformation
+    Sink Transformation
+    SQL → Transform → Output
+    CSV → Transform → Output
+
+Day 10 — Wrangling Data Flows
+    Create Wrangling Data Flow
+    Power Query Interface
+    Data Profiling
+    Remove Columns
+    Rename Columns
+    Change Data Types
+    Filter Rows
+    Sort Data
+    Clean Data
+    Export Results
+
+Day 11 — Monitoring & Debugging
+    Pipeline Monitoring
+    Activity Monitoring
+    Debug Runs
+    Trigger Runs
+    Error Investigation
+    Retry Policies
+    Alerts
+    Troubleshooting Failed Pipelines
+
+Day 12 — Real-World Scenarios
+    Incremental Load
+    Watermark Method
+    Delta Load
+    REST API Integration
+    Web Activity
+    Metadata-Driven Pipeline
+    Dynamic Table Processing
+    Multiple Source Processing
+
+Day 13 — CI/CD & Version Control
+    GitHub Integration
+    Azure DevOps Integration
+    Branch Creation
+    Feature Branch Development
+    Publish Branch
+    Live Mode vs Git Mode
+    ARM Template Generation
+    CI/CD Deployment Concept
+
+Day 14 — Integration with Azure Services
+    Azure SQL Database Integration
+    Azure Data Lake Gen2 Integration
+    Azure Databricks Integration
+    Databricks Notebook Activity
+    Azure Synapse Integration
+    Execute Spark Jobs
+    Orchestrate Big Data Workloads
+
+Day 15 — Capstone Project
+    Create End-to-End ETL Pipeline
+    Source → Transform → Load
+    Parameterized Pipeline
+    Logging Framework
+    Error Handling Framework
+    Incremental Loading
+    Scheduling
+    Monitoring
+    Production Deployment
+
+Advanced Industry Hands-On Projects
+    SQL Server → ADF → Data Lake
+    Azure SQL → ADF → Databricks
+    REST API → ADF → Blob Storage
+    SQL → Data Flow → SQL
+    Event-Based File Processing
+    Incremental Load Framework
+    Metadata-Driven ETL Framework
+    Multi-Table Dynamic Pipeline
+    Data Lake Ingestion Framework
+    Enterprise ETL Pipeline with Monitoring

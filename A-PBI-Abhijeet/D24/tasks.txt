@@ -1,0 +1,401 @@
+Assignment Objective
+
+Create a fully interactive Power BI dashboard using:
+
+Region Slicer
+Date Slicer
+Visual Filter
+Page Filter
+Report Filter
+Sync Slicers
+
+This assignment combines everything you learned in Day 24.
+
+Dataset
+
+Create an Excel file named:
+
+Interactive_Sales_Dashboard.xlsx
+
+Copy the following data into Excel.
+
+OrderDate,Region,Category,Product,Sales,Profit
+2024-01-05,West,Furniture,Chair,12000,2000
+2024-01-10,East,Technology,Laptop,45000,8000
+2024-01-12,South,Office Supplies,Pen,2000,500
+2024-02-01,North,Furniture,Table,15000,3000
+2024-02-05,West,Technology,Mobile,30000,6000
+2024-02-10,East,Office Supplies,Notebook,5000,1200
+2024-03-01,South,Furniture,Sofa,40000,9000
+2024-03-05,North,Technology,Tablet,25000,5000
+2024-03-10,West,Office Supplies,Marker,3000,700
+2024-03-15,East,Furniture,Bed,50000,10000
+2024-04-02,West,Technology,Desktop,55000,12000
+2024-04-08,South,Furniture,Cupboard,32000,7000
+2024-04-15,North,Office Supplies,Printer,18000,4000
+2024-05-05,East,Technology,Monitor,22000,4500
+2024-05-12,West,Furniture,Bookshelf,27000,6000
+Task 1
+    Import the dataset into Power BI.
+
+Task 2
+Create these visuals.
+
+Column Chart
+Show:
+
+Sales by Region
+Pie Chart
+
+Show:
+Sales by Category
+Line Chart
+
+Show:
+Monthly Sales Trend
+
+Use:
+OrderDate
+on the X-axis.
+
+Card
+Show:
+Total Sales
+
+Card
+
+Show:
+Total Profit
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Build an Interactive Sales Dashboard
+Assignment Objective
+
+Create a fully interactive Power BI dashboard using:
+
+Region Slicer
+Date Slicer
+Visual Filter
+Page Filter
+Report Filter
+Sync Slicers
+
+This assignment combines everything you learned in Day 24.
+
+Dataset
+
+Create an Excel file named:
+
+Interactive_Sales_Dashboard.xlsx
+
+Copy the following data into Excel.
+
+OrderDate,Region,Category,Product,Sales,Profit
+2024-01-05,West,Furniture,Chair,12000,2000
+2024-01-10,East,Technology,Laptop,45000,8000
+2024-01-12,South,Office Supplies,Pen,2000,500
+2024-02-01,North,Furniture,Table,15000,3000
+2024-02-05,West,Technology,Mobile,30000,6000
+2024-02-10,East,Office Supplies,Notebook,5000,1200
+2024-03-01,South,Furniture,Sofa,40000,9000
+2024-03-05,North,Technology,Tablet,25000,5000
+2024-03-10,West,Office Supplies,Marker,3000,700
+2024-03-15,East,Furniture,Bed,50000,10000
+2024-04-02,West,Technology,Desktop,55000,12000
+2024-04-08,South,Furniture,Cupboard,32000,7000
+2024-04-15,North,Office Supplies,Printer,18000,4000
+2024-05-05,East,Technology,Monitor,22000,4500
+2024-05-12,West,Furniture,Bookshelf,27000,6000
+Task 1
+
+Import the dataset into Power BI.
+
+Task 2
+
+Create these visuals.
+
+Column Chart
+
+Show:
+
+Sales by Region
+Pie Chart
+
+Show:
+
+Sales by Category
+Line Chart
+
+Show:
+
+Monthly Sales Trend
+
+Use:
+
+OrderDate
+
+on the X-axis.
+
+Card
+
+Show:
+
+Total Sales
+Card
+
+Show:
+
+Total Profit
+Task 3
+
+Create these DAX Measures.
+
+Measure 1
+Total Sales =
+SUM(Sales[Sales])
+Measure 2
+Total Profit =
+SUM(Sales[Profit])
+Task 4
+
+Create TWO slicers.
+
+Slicer 1
+Region
+Slicer 2
+OrderDate
+Task 5
+
+Apply a Visual Filter.
+
+Only the Pie Chart should display:
+
+Technology
+
+Category.
+
+Other visuals should still show all categories.
+
+Task 6
+
+Apply a Page Filter.
+
+Show only:
+
+East
+
+Region.
+
+All visuals on Page 1 should update.
+
+Task 7
+
+Create a second page.
+
+Rename it:
+
+Profit Dashboard
+
+Copy:
+
+Region Slicer
+Total Profit Card
+
+to this page.
+
+Task 8
+
+Sync the Region slicer across both pages.
+
+Test by selecting:
+
+West
+
+on Page 1.
+
+Verify the same selection appears on Page 2.
+
+Expected Dashboard Layout
++------------------------------------------------------+
+| Region Slicer | Date Slicer                          |
++------------------------------------------------------+
+
++-------------------+-------------------+
+| Total Sales Card  | Total Profit Card |
++-------------------+-------------------+
+
++-------------------+-------------------+
+| Sales by Region   | Sales by Category |
++-------------------+-------------------+
+
++---------------------------------------+
+| Monthly Sales Trend                   |
++---------------------------------------+
+Solution
+Step 1
+
+Import:
+
+Interactive_Sales_Dashboard.xlsx
+Step 2
+
+Create Measures.
+
+Total Sales =
+SUM(Sales[Sales])
+Total Profit =
+SUM(Sales[Profit])
+Step 3
+
+Create Visuals.
+
+Card 1
+
+Drag:
+
+Total Sales
+Card 2
+
+Drag:
+
+Total Profit
+Column Chart
+
+X-axis
+
+Region
+
+Y-axis
+
+Sales
+Pie Chart
+
+Legend
+
+Category
+
+Values
+
+Sales
+Line Chart
+
+X-axis
+
+OrderDate
+
+Y-axis
+
+Sales
+
+If a Date Hierarchy appears, choose OrderDate instead of Date Hierarchy.
+
+Step 4
+
+Insert Region Slicer.
+
+Drag:
+
+Region
+
+into the slicer.
+
+Step 5
+
+Insert Date Slicer.
+
+Drag:
+
+OrderDate
+
+into the slicer.
+
+Step 6
+
+Apply Visual Filter.
+
+Select the Pie Chart.
+
+In Filters on this visual:
+
+Add Category
+Select only:
+Technology
+
+Only the Pie Chart now shows Technology sales.
+
+Step 7
+
+Apply Page Filter.
+
+In Filters on this page:
+
+Add Region
+Select:
+East
+
+All visuals on Page 1 now display only East Region data.
+
+Step 8
+
+Create Page 2.
+
+Rename it:
+
+Profit Dashboard
+
+Copy the Region Slicer and Total Profit Card to this page.
+
+Step 9
+
+Go to:
+
+View → Sync slicers
+
+Enable Sync for both pages.
+
+Step 10
+
+Test.
+
+On Page 1:
+
+Select:
+
+West
+
+Go to Page 2.
+
+The Region slicer should already be set to:
+
+West
+
+The Total Profit Card updates automatically.

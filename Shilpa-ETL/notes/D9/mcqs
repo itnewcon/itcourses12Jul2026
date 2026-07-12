@@ -1,0 +1,135 @@
+Q1. Which set operator removes duplicate records?
+A. UNION ALL
+B. INTERSECT
+C. UNION
+D. EXCEPT
+
+Q2. Which set operator keeps duplicate records?
+A. UNION
+B. UNION ALL
+C. INTERSECT
+D. MINUS
+
+Q3. Which operator returns only common records from two queries?
+A. UNION
+B. UNION ALL
+C. INTERSECT
+D. EXCEPT
+
+Q4. In SQL Server, which operator is used instead of MINUS?
+A. DIFFERENCE
+B. REMOVE
+C. EXCEPT
+D. INTERSECT
+
+Q5. What will UNION return?
+A. All records including duplicates
+B. Only duplicate records
+C. Unique records from both queries
+D. Only matching records
+
+Q6. Which operator is generally faster?
+A. UNION
+B. UNION ALL
+C. INTERSECT
+D. EXCEPT
+
+Q7. Which query finds records present in Source but missing in Target?
+A.
+SELECT * FROM Source
+INTERSECT
+SELECT * FROM Target;
+
+B.
+SELECT * FROM Source
+EXCEPT
+SELECT * FROM Target;
+
+C.
+SELECT * FROM Source
+UNION
+SELECT * FROM Target;
+
+D.
+SELECT * FROM Target
+UNION ALL
+SELECT * FROM Source;
+
+Q8. What is the result of INTERSECT?
+A. All rows
+B. Only unique rows
+C. Common rows
+D. Missing rows
+
+Q9. Which operator is most useful for finding missing records during ETL validation?
+A. UNION
+B. UNION ALL
+C. EXCEPT
+D. ORDER BY
+
+Q10. For set operators, the number of columns in both SELECT statements must be:
+A. Different
+B. Same
+C. Optional
+D. Greater than 5
+
+Q11. Which statement is true about UNION?
+A. It keeps duplicates
+B. It removes duplicates
+C. It returns common records only
+D. It returns missing records only
+
+Q12. Source contains:
+101
+102
+103
+
+Target contains:
+
+101
+102
+104
+
+Result of INTERSECT?
+
+A.
+
+101
+102
+103
+104
+
+B.
+
+103
+104
+
+C.
+
+101
+102
+
+D.
+104
+
+Q13. Which operator helps verify that Source and Target contain exactly the same data?
+
+A. UNION
+
+B. UNION ALL
+
+C. EXCEPT in both directions
+
+D. COUNT
+
+Q14. What happens if data types are incompatible in a UNION query?
+A. Query runs successfully
+B. Duplicates are removed
+C. Error may occur
+D. Records are ignored
+
+Q15. Which set operator is used to combine results from two SELECT statements into a single result set?
+A. UNION
+B. UNION ALL
+C. INTERSECT
+D. All of the above

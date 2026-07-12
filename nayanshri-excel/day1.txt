@@ -1,0 +1,250 @@
+Module 1: Excel Basics
+
+Goal of This Module
+    By the end of this module, learners will:
+        Understand Excel environment
+        Enter and manage data properly
+        Create simple real-world sheets like employee list and expense tracker
+        Use basic productivity features (AutoFill, Flash Fill)
+
+PART 1: WHAT IS EXCEL & WHY IT IS USED
+        “Microsoft Excel is a spreadsheet tool used to store, organize, calculate, and analyze data.”
+
+    Think of Excel like:
+
+        A digital register book
+        A calculator + database + report tool combined
+
+        Real Business Use Cases
+
+    Real Estate Company:
+        Employee salary sheet
+        Lead tracking (sales inquiries)
+        Property listing management
+        Expense tracking
+
+    HR Team:
+        Attendance
+        Employee database
+        Payroll calculation
+        Finance Team:
+        Expense tracking
+        Budget planning
+        Profit/loss reports
+
+PART 2: EXCEL INTERFACE (VERY IMPORTANT)
+    Open Excel and explain slowly.
+
+    Key Components:
+        1. Workbook
+            Whole Excel file
+            Example: Company_Data.xlsx
+
+        2. Worksheet (Sheet)
+
+            Individual page inside workbook
+            Example:
+
+                Sheet1 = Employees
+                Sheet2 = Expenses
+        3. Rows
+            Horizontal lines (1,2,3...)
+
+        4. Columns
+            Vertical lines (A, B, C...)
+
+        5. Cell
+            Intersection of row + column
+            Example: A1, B5, D10
+
+
+    Simple Analogy:
+        Workbook = Book
+        Sheet = Page
+        Cell = Box inside table
+
+    Mini Practice:
+        Ask learners:
+            Click cell B5
+            Type their name
+            Move using arrow keys
+
+PART 3: NAVIGATION & SHORTCUTS
+    Basic Navigation:
+        Arrow keys → move cell by cell
+        Enter → move down
+        Tab → move right
+
+    Useful Shortcuts:
+        Ctrl + C → Copy
+        Ctrl + V → Paste
+        Ctrl + Z → Undo
+        Ctrl + S → Save
+        Ctrl + A → Select all
+
+    Practice:
+        Type 5 names in column A
+        Copy and paste them in column C
+
+PART 4: DATA TYPES IN EXCEL
+    1. Text
+        Example:
+            Employee Name
+            City
+
+    2. Number
+    Example:
+        Salary: 25000
+        Age: 30
+
+
+    3. Date
+        Example:
+        01-01-2026
+
+        Important Note:
+            Excel automatically detects data type.
+
+
+    Practice:
+        Create a small table:
+        A	    B	    C
+        Name	Age	    Salary
+        Rahul	25	    30000
+
+PART 5: ENTERING & EDITING DATA
+    How to Enter Data:
+        Click a cell
+        Type value
+        Press Enter
+
+    Editing Data:
+        Double click cell OR
+        Press F2
+
+    Practice:
+        Create 5 employee records manually
+
+PART 6: CREATING / SAVING / OPENING FILES
+    Steps:
+        Create File:
+            File → New → Blank Workbook
+        Save File:
+            Ctrl + S
+        Choose location
+            Name file: Employee_Data.xlsx
+        Open File:
+            File → Open → Browse
+
+        Practice:
+            Create file named Practice1.xlsx
+
+PART 7: AUTOFILL (VERY IMPORTANT PRODUCTIVITY TOOL)
+    What is AutoFill?
+
+    Excel automatically continues patterns.
+
+    Example 1: Numbers
+        Type:
+            1 in A1
+            2 in A2
+            Select both → drag down
+
+        Result:
+            3, 4, 5, 6...
+
+    Example 2: Names Pattern
+        Monday → Sunday
+        January → December
+
+    Practice:
+        Create numbering from 1 to 20 using AutoFill
+
+
+PART 8: FLASH FILL (SMART FEATURE)
+    What is Flash Fill?
+        Excel detects pattern automatically.
+
+    Example:
+        Column A:
+
+        Rahul Sharma
+        Amit Patel
+        John Doe
+
+    You want:
+        First Name only
+
+    Type in B1:
+        Rahul
+
+    Then press:
+        Ctrl + E
+
+    Excel fills automatically:
+        Amit
+        John
+
+    Practice:
+        Split full names into first names
+
+
+HANDS-ON TASK 1: EMPLOYEE LIST
+    Problem Statement:
+        Create employee database for a company.
+
+    Steps:
+        Open Excel → Sheet1 rename to Employees
+
+    Create this table:
+        Employee    ID	Name	    Department	Salary	Joining Date
+        E001	    Rahul Sharma	Sales	    30000	01-01-2024
+        E002	    Amit Patel	    HR	        35000	15-02-2024
+        E003	    Neha Singh	    IT	        40000	10-03-2024
+
+    Apply:
+        Bold headers
+        Center alignment
+        Add borders
+
+    Learning Outcome:
+        Learner understands:
+            Data structure
+            Formatting basics
+            Real business dataset
+
+
+HANDS-ON TASK 2: EXPENSE SHEET (REAL LIFE USE CASE)
+
+Problem Statement:
+    Track monthly expenses.
+
+
+Create Table:
+    Rename sheet → Expenses
+
+    Date	    Category	Description	Amount
+    01-06-2026	Rent	    Office Rent	15000
+    02-06-2026	Internet	WiFi Bill	1200
+    03-06-2026	Salary	    Employee Payment	50000
+
+Add:
+    Format Amount as ₹ currency
+    Add borders
+    Highlight highest expense (manual for now)
+
+Learning Outcome:
+
+Learner understands:
+    Financial tracking
+    Real business reporting
+
+FINAL SUMMARY
+
+By end of Module 1, learner can:
+
+Understand Excel structure
+Enter and format data
+Use AutoFill & Flash Fill
+Create basic employee and expense sheets
+Navigate Excel confidently

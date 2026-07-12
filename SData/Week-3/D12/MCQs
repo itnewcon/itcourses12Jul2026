@@ -1,0 +1,261 @@
+1. What is Active Directory mainly used for?
+
+A. Video editing
+B. Centralized user management
+C. Gaming
+D. File compression
+
+2. AD DS stands for:
+
+A. Active Data System
+B. Active Directory Domain Services
+C. Automated Domain Storage
+D. Azure Deployment Services
+
+3. A Domain Controller is:
+
+A. Printer driver
+B. Database backup
+C. Server managing authentication
+D. Windows update tool
+
+4. LDAP stands for:
+
+A. Lightweight Directory Access Protocol
+B. Local Data Access Program
+C. Login Data Authentication Process
+D. Logical Domain Access Port
+
+5. Which tool is used to manage AD users?
+
+A. Paint
+B. Task Manager
+C. Active Directory Users and Computers
+D. Calculator
+
+6. OU stands for:
+
+A. Organizational Unit
+B. Operational User
+C. Online Utility
+D. Output Unit
+
+7. Which account format is used for domain login?
+
+A. user@123
+B. DOMAIN\username
+C. localhost\user
+D. azure\login
+
+8. Which protocol is commonly used for directory authentication?
+
+A. SMTP
+B. FTP
+C. LDAP
+D. SNMP
+
+9. Security groups are mainly used for:
+
+A. Video rendering
+B. Permission management
+C. Antivirus scanning
+D. Hardware monitoring
+
+10. Which container helps organize users in AD?
+
+A. Queue
+B. Folder
+C. OU
+D. Spooler
+
+11. Which server role must be installed for Active Directory?
+
+A. DNS only
+B. AD DS
+C. IIS
+D. DHCP only
+
+12. Which user type represents employee identity?
+
+A. Guest OS
+B. Domain User
+C. Printer Port
+D. Queue User
+
+13. Which group type controls permissions?
+
+A. Distribution Group
+B. Security Group
+C. Backup Group
+D. Azure Group
+
+14. Which option is commonly selected during group creation?
+
+A. Local + Shared
+B. Global + Security
+C. Public + Network
+D. Offline + Secure
+
+15. Which feature validates usernames while adding members?
+
+A. Check Names
+B. Verify Login
+C. Search AD
+D. Validate Queue
+
+16. Which account is used after domain promotion?
+
+A. Local USB account
+B. Domain account
+C. BIOS account
+D. Printer account
+
+17. Which command shows current logged-in identity?
+
+A. ping
+B. hostname
+C. whoami
+D. ipconfig
+
+18. Which tab shows group membership of a user?
+
+A. Networking
+B. Member Of
+C. Sharing
+D. Security Logs
+
+19. Which type of login is used in enterprises?
+
+A. Domain login
+B. Bluetooth login
+C. USB login
+D. Offline login
+
+20. What is the purpose of groups in AD?
+
+A. Centralized permission management
+B. Faster internet
+C. Printer hardware repair
+D. VM deployment
+
+21. Which console opens AD management tools?
+
+A. File Explorer
+B. Server Manager
+C. Registry Editor
+D. Browser
+
+22. Which option creates a new user?
+
+A. New → User
+B. Add → Device
+C. Create → Printer
+D. Start → User
+
+23. Which option creates a new group?
+
+A. Add Printer
+B. New → Group
+C. Create Queue
+D. Start Group
+
+24. Which type of authentication is used in enterprise printing?
+
+A. AD authentication
+B. HDMI authentication
+C. USB authentication
+D. VGA authentication
+
+25. PrinterLogic commonly integrates with:
+
+A. Excel
+B. Active Directory
+C. Paint
+D. Media Player
+
+26. SAFEQ uses AD groups for:
+
+A. Gaming
+B. Print access control
+C. Video streaming
+D. USB management
+
+27. Which login account was used in the practical?
+
+A. local\printer
+B. company\mukesh-singh
+C. root\admin
+D. azure\printer
+
+28. Which feature helps control printer permissions?
+
+A. Security Groups
+B. DNS Cache
+C. Browser Cookies
+D. GPU Drivers
+
+29. Which component stores user accounts?
+
+A. Active Directory
+B. Printer Queue
+C. BIOS
+D. SNMP
+
+30. Which enterprise benefit comes from AD?
+
+A. Centralized management
+B. Higher gaming FPS
+C. Faster printer toner
+D. USB acceleration
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ANSWERS (ALL TOGETHER AT THE END)
+B
+B
+C
+A
+C
+A
+B
+C
+B
+C
+B
+B
+B
+B
+A
+B
+C
+B
+A
+A
+B
+A
+B
+A
+B
+B
+B
+A
+A
+A

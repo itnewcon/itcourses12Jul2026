@@ -1,0 +1,47 @@
+
+Final Goal:
+    Uploads medical reports (PDF/text)
+    Extracts medical findings
+    Explains in simple language
+    Detects abnormal findings
+    Uses RAG for medical context
+    Generates doctor follow-up questions
+    Deploys as working web app
+
+1. Project Setup + Environment
+
+2. Medical Domain Understanding
+
+3. PDF and Text Processing Basics
+
+4. Text Cleaning and Preprocessing
+
+5. Introduction to NLP for Healthcare
+
+6. NLP + Extraction
+    Named Entity Recognition
+    Rule-Based Abnormal Detection
+    Medical Entity Structuring
+    Introduction to Embeddings
+    Build First Embedding Model
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

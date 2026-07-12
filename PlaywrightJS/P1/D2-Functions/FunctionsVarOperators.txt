@@ -1,0 +1,182 @@
+
+Data Types:
+
+Quick Practice
+    let marks = 95;
+    let student = "Raj";
+    let result = true;
+    let data = null;
+    let address;
+
+    console.log(typeof marks);   // number
+    console.log(typeof student); // string
+    console.log(typeof result);  // boolean
+    console.log(typeof data);    // null
+    console.log(typeof address); // undefined
+
+
+
+Part 3 -     
+    Variables in JavaScript
+        What is a Variable?
+        Variable is a name given to a memory location used to store data.
+
+        Example:
+            let age = 25;
+            age → variable name
+            25 → value
+
+    Variable Keywords
+        JavaScript provides:
+            var
+            let
+            const    
+
+
+        1. var - var allows redeclaration
+            Features
+                Function scope - used inside the whole function
+                Reassign allowed 
+                    var x = 100;
+                    console.log(x);
+
+                    x = 200;
+                    console.log(x);
+
+                Redeclare allowed
+                    var x = 100;
+
+                    var x = "Hello";
+                    console.log(x);
+
+            Function Scope Example
+                function display()
+                {
+                    var x = 10;
+                    console.log(x);
+                }
+
+                display();
+
+                // console.log(x);
+
+                Explain:
+
+                Outside function → NOT accessible
+
+    2. let
+        Features
+            Block scope
+            Reassign allowed
+            Redeclare NOT allowed
+        
+        Example
+            let x = 10;
+            x = 20;
+
+            console.log(x);
+
+            Output
+                20
+        
+        Redeclare Error
+            let x = 10;
+
+            // let x = 30;
+
+        Explain:
+            Cannot redeclare using let
+            
+        Block Scope Example
+            if(true)
+            {
+                let num = 50;
+                console.log(num);
+            }
+
+            // console.log(num);
+
+        Explain:
+            Outside block → not accessible
+
+    3. const
+        Features
+            Block scope
+            Reassign NOT allowed
+            Redeclare NOT allowed
+        
+        Example
+            const pi = 3.14;
+            console.log(pi);
+            // pi = 5.2;
+
+        Explain:
+            Constant value cannot change
+    
+    Summary Table
+        Keyword	    Scope	    Reassign	Redeclare
+        var	        Function	Yes	        Yes
+        let	        Block	    Yes	        No
+        const	    Block	    No	        No            
+
+Part 4 — Type Coercion Basics
+    What is Type Coercion?
+
+    JavaScript automatically converts data types in many situations. 
+
+    Example 1
+            console.log(5 + 3.2);
+        Output
+            8.2
+
+        Explain:
+            Integer becomes float       
+
+    Example 2
+            console.log("5" - 3);
+        Output
+            2
+
+        Explain:
+            "5" converted to number
+
+    Example 3
+            console.log("5" + 3);
+        Output
+            53
+
+        Explain:
+            + joins strings                
+
+    Example 4
+            console.log(true + 1);
+            Output
+                2
+
+            Explain:
+                true = 1             
+
+    Example 5
+        console.log(false + 5);
+            Output
+                5
+
+            Explain:
+                false = 0                
+
+    Example 6
+        console.log("3" - true);
+        Output
+            2
+
+        Explain:
+            "3" → 3
+            true → 1                
+
+    Example 7
+        console.log("3" + true);
+            Output
+                3true
+
+        Explain:
+            String concatenation            

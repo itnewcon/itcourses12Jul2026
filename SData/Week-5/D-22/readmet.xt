@@ -1,0 +1,620 @@
+WMI Monitoring
+    We have learned:
+    SNMP fundamentals
+    Installed SNMP Service
+    Configured Community Strings
+    Understood printer monitoring
+    Learned proactive monitoring concepts
+
+WMI Monitoring ( Windows Management Instrumentation)
+    WMI is Microsofts built-in management and monitoring framework used by administrators,
+    monitoring tools, and automation platforms.
+
+Learning Objecives:
+    Understand WMI fundamentals
+    Understand Windows Monitoring architecture
+    Learn how printer information is stored in Windows
+    Query printer information using WMI
+    Monitor printer health
+    Use PowerShell for printer monitoring
+    Understand enterprise monitoring practices
+
+Topic Introduction
+    Yesterday we used SNMP
+        How can Windows itself monitor printers, disks, services, users, memory, CPU
+        and OS information?
+        WMI
+
+        WMI is Microsofts native monitoring framework
+        it allows administrators to retrieve information from windows systems without installing
+        extra software
+
+
+What is WMI ?
+    it provides information about windows systems
+    A giant database of windows information about:
+        printers
+        users
+        memory
+        cpu
+        disk
+        network
+        OS
+        Applications
+
+Why WMI is important ?
+    Enterprise administrators use WMI for:
+        Monitoring
+        automation
+        reporting
+        troubleshooting
+        inventory collection
+        health checks
+
+    Show me all printers
+    WMI returns the information immediately.
+
+    It allows administrators to:
+        Collect System information
+        Monitor health
+        Run management tasks
+        Automate administration
+
+What can WMI monitor ?
+    Printers    -
+    Services - 
+    CPU -
+    Memory -
+    Network
+    OS
+
+Why Enterprises Use WMI
+    Monitoring
+    Automation
+    troubleshooting
+    Reporting
+    Health Checks
+
+Common WMI Classes
+    Win32_Printer  -  Printer Information
+    Win32_Service   - Service Monitoring
+    Win32_OperatingSystem - OS information
+    Win32_ComputerSystem - System Details
+
+    If print spooler stops, which WMI class could help ?
+
+
+
+
+Where WMI is Used
+    Many enterprise tools rely on WMI:
+        Microsoft System Center Operations Manager
+        PRTG Network Monitor
+        SolarWinds
+        ManageEngine OpManager
+
+    These tools collect information using WMI
+
+
+
+WMI architecture
+    WMI consists of:
+        1. WMI Repository
+            Stores management information
+        2. WMI Service
+            Processes requests
+        3. WMI Provider
+            Provides data
+            Example:
+                Printer Provider
+                Returns Printer Information
+        4. WMI Consumer
+            Administrator or monitoring software
+            requests information
+        
+    architecture flow
+        Administrator
+            WMI Query
+                WMI Provider
+                    Windows Components
+
+    
+WMI and Printers
+    WMI can retrieve:
+        Printer Name
+        Printer Status
+        Printer Driver
+        Printer Port
+        Printer Availability
+        Queue Information
+        Error State
+
+    Example:
+        Printer Name: Office-IP-Printer
+        Status: Ready
+        Port: 10.0.0.20
+        Driver: HP Universal Printing PCL
+
+WMI Classes
+    Information in WMI is organized into classes
+    For printers:
+        Common class: Win32_Printer
+
+    This class stores printer information
+        In PowerShell:
+            Get-WmiObject Win32_Printer
+
+        Returns all printers
+    
+
+WMI vs SNMP
+    WMI                         SNMP
+    Microsoft technology        Industry Standard
+    Windows focused             Device focused
+    Detailed Windows data       Device Status
+    Uses Windows APIs           Uses SNMP protocol
+    Great for servers           Great for printers and network devices
+
+Printer Health Monitoring
+    Printer health includes:
+        Online Status
+        Offline Status
+        Error Conditions
+        Queue activity
+        Driver status
+        Port connectivity
+
+
+Company has:
+    50 Print Servers
+    800 printers
+
+    Monitoring system runs WMI queries every few minutes
+    If printer becomes unavailable
+        Alert Generated
+        Helpdesk notified
+        IT investigates
+
+
+Benefits of WMI Monitoring 
+    Built into Windows
+    Detailed Monitoring
+    No Additional software required
+    Automation friendly
+    PowerShell integration
+    Enterprise ready
+
+
+Lab environment
+    Use PrintServerMS
+    Login: company\Administrator
+
+    We use:
+        Microsoft Print to PDF
+        Shared Printers
+        PowerShell
+        WMI
+
+    
+
+Hands-On Practical
+    Part 1 - Login to Server
+        PrintServerMS
+
+    Part 2 - Verify Printer Exists
+        Open: Print Management
+        Go: Print Servers
+                -   PrintServerMS
+                -   Printers
+
+        Confirm: Microsoft Print to PDF
+
+
+    Part 3 - Open PowerShell
+        Win key
+        Type: PowerShell - run as administrator
+
+    Part 4 - Verify WMI Service
+        Run: Get-Service Winmgmt
+        Expected: Running
+
+        This service powers WMI
+
+        If stopped:
+            Start-Service Winmgmt
+
+    Part 5 - Get Printer Information using WMI
+        Run: Get-WmiObject Win32_Printer
+        Expected: Printer list appears
+
+    Part 6 - View important printer fields
+        Run: Get-WmiObject Win32_Printer | Select Name,PrinterStatus,Default,Shared  
+
+        Example:
+            Microsoft Print to PDF  -   3
+
+
+    Part 7 - Understand Printer Status
+        Status
+            3       Idle
+            4       Printing
+            5       Warmup
+            7       Offline
+
+
+    Part 8 -Monitor Shared Printers only
+        Run: Get-WmiObject Win32_Printer | Where-Object {$_.Shared -eq $true}
+
+        This filters shared printers
+
+    
+    Part 9 - Monitor Printer Health Continuously
+        Run: 
+            while($true){
+                Get-WmiObject Win32_Printer | Select Name, PrinterStatus
+                Start Sleep 10
+            }
+
+            Ctr+C
+
+    Part 10 - Monitor Print Spooler Health
+        Run: Get-WmiObject Win32_Service | Where {$_.Name -eq "Spooler"}
+        Expected: Running
+
+
+
+    Part 11 - Simulate Failure
+        Stop Spooler:
+            Stop-Service Spooler
+
+        Now rerun:
+            Get-WmiObject Win32_Service | Where {$_.Name -eq "Spooler"} 
+
+            Stopped
+
+
+            Start-Service Spooler
+
+    Part 12 - Monitor Queue Health
+        Run: Get-PrintJob
+        Observe: Pending jobs  
+
+    Part 13 - Export Printer Report
+        Create Folder:
+            C:\WMIReports
+
+        Run:    
+            Get-WmiObject Win32_Printer |  Select Name, PrinterStatus |  Export-Csv C:\WMIReport\PrinterHealth.csv -NoTypeInformation         
+
+        Verify: C:\WMIReport\PrinterHealth.csv
+        Open in Excel
+
+
+Why use WMI instead of manually checking printers ?
+    automation
+    faster monitoring
+    scalability
+    lower support effort
+
+
+Summary:
+    Today we learned:
+        WMI Basics
+        Win32_Printer Class
+        Printer Health Monitoring
+        Service Monitoring
+        Queue Monitoring
+        Continuous Monitoring
+        CSV Export
+    
+
+1. What does WMI stand for?
+A. Windows Monitoring Interface
+B. Windows Management Instrumentation
+C. Web Management Interface
+D. Windows Machine Integration
+
+2. WMI is primarily used for:
+A. Video editing
+B. System monitoring and management
+C. Gaming
+D. Printer installation only
+
+3. Which Windows service powers WMI?
+A. DHCP
+B. Spooler
+C. Winmgmt
+D. DNS
+
+4. Which command checks WMI service status?
+A.
+Get-Service Winmgmt
+
+B.
+Show-WMI
+
+C.
+Check-Service
+
+D.
+Get-WMIService
+
+5. Which WMI class provides printer information?
+A. Win32_Service
+B. Win32_Printer
+C. Win32_OS
+D. Win32_Device
+
+6. Which WMI class monitors Windows services?
+A. Win32_Process
+B. Win32_Computer
+C. Win32_Service
+D. Win32_PrintQueue
+
+7. Which PowerShell cmdlet retrieves WMI data?
+A.
+Get-WmiObject
+
+B.
+Show-WMI
+
+C.
+Read-WMI
+
+D.
+Get-Service
+
+8. Which component can WMI monitor?
+A. Printers
+B. Services
+C. Operating System
+D. All of the Above
+
+9. Which printer status code generally indicates Idle?
+A. 1
+B. 3
+C. 7
+D. 10
+
+10. Printer status code 7 usually means:
+A. Printing
+B. Offline
+C. Ready
+D. Error Free
+
+11. Which command lists all printers using WMI?
+A.
+Get-WmiObject Win32_Printer
+
+B.
+Show-Printers
+
+C.
+Get-PrinterStatus
+
+D.
+List-Printers
+
+12. Which property identifies whether a printer is shared?
+A. Status
+B. Shared
+C. Online
+D. Queue
+
+13. Which operator filters objects in PowerShell?
+A. Select
+B. Where-Object
+C. Group-Object
+D. Measure-Object
+
+14. Which command shows shared printers only?
+A.
+Where-Object {$_.Shared -eq $true}
+
+B.
+Shared-Printers
+
+C.
+Get-Shared
+
+D.
+List-Shared
+
+15. Which command continuously refreshes monitoring data?
+A. Loop command
+B. while($true)
+C. repeat
+D. forever
+
+16. Which key combination stops an infinite PowerShell loop?
+A. Alt + F4
+B. Ctrl + C
+C. Ctrl + Z
+D. Shift + Esc
+
+17. Which service manages print jobs?
+A. DNS
+B. DHCP
+C. Spooler
+D. IIS
+
+18. Which command stops the print spooler?
+A.
+Stop-Service Spooler
+
+B.
+Disable-Spooler
+
+C.
+Kill-Spooler
+
+D.
+Shutdown-Spooler
+
+19. Which command starts the spooler again?
+
+A.
+Start-Service Spooler
+
+B.
+Enable-Spooler
+
+C.
+Restart-Spool
+
+D.
+Run-Spooler
+
+
+20. Which command checks spooler service status via WMI?
+A.
+Get-WmiObject Win32_Service
+
+B.
+Show-Spooler
+
+C.
+Get-Printer
+
+D.
+Check-Service
+
+21. Which command lists print jobs?
+A.
+Get-PrintJob
+
+B.
+Print-Queue
+
+C.
+Show-Jobs
+
+D.
+Get-Jobs
+
+22. Exporting monitoring reports commonly uses:
+A. DOCX
+B. CSV
+C. JPG
+D. MP4
+
+23. Which command exports printer health to CSV?
+A.
+Export-Csv
+
+B.
+Save-Csv
+
+C.
+Create-Csv
+
+D.
+Store-CSV
+
+24. Which parameter removes type information during export?
+A.
+-NoTypeInformation
+
+B.
+-NoHeader
+
+C.
+-NoType
+
+D.
+-NoInfo
+
+25. Which tool shows printer-related logs?
+A. Task Manager
+B. Event Viewer
+C. Paint
+D. Registry Editor
+
+26. Print logs are typically found under:
+A. Security Logs
+B. PrintService Operational Logs
+C. BIOS Logs
+D. Startup Logs
+
+27. Why use monitoring automation?
+A. Save time
+B. Faster troubleshooting
+C. Scalability
+D. All of the Above
+
+28. Which machine should perform monitoring in this lab?
+A. Client machine
+B. Print server
+C. Mobile phone
+D. Router
+
+29. Which folder was created for reports in the lab?
+A.
+C:\Reports
+
+B.
+C:\Health
+
+C.
+C:\WMIReports
+
+D.
+C:\Monitoring
+
+
+30. WMI monitoring mainly helps organizations with:
+A. Automation
+B. Health checks
+C. Troubleshooting
+D. All of the Above
+
+
+
+
+
+
+
+
+
+ANSWERS (ALL TOGETHER)
+Q No	Answer
+1	B
+2	B
+3	C
+4	A
+5	B
+6	C
+7	A
+8	D
+9	B
+10	B
+11	A
+12	B
+13	B
+14	A
+15	B
+16	B
+17	C
+18	A
+19	A
+20	A
+21	A
+22	B
+23	A
+24	A
+25	B
+26	B
+27	D
+28	B
+29	C
+30	D
+
+
+
+
+
+
+
+
+
+

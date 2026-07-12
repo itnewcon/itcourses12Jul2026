@@ -1,0 +1,121 @@
+If don't see TCP/IP Port
+    Get-WindowsFeature Print-Server
+    Remove-WindowsFeature Print-Server
+    Install-WindowsFeature Print-Server -IncludeManagementTools
+    Restart-Computer
+
+If still don't see do this ?
+
+STEP 1 — Open Print Management
+    Go to:
+        Server Manager
+            → Tools
+            → Print Management
+
+STEP 2 — Expand Print Server
+    On left side:
+        Print Servers
+            → Your Server Name
+
+    Example:
+        PRINTSERVER
+
+STEP 3 — Open Printers
+    Click:
+        Printers
+
+STEP 4 — Start Add Printer Wizard
+    Right-click:
+        Printers
+
+    Choose:
+        Add Printer
+
+STEP 5 — Choose Printer Installation Method
+    Select:
+    ✔ Add an IPP, TCP/IP or Web Services printer by IP address or hostname
+
+    Click:
+        ✔ Next
+
+    Type of Device ?
+        Choose:
+            ✔ TCP/IP Device
+
+            Do NOT choose:
+                Autodetect
+                Web Services Printer
+                IPP Printer
+
+STEP 6 — Enter Printer Information
+    Use fake IP for demo.
+
+    Example:
+        Field	Value
+        Device Type	TCP/IP Device
+        Hostname/IP Address	192.168.1.250
+        Port Name	IP_192.168.1.250
+
+STEP 7 — IMPORTANT SETTING
+    Uncheck:  Automatically detect the printer driver to use
+
+    Then click:
+        ✔ Next
+
+STEP 8 — Additional Port Information
+    Windows tries detection.
+    It fails (expected for fake IP).
+
+    Now choose:
+        Setting	            Value
+        Device Type	        Standard
+        Device              Generic Network Card
+
+
+    Choose:
+        Standard
+        → Generic Network Card
+
+    Click:
+        ✔ Next
+
+**
+
+STEP 9 — Install Driver
+    Choose:
+        ✔ Install a new driver
+
+    Click:
+        ✔ Next
+
+STEP 10 — Select Driver
+    Recommended for training:
+        Manufacturer	Printer
+        Generic	        Generic / Text Only
+
+            Alternative:
+                Manufacturer	Printer
+                Microsoft	    Microsoft XPS Document Writer
+
+    Click:
+    ✔ Next
+
+STEP 11 — Printer Name
+    Example:
+        Demo_TCPIP_Printer
+
+    Click:
+        ✔ Next
+
+STEP 12 — Printer Sharing
+    Choose:
+        ✔ Do not share this printer
+
+    Click:
+        ✔ Next
+
+STEP 13 — Finish
+    Click:
+        ✔ Finish
+
+    TCP/IP printer successfully created.

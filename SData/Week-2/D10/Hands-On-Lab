@@ -1,0 +1,212 @@
+Direct IP Printing
+
+Lab Objectives
+    What is Direct IP Printing
+    How to create TCP/IP printer
+    How to configure RAW printing
+    How install Generic Printer Driver
+    How to send print job
+    How to monitor print queue
+    How to troubleshoot stuck jobs
+
+
+Note:
+    You don't need physical printer
+
+    We will use:
+        Dummy IP Printer
+        Virtual Queue
+        Generic Driver
+
+What You Need
+    Azure Account   - Yes
+    Windows 11 VM   - Yes
+    RDP Access      - Yes
+
+Lab Architecture
+    Windows 11 VM  -> TCP/IP Printer Port -> Dummy Printer IP
+
+
+Part 1 - Connect to Windows 11 VM
+
+Step 1 - Open Azure Portal
+    https://protal.azure.com
+
+Step 2 - Open Virtual Machines
+    Virtual Machines
+    
+Step 3 - Open Windows 11 VM
+    Click: Win11-Naveen
+
+Step 4 - Start VM
+    If VM Stopped:
+        Start
+
+Step 5 - Connect using RDP
+    Connect -> RDP (Download RDP)
+
+Step 6 - Open RDP File 
+    Enter Credentials
+
+Windows 11 desktop opens.
+
+
+Part 2 - Open Printer Settings
+
+    Step 7 -Open Control Panel
+        Windows key -> Control Panel - select Control Panel
+
+    Step 8 - Open Devices and Printer
+        Click: Devices and Printers    
+        Printer Window Opens
+
+Part 3 - Add TCP/IP Printer
+    Step 9 - Click Add Printer
+        Click: Add a Printer [ windows sesarches for printers ]
+
+    Step 10 - Printer Not Found
+        Click: The printer that I want isn't listed
+
+    Step 11 - Select TCP/IP Option
+        Choose:
+            Add a printer using TCP/IP address or hostname
+        Click : Next 
+
+
+Part 4 - Enter Printer Details
+    Step 12 - Device Type
+        Select: TCP/IP Device
+
+    Step 13 - Hostname or IP Address
+        Type dummy IP:
+            192.168.1.250
+
+    Step 14 - Port Name
+        Automatically fills
+        Leave default
+
+    Step 15 - untick option
+        Untick: query the printer and automatically select the driver
+
+        Click: Next
+
+        Windows tries connecting
+
+        This may fail because IP is fake
+        That is normal
+
+Part 5 - Manual Port Configuration
+    Step 16 - Additional Port Information
+        Select: Custom
+        Click Settings
+
+    Step 17 - Configure RAW Protocol
+        Select: RAW
+
+    Step 18 - Port Number
+        Enter: 9100 -> Ok
+
+Part 6 - Install Generic Driver
+    Step 19 - Select Manufacturer
+        Choose: Generic
+        Generic / Text Only
+        Next
+
+    Step 20 - Printer Name
+                MukeshSing-Office Printer
+
+    Step 21 - Printer Sharing
+        Choose: Do not share this printer
+
+Printer created successfully.
+
+
+Part 7 - Verify Printer
+    Step 22 - Check Devices and Printers
+        You should now see:
+            Dummy-IP-Printer TCP/IP printer installed
+
+        
+
+Part 8 - Test Printing
+    Step 23 - Open Notepad
+        Press Win key -> Notepad
+
+        Type Test Message: Testing Direct IP Printing
+
+        Print Document - File -> Print
+
+    Step 24 - Select Printer
+        Choose: mukeshsing-office=printer
+        Click: Print
+
+What happens now ?
+    Because printer ip is fake:
+        Job enters queue
+        Queue may become stuck
+        printer shows offline
+
+    This is normal
+
+Part 9 - Monitor Print Queue
+    Step 25 - Open Queue
+        Right-click Printer
+            Select: See what's printing
+
+            Queue window opens
+
+    Observe:
+        Error -> Printing
+
+Part 10 - Troubleshoot Stuck Jobs
+    Step 26 - Open PowerShell (Admin)
+
+    Step 27 - restart spooler
+        Restart-Service Spooler ( Spooler restarted )
+
+    Step 28 - View Print Jobs
+        Get-PrintJob -PrinterName "HP LaserJet"
+
+        Print jobs visible
+
+    Step 29 - Remove Stuck Job
+        Remove-PrintJob -PrintName "Mukesh-Sing-OfficePrinter" -ID 1
+
+        Queue cleared
+
+Part 11 - Test Network Connectivity
+    Step 30 - Ping Printer IP
+        ping 192,168.1.250
+
+        Request timed out
+        because printer is fake
+
+    
+Part 12 - Check Printer Port
+    Step 31 - Open Printer Properties
+        Right-click: MukeshSing-OfficePrinter
+        Click: Printer Properties
+
+    Step 32 - Open Ports Tab
+        Ports
+
+    You can see:
+        Ip address
+        RAW Port
+        Port 9100
+
+
+
+Summary:
+    TCP/IP Printing
+    Direct IP Printing
+    RAW protocol
+    Port 9100
+    Queue troubleshooting
+    Stuck jobs
+    PowerShell troubleshooting
+
+This setup is commonly used in:
+    Small offices
+    Branch offices
+    Backup printing environments

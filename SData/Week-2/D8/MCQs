@@ -1,0 +1,237 @@
+1. Which PowerShell command checks spooler service status?
+A. Get-Printer
+B. Get-Service Spooler
+C. Get-PrintJob
+D. Start-Spooler
+
+2. Which service manages print jobs?
+A. DNS
+B. DHCP
+C. Print Spooler
+D. IIS
+
+3. Which command restarts the spooler service?
+A. Restart-Service Spooler
+B. Get-Service
+C. Remove-PrintJob
+D. Test-NetConnection
+
+4. Which command stops spooler service?
+A. Pause-Service
+B. Stop-Service Spooler
+C. Get-Printer
+D. Resume-Printer
+
+5. Which command starts spooler service?
+A. Start-Service Spooler
+B. Enable-Printer
+C. Restart-Printer
+D. Open-Spooler
+
+6. Which command lists installed printers?
+A. Get-Printer
+B. Show-Printer
+C. List-Printer
+D. Printer-View
+
+7. Which command displays print jobs?
+A. Get-PrintJob
+B. Show-Queue
+C. Get-Service
+D. Test-Print
+
+8. Which command removes stuck print jobs?
+A. Clear-Printer
+B. Delete-Queue
+C. Remove-PrintJob
+D. Stop-Print
+
+9. Which command pauses a printer?
+A. Suspend-Printer
+B. Pause-Service
+C. Stop-Printer
+D. Disable-Printer
+
+10. Which command resumes a paused printer?
+A. Enable-Printer
+B. Resume-Printer
+C. Restart-Printer
+D. Open-Printer
+
+11. Which command checks printer ports?
+A. Get-Port
+B. Show-Port
+C. Get-PrinterPort
+D. View-Port
+
+12. Which command tests network connectivity?
+A. Test-NetConnection
+B. Test-Port
+C. Ping-Printer
+D. Net-Printer
+
+13. Which command checks printer reachability quickly?
+A. ipconfig
+B. ping
+C. traceroute
+D. route
+
+14. TCP port 9100 is commonly used for:
+A. DNS
+B. RAW Printing
+C. DHCP
+D. HTTPS
+
+15. A stuck queue usually indicates:
+A. Network issue
+B. Driver issue
+C. Spooler issue
+D. All of the above
+
+16. Which folder stores temporary spool files?
+A. C:\Temp
+B. C:\Windows\System32\spool\PRINTERS
+C. C:\Printer
+D. C:\Drivers
+
+17. Before deleting spool files, administrator should:
+A. Restart VM
+B. Stop spooler service
+C. Delete printer
+D. Disable firewall
+
+18. Which command shows printer drivers?
+A. Get-Driver
+B. Get-PrinterDriver
+C. Show-PrinterDriver
+D. List-Drivers
+
+19. Print Spooler status “Stopped” means:
+A. Printing works normally
+B. Printing unavailable
+C. Drivers updated
+D. Queue optimized
+
+20. PowerShell helps administrators by:
+A. Automating tasks
+B. Remote troubleshooting
+C. Faster management
+D. All of the above
+
+21. Which command restarts all print processing?
+A. Restart-Service Spooler
+B. Get-PrintJob
+C. Get-Printer
+D. Remove-Printer
+
+22. Which command can identify printer IP ports?
+A. Get-PrinterPort
+B. Get-IP
+C. Test-Printer
+D. Show-Port
+
+23. If Test-NetConnection fails, possible cause is:
+A. Port blocked
+B. Printer offline
+C. Firewall issue
+D. All of the above
+
+24. Which PowerShell command is useful for inventory collection?
+A. Get-Printer
+B. Resume-Printer
+C. Stop-Service
+D. Clear-Host
+
+25. Which command helps resume paused printing?
+A. Resume-Printer
+B. Start-PrintJob
+C. Enable-Spooler
+D. Continue-Printer
+
+26. Which command helps identify active print jobs?
+A. Get-PrintJob
+B. Get-Service
+C. Get-Driver
+D. Get-Logs
+
+27. PowerShell troubleshooting is useful because:
+A. Faster than GUI
+B. Remote management
+C. Automation support
+D. All of the above
+
+28. Which issue can Restart-Service Spooler commonly fix?
+A. Queue stuck
+B. Printing delays
+C. Temporary spooler failures
+D. All of the above
+
+29. Which command can delete all spool files after stopping spooler?
+A. Remove-Item
+B. Delete-Service
+C. Remove-Service
+D. Get-Printer
+
+30. Enterprise administrators prefer PowerShell because:
+A. Scalable management
+B. Script automation
+C. Faster troubleshooting
+D. All of the above
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ANSWERS (ALL TOGETHER)
+B
+C
+A
+B
+A
+A
+A
+C
+A
+B
+C
+A
+B
+B
+D
+B
+B
+B
+B
+D
+A
+A
+D
+A
+A
+A
+D
+D
+A
+D

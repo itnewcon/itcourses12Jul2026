@@ -1,0 +1,586 @@
+# Complete Power BI Course – Day Wise Syllabus with Hands-On
+
+## Course Duration
+
+* Total Duration: 30 Days
+* Session Duration: 1.5 to 2 Hours Daily
+* Mode: Practical + Real-Time Project
+
+---
+
+# Week 1: Power BI Fundamentals
+
+---
+
+## Day 1: Introduction to Business Intelligence & Power BI
+
+### Theory
+
+* What is Business Intelligence?
+* Why Data Visualization Matters
+* Introduction to Power BI
+* Components of Power BI
+* Power BI Architecture
+* Power BI vs Excel vs Tableau
+
+### Hands-On
+
+* Download and install Microsoft Power BI
+* Explore Power BI Desktop interface
+* Understand Report, Data, and Model views
+* Create your first blank report
+
+---
+
+## Day 2: Power BI Interface Deep Dive
+
+### Theory
+
+* Home Ribbon
+* Visualization Pane
+* Fields Pane
+* Filters Pane
+* Properties Panel
+
+### Hands-On
+
+* Navigate all menus
+* Customize theme
+* Save your first Power BI project
+* Import sample dataset
+
+---
+
+## Day 3: Importing Data from Excel
+
+### Theory
+
+* Supported Data Sources
+* Import vs Direct Query
+* Data Refresh Concepts
+
+### Hands-On
+
+* Connect Power BI to Excel
+* Load Sales Dataset
+* Review Navigator Window
+* Select required sheets
+
+---
+
+## Day 4: Data Profiling
+
+### Theory
+
+* Understanding Columns
+* Data Types
+* Column Quality
+* Column Distribution
+
+### Hands-On
+
+* Explore dataset
+* Identify null values
+* Detect data quality issues
+* Change data types
+
+---
+
+## Day 5: Power Query Introduction
+
+### Theory
+
+* What is ETL?
+* Power Query Editor Overview
+* Query Settings
+
+### Hands-On
+
+* Open Transform Data
+* Rename queries
+* Duplicate query
+* Reference query
+
+---
+
+# Week 2: Data Cleaning and Transformation
+
+---
+
+## Day 6: Cleaning Data
+
+### Theory
+
+* Data Quality Best Practices
+* Common Cleaning Operations
+
+### Hands-On
+
+* Remove blank rows
+* Remove duplicates
+* Replace values
+* Trim and clean text
+
+---
+
+## Day 7: Transforming Columns
+
+### Theory
+
+* Split Columns
+* Merge Columns
+* Extract Operations
+
+### Hands-On
+
+* Split full name into first and last name
+* Merge city and state
+* Extract year from date
+
+---
+
+## Day 8: Working with Dates
+
+### Theory
+
+* Date Hierarchies
+* Date Functions
+
+### Hands-On
+
+* Create Year, Quarter, Month columns
+* Extract weekday
+* Calculate age of orders
+
+---
+
+## Day 9: Append and Merge Queries
+
+### Theory
+
+* Append vs Merge
+* Join Types
+
+### Hands-On
+
+* Merge Customers and Orders
+* Append monthly sales files
+* Expand merged columns
+
+---
+
+## Day 10: Advanced Power Query
+
+### Theory
+
+* Conditional Columns
+* Index Columns
+* Group By
+
+### Hands-On
+
+* Create customer segments
+* Add row numbers
+* Aggregate sales by region
+
+---
+
+# Week 3: Data Modeling
+
+---
+
+## Day 11: Data Modeling Basics
+
+### Theory
+
+* Tables and Relationships
+* Star Schema
+* Snowflake Schema
+
+### Hands-On
+
+* Create relationships manually
+* View model diagram
+
+---
+
+## Day 12: Relationship Types
+
+### Theory
+
+* One-to-One
+* One-to-Many
+* Many-to-Many
+
+### Hands-On
+
+* Configure relationship cardinality
+* Set cross-filter direction
+
+---
+
+## Day 13: Calendar Table
+
+### Theory
+
+* Why Date Tables Matter
+* Time Intelligence Foundation
+
+### Hands-On
+
+* Create Date Table using DAX
+* Mark as Date Table
+
+```DAX id="f4l8wq"
+Calendar = CALENDAR(DATE(2024,1,1), DATE(2026,12,31))
+```
+
+---
+
+## Day 14: Hierarchies
+
+### Theory
+
+* Drill Down
+* Drill Up
+
+### Hands-On
+
+* Create Date Hierarchy
+* Create Product Hierarchy
+
+---
+
+## Day 15: Model Optimization
+
+### Theory
+
+* Best Practices
+* Performance Optimization
+
+### Hands-On
+
+* Hide unnecessary columns
+* Set default summarization
+* Organize fields into folders
+
+---
+
+# Week 4: DAX Fundamentals
+
+---
+
+## Day 16: Introduction to DAX
+
+### Theory
+
+* What is DAX?
+* Measures vs Calculated Columns
+
+### Hands-On
+
+* Create first measure
+
+Total Sales = SUM(Sales[SalesAmount])
+
+
+## Day 17: Basic DAX Functions
+
+### Theory
+
+* SUM
+* AVERAGE
+* COUNT
+* DISTINCTCOUNT
+
+### Hands-On
+
+* Create multiple aggregation measures
+
+---
+
+## Day 18: Logical Functions
+
+### Theory
+
+* IF
+* SWITCH
+* AND
+* OR
+
+### Hands-On
+
+* Categorize products based on sales
+
+---
+
+## Day 19: Filter Functions
+
+### Theory
+
+* CALCULATE
+* FILTER
+* ALL
+
+### Hands-On
+
+* Sales for selected category
+* Ignore slicer filters
+
+---
+
+## Day 20: Time Intelligence
+
+### Theory
+
+* YTD
+* MTD
+* Previous Year
+
+### Hands-On
+
+* Year-to-Date Sales
+* Previous Year Comparison
+
+---
+
+# Week 5: Visualizations
+
+---
+
+## Day 21: Basic Charts
+
+### Theory
+
+* Column Chart
+* Bar Chart
+* Pie Chart
+* Line Chart
+
+### Hands-On
+
+* Sales by Region
+* Profit by Category
+* Monthly Trend
+
+---
+
+## Day 22: Tables and Matrix
+
+### Theory
+
+* Table vs Matrix
+* Conditional Formatting
+
+### Hands-On
+
+* Create sales matrix
+* Highlight top performers
+
+---
+
+## Day 23: Cards and KPIs
+
+### Theory
+
+* KPI Indicators
+* Gauge Charts
+
+### Hands-On
+
+* Total Sales Card
+* Profit Margin KPI
+* Target Achievement Gauge
+
+---
+
+## Day 24: Slicers and Filters
+
+### Theory
+
+* Visual Filters
+* Page Filters
+* Report Filters
+
+### Hands-On
+
+* Add Region slicer
+* Add Date slicer
+* Sync slicers across pages
+
+---
+
+## Day 25: Maps and Advanced Visuals
+
+### Theory
+
+* Map Visual
+* Treemap
+* Waterfall Chart
+
+### Hands-On
+
+* Plot sales by city
+* Category treemap
+* Profit waterfall
+
+---
+
+# Week 6: Dashboard and Publishing
+
+---
+
+## Day 26: Dashboard Design
+
+### Theory
+
+* Layout Principles
+* Color Selection
+* Storytelling
+
+### Hands-On
+
+* Design executive dashboard
+* Apply themes
+* Align visuals
+
+---
+
+## Day 27: Drill Through and Tooltips
+
+### Theory
+
+* Interactive Navigation
+* Custom Tooltips
+
+### Hands-On
+
+* Create drill-through page
+* Build tooltip report
+
+---
+
+## Day 28: Power BI Service
+
+### Theory
+
+* Workspaces
+* Datasets
+* Reports
+* Dashboards
+
+### Hands-On
+
+* Publish report to Microsoft Power BI
+* Create dashboard online
+
+---
+
+## Day 29: Sharing and Scheduling Refresh
+
+### Theory
+
+* Sharing Reports
+* Gateway
+* Scheduled Refresh
+
+### Hands-On
+
+* Share dashboard
+* Configure refresh settings
+
+---
+
+## Day 30: Capstone Project
+
+### Project: Sales Analytics Dashboard
+
+### Hands-On
+
+* Import raw data
+* Transform data
+* Create relationships
+* Write DAX measures
+* Build dashboard
+* Add slicers
+* Publish to Service
+
+---
+
+# Final Project Deliverables
+
+* Executive Dashboard
+* Sales Analysis Report
+* Profitability Report
+* Customer Insights Dashboard
+
+---
+
+# Tools Covered
+
+* Microsoft Power BI Desktop
+* Power Query
+* DAX
+* Power BI Service
+* Excel Integration
+
+---
+
+# Learning Outcomes
+
+By the end of this course, students will be able to:
+
+* Build reports from scratch
+* Transform raw data professionally
+* Create data models
+* Write DAX formulas
+* Design dashboards
+* Publish and share reports
+* Work on real-time business projects
+
+---
+
+# Career Opportunities
+
+* Power BI Developer
+* Data Analyst
+* Business Intelligence Analyst
+* Reporting Analyst
+* Dashboard Developer
+
+---
+
+# Final Real-Time Project
+
+## Retail Sales Dashboard
+
+Features:
+
+* Revenue Analysis
+* Profit Tracking
+* Regional Performance
+* Customer Segmentation
+* Product Analysis
+* Forecasting
+
+---
+
+# Bonus Modules
+
+* SQL with Power BI
+* Excel Integration
+* Python in Power BI
+* Row Level Security
+* Incremental Refresh
+
+---
+
+# Certification Preparation
+
+* PL-300 Microsoft Power BI Data Analyst Certification
+
+---
+
+# Closing Statement
+
+"This curriculum is designed to make you industry-ready with strong practical skills and real-world project experience in Power BI."

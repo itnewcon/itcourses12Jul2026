@@ -1,0 +1,131 @@
+Good — Kubernetes itself is working correctly. ✅
+
+The issue is specifically with NodePort networking in Minikube Docker driver on EC2.
+
+This line confirms it:
+
+```text id="a1b2c3"
+curl localhost:31015
+Failed to connect
+```
+
+---
+
+# Fix (Very Common with Minikube + Docker Driver)
+
+Use Minikube service command instead.
+
+---
+
+# Step 1 – Run This
+
+Inside EC2 terminal:
+
+```text id="d4e5f6"
+minikube service my-nginx --url
+```
+
+You will get output like:
+
+```text id="g7h8i9"
+http://127.0.0.1:xxxxx
+```
+
+OR
+
+```text id="j1k2l3"
+http://192.168.x.x:31015
+```
+
+Copy the full output.
+
+---
+
+# Step 2 – Test Inside EC2
+
+Run:
+
+```text id="m4n5o6"
+curl $(minikube service my-nginx --url)
+```
+
+Expected:
+
+```html id="h56sd3"
+Welcome to nginx!
+```
+
+---
+
+# WHY THIS HAPPENS
+
+With:
+
+```text id="p7q8r9"
+--driver=docker
+```
+
+Minikube runs Kubernetes inside Docker container network.
+
+So NodePort is NOT directly exposed to EC2 public interface automatically.
+
+This is normal behavior.
+
+---
+
+# BEST BEGINNER FIX
+
+Run this command:
+
+```text id="s1t2u3"
+kubectl port-forward service/my-nginx 8080:80 --address 0.0.0.0
+```
+
+Keep terminal OPEN.
+
+---
+
+# Then Open Browser
+
+Use:
+
+```text id="v4w5x6"
+http://18.60.117.60:8080
+```
+
+---
+
+# IMPORTANT
+
+Also open port:
+
+```text id="y7z8a9"
+8080
+```
+
+in AWS Security Group.
+
+Add inbound rule:
+
+| Type       | Port |
+| ---------- | ---- |
+| Custom TCP | 8080 |
+
+Source:
+
+```text id="b1c2d3"
+0.0.0.0/0
+```
+
+---
+
+# Why Port-Forward Works
+
+This directly forwards:
+
+```text id="e4f5g6"
+EC2 Port 8080
+→ Kubernetes Service Port 80
+```
+
+This avoids Minikube Docker networking issues.

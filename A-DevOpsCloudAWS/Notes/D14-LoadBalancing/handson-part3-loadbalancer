@@ -1,0 +1,287 @@
+PART 8 – Create Target Group
+  What is Target Group?
+    Target Group = Collection of servers behind Load Balancer.
+    A Target Group contains servers that receive traffic from a Load Balancer.
+        Load Balancer
+            |
+            |
+      Target Group
+            |
+      -------------------
+      |                 |
+      Server1      Server2
+
+  Example:
+    Target Group
+      Server 1
+      Server 2
+
+Step 1
+  Search: EC2
+  Left Menu: Target Groups
+  Click: Create Target Group
+
+Step 2
+  Choose:
+  Target Type: Instances
+  Protocol: HTTP
+  Port: 80
+  Name: devops-target-group
+  Click: Next
+
+Step 3
+
+  Select:
+    web-server-1
+    web-server-2
+
+  Click:
+  Include as pending below
+
+  Click: Create Target Group
+
+  Done.
+
+PART 9 – Create Application Load Balancer
+  Step 1
+    EC2 Dashboard
+  Left Menu:
+    Load Balancers
+
+  Click:
+    Create Load Balancer
+
+  Choose:
+    Application Load Balancer
+
+  Click:
+    Create
+
+Step 2
+
+  Name:
+    devops-alb
+
+  Scheme:
+    Internet-facing
+
+  Meaning:
+    Public users can access it
+
+  IP Type:
+    IPv4
+
+Step 3 Network Mapping
+  Select:
+    devops-vpc
+
+  Choose TWO Public Subnets
+    Example:
+      public-subnet-1
+      public-subnet-2
+
+Why?
+  Because if one Availability Zone fails:
+
+  Other zone still works.
+  This is called:
+  High Availability
+
+Step 4
+  Security Group
+  Create or Select Security Group.
+
+  Inbound Rule:
+    Type	Port
+    HTTP	80
+
+    Source: 0.0.0.0/0
+
+Step 5
+  Listener
+  Keep:
+    HTTP
+    80
+
+  Forward To: devops-target-group
+
+  Click:
+    Create Load Balancer
+    Wait: 2-5 minutes
+    Status becomes: Active
+
+PART 10 – Test Load Balancer
+
+  Open:
+    EC2
+
+  Select:
+    Load Balancers
+
+  Choose:
+    devops-alb
+
+  Copy:
+    DNS Name
+
+  Example:
+    http://devops-alb-123456.us-east-1.elb.amazonaws.com
+
+  Open Browser
+
+Paste URL.
+Refresh multiple times.
+
+You may see:
+Server 1
+
+Refresh:
+Server 2
+
+Refresh:
+Server 1
+
+Refresh:
+Server 2
+
+Success!
+
+Load Balancer is distributing traffic.
+
+What Happened Internally?
+User
+  |
+  |
+Application Load Balancer
+  |
+-------------------------
+|                       |
+Server 1          Server 2
+
+Every request:
+
+ALB chooses healthy server
+
+and forwards request.
+
+PART 11 – Understanding Auto Scaling
+
+Currently:
+
+Server 1
+Server 2
+
+created manually.
+
+Problem:
+
+Traffic increases
+Servers overloaded
+
+Need automation.
+
+What is Auto Scaling?
+
+Auto Scaling automatically:
+
+Creates servers
+Deletes servers
+Maintains desired count
+
+Example:
+
+Setting	Value
+Minimum	2
+Desired	2
+Maximum	6
+
+Meaning:
+
+Never less than 2
+
+Start with 2
+
+Can increase up to 6
+Real Example
+
+Morning:
+
+100 Users
+
+Need:
+
+2 Servers
+
+Sale Starts:
+
+100,000 Users
+
+Need:
+
+6 Servers
+
+AWS automatically launches:
+
+EC2-3
+EC2-4
+EC2-5
+EC2-6
+
+Traffic decreases.
+
+AWS removes extra servers.
+
+You only pay for what you use.
+
+Production Architecture
+Users
+  |
+  |
+Application Load Balancer
+  |
+Auto Scaling Group
+  |
+--------------------------------
+|        |        |        |
+EC2-1   EC2-2   EC2-3   EC2-4
+
+Benefits:
+
+✅ High Availability
+
+✅ Fault Tolerance
+
+✅ No Single Point Of Failure
+
+✅ Automatic Scaling
+
+✅ Cost Optimization
+
+Interview Questions
+What is a Load Balancer?
+
+A service that distributes traffic across multiple servers.
+
+What is ALB?
+
+Application Load Balancer that works at Layer 7 (HTTP/HTTPS).
+
+What is a Target Group?
+
+A group of EC2 instances that receive traffic from the Load Balancer.
+
+What is Auto Scaling?
+
+Automatic addition or removal of EC2 instances based on demand.
+
+What is High Availability?
+
+Application remains available even if one server fails.
+
+What is Single Point of Failure?
+
+When one server failure causes the entire application to fail.
+
+Why select two public subnets for ALB?
+
+For High Availability across multiple Availability Zones.

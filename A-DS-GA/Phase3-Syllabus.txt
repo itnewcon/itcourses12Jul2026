@@ -1,0 +1,363 @@
+PHASE 3 – MACHINE LEARNING (DAY 21–40)
+DAY 21 – Introduction to Machine Learning
+    Theory
+        What is Machine Learning?
+        Types:
+        Supervised
+        Unsupervised
+        Reinforcement Learning
+        Real-world examples
+        ML workflow
+        Overfitting vs Underfitting
+        Bias-Variance Tradeoff
+
+    Hands-on
+        Install scikit-learn
+        Load sample dataset
+        Train-test split
+        Simple Linear Regression example
+
+    Assignment
+        Write ML workflow steps
+        Try train-test split with 70-30 & 80-20
+
+DAY 22 – Simple Linear Regression
+
+Theory
+
+Regression intuition
+Equation of line
+Cost function (MSE)
+Gradient Descent (concept only)
+
+Hands-on
+
+House price prediction
+Fit model
+Predict values
+Plot regression line
+Calculate MSE, R²
+
+Assignment
+
+Predict salary using years of experience dataset
+DAY 23 – Multiple Linear Regression
+
+Theory
+
+Multiple features
+Assumptions of regression
+Multicollinearity
+Feature importance
+
+Hands-on
+
+Boston housing dataset
+Train model
+Check coefficients
+Evaluate performance
+
+Assignment
+
+Add extra features and compare performance
+
+DAY 24 – Polynomial Regression
+
+    Theory
+
+    Non-linear relationships
+    Polynomial features
+    Underfitting vs Overfitting visualization
+
+    Hands-on
+
+    Generate synthetic dataset
+    Fit polynomial regression
+    Compare with linear regression
+
+    Assignment
+
+    Try degree 2, 3, 5 and compare R²
+
+DAY 25 – Regularization (Ridge & Lasso)
+    Theory
+        Overfitting problem
+        L1 vs L2 regularization
+        Ridge vs Lasso difference
+
+    Hands-on
+        Apply Ridge regression
+        Apply Lasso regression
+        Compare coefficients
+
+    Assignment
+        Compare Linear vs Ridge vs Lasso on same dataset
+
+DAY 26 – Logistic Regression (Classification)
+
+    Theory
+        Classification vs Regression
+        Sigmoid function
+        Log loss
+        Decision boundary
+
+    Hands-on
+        Breast cancer dataset
+        Train logistic regression
+        Confusion matrix
+        Accuracy, Precision, Recall
+
+    Assignment
+
+        Build spam detection model
+
+DAY 27 – K-Nearest Neighbors (KNN)
+
+Theory
+
+Distance metrics
+Choosing K
+Curse of dimensionality
+
+Hands-on
+
+Train KNN classifier
+Try different K values
+Plot accuracy vs K
+
+Assignment
+
+Apply KNN on Iris dataset
+
+
+DAY 28 – Decision Trees
+    Theory
+        Entropy
+        Information gain
+        Gini index
+        Tree depth & overfitting
+
+    Hands-on
+        Train decision tree
+        Visualize tree
+        Adjust max_depth
+
+    Assignment
+        Compare shallow vs deep tree performance
+
+
+DAY 29 – Random Forest
+
+Theory
+
+Ensemble learning
+Bagging
+Why Random Forest works better
+
+Hands-on
+
+Train random forest
+Compare with decision tree
+Feature importance
+
+Assignment
+
+Build loan approval predictor
+DAY 30 – Support Vector Machine (SVM)
+
+Theory
+
+Hyperplane
+Margin
+Kernel trick (conceptual)
+Linear vs RBF kernel
+
+Hands-on
+
+Train SVM
+Compare kernels
+Visualize decision boundary
+
+Assignment
+
+Compare SVM vs Logistic Regression
+DAY 31 – Naive Bayes
+
+Theory
+
+Bayes theorem
+Conditional probability
+Gaussian vs Multinomial NB
+
+Hands-on
+
+Spam detection dataset
+Train Naive Bayes model
+Evaluate metrics
+
+Assignment
+
+Compare Naive Bayes vs Logistic Regression
+
+DAY 32 – Model Evaluation Metrics
+
+Theory
+
+Accuracy
+Precision
+Recall
+F1-score
+ROC-AUC
+Confusion Matrix
+
+Hands-on
+
+Evaluate all previous models
+Plot ROC curve
+
+Assignment
+
+Create model comparison report
+DAY 33 – Cross Validation & Hyperparameter Tuning
+
+Theory
+
+K-Fold cross validation
+GridSearchCV
+RandomizedSearchCV
+
+Hands-on
+
+Tune Random Forest
+Tune SVM
+
+Assignment
+
+Perform hyperparameter tuning on KNN
+DAY 34 – Feature Engineering
+
+Theory
+
+Feature scaling (StandardScaler, MinMax)
+Encoding categorical variables
+One-hot encoding
+Label encoding
+
+Hands-on
+
+Apply preprocessing pipeline
+Build complete ML pipeline
+
+Assignment
+
+Clean and preprocess messy dataset
+DAY 35 – Handling Imbalanced Data
+
+Theory
+
+Class imbalance problem
+SMOTE
+Class weights
+
+Hands-on
+
+Apply SMOTE
+Compare model performance before & after
+
+Assignment
+
+Analyze fraud detection dataset
+DAY 36 – Unsupervised Learning Intro
+
+Theory
+
+Clustering vs classification
+Use cases
+Distance-based clustering
+
+Hands-on
+
+Load dataset
+Apply KMeans
+
+Assignment
+
+Customer segmentation dataset
+DAY 37 – K-Means Clustering
+
+Theory
+
+Centroids
+Elbow method
+Silhouette score
+
+Hands-on
+
+Find optimal K
+Visualize clusters
+
+Assignment
+
+Segment mall customers
+DAY 38 – Hierarchical Clustering
+
+Theory
+
+Agglomerative clustering
+Dendrogram
+Linkage methods
+
+Hands-on
+
+Build dendrogram
+Compare with KMeans
+
+Assignment
+
+Cluster retail dataset
+DAY 39 – PCA (Dimensionality Reduction)
+
+Theory
+
+Curse of dimensionality
+Eigenvectors (concept only)
+Explained variance
+
+Hands-on
+
+Apply PCA
+Reduce dimensions
+Visualize 2D data
+
+Assignment
+
+Compare model performance before & after PCA
+DAY 40 – End-to-End ML Project
+
+Project: Loan Approval / House Price Prediction
+
+Theory
+
+Full ML lifecycle recap
+
+Hands-on
+
+Data cleaning
+Feature engineering
+Model selection
+Hyperparameter tuning
+Evaluation
+Final prediction
+
+Assignment
+
+Upload project on GitHub
+Prepare project presentation
+🎯 After Day 40 Students Can:
+
+✔ Build regression & classification models
+✔ Tune hyperparameters
+✔ Perform clustering
+✔ Do feature engineering
+✔ Handle real datasets
+✔ Build end-to-end ML pipeline

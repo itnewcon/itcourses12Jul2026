@@ -1,0 +1,241 @@
+1. Printer authentication is used to:
+
+A. Increase monitor brightness
+B. Control printer access
+C. Speed up internet
+D. Install games
+
+2. AD-based printing uses:
+
+A. Active Directory authentication
+B. USB authentication
+C. HDMI authentication
+D. Bluetooth authentication
+
+3. Which component verifies user identity?
+
+A. Printer cable
+B. Active Directory
+C. Mouse driver
+D. GPU
+
+4. Which group type is mainly used for printer permissions?
+
+A. Distribution Group
+B. Security Group
+C. Guest Group
+D. Backup Group
+
+5. Which printer was used in practical lab?
+
+A. Canon physical printer
+B. HP LaserJet
+C. Microsoft Print to PDF
+D. USB thermal printer
+
+6. Printer sharing is configured from:
+
+A. BIOS
+B. Printer Properties
+C. Paint
+D. Taskbar only
+
+7. Which tab contains printer sharing settings?
+
+A. Networking
+B. Sharing
+C. General
+D. Ports
+
+8. Which option makes printer available over network?
+
+A. Enable DNS
+B. Share this printer
+C. Install SNMP
+D. Enable GPU
+
+9. Which AD object controls printer access?
+
+A. Security Group
+B. Queue Driver
+C. TCP Port
+D. Hyper-V
+
+10. Which user was added into HR printer group?
+
+A. alice.smith
+B. john.doe
+C. mike.admin
+D. guest.user
+
+11. Which permission allows users to print?
+
+A. Execute
+B. Modify BIOS
+C. Print
+D. GPU Access
+
+12. Which command opens shared printers?
+
+A. \ServerName
+B. ping
+C. ipconfig
+D. taskmgr
+
+13. Which protocol is commonly used for shared Windows printing?
+
+A. SMB
+B. FTP
+C. DNS
+D. SMTP
+
+14. Which tab manages printer permissions?
+
+A. Ports
+B. Security
+C. Device Manager
+D. Network Adapter
+
+15. Which AD feature helps restrict printer access?
+
+A. Security Groups
+B. DHCP Scope
+C. GPU Scheduling
+D. BIOS Security
+
+16. What happens if unauthorized user accesses printer?
+
+A. Access denied
+B. Auto print success
+C. DNS refresh
+D. GPU crash
+
+17. Which tool manages AD users and groups?
+
+A. Calculator
+B. Active Directory Users and Computers
+C. Notepad
+D. Browser
+
+18. Which authentication format is used?
+
+A. DOMAIN\username
+B. user-password
+C. localhost\user
+D. server@printer
+
+19. Which enterprise solutions use AD authentication?
+
+A. PrinterLogic
+B. SAFEQ
+C. Equitrac
+D. All of the above
+
+20. Which printer permission allows job management?
+
+A. Manage Documents
+B. Shutdown Server
+C. Delete Domain
+D. Reboot Network
+
+21. Which group was created in practical?
+
+A. HR-Printer-Access
+B. Admin-GPU
+C. Azure-Users
+D. Cloud-Ports
+
+22. Which action validates usernames while adding group members?
+
+A. Verify User
+B. Check Names
+C. Search Printer
+D. Add Network
+
+23. Which Windows feature provides virtual PDF printing?
+
+A. Microsoft Print to PDF
+B. Paint Printer
+C. Hyper-V PDF
+D. BIOS Printer
+
+24. Which printer type is ideal for training labs without hardware?
+
+A. Parallel printer
+B. Virtual printer
+C. Plotter
+D. Dot matrix printer
+
+25. Which server role supports centralized authentication?
+
+A. IIS
+B. AD DS
+C. Hyper-V only
+D. SNMP
+
+26. Which login was used for domain administrator?
+
+A. local\printer
+B. company\mukesh-singh
+C. guest\test
+D. root\admin
+
+27. Which object was assigned printer permissions?
+
+A. Security Group
+B. Network Cable
+C. DHCP Pool
+D. IP Route
+
+28. Which enterprise requirement is supported by printer authentication?
+
+A. Security compliance
+B. User tracking
+C. Controlled access
+D. All of the above
+
+29. Which tab shows printer sharing configuration?
+
+A. Sharing
+B. Drivers
+C. Device
+D. Performance
+
+30. Group-based printing helps organizations:
+
+A. Centralize printer access control
+B. Increase GPU speed
+C. Improve video rendering
+D. Replace networking
+
+✅ ANSWERS (ALL TOGETHER AT THE END)
+B
+A
+B
+B
+C
+B
+B
+B
+A
+B
+C
+A
+A
+B
+A
+A
+B
+A
+D
+A
+A
+B
+A
+B
+B
+B
+A
+D
+A
+A

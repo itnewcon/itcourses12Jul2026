@@ -54,9 +54,13 @@ Arrow Function
         const mul = (a,b) => a * b
         console.log(mul(5,3)); // output 15
 
+
+        const add = (a,b) => a + b
+        console.log( add(2,3) )  // output 5
+
     Example 2: Arrow Function with Array map()
         const numbers = [1,2,3,4];
-        const dbl = numbers.map( x => x * 2 );
+     2,4,6,8   const dbl = numbers.map( x => x * 2 );
         console.log(dbl);
         const tpl = numbers.map( x => x * 3 );
         const add10 = numbers.map( x => x + 10 );

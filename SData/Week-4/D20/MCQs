@@ -1,0 +1,283 @@
+1.What is the primary purpose of print analytics?
+A. Install printers
+B. Analyze print usage data
+C. Update drivers
+D. Format disks
+
+2.Which file format is commonly used for exporting reports?
+A. JPG
+B. PNG
+C. CSV
+D. EXE
+
+3.CSV stands for:
+A. Central Storage Value
+B. Comma Separated Values
+C. Computer Stored Variable
+D. Cloud Service Value
+
+4.Which tool is commonly used to analyze exported CSV files?
+A. Paint
+B. Excel
+C. Calculator
+D. Notepad++
+
+5.Print reporting helps organizations primarily with:
+A. Gaming performance
+B. Cost control
+C. Video rendering
+D. BIOS updates
+
+6.Which PowerShell command imports CSV data?
+A.
+Import-Csv file.csv
+
+B.
+Read-Csv file.csv
+
+C.
+Get-Csv file.csv
+
+D.
+Load-Csv file.csv
+
+7.Which metric shows how many pages were printed?
+A. CPU Usage
+B. Page Count
+C. Disk Usage
+D. RAM Usage
+
+8.Which report identifies users printing the most?
+A. BIOS Report
+B. User Usage Report
+C. Network Report
+D. Storage Report
+
+9.Which Windows tool stores print logs?
+A. Registry Editor
+B. Event Viewer
+C. Paint
+D. WordPad
+
+10.Print analytics can help detect:
+A. Printer misuse
+B. Wallpaper settings
+C. Screen brightness
+D. Battery health
+
+11.Which command groups data by user?
+A.
+Group-Object User
+
+B.
+Sort-Object User
+
+C.
+Get-User
+
+D.
+Measure-User
+
+12.Which report shows departmental printing?
+A. Network Report
+B. Department Report
+C. BIOS Report
+D. OS Report
+
+13.What does export functionality allow?
+A. Delete reports
+B. Save reports externally
+C. Encrypt printers
+D. Reinstall Windows
+
+14.Which report type helps identify cost-heavy users?
+A. Cost Report
+B. Device Report
+C. BIOS Report
+D. DNS Report
+
+15.Which file extension is used for CSV?
+A. .txt
+B. .doc
+C. .csv
+D. .exe
+
+16.Which PowerShell cmdlet exports CSV?
+A.
+Export-Csv
+
+B.
+Save-Csv
+
+C.
+Write-Csv
+
+D.
+Create-Csv
+
+17.Which department often requires printing analytics?
+A. IT
+B. Finance
+C. Management
+D. All of the Above
+
+18.Why monitor color pages?
+A. Reduce toner cost
+B. Improve Wi-Fi
+C. Increase RAM
+D. Install drivers
+
+19.Which metric is useful for quota enforcement?
+A. Number of pages
+B. Mouse DPI
+C. GPU Speed
+D. Battery cycles
+
+20.Event Viewer logs can be exported as:
+A. JPG
+B. EVTX
+C. MP4
+D. HTML only
+
+21.Which folder was created in the lab?
+A.
+C:\Reports
+
+B.
+C:\PrintReports
+
+C.
+C:\Analytics
+
+D.
+C:\Usage
+
+22.Which report identifies top printing departments?
+A. Department Report
+B. BIOS Report
+C. Driver Report
+D. Firmware Report
+
+23.Which command calculates totals?
+A.
+Measure-Object
+
+B.
+Get-Total
+
+C.
+Add-Values
+
+D.
+Count-Report
+
+24.Print analytics supports:
+A. Capacity planning
+B. Security auditing
+C. Cost optimization
+D. All of the Above
+
+25.Which export option prevents type information from appearing?
+A.
+-NoTypeInformation
+
+B.
+-NoInfo
+
+C.
+-RemoveType
+
+D.
+-NoHeader
+
+26.Which report identifies expensive departments?
+A. Cost Report
+B. DNS Report
+C. BIOS Report
+D. Device Report
+
+27.Sorting pages descending helps find:
+A. Lowest usage users
+B. Highest usage users
+C. Printer drivers
+D. DNS servers
+
+28.Which application opens CSV easily?
+A. Excel
+B. Paint
+C. Edge only
+D. Calculator
+
+29.Why export reports?
+A. Share data
+B. Archive records
+C. Further analysis
+D. All of the Above
+
+30.Reporting in enterprises mainly supports:
+A. Governance
+B. Monitoring
+C. Cost control
+D. All of the Above
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+✅ ANSWERS (ALL TOGETHER)
+Q	Ans
+1	B
+2	C
+3	B
+4	B
+5	B
+6	A
+7	B
+8	B
+9	B
+10	A
+11	A
+12	B
+13	B
+14	A
+15	C
+16	A
+17	D
+18	A
+19	A
+20	B
+21	B
+22	A
+23	A
+24	D
+25	A
+26	A
+27	B
+28	A
+29	D
+30	D

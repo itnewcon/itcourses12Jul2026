@@ -3,7 +3,6 @@ Debugging and Reporting
 Learning Objectives:
     Screenshots, videos, and logs Allure reports HTML reports
 
-
     Create Project
     Open Terminal
 

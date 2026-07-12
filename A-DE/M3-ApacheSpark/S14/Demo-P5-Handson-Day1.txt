@@ -1,0 +1,112 @@
+PySpark DataFrame Hands-On
+
+Learning Objectives:
+    Create Spark DataFrames
+    Read CSV files
+    Perform filtering, selection, sorting
+    Do basic aggregations like Data Engineer.
+
+Step 0: Start VS Code
+        Open your PySpark project folder
+        Open terminal ctr + `
+        activate venv
+            .\venv\Scripts\activate
+
+Step 1 : Create Spark Session
+    SparkSession is the ENTRY GATE to Spark
+
+    create file day1_dataframe.py
+        from pyspark.sql import SparkSession
+
+        spark = SparkSession.builder \
+                .appName("Day1 PySpark DataFrame") \
+                .getorCreate()
+        
+        print("Spark Session Created Successfully")
+
+Start DataBricks
+Step 2: Create DataFrame from Python Data
+        In databricks you don't need spark instance
+        
+        data = [
+            (101,"Vishal","IT",70000),
+            (102,"Amit","HR",50000),
+            (103,"Neha","IT",80000),
+            (104,"Ravi","Finance",60000)
+        ]
+
+        columns = ["emp_id","name","dept","salary"]
+        df = spark.createDataFrame(data,columns)
+        df.show()
+
+        Explain:
+            Data is Distributed
+            Looks like Pandas
+            Runs on Spark Engine
+        
+        Q?  is this DataFrame stored in one place?
+            No, it is distributed across executors
+
+Step 3: Basic DataFrame Operations
+        # Select Columns
+        df.select("name","salary").show()
+
+        # Filter Rows
+        df.filter(df.salary > 60000).show()
+
+        # Mutliple Conditions
+        df.filter( (df.dept == "IT") & (df.salary > 70000) ).show()
+
+        # Sort Data
+        df.orderBy("salary",ascending=False).show()
+
+
+Step 4: aggregations
+        # Count employees
+        df.count()
+
+        # Group By Department
+        df.groupBy("dept").count().show()
+
+        # Average Salary By Department
+        df.groupBy("dept").avg("salary").show()
+
+Step 5: Read CSV File
+        # Create Folder
+          data/employees.csv
+                emp_id,name,dept,salary
+                201,Rahul,IT,75000
+                202,Anita,HR,52000
+                203,Suresh,IT,90000
+                204,Pooja,Finance,65000 
+
+        # Read CSV in PySpark - 
+            df_csv = spark.read \
+                     .option("header", True) \
+                     .option("inferSchema",True) \
+                     .csv("data/employees.csv")   
+            df_csv.show()
+
+        # Check Schema - Spark automatically detects data types
+            df_csv.printSchema()
+
+Step 6 : Real Data Engineering Task
+        Task: IT Department High Earners
+        df_csv.filter(
+            (df_csv.dept == "IT" ) & ( df_csv.salary > 80000)
+        ).show()
+
+Step 7: Stop Spark - release memory
+
+        spark.stop()
+
+    Run :
+        python day1_dataframe.py
+    
+
+Summary
+    SparkSession is mandatory
+    DataFrame is MOST important
+    PySpark works like Pandas but distributed
+    CSV reading is daily job of Data Engineer
+    Filtering & GroupBy = Core skills

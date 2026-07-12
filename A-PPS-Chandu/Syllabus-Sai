@@ -1,0 +1,1043 @@
+Sai -
+D4 - User Input - 17 June
+
+Chandrashekhar
+    Day 3 Operators - 15 June
+    Day 4 User Input - 16 June
+
+
+
+# Python Full Stack Development Syllabus (Day-Wise)
+
+This syllabus is designed for **absolute beginners to job-ready Python Full Stack Developers**. It covers approximately **24 weeks (120 days)** assuming **5 days per week**, with each session lasting **2–3 hours of theory and 2–3 hours of hands-on practice**.
+
+---
+
+# Phase 1: Python Programming Fundamentals (Days 1–20)
+
+## Day 1: Introduction to Python
+
+### Learning Goals
+
+* Understand what Python is.
+* Install Python and VS Code.
+* Write and run Python programs.
+* Understand interpreter execution.
+
+### Topics
+
+* What is Python?
+* Features of Python
+* Installing Python
+* VS Code Setup
+* Python Interactive Shell
+* First Python Program
+
+### Hands-On
+
+* Hello World
+* Print personal information
+* Basic calculator
+* Explore Python shell
+
+---
+
+## Day 2: Variables and Data Types
+
+### Learning Goals
+
+* Store and manipulate data.
+
+### Topics
+
+* Variables
+* Naming conventions
+* Integers
+* Floats
+* Strings
+* Booleans
+* Type checking
+
+### Hands-On
+
+* Student information system
+* Temperature converter
+* Area calculations
+
+---
+
+## Day 3: Operators
+
+### Learning Goals
+
+* Perform calculations and comparisons.
+
+### Topics
+
+* Arithmetic Operators
+* Assignment Operators
+* Comparison Operators
+* Logical Operators
+* Membership Operators
+
+### Hands-On
+
+* EMI calculator
+* Marks percentage calculator
+* Eligibility checker
+
+---
+
+## Day 4: User Input
+
+### Learning Goals
+
+* Build interactive programs.
+
+### Topics
+
+* input()
+* Type conversion
+* Multiple inputs
+
+### Hands-On
+
+* Age calculator
+* Bill generator
+* Salary calculator
+
+Day 5: Conditional Statements
+Learning Goals
+* Make decisions in code.
+
+Topics
+* if
+* if-else
+* if-elif-else
+* Nested if
+
+Hands-On
+* Grade system
+* Voting eligibility
+* ATM withdrawal
+
+---
+
+## Day 6: Loops
+
+### Learning Goals
+
+* Repeat tasks efficiently.
+
+### Topics
+
+* for loop
+* while loop
+* range()
+* break
+* continue
+
+### Hands-On
+
+* Multiplication tables
+* Number guessing game
+* Sum of numbers
+
+---
+
+## Day 7: Strings
+
+### Learning Goals
+
+* Manipulate text data.
+
+### Topics
+
+* String methods
+* Indexing
+* Slicing
+* Formatting
+
+### Hands-On
+
+* Email validator
+* Palindrome checker
+* Word counter
+
+---
+
+## Day 8: Lists
+
+### Learning Goals
+
+* Store collections of data.
+
+### Topics
+
+* List operations
+* Methods
+* Traversal
+
+### Hands-On
+
+* Shopping cart
+* Student marks manager
+
+---
+
+## Day 9: Tuples and Sets
+
+### Learning Goals
+
+* Understand immutable and unique collections.
+
+### Topics
+
+* Tuples
+* Sets
+* Set operations
+
+### Hands-On
+
+* Unique visitor tracker
+* Subject management
+
+---
+
+## Day 10: Dictionaries
+
+### Learning Goals
+
+* Work with key-value pairs.
+
+### Topics
+
+* Dictionary methods
+* Nested dictionaries
+
+### Hands-On
+
+* Employee database
+* Contact book
+
+---
+
+## Day 11: Functions
+
+### Learning Goals
+
+* Create reusable code.
+
+### Topics
+
+* Defining functions
+* Parameters
+* Return values
+
+### Hands-On
+
+* Calculator functions
+* Tax calculator
+
+---
+
+## Day 12: Modules and Packages
+
+### Learning Goals
+
+* Organize code.
+
+### Topics
+
+* Import statements
+* Built-in modules
+* Custom modules
+
+### Hands-On
+
+* Math utility package
+* Currency converter module
+
+---
+
+## Day 13: Exception Handling
+
+### Learning Goals
+
+* Handle runtime errors.
+
+### Topics
+
+* try
+* except
+* finally
+* raise
+
+### Hands-On
+
+* Safe division
+* ATM transaction validation
+
+---
+
+## Day 14: File Handling
+
+### Learning Goals
+
+* Read and write files.
+
+### Topics
+
+* Text files
+* CSV files
+
+### Hands-On
+
+* Notes application
+* Employee CSV processor
+
+---
+
+## Day 15: OOP Part 1
+
+### Learning Goals
+
+* Understand object-oriented programming.
+
+### Topics
+
+* Classes
+* Objects
+* Constructors
+* Methods
+
+### Hands-On
+
+* Bank Account System
+
+---
+
+## Day 16: OOP Part 2
+
+### Learning Goals
+
+* Build reusable classes.
+
+### Topics
+
+* Inheritance
+* Encapsulation
+* Abstraction
+* Polymorphism
+
+### Hands-On
+
+* Employee hierarchy
+
+---
+
+## Day 17: Iterators and Generators
+
+### Learning Goals
+
+* Process large datasets efficiently.
+
+### Hands-On
+
+* Fibonacci generator
+* Custom iterator
+
+---
+
+## Day 18: Decorators
+
+### Learning Goals
+
+* Extend function behavior.
+
+### Hands-On
+
+* Logging decorator
+* Execution timer
+
+---
+
+## Day 19: Lambda and Comprehensions
+
+### Hands-On
+
+* Sorting employees
+* Data transformations
+
+---
+
+## Day 20: Python Mini Project
+
+### Project
+
+Student Management System
+
+Features:
+
+* Add student
+* Search
+* Delete
+* File storage
+
+---
+
+# Phase 2: SQL and Database (Days 21–30)
+
+## Day 21–22
+
+### Learning Goals
+
+* Understand relational databases.
+
+### Topics
+
+* DBMS vs RDBMS
+* Tables
+* Keys
+* Relationships
+
+### Hands-On
+
+* Create college database
+
+---
+
+## Day 23–24
+
+### Topics
+
+* CRUD Operations
+* WHERE
+* ORDER BY
+* LIMIT
+
+### Hands-On
+
+* Employee database queries
+
+---
+
+## Day 25–26
+
+### Topics
+
+* Joins
+* Group By
+* Aggregate Functions
+
+### Hands-On
+
+* Sales reporting
+
+---
+
+## Day 27
+
+### Topics
+
+* Subqueries
+* Views
+
+### Hands-On
+
+* HR reports
+
+---
+
+## Day 28
+
+### Topics
+
+* Indexes
+* Constraints
+
+### Hands-On
+
+* Performance comparison
+
+---
+
+## Day 29
+
+### Topics
+
+* Python Database Connectivity
+
+### Hands-On
+
+* Python + MySQL CRUD
+
+---
+
+## Day 30
+
+### Mini Project
+
+Library Management Database
+
+---
+
+# Phase 3: HTML, CSS, JavaScript (Days 31–50)
+
+## Day 31–35: HTML
+
+### Learning Goals
+
+* Build webpage structures.
+
+### Hands-On
+
+* Personal portfolio
+* Registration form
+
+---
+
+## Day 36–42: CSS
+
+### Learning Goals
+
+* Style webpages.
+
+### Topics
+
+* Selectors
+* Flexbox
+* Grid
+* Responsive Design
+
+### Hands-On
+
+* Landing page
+* Responsive portfolio
+
+---
+
+## Day 43–50: JavaScript
+
+### Learning Goals
+
+* Add interactivity.
+
+### Topics
+
+* Variables
+* Functions
+* DOM
+* Events
+* Arrays
+* Objects
+* Fetch API
+
+### Hands-On
+
+* To-Do App
+* Calculator
+* Weather App UI
+
+---
+
+# Phase 4: Frontend Framework – React (Days 51–70)
+
+## Day 51–52
+
+### Learning Goals
+
+* Understand React.
+
+### Topics
+
+* JSX
+* Components
+
+### Hands-On
+
+* First React App
+
+---
+
+## Day 53–54
+
+### Topics
+
+* Props
+* State
+
+### Hands-On
+
+* Counter App
+
+---
+
+## Day 55–56
+
+### Topics
+
+* Event Handling
+* Conditional Rendering
+
+### Hands-On
+
+* Login simulation
+
+---
+
+## Day 57–58
+
+### Topics
+
+* Lists
+* Forms
+
+### Hands-On
+
+* Student Form
+
+---
+
+## Day 59–60
+
+### Topics
+
+* Hooks
+
+### Hands-On
+
+* Task Manager
+
+---
+
+## Day 61–62
+
+### Topics
+
+* useEffect
+* API Calls
+
+### Hands-On
+
+* Weather Dashboard
+
+---
+
+## Day 63–64
+
+### Topics
+
+* React Router
+
+### Hands-On
+
+* Multi-page website
+
+---
+
+## Day 65–66
+
+### Topics
+
+* Context API
+
+### Hands-On
+
+* Theme switcher
+
+---
+
+## Day 67–68
+
+### Topics
+
+* Authentication UI
+
+### Hands-On
+
+* Login/Register pages
+
+---
+
+## Day 69–70
+
+### Mini Project
+
+React E-Commerce Frontend
+
+---
+
+# Phase 5: Backend with Django (Days 71–95)
+
+## Day 71–72
+
+### Learning Goals
+
+* Understand Django architecture.
+
+### Topics
+
+* MVT
+* Project setup
+
+### Hands-On
+
+* First Django app
+
+---
+
+## Day 73–74
+
+### Topics
+
+* URLs
+* Views
+* Templates
+
+### Hands-On
+
+* Blog pages
+
+---
+
+## Day 75–76
+
+### Topics
+
+* Models
+* Migrations
+
+### Hands-On
+
+* Product catalog
+
+---
+
+## Day 77–78
+
+### Topics
+
+* Django Admin
+
+### Hands-On
+
+* Manage products
+
+---
+
+## Day 79–80
+
+### Topics
+
+* Forms
+
+### Hands-On
+
+* Contact form
+
+---
+
+## Day 81–82
+
+### Topics
+
+* Authentication
+
+### Hands-On
+
+* User registration
+
+---
+
+## Day 83–84
+
+### Topics
+
+* Sessions
+
+### Hands-On
+
+* Login system
+
+---
+
+## Day 85–86
+
+### Topics
+
+* CRUD
+
+### Hands-On
+
+* Employee Management
+
+---
+
+## Day 87–88
+
+### Topics
+
+* File Upload
+
+### Hands-On
+
+* Profile picture upload
+
+---
+
+## Day 89–90
+
+### Topics
+
+* Email Integration
+
+### Hands-On
+
+* Password reset
+
+---
+
+## Day 91–92
+
+### Topics
+
+* Testing
+
+### Hands-On
+
+* Django test cases
+
+---
+
+## Day 93–95
+
+### Mini Project
+
+Django Blog Application
+
+---
+
+# Phase 6: REST APIs with Django REST Framework (Days 96–105)
+
+## Day 96–97
+
+### Learning Goals
+
+* Build APIs.
+
+### Topics
+
+* REST Principles
+* DRF Setup
+
+### Hands-On
+
+* First API
+
+---
+
+## Day 98–99
+
+### Topics
+
+* Serializers
+* API Views
+
+### Hands-On
+
+* Product API
+
+---
+
+## Day 100–101
+
+### Topics
+
+* CRUD APIs
+
+### Hands-On
+
+* Employee API
+
+---
+
+## Day 102
+
+### Topics
+
+* Authentication
+
+### Hands-On
+
+* JWT Authentication
+
+---
+
+## Day 103
+
+### Topics
+
+* Permissions
+
+### Hands-On
+
+* Role-based APIs
+
+---
+
+## Day 104–105
+
+### Mini Project
+
+E-Commerce REST API
+
+---
+
+# Phase 7: Full Stack Integration (Days 106–112)
+
+## Learning Goals
+
+* Connect frontend and backend.
+
+### Topics
+
+* React + Django Integration
+* Axios
+* JWT Flow
+* Protected Routes
+
+### Hands-On
+
+* Connect React with APIs
+* User Login
+* Product Listing
+* Cart Management
+
+---
+
+# Phase 8: Deployment and DevOps Basics (Days 113–118)
+
+## Day 113
+
+### Git & GitHub
+
+Hands-On:
+
+* Repository creation
+* Commit and push
+
+---
+
+## Day 114
+
+### Branching and Merge
+
+Hands-On:
+
+* Feature branches
+
+---
+
+## Day 115
+
+### Linux Basics
+
+Hands-On:
+
+* File commands
+* Permissions
+
+---
+
+## Day 116
+
+### Docker
+
+Hands-On:
+
+* Dockerize Django App
+
+---
+
+## Day 117
+
+### Deployment
+
+Hands-On:
+
+* Deploy Frontend
+* Deploy Backend
+* Configure environment variables
+
+---
+
+## Day 118
+
+### CI/CD Basics
+
+Hands-On:
+
+* Automated deployment pipeline
+
+---
+
+# Phase 9: Capstone Projects (Days 119–120)
+
+## Day 119–120
+
+Choose any one:
+
+### Project 1: E-Commerce System
+
+Features:
+
+* Authentication
+* Product Catalog
+* Cart
+* Orders
+* Admin Panel
+* REST APIs
+
+### Project 2: Hospital Management System
+
+Features:
+
+* Doctors
+* Patients
+* Appointments
+* Reports
+
+### Project 3: Learning Management System
+
+Features:
+
+* Courses
+* Students
+* Quizzes
+* Progress Tracking
+
+### Project 4: Job Portal
+
+Features:
+
+* Recruiters
+* Candidates
+* Resume Upload
+* Job Applications
+
+---
+
+# Outcome After Completing This Syllabus
+
+By the end of this 120-day program, you will be able to:
+
+* ✅ Write professional Python programs.
+* ✅ Design relational databases using SQL.
+* ✅ Build responsive websites using HTML, CSS, and JavaScript.
+* ✅ Develop modern frontends using React.
+* ✅ Build secure backends using Django and Django REST Framework.
+* ✅ Integrate frontend and backend applications.
+* ✅ Use Git, Docker, and deployment tools.
+* ✅ Build and deploy complete full-stack applications.
+* ✅ Be ready for Python Full Stack Developer interviews and entry-level roles.

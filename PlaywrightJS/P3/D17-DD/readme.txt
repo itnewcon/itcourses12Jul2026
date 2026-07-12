@@ -1,6 +1,6 @@
 Data-Driven Testing with Playwright Test Runner
 
-we rarely test a feature with just one set of inputs.
+We rarely test a feature with just one set of inputs.
 
 valid users, invalid users, wrong passwords, edge cases, and more
 

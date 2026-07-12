@@ -40,8 +40,8 @@ Part 1 - Writing Test Cases
         Create Project - project
 
         In Terminal
-            npm init -y
-            npm install --save-dev jest
+           Run: npm init -y
+           Run: npm install --save-dev jest
 
         Update package.json
             "scripts": {
@@ -84,7 +84,9 @@ Part 1 - Writing Test Cases
 
     Assertions
         What is an Assertion?
-            An assertion is a statement that checks if your code's output matches the expected result.
+            An assertion is a statement that checks if your code's output matches 
+            the expected result.
+            
             toBe(value)
                 Checks strict equality (===)
             
@@ -140,6 +142,7 @@ Part 3 - Assertions in Mocha + Chai
     Test Suites & Grouping
         In Jest or Mocha, you can group tests using describe():
             describe('', ()=>{
+
                 it('should return true for age 18+'',()=>{
                     expect(isAdult(20)).toBe(true);
 
@@ -156,14 +159,14 @@ Part 3 - Assertions in Mocha + Chai
 Part 4 - Hands On Practical
     Write and organize test cases with assertions
 
-    reverseString.js
+    1] Create: reverseString.js
         function reverseString(str) {
             // "sakshi".split('')  => s a k s h i  .reverse() => i h s k a s .join() => "ihskas"
             return str.split('').reverse().join('');
         }
         module.exports = reverseString;
 
-    Create a test file: reverseString.test.js
+    2] Create a test file inside test\ : reverseString.test.js
     Write a describe() block for the function
     Add at least 3 test cases:
         Reversing a normal string → "hello" → "olleh"
@@ -171,17 +174,18 @@ Part 4 - Hands On Practical
         Reversing empty string "" => ""
 
     Create a project folder reverse-string-tests
-    cd reverse-string-tests    
-    npm init -y
+    cd reverse-string-tests 
+
+    Run: npm init -y
 
     install dependencies
         jest ?
-            npm install --save-dev jest
+            npm install --save-dev jest  [ ONLY IF JEST ]
 
             OR
 
         mocha and chai ?
-            npm install --save-dev mocha chai
+            Run: npm install --save-dev mocha chai
 
     Create the function file
         reverseString.js

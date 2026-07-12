@@ -1,0 +1,214 @@
+1. TCP/IP printing uses:
+A. USB cable only
+B. Network communication
+C. Scanner
+D. BIOS
+
+2. A network printer requires:
+A. IP address
+B. Mouse
+C. Monitor
+D. GPU
+
+3. RAW printing commonly uses port:
+A. 80
+B. 443
+C. 9100
+D. 25
+
+4. LPR protocol commonly uses port:
+A. 9100
+B. 515
+C. 631
+D. 443
+
+5. IPP stands for:
+A. Internet Printing Protocol
+B. Internal Printer Process
+C. Internet Port Printer
+D. IP Process Printing
+
+6. Which protocol is best for cloud printing?
+A. RAW
+B. LPR
+C. IPP
+D. FTP
+
+7. TCP/IP printers communicate using:
+A. IP addresses
+B. HDMI
+C. VGA
+D. Bluetooth only
+
+8. Which Windows tool manages printers?
+A. Paint
+B. Print Management
+C. Notepad
+D. Calculator
+
+9. A printer port acts as:
+A. Storage device
+B. Communication channel
+C. Antivirus
+D. User account
+
+10. Which printing protocol is fastest in most environments?
+A. RAW
+B. LPR
+C. FTP
+D. SMTP
+
+11. Port 631 is associated with:
+A. RAW
+B. DNS
+C. IPP
+D. DHCP
+
+12. Network printers are generally:
+A. Shared across users
+B. Standalone only
+C. Offline only
+D. USB-only
+
+13. TCP/IP printing is used in:
+A. Enterprise environments
+B. Home labs only
+C. Gaming systems
+D. BIOS setup
+
+14. If IP address is wrong:
+A. Printing succeeds
+B. Printer unreachable
+C. Faster printing
+D. Driver updates automatically
+
+15. Print jobs are managed by:
+A. Browser
+B. Print Spooler
+C. Hyper-V
+D. Paint
+
+16. LPR is commonly associated with:
+A. UNIX/Linux systems
+B. Android
+C. BIOS
+D. Gaming consoles
+
+17. IPP supports:
+A. Secure internet printing
+B. Gaming
+C. Video editing
+D. BIOS updates
+
+18. Which role helps manage enterprise printing?
+A. DHCP
+B. Print Server
+C. FTP
+D. IIS
+
+19. Which port is most commonly used for enterprise RAW printing?
+A. 21
+B. 25
+C. 9100
+D. 3389
+
+20. Printer drivers help:
+A. Convert data into printable format
+B. Increase RAM
+C. Install OS
+D. Configure BIOS
+
+21. TCP/IP printing removes dependency on:
+A. Network
+B. Physical cable directly to PC
+C. Drivers
+D. IP addresses
+
+22. Print queue stores:
+A. Pending print jobs
+B. Videos
+C. Images only
+D. User passwords
+
+23. Which service should be running for printing?
+A. DNS
+B. DHCP
+C. Print Spooler
+D. IIS
+
+24. Which tool is used to add printers?
+A. Device Manager
+B. Print Management
+C. Task Manager
+D. Paint
+
+25. A printer can be added using:
+A. TCP/IP port
+B. USB
+C. Web Services
+D. All of the above
+
+26. Enterprises prefer centralized printing because:
+A. Easier management
+B. Better monitoring
+C. Cost optimization
+D. All of the above
+
+27. Generic/Text Only driver is useful for:
+A. Basic testing
+B. Gaming
+C. Video streaming
+D. Antivirus scanning
+
+28. Which protocol is oldest among these?
+A. IPP
+B. RAW
+C. LPR
+D. HTTPS
+
+29. Print Management can manage:
+A. Drivers
+B. Printers
+C. Ports
+D. All of the above
+
+30. IP-based printing is important because:
+A. It supports enterprise networking
+B. It avoids networking
+C. It removes drivers
+D. It disables spooler
+
+
+
+1B
+2A
+3C
+4B
+5A
+6C
+7A
+8B
+9B
+0A
+
+1C
+2A
+3A
+4B
+5B
+6A
+7A
+8B
+9C
+0A
+
+1B
+2A
+3C
+4B
+5D
+6D
+7A
+8C
+9D
+0A

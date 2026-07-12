@@ -1,0 +1,260 @@
+1. What is Microsoft Universal Print?
+
+A. Local printer driver
+B. Cloud-based print service
+C. Print spooler service
+D. Network adapter
+
+2. Universal Print is hosted in:
+
+A. Windows XP
+B. Azure Cloud
+C. Linux Server
+D. SQL Server
+
+3. Universal Print reduces dependency on:
+
+A. Printers
+B. Cloud
+C. Traditional Print Servers
+D. Browsers
+
+4. Which identity service is commonly used with Universal Print?
+
+A. Azure AD (Microsoft Entra ID)
+B. DHCP
+C. DNS
+D. SMTP
+
+5. Universal Print is part of:
+
+A. Microsoft 365
+B. Oracle Cloud
+C. SAP
+D. VMware
+
+6. The Universal Print Connector acts as:
+
+A. Database
+B. Bridge between cloud and printers
+C. Antivirus
+D. Web server
+
+7. Which operating system is commonly used to install Universal Print Connector?
+
+A. DOS
+B. Windows Server
+C. Android
+D. macOS only
+
+8. What is the purpose of Universal Print Connector?
+
+A. Create users
+B. Connect existing printers to Universal Print
+C. Create databases
+D. Monitor CPU
+
+9. Which Microsoft portal is used to manage Universal Print?
+
+A. Azure Storage Portal
+B. Microsoft 365 Admin Center
+C. Power BI
+D. SSMS
+
+10. Universal Print supports:
+
+A. Cloud Printing
+B. Mobile Printing
+C. Remote Printing
+D. All of the above
+
+11. Which component receives print jobs from users?
+
+A. Universal Print Service
+B. Paint
+C. Calculator
+D. BIOS
+
+12. Which account is needed to register printers?
+
+A. Guest User
+B. Administrator Account
+C. Printer User Only
+D. Local Account Only
+
+13. Which printer can be used for training labs?
+
+A. Microsoft Print to PDF
+B. Canon only
+C. HP only
+D. Ricoh only
+
+14. Universal Print helps organizations:
+
+A. Centralize print management
+B. Reduce manual setup
+C. Enable cloud printing
+D. All of the above
+
+15. Which cloud platform powers Universal Print?
+
+A. AWS
+B. Azure
+C. GCP
+D. OpenStack
+
+16. Printer registration is performed using:
+
+A. Connector
+B. SQL
+C. IIS
+D. DHCP
+
+17. Which device can discover a shared Universal Print printer?
+
+A. Windows 11 Client
+B. Router
+C. Switch
+D. Firewall
+
+18. Universal Print supports authentication using:
+
+A. Microsoft Entra ID
+B. BIOS
+C. CMOS
+D. SNMP
+
+19. Which step comes after installing Connector?
+
+A. Sign in
+B. Shutdown
+C. Reinstall Windows
+D. Format VM
+
+20. Which feature allows users to access printers remotely?
+
+A. Cloud Printing
+B. Local USB
+C. VGA
+D. BIOS
+
+21. What is the role of printer sharing?
+
+A. Make printer available to users
+B. Delete printer
+C. Format printer
+D. Upgrade Windows
+
+22. Universal Print jobs can be monitored from:
+
+A. Admin Center
+B. Paint
+C. Calculator
+D. Notepad
+
+23. Which benefit is provided by Universal Print?
+
+A. Reduced print server maintenance
+B. Centralized management
+C. Cloud access
+D. All of the above
+
+24. Which VM was used as a print server in the lab?
+
+A. CLOUD-PRINT-SERVER
+B. SQL-SERVER
+C. WEB-SERVER
+D. FIREWALL
+
+25. Which VM was used as a client?
+
+A. Windows11-Client
+B. SQL Server
+C. DNS Server
+D. IIS Server
+
+26. Universal Print supports:
+
+A. Hybrid environments
+B. Cloud environments
+C. Remote work
+D. All of the above
+
+27. Which Microsoft service stores print management information?
+
+A. Universal Print
+B. Paint
+C. WordPad
+D. Task Manager
+
+28. If a printer is not visible after registration, first check:
+
+A. Connector Status
+B. Wallpaper
+C. Mouse
+D. Monitor
+
+29. Which enterprise solutions use similar cloud-printing concepts?
+
+A. PrinterLogic
+B. SAFEQ
+C. Equitrac
+D. All of the above
+
+30. Universal Print primarily enables:
+
+A. Cloud-managed printing
+B. Gaming
+C. Video Editing
+D. Database Backup
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ANSWERS (ALL TOGETHER AT THE END)
+B
+B
+C
+A
+A
+B
+B
+B
+B
+D
+A
+B
+A
+D
+B
+A
+A
+A
+A
+A
+A
+A
+D
+A
+A
+D
+A
+A
+D
+A

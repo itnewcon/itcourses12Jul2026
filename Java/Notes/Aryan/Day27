@@ -1,0 +1,54 @@
+Connect Spring Boot with MySQL
+    Spring Boot
+    MySQL
+    Spring Data JPA
+
+    This is where your project becomes a real backend application
+
+
+Goal:
+    Store students in database
+    Use JPA instead of List
+    Perform real CRUD operations
+
+1. Final Architecture
+    Controller
+        ↓
+    Service
+        ↓
+    Repository (JPA)
+        ↓
+    MySQL Database
+
+
+Step 1 – Create Database in MySQL Server with Workbench
+    Open MySQL Workbench
+
+    Run:
+        CREATE DATABASE college;
+
+Step 2 – Add Dependencies
+    Open VSCode
+    Ctr + Shift + P
+    Spring Initializr: Create a Maven Project
+    Maven - Java - Boot Version - com.example - demo
+
+    Spring Web
+    Spring Data JPA
+    MySQL Driver
+
+    Open:
+    pom.xml
+        Spring Initializer automatically creates
+
+
+Step 3 - Open Project - Open
+         Trust this project - Yes
+
+Step 4 - Verify Project Structure
+    demo
+    ├── src
+    ├── pom.xml
+    ├── mvnw
+    └── mvnw.cmd
+

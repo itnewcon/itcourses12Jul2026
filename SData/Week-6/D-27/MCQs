@@ -1,0 +1,235 @@
+1.What does SaaS stand for?
+A. Software as a Service
+B. Server as a Service
+C. Security as a Service
+D. Storage as a Service
+
+2.PrinterLogic is primarily a:
+A. Database tool
+B. SaaS Printing Solution
+C. Antivirus Software
+D. Hypervisor
+
+3.SaaS printing is mainly managed through:
+A. Local USB only
+B. Cloud Platform
+C. BIOS
+D. Registry
+
+4.Traditional printing typically uses:
+A. Print Server
+B. Cloud Queue Only
+C. Mobile App Only
+D. FTP Server
+
+5.A major benefit of SaaS printing is:
+A. Manual installation everywhere
+B. Centralized management
+C. More hardware required
+D. More print servers required
+
+6.Which problem does SaaS printing help solve?
+A. Remote printer deployment
+B. Central management
+C. Driver simplification
+D. All of the Above
+
+7.What is a virtual queue?
+A. Physical printer tray
+B. Temporary storage for print jobs
+C. USB device
+D. Print cable
+
+8.Which status indicates a job waiting to be processed?
+A. Released
+B. Queued
+C. Completed
+D. Deleted
+
+9.Which status indicates a job successfully processed?
+A. Queued
+B. Waiting
+C. Released
+D. Offline
+
+10.Which status indicates a problem occurred?
+A. Failed
+B. Released
+C. Ready
+D. Idle
+
+11.Which printer was used in the lab simulation?
+A. HP LaserJet
+B. Canon Printer
+C. Microsoft Print to PDF
+D. Epson L3210
+
+12.Which folder stored waiting jobs?
+A.
+C:\CloudPrint\Logs
+
+B.
+C:\CloudPrint\Queues
+
+C.
+C:\CloudPrint\Users
+
+D.
+C:\CloudPrint\Completed
+
+13.Which folder stored completed jobs?
+A.
+C:\CloudPrint\Completed
+
+B.
+C:\CloudPrint\Logs
+
+C.
+C:\CloudPrint\Queues
+
+D.
+C:\CloudPrint\Users
+
+14.Which file tracked print queue activity?
+A.
+QueueLog.csv
+
+B.
+PrintLog.txt
+
+C.
+Users.csv
+
+D.
+Report.csv
+
+15.Which format was used for queue tracking?
+A. DOCX
+B. XLSX
+C. CSV
+D. PDF
+
+16.Which folder stored reports and logs?
+A.
+C:\CloudPrint\Logs
+
+B.
+C:\CloudPrint\Queues
+
+C.
+C:\CloudPrint\Completed
+
+D.
+C:\CloudPrint\Users
+
+17.Which authentication methods were simulated?
+A. Username
+B. PIN
+C. Both A and B
+D. USB Token Only
+
+18.Authentication is used to:
+A. Verify user identity
+B. Delete files
+C. Install drivers
+D. Increase storage
+
+19.Which machine hosted the cloud print simulation?
+A. Win11Client
+B. PrintServerMS
+C. Router
+D. Switch
+
+20.Which machine submitted print jobs?
+A. PrintServerMS
+B. Win11Client
+C. Azure Portal
+D. DNS Server
+
+21.Which PowerShell command imports CSV data?
+A.
+Import-Csv
+
+B.
+Open-Csv
+
+C.
+Read-Csv
+
+D.
+Load-Csv
+
+22.Which PowerShell cmdlet groups data by status?
+A.
+Group-Object
+
+B.
+Sort-Object
+
+C.
+Get-Object
+
+D.
+Find-Object
+
+23.Which PowerShell cmdlet exports reports?
+A.
+Export-Csv
+
+B.
+Save-Csv
+
+C.
+Write-Csv
+
+D.
+Output-Csv
+
+24.In the simulation, releasing a job was represented by:
+A. Deleting file
+B. Renaming file
+C. Moving file to Completed folder
+D. Compressing file
+
+25.Which cloud printing feature allows centralized management?
+A. SaaS Platform
+B. USB Port
+C. BIOS Settings
+D. Registry Editor
+
+26.Which users were used in simulation examples?
+A. student1
+B. finance1
+C. marketing1
+D. All of the Above
+
+27.Which folder path was shared with clients?
+A.
+\\PrintServerMS\CloudPrint
+
+B.
+\\PrintServerMS\Reports
+
+C.
+\\Win11Client\CloudPrint
+
+D.
+\\Azure\CloudPrint
+
+28.What is the main advantage of cloud-managed printing?
+A. Centralized administration
+B. Easier deployment
+C. Remote access
+D. All of the Above
+
+29.Why do enterprises use virtual queues?
+A. Job tracking
+B. Security
+C. Central management
+D. All of the Above
+
+30 The simulation helped demonstrate:
+A. SaaS Printing Concepts
+B. Cloud Queues
+C. Authentication Workflow
+D. All of the Above

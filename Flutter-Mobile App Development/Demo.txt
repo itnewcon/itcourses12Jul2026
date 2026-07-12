@@ -1,0 +1,170 @@
+Introduction to Flutter, Why Flutter, Create First Project, Running First App
+
+Part 1: Introduction to Flutter
+
+
+Before Flutter:
+    For Android:
+        Java
+        Kotlin
+
+    For iOS:
+        Swift
+        Objective-C
+
+    This means developers had to write the same application twice.
+
+    Imagine creating:
+        Login Page
+        Registration Page
+        Dashboard
+        Product Page
+    once for Android and again for iPhone.
+
+    It required:
+        More developers
+        More time
+        More cost
+
+    To solve this problem, Google introduced Flutter
+
+What is Flutter?
+    Flutter is an open-source UI toolkit developed by Google that helps developers build beautiful applications using a single codebase.
+
+    One code can run on:
+        Android
+        iOS
+        Web
+        Windows
+        Linux
+        macOS
+
+Real World Example
+    Imagine you own an online shopping business.
+
+    You want:
+        Android App
+        iPhone App
+        Website
+
+    Without Flutter:
+        3 separate teams
+
+    With Flutter:
+        1 team
+        1 codebase
+
+    Result:
+        Faster development
+        Less cost
+        Easier maintenance
+
+Part 2: Why Flutter?
+
+    "Now let's understand why companies are rapidly adopting Flutter."
+
+    Advantage 1: Single Codebase
+
+    Write once.
+
+    Run everywhere.
+
+    One Code
+        ↓
+    Android
+    iOS
+    Web
+    Desktop
+    Advantage 2: Faster Development
+
+    Hot Reload allows instant updates.
+
+    Example:
+
+    Change button color.
+
+    Press Save.
+
+    Immediately see result.
+
+    Advantage 3: Beautiful UI
+
+    Flutter provides ready-made widgets.
+
+    Example:
+
+    Text(
+    "Welcome",
+    style: TextStyle(
+        fontSize: 25,
+        fontWeight: FontWeight.bold
+    ),
+    )
+
+    Beautiful interface with minimal code.
+
+    Advantage 4: Performance
+
+    Flutter compiles directly into native machine code.
+
+    Result:
+
+    Smooth animations
+    Fast execution
+    Better user experience
+    Advantage 5: Backed by Google
+
+    Google uses Flutter in many products.        
+
+
+
+Part 3: Installing Flutter
+Requirements
+Install
+Flutter SDK
+Android Studio
+Android Emulator
+VS Code (Optional)
+Step 1: Download Flutter
+
+Visit:
+
+Flutter Official Website
+
+Download Flutter SDK.
+
+Step 2: Extract Flutter
+
+Example:
+
+C:\flutter
+Step 3: Set Environment Variable
+
+Add:
+
+C:\flutter\bin
+
+to System PATH.
+
+Step 4: Verify Installation
+
+Open Command Prompt.
+
+Run:
+
+flutter doctor
+
+Expected Output:
+
+✓ Flutter
+✓ Android Toolchain
+✓ Chrome
+✓ Android Studio
+Trainer Explanation
+
+"Flutter Doctor acts like a health checker.
+
+It tells us whether Flutter is installed correctly or not."
+
+
+

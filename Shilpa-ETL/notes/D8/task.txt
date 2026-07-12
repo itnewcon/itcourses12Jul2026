@@ -1,0 +1,53 @@
+source_transactions
+transaction_id | customer_id | amount | transaction_date
+---------------------------------------------------------
+101            | 1           | 5000   | 2026-06-01
+102            | 2           | 7000   | 2026-06-01
+103            | 3           | 15000  | 2026-06-02
+104            | 4           | 20000  | 2026-06-02
+105            | 5           | 8000   | 2026-06-03
+105            | 5           | 8000   | 2026-06-03
+
+Scenario 1: Find Highest Transaction
+    Requirement
+    Tester wants to validate the highest transaction amount.
+
+
+Scenario 2: Find Lowest Transaction
+    Requirement
+    Find the smallest transaction.
+
+Scenario 3: Find Second Highest Transaction
+    Requirement
+    Tester wants the second highest transaction.
+
+Scenario 4: Find Transactions Greater Than Customer 2
+
+Scenario 5: Find Customers Having Maximum Transaction
+Requirement
+
+Identify customer who made the largest transaction.
+
+Scenario 6: Find Transactions Below Average
+Requirement
+
+Tester validates unusually small transactions.
+
+Scenario 7: Find Transactions Equal to Average
+Requirement
+
+Find transactions exactly equal to average.
+
+Scenario 8: Customers Having More Than One Transaction
+Requirement
+
+Tester wants customers with multiple transactions.
+
+Scenario 9: Transactions on Latest Date
+Requirement
+
+Validate latest day's transactions.
+
+Find Customers With Duplicate Transactions
+Requirement
+Find duplicate customer records.

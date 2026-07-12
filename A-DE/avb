@@ -1,0 +1,36 @@
+Advanced UI
+    Dropdowns
+    Date pickers
+    File uploads
+    Multiple tabs
+    Iframes
+    Alerts
+
+
+2 The Internet by Herokuapp
+    One of the best sites for automation engineers.
+
+    Practice:
+
+    Dynamic controls
+    Drag & drop
+    File upload/download
+    Alerts
+    Authentication
+    Infinite scroll
+    Frames
+    Shadow DOM
+    Broken images
+
+    Good for:
+
+    Real-world automation challenges
+    Handling waits and locators    
+
+
+    Stability Testing
+        Retry mechanisms
+        Network delays
+        Dynamic locators
+        Explicit waits
+        Parallel execution

@@ -1,0 +1,583 @@
+# Agentic AI Systems with MCP, A2A, RAG & SLM Optimization
+
+Complete Day-Wise Industry-Oriented Syllabus (30 Days)
+
+> Duration: 30 Days
+> Format: Theory + Hands-on + Mini Projects
+> Prerequisites: Python, APIs, Basic Machine Learning
+
+
+
+# Week 1: Foundations of Generative AI & LLMs
+
+
+
+Day 1 – Introduction to Generative AI
+
+> Theory
+
+* What is Generative AI?
+* Evolution of AI: ML → DL → GenAI
+* Applications across industries
+* AI Landscape in 2026
+
+> Practical
+
+* Install Python environment
+* Setup Jupyter Notebook
+* Create OpenAI API account
+* Install required libraries
+
+> Tools
+
+* Python
+* Jupyter
+* OpenAI SDK
+
+
+
+Day 2 – Understanding Large Language Models
+
+> Theory
+
+* What are LLMs?
+* How LLMs are trained
+* Pretraining vs Fine-tuning
+* Popular models (GPT, Llama, Mistral)
+
+> Practical
+
+* First LLM API call
+* Text generation example
+* Compare multiple models
+
+
+
+Day 3 – Transformers Architecture
+
+> Theory
+
+* Encoder vs Decoder
+* Self-Attention
+* Multi-Head Attention
+* Why Transformers changed AI
+
+> Practical
+
+* Visualize attention
+* Use Hugging Face pipeline
+
+> Tools
+
+* Hugging Face Transformers
+
+
+
+Day 4 – Tokens, Embeddings & Context
+
+> Theory
+
+* Tokenization
+* Vector embeddings
+* Context windows
+* Semantic similarity
+
+> Practical
+
+* Generate embeddings
+* Calculate similarity between sentences
+
+
+
+Day 5 – Prompt Engineering Fundamentals
+
+> Theory
+
+* Zero-shot prompting
+* Few-shot prompting
+* Chain-of-Thought
+* System prompts
+
+> Practical
+
+* Q&A chatbot
+* Summarizer
+* Email generator
+
+
+
+# Week 2: Agentic AI Fundamentals
+
+
+
+Day 6 – Limitations of LLMs
+
+> Theory
+
+* Hallucinations
+* Prompt injection
+* Context limitations
+* Cost considerations
+
+> Practical
+
+* Observe hallucinations
+* Implement safeguards
+
+
+
+Day 7 – What is an AI Agent?
+
+> Theory
+
+* Agent vs Workflow
+* Agent vs LLM
+* Agent lifecycle
+
+> Practical
+
+* Build your first AI agent
+
+> Tools
+
+* LangChain
+
+
+
+Day 8 – Tool Calling in Agents
+
+> Theory
+
+* Why tools matter
+* Function calling
+* Tool orchestration
+
+> Practical
+
+* Calculator tool
+* Web search tool
+* Python execution tool
+
+
+
+Day 9 – Memory in AI Agents
+
+> Theory
+
+* Short-term memory
+* Long-term memory
+* Conversation state
+
+> Practical
+
+* Add chat history
+* Persistent memory
+
+
+
+Day 10 – LangGraph Fundamentals
+
+> Theory
+
+* Stateful agents
+* Graph workflows
+* Nodes and edges
+
+> Practical
+
+* Build workflow graph
+* Multi-step reasoning
+
+
+
+# Week 3: MCP, A2A & Multi-Agent Systems
+
+
+
+Day 11 – Introduction to MCP
+
+> Theory
+
+* What is Model Context Protocol?
+* Why MCP matters
+* MCP architecture
+
+> Practical
+
+* Setup MCP environment
+* Connect client and server
+
+
+
+Day 12 – Building MCP Tool Servers
+
+> Theory
+
+* Tool registry
+* Resource management
+* Context exchange
+
+> Practical
+
+* Create MCP calculator server
+* Create file access server
+
+
+
+Day 13 – Agent-to-Agent Communication (A2A)
+
+> Theory
+
+* A2A fundamentals
+* Messaging protocols
+* Agent collaboration
+
+> Practical
+
+* Two-agent communication demo
+
+
+
+Day 14 – Multi-Agent Collaboration Patterns
+
+> Theory
+
+* Planner-Executor
+* Supervisor-Worker
+* Debate pattern
+
+> Practical
+
+* Planner Agent
+* Research Agent
+* Coding Agent
+
+
+
+Day 15 – Complete MCP + A2A Project
+
+> Project
+
+* User Query
+* Planner Agent
+* Research Agent
+* Code Agent
+* Final Response
+
+
+
+# Week 4: Advanced Agent Frameworks & RAG
+
+
+
+Day 16 – ReAct Framework
+
+> Theory
+
+* Reason + Act loop
+* Thought-Action-Observation
+
+> Practical
+
+* ReAct Agent implementation
+
+
+
+Day 17 – AutoGen Multi-Agent Systems
+
+> Theory
+
+* AutoGen architecture
+* Conversational agents
+
+> Practical
+
+* Developer + Reviewer agents
+
+
+
+Day 18 – LlamaIndex Agents
+
+> Theory
+
+* Data-aware agents
+* Indexing strategies
+
+> Practical
+
+* Document-aware chatbot
+
+
+
+Day 19 – Introduction to RAG
+
+> Theory
+
+* Why RAG?
+* Retrieval pipeline
+* Architecture
+
+> Practical
+
+* Build basic RAG chatbot
+
+
+
+Day 20 – Embeddings & Vector Databases
+
+> Theory
+
+* Vector search
+* Similarity metrics
+* ANN search
+
+> Practical
+
+* Store embeddings in FAISS
+* Search similar documents
+
+
+
+# Week 5: Advanced RAG & Knowledge Graphs
+
+
+
+Day 21 – Production RAG Pipeline
+
+> Practical
+
+* PDF loading
+* Text chunking
+* Embedding generation
+* Vector storage
+* Question answering
+
+> Tools
+
+* LangChain
+* Chroma
+* FAISS
+
+
+
+Day 22 – Advanced Retrieval Techniques
+
+> Theory
+
+* Hybrid search
+* Re-ranking
+* Query expansion
+
+> Practical
+
+* Improve retrieval quality
+
+
+
+Day 23 – Knowledge Graph Fundamentals
+
+> Theory
+
+* Nodes
+* Edges
+* Relationships
+
+> Practical
+
+* Create graph from text
+
+> Tools
+
+* Neo4j
+
+
+
+Day 24 – Hybrid RAG + Knowledge Graph
+
+> Practical
+
+* Combine vector search with graph search
+* Graph-enhanced answers
+
+
+
+Day 25 – Enterprise RAG System
+
+> Project
+
+* Company documents
+* Semantic search
+* Graph reasoning
+* Citations
+
+
+
+# Week 6: Fine-Tuning, Optimization & Deployment
+
+
+
+Day 26 – Fine-Tuning Small Language Models
+
+> Theory
+
+* SLM vs LLM
+* LoRA
+* PEFT
+
+> Practical
+
+* Fine-tune Phi or Llama
+
+
+
+Day 27 – Quantization & Edge Deployment
+
+> Theory
+
+* INT8
+* INT4
+* GGUF
+* ONNX
+
+> Practical
+
+* Convert and run locally
+
+
+
+Day 28 – Evaluation Frameworks
+
+> Theory
+
+* Accuracy
+* Hallucination rate
+* Latency
+* Cost
+
+> Practical
+
+* Automated evaluation pipeline
+
+
+
+Day 29 – Human-in-the-Loop & Guardrails
+
+> Theory
+
+* Approval workflows
+* Safety layers
+* Feedback loops
+
+> Practical
+
+* Human approval system
+
+
+
+Day 30 – Production Deployment & Capstone
+
+> Practical
+
+* Deploy Agent API
+* Deploy RAG
+* Add monitoring
+* Final capstone presentation
+
+
+
+# Capstone Projects
+
+Choose Any One:
+
+> 1. Multi-Agent Research Assistant
+
+* Planner Agent
+* Research Agent
+* Summarizer Agent
+
+> 2. Enterprise RAG + Knowledge Graph
+
+* Company PDFs
+* Graph reasoning
+* Citation system
+
+> 3. AI DevOps Assistant
+
+* Log analysis
+* Root cause detection
+* Code suggestions
+
+> 4. Customer Support AI
+
+* RAG
+* Human escalation
+* Production deployment
+
+
+
+# Tools Covered
+
+* Python
+* OpenAI
+* Ollama
+* Hugging Face
+* LangChain
+* LangGraph
+* MCP SDK
+* AutoGen
+* LlamaIndex
+* FAISS
+* Chroma
+* Neo4j
+* PEFT
+* ONNX Runtime
+* GGUF
+* Docker
+* FastAPI
+
+
+
+# Skills You Will Gain
+
+* Build AI agents
+* Create MCP servers
+* Implement A2A systems
+* Develop RAG pipelines
+* Integrate Knowledge Graphs
+* Fine-tune SLMs
+* Optimize models for edge devices
+* Deploy production AI systems
+
+
+
+# Career Opportunities
+
+* AI Engineer
+* GenAI Engineer
+* LLM Engineer
+* Applied AI Engineer
+* AI Platform Engineer
+* AI Solutions Architect
+
+
+
+# Recommended Daily Schedule
+
+* Theory: 60 Minutes
+* Live Coding: 60 Minutes
+* Practice: 60 Minutes
+* Assignment: 30 Minutes
+
+
+
+# Final Outcome
+
+By the end of this course, students will be able to:
+
+* Design enterprise-grade AI systems
+* Build multi-agent applications
+* Deploy production-ready RAG solutions
+* Optimize and fine-tune language models
+* Create real-world AI products
+
+This is a highly practical, job-focused curriculum built for the modern AI engineering landscape.

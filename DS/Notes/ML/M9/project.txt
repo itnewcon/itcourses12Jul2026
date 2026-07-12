@@ -1,0 +1,244 @@
+NLP Project Session - Spam Email Detection System
+
+What we will Build
+    A small AI model that can predict:
+        SPAM or NOT SPAM
+    
+    from email text.
+
+Example:
+    Email 1
+        Congratulations!
+        You won a free iPhone
+        Click here now!
+
+        Prediction:
+            SPAM
+
+    Email 2
+        Team meeting scheduled  at 4pm
+
+        Prediction:
+            NOT SPAM
+
+
+Learning Objectives
+    By the end of this session, you will learn:
+
+    Topic
+    NLP Basics  -  understand text processing
+    Tokenization - Break text into tokens
+    Stopword Removal - Remove unnecessary words
+    Text Cleaning - Prepare raw text
+    Feature Extraction - Convert text to numbers
+    ML Model  - Train AI model
+    Prediction  - Detect spam messages
+
+Problem Statement
+    Companies receive millions of emails daily
+    manually checking spam emails is impossible
+    We need an NLP-based AI system that can:
+        Read email text
+        Understand patterns
+        Predict spam or not spam
+
+Technology Stack
+    Python  - Programming
+    nltk    - NLP processing
+    Pandas  - Data handling
+    Scikit-learn - ML algorithm
+
+Complete Project Architecture
+    Raw Emails -> Text Cleaning -> Tokenization  ->  Stopword Removal ->
+    Feature Extraction (TF-IDF) -> Machine Learning Model -> SPAM / NOT SPAM Prediction
+
+
+Step 1 - Install Python
+    CMD 
+    python --version            
+
+    Create Project Folder
+        nlp_spam_project
+
+Step 2 - Open in VSCode
+
+Step 3 - Create Virtual Environment
+    Open Terminal
+        > python -m venv venv
+
+    Activate:
+        > .\venv\Scripts\activate
+
+        if successful: (venv) appears in terminal
+
+Step 4 - Install Libraries
+    Install required packages:
+        > pip install nltk pandas scikit-learn
+
+    nlkt ?  NLP Operations
+    pandas ? Handle dataset
+    scikit-learn ? Train ML model
+
+Step 5 - Download NLTK Resources
+    create file: download_nltk.py
+        import nltk
+        nltk.download('punkt_tab')
+        nlkt.download('punkt')
+        nlkt.download('stopwords')
+
+    > python download_nltk.py            
+
+Step 6 - Create Dataset
+    Create file:
+        spam.csv
+
+    Add data to it:
+
+    label,message
+    spam,"Win a free mobile now"
+    ham,"Meeting at 5 PM today"
+    spam,"Congratulations! Claim your reward"
+    ham,"Please submit project report"
+    spam,"You won lottery money"
+    ham,"Lunch discussion tomorrow"
+
+    Note:
+        spam - unwanted email
+        ham - normal email
+
+Step 7 - Create Main Project File
+    create: app.py
+
+    import libraries:
+        import pandas as pd
+
+        from nltk.tokenize import word_tokenize
+        from nlkt.corpus import stopwords
+
+        from sklearn.feature_extraction.text import TfidfVectorizer
+        from sklearn.model_selection import train_test_split
+        from sklearn.naive_bayes import MultinomialNB
+        from sklearn.metrics import accuracy_score
+
+
+        Note:
+            pandas ?    Read CSV
+            word_tokenize ? Split Words
+            stopwords ? Remove common words
+            TfidfVectorizer ? convert text -> numbers
+            train_test_split ? split train/ testing data
+            MultinomialNB ? ML algorithm
+            accuracy_score ? Check model performance
+
+Step 8 - Load Dataset  
+    df = pd.read_csv("spam.csv")
+    print(df.head(3))
+
+Step 9 - Text Cleaning Function
+    Now we create NLP processing
+        stop_words = set( stopwords.words("english")) 
+
+        def clean_text(text):
+            tokens = word_tokenize(text.lower()) 
+            filtered_words = [
+                word for word in tokens if word.isalpha() and word not in stop_words
+            ]    
+
+            return " ".join(filtered_words)
+
+
+        Example:
+            "Win a FREE mobile now!!!"
+
+            Lowercase: win a free mobile now!!!
+            Tokenization: ['win','a','free','mobile','now']
+            Remove Stopwords: ['win', 'free', 'mobile']
+            Join Words : "win free mobile"
+
+        
+Step 10 - Apply Cleaning
+    df["clean_message"] = df["message"].apply(clean_text)
+    print(df.head(5))
+
+    Original
+        Win a free mobile now    -  win free mobile
+
+        Meeting at 5 PM today    -  meeting pm today
+
+Step 11 - Convert Text into Numbers
+    Machines understand numbers only
+    We use: TF-IDF Vectorization
+
+    What is TF-IDF ?
+        it converts words into numeric features
+
+    free    -      0.8
+    lottery -      0.9
+    meeting -      0.2
+
+    spam words get higher importance
+
+    win free mobile
+    0.7  0.8  0.5
+
+
+    Code:
+        vectorizer = TfidfVectorizer()
+        X=vectorizer.fit_transform(df["clean_message"])
+        y = df["label"]
+
+    
+        X ? Input fatures
+        y ? Output labels
+
+
+Step 12 - Split Dataset
+    Train/Test split
+        X_train, X_test, y_train, y_test = train_test_split(
+            X,
+            y,
+            test_size = 0.2,
+            random_state = 42
+        )
+
+    Why Split Data
+        Training Data   -   Learn Patterns
+        Testing Data    -   Check performance
+
+Step 13 - Train ML Model
+    model = MultinomialNB()
+    model.fit(X_train, y_train)
+
+    here, free, lottery, reward, winner are considered as spam
+
+Step 14 - Make Predictions
+    predictions = model.predict(X_test)
+
+Step 15 - Check Accuracy
+    accuracy = accuracy_score(y_test, predictions)
+
+    0.95 ? 95% correct predictions
+
+Step 16 - Test Your Own Message
+    sample = ["You won free lottery ticket"]
+    sample_clean = [clean_text(sample[0])] 
+    sample_vector = vectorizer.transform(sample_clean)
+    result = model.predict(sample_vector)
+
+    print(result)
+
+
+Important NLP concepts learned
+
+Tokenization
+Stopword Removal
+Text Cleaning
+Feature Extraction
+Machine Learning
+Prediction
+
+Why text cleaniing is important ?
+Why remove stopwords ?
+Why TF-IDF is used ?
+Which algorithm used here ?
+

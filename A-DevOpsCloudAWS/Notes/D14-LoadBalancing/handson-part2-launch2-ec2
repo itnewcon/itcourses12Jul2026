@@ -1,0 +1,244 @@
+AWS Load Balancer and Auto Scaling Lab (Absolute Beginner)
+What Are We Building?
+
+Today we will build a real production architecture used by companies such as:
+    Netflix
+    Amazon
+    Flipkart
+    Paytm
+    Banking Applications
+
+Final Architecture:
+
+                Internet Users
+                  |
+                  |
+        Application Load Balancer
+                  |
+      -------------------------
+      |                       |
+      |                       |
+ Web Server 1          Web Server 2
+   Apache                Apache
+
+Later:
+
+                Users
+                  |
+                  |
+        Application Load Balancer
+                  |
+          Auto Scaling Group
+                  |
+      -------------------------
+      |           |           |
+    EC2-1       EC2-2       EC2-3
+
+Before Starting
+
+You should already have:
+    AWS Account
+    VPC 
+    Public Subnets
+    Internet Gateway
+    Route Table
+    Key Pair
+
+Example:
+
+VPC: devops-vpc-vatlb
+
+Subnet:
+    public-subnet-1
+    public-subnet-2
+
+Key Pair: devops-key.pem
+
+PART 1 – Launch First EC2 Server
+Step 1
+    Login to AWS Console.
+    Search:  EC2
+    Open:  EC2 Dashboard
+
+Step 2
+    Click: Launch Instance
+
+Step 3
+    Instance Name
+    Enter: web-server-1-vatlb
+
+Step 4
+    Choose Operating System
+
+    Select: Amazon Linux 2023
+
+Step 5
+    Choose Instance Type
+    Select: t3.micro
+    Free tier accounts may use: t2.micro
+
+Step 6
+    Choose Key Pair or Create
+
+    Select:
+        dev-vm1-vatlb
+        Do NOT create another key pair.
+        Use existing key.
+
+Step 7
+    Configure Network
+
+    Click: Edit
+
+    Select VPC: devops-vpc-vatlb
+
+    Select Subnet:  public-subnet-1-vatlb
+
+    Enable:
+        Auto Assign Public IP
+        Enable
+
+Step 8
+    Create Security Group
+
+    Allow:
+        Type	Port
+        SSH	    22
+        HTTP	80
+        HTTPS	443
+
+    Source:
+        0.0.0.0/0
+        For practice only.
+
+    Step 9
+        Click:  Launch Instance
+
+        Wait until:
+            Running
+
+PART 2 – Launch Second EC2 Server
+    Repeat same steps.
+
+    Name:  web-server-2-vatlb
+
+    Subnet:
+        public-subnet-2
+        Everything else same.
+
+    Now EC2 dashboard should show:
+        web-server-1
+        Running
+
+        web-server-2
+        Running
+
+PART 3 – Connect To Server 1
+    Step 1
+        Open EC2 Dashboard.
+
+        Select:
+            web-server-1
+
+        Copy:
+            Public IPv4 Address
+
+        Example:
+            13.126.xx.xx
+
+    Step 2
+        Open Git Bash
+            or
+        PowerShell
+
+        Go to Downloads folder: cd Downloads
+
+        Verify key file exists: dir
+        You should see:
+            devops-key.pem
+
+    Step 3
+        Connect
+            ssh -i devops-key.pem ec2-user@PUBLIC-IP
+
+        Example:
+            ssh -i devops-key.pem ec2-user@13.126.xx.xx
+
+        Type: yes
+
+        when prompted.
+
+PART 4 – Install Apache On Server 1
+    Update packages:
+        sudo yum update -y
+
+    Wait 2–3 minutes.
+
+    Install Apache:
+        sudo yum install httpd -y
+
+    Start Apache:
+        sudo systemctl start httpd
+
+    Enable Apache:
+        sudo systemctl enable httpd
+
+    Check Status:
+        sudo systemctl status httpd
+
+    Expected:
+        active (running)
+
+PART 5 – Create Web Page On Server 1
+    Open file:
+        sudo nano /var/www/html/index.html
+
+    Type:
+        <h1>Server 1</h1>
+
+    Save:
+        CTRL + O
+        ENTER
+        CTRL + X
+
+    Verify:
+        cat /var/www/html/index.html
+
+    Output:
+        <h1>Server 1</h1>
+
+PART 6 – Configure Server 2
+
+    Connect:
+        ssh -i devops-key.pem ec2-user@SERVER2-IP
+
+    Install Apache:
+        sudo yum update -y
+        sudo yum install httpd -y
+        sudo systemctl start httpd
+        sudo systemctl enable httpd
+
+    Create page:
+        sudo nano /var/www/html/index.html
+
+    Type:
+        <h1>Server 2</h1>
+
+    Save:
+        CTRL + O
+        ENTER
+        CTRL + X
+
+PART 7 – Test Servers Directly
+    Open Browser
+        Server 1:
+            http://SERVER1-PUBLIC-IP
+
+            Output:
+                Server 1
+        Server 2:
+            http://SERVER2-PUBLIC-IP
+
+            Output:
+                Server 2
+    Perfect.

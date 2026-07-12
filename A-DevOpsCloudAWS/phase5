@@ -1,0 +1,56 @@
+PHASE 5: AUTOMATION, MONITORING & SECURITY (Days 46–60)
+Day 46 – Terraform Basics
+    Hands-On
+    Create EC2 using Terraform
+
+Day 47 – Terraform Advanced
+    Hands-On
+        VPC using Terraform
+        State management
+
+Day 48 – Ansible Basics
+    Hands-On
+        Inventory & playbooks
+
+Day 49 – Ansible Roles
+    Hands-On
+        App deployment automation
+
+Day 50 – Monitoring Basics
+    Hands-On
+        Prometheus setup
+
+Day 51 – Grafana
+    Hands-On
+    Dashboard creation
+Day 52 – Log Management
+
+Hands-On
+
+Application logs monitoring
+Day 53 – DevSecOps
+
+Hands-On
+
+SonarQube
+Trivy scan
+Day 54–58 – Final DevOps Project
+
+Project
+
+Git → Jenkins → Docker → Kubernetes → AWS
+Infrastructure via Terraform
+Config via Ansible
+Day 59 – Interview Preparation
+
+Hands-On
+
+Real interview questions
+Production scenarios
+Day 60 – Resume & Career Guidance
+
+Hands-On
+
+DevOps resume
+Mock interview
+Career roadmap

@@ -1,0 +1,67 @@
+COMPLETED TOPICS
+
+Sandeep completed:
+
+> Foundations
+What is ADF
+ETL vs ELT
+Azure basics
+Resource Groups
+Storage Accounts
+
+> Core ADF Development
+Create Data Factory
+Pipelines
+Activities
+Linked Services
+Datasets
+Integration Runtime
+
+> Data Movement
+Copy Activity
+Blob Storage pipelines
+Source/Sink configuration
+Mapping basics
+
+> Control Flow
+Variables
+If Condition
+ForEach loop
+Dynamic pipelines
+
+> Automation
+Triggers
+Scheduling
+Manual vs automated execution
+
+> Dynamic Content
+Parameters
+Expressions
+Dynamic filenames
+
+> Mapping Data Flows
+Source/Sink
+Filter
+Derived Column
+Join
+Aggregate
+Output configuration
+
+> Monitoring & Debugging
+Monitor tab
+Logs
+Retry
+Error handling basics
+
+> Real-World Scenarios
+Incremental load
+Watermark logic
+API integration
+Metadata-driven pipelines
+
+> CI/CD & Git Integration
+GitHub integration
+Publish vs Live mode
+Version control
+Auto deployment concepts
+CI/CD basics

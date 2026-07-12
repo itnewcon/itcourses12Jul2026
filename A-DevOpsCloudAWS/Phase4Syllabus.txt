@@ -1,0 +1,65 @@
+CONTAINERS & ORCHESTRATION (Days 31–45)
+Day 31 – Docker Basics
+
+Hands-On
+
+Docker install
+Run containers
+Day 32 – Docker Images
+
+Hands-On
+
+Dockerfile
+Build custom image
+Day 33 – Docker Hub
+
+Hands-On
+
+Push & pull images
+Day 34 – Docker Compose
+
+Hands-On
+
+Multi-container app
+Day 35 – Kubernetes Intro
+
+Hands-On
+
+Minikube setup
+kubectl commands
+
+Day 36 – Pods & Deployments
+
+Hands-On
+
+Create deployment
+Scale pods
+
+Day 37 – Services
+
+Hands-On
+
+NodePort
+LoadBalancer
+
+Day 38 – ConfigMaps & Secrets
+
+Hands-On
+
+App configuration
+Day 39 – Auto Scaling
+
+Hands-On
+
+HPA setup
+Day 40 – Rolling Updates
+
+Hands-On
+
+Rollout & rollback
+Day 41–45 – Kubernetes Project
+
+Project
+
+Full microservice deployment
+Auto scaling + monitoring

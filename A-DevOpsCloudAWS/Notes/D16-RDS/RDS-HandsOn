@@ -1,0 +1,144 @@
+Goal
+    By the end of this lab, you will have:
+
+    Your Laptop
+        |
+    Internet
+        |
+    Internet Gateway
+        |
+    VPC (devops-vpc-rds)
+        |
+    +-----------------------------+
+    |                             |
+    | Public Subnet 1            |
+    | 10.0.1.0/24                |
+    | EC2 Server                 |
+    |                             |
+    | Public Subnet 2            |
+    | 10.0.2.0/24                |
+    | RDS MySQL (Private Access) |
+    |                             |
+    +-----------------------------+
+
+    EC2  --->  RDS MySQL (Port 3306)
+
+Architecture We Will Build
+AWS Account
+    |
+    +-- VPC (devops-vpc)
+            |
+            +-- Internet Gateway (devops-igw-rds)
+            |
+            +-- Route Table (devops-rt-rds)
+            |
+            +-- Public Subnet 1
+            |       10.0.1.0/24
+            |
+            +-- Public Subnet 2
+            |       10.0.2.0/24
+            |
+            +-- Security Group (ec2-sg)
+            |
+            +-- Security Group (rds-sg)
+            |
+            +-- EC2 Ubuntu Server
+            |
+            +-- DB Subnet Group
+            |
+            +-- RDS MySQL
+
+
+Correct approach:
+    SSH = 22
+    RDS = NOT publicly exposed (still uses subnets, but access controlled)
+    Security Group controls DB access
+    DB Subnet Group is mandatory
+
+
+Part 1 - Create VPC
+    Search : VPC
+    Create VPC -> VPC Only
+    Name: devops-vpc-rds
+    IPv4: 10.0.0.0/16
+    Create VPC
+
+Part 2 - Create Internet Gateway
+    No SSH
+    No package download
+    No internet access
+
+    Internet Gateway -> Create Internet Gateway
+    Name: devops-igw-rds
+    Create
+
+    Attach to VPC -> devops-vpc-rds
+    Attach
+
+Part 3 - Create Public Subnet 1
+    Subnets -> Create Subnet -> devops-vpc-rds
+    Name: public-subnet-1-rds
+    Zone: ap-north-1a
+    10.0.1.0/24
+    Create Subnet
+
+Part 4 - Create Public Subnet 2
+    Create Subnet
+    VPC
+    Name: public-subnet-2-rds
+    AZ: ap-north-1b
+    10.0.2.0/24
+    Create Sunet
+
+Part 5 - Enable Public IP Assignment
+    Subnets
+    Select - public subnet 1
+    Actions - Edit Subnet Settings
+    Enable: Auto Assign Public IPv4
+    Save
+
+    Repeat Same for Subnet 2
+
+
+Part 6 - Create Route Table
+    Route Tables -> Create Route Table
+    Name: devops-rt-rds
+    VPC - devops-vpc-rds
+    Create
+
+Part 7 - Add Internet Route
+    Select: devops-rt-rds
+    Routes Tab -> Edit Routes
+        Add Route:
+            0.0.0.0/0
+            Target: Internet Gateway
+            devops-igw-rds
+
+Part 8 - Assiciate Subnets
+    Subnet Association
+    Edit:
+        Add public-subnet-1
+        Add public-subnet-2
+
+    Success
+
+Part 9 - Create EC2 Security Group
+    Search EC2
+    Choose : Security Groups
+    Create Security Group : ec2-sg-rds
+    description : 
+    VPC: devops-vpc-rds
+
+    Add inbound Rules:
+        SSH: 23   Anywhere  
+
+    HTTP inbound rule:
+        HTTP  80  Source Anywhere
+
+        
+
+
+
+
+
+

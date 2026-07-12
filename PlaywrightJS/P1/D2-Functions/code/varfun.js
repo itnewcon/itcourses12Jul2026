@@ -1,20 +1,10 @@
 
-function hello(){
-    console.log("Hello");
-    console.log("Bye..");
-}
 
-function add()
+function display()
 {
     var x = 10;
-    var y = 5;
-    var s = x + y;
-    console.log("Addition is "+s);
+    console.log(x);
 }
 
-
-hello();
-hello();
-hello();
-
-add();
+display();
+console.log(x)

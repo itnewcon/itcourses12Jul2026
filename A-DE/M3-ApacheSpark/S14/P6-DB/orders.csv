@@ -1,0 +1,6 @@
+order_id,customer,city,amount,status
+1001,Rahul,Pune,2500,Completed
+1002,Anita,Mumbai,,Completed
+1003,Suresh,Bangalore,4500,
+1004,Pooja,Pune,3000,Cancelled
+1005,Neha,Mumbai,,

@@ -1,0 +1,10 @@
+Introduction to Azure Data Factory
+Creating Your First Data Factory
+Linked Services & Datasets
+Integration Runtime (IR)
+Copy Activity & Data Movement
+Control Flow Activities
+Triggers & Scheduling
+Parameters & Dynamic Content
+Mapping Data Flows
+

@@ -22,7 +22,7 @@ Appium Architecture
 
     Your script sends commands like: open browser
     WebdriverIO converts it into HTTP requests
-    Appium server receives those requests
+    Appium server receives those requests - it should be running in one terminal
     Appium sends them to the Android driver (UiAutomator2)
     The driver Performs actions on the device
 

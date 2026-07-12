@@ -1,0 +1,126 @@
+
+What is Cloud Data Engineering ?
+    Process of:
+        Collecting data
+        Processing data
+        Transforming data
+        Storing data
+        Managing data pipelines
+        Building scalable architectures
+        Delivering data for analytics, AI, ML and business reporting
+
+Using modern cloud platform AWS, Microsoft Azure, GCP
+A cloud data engineer builds systems that move data from multiple sources into data lakes,
+warehouse, and analytics systems efficiently and securely.
+
+
+Why should anyone learn cloud data engineer ?
+    Industries
+        Banking
+        Healthcare
+        Retail
+        E-Commerce
+        Telecom
+        Manufacturing
+
+    all depend heavily on data
+
+
+Benefits of learning this course
+    High demand globally
+    Excellent salary packages
+    Multiple career opportunities
+    Remote and international jobs
+    Strong future scope with AI and Big Data
+    Can transition from:
+        SQL Developer
+        ETL Developer
+        System Admin
+        Software Engineer
+        TEsting
+        Support Engineer
+        Fresher Background
+
+M1 - Introduction to DE
+    How enterprise data systems work
+    How data flows inside organizations
+    Core concepts of modernt data platforms
+
+M2 - SQL for Data Engineering
+    Query enterprise databases
+    Transform business data
+    Prepare data for analytics and pipelines
+
+M3 - Python for Data Engineering
+    Automate data tasks
+    Process files and APIs
+    Build transformation scripts
+    Handle enterprise data operations
+
+M4 - Linux for Data Engineers
+    Real production environment operations
+    Server management basics
+    Automation and scheduling
+
+M5 - Cloud Fundamentals
+    How cloud infrastructure works
+    Enterprise cloud architecture
+    Security and access management
+
+M6 - AWS/ Azure / GCP Data Services
+    How to build cloud-native data solutions
+    How to process large-scale enterprise data
+    How cloud data platforms operate
+
+M7 - Big Data and Spark
+    Large-scale data processing
+    Parallel computation
+    High-performance data transformation
+
+M8 - ETL and Data Pipelines
+    How enterprise pipelines are developed
+    End-to-end workflow implementation
+    real production ETL practices
+
+M9 - Data warehousing
+    Enterprise reporting systems
+    Analytical database design
+    Business intelligence architecture
+
+M10 - Real-Time Streaming
+    Streaming data pipelines
+    Real-time enterprise architectures
+
+M11 - DevOps & CI/CD for Data Engineering
+    Git
+    GitHub
+    Jenkins
+    Docker
+    Kubernetes basics
+    CI/CD pipelines
+
+    Deployment Automation
+    Version Control
+    Production release practices
+
+M12 - Projects
+ 
+
+Projects
+    CSV Processing Pipeline
+    Data Cleaning Pipeline
+    SQL Reporting Project 
+
+Projects
+    Cloud ETL Pipeline
+    Spark Data Processing
+    API Data Ingestion
+
+Advanced
+    Real-Time Kafka Streaming
+    Enterprise Data Lake
+    Cloud Analytics Platform
+    Healthcare Analytics
+    Banking Fraud Detection Pipeline
+
+    

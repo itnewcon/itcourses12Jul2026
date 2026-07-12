@@ -1,0 +1,201 @@
+Perfect — now we found the important part.
+Architecture You Want
+PrintServerMS VM
+   |
+   |-- AD DS Installed
+   |-- DNS Installed
+   |-- Print Services Installed
+   |-- Shared Printer
+
+Windows11-Client VM
+   |
+   |-- Domain Joined ONLY
+   |-- Uses AD users
+   |-- Connects to shared printer
+Your environment now shows:
+
+PrintServerMS  = 10.0.0.4
+Win11client    = 10.0.0.5
+Same VNET      = PrintServerMS-vnet
+Same Subnet    = default
+
+This means:
+
+✅ Networking is correct
+✅ IP addresses are correct
+✅ Same VNET is correct
+
+Your remaining problem is almost certainly:
+
+DNS configuration
+OR
+Domain Join not completed
+
+Now follow these exact steps.
+
+STEP 1 — Configure DNS on Windows11 Client
+
+Login to:
+
+Win11client
+
+Open:
+
+Settings
+→ Network & Internet
+→ Ethernet
+
+Click:
+
+DNS Server Assignment
+→ Edit
+
+Change:
+
+Automatic (DHCP)
+
+to:
+
+Manual
+
+Enable:
+
+IPv4 = ON
+
+Set:
+
+Preferred DNS:
+
+10.0.0.4
+
+Save.
+
+STEP 2 — Flush Old DNS Cache
+
+Open CMD:
+
+ipconfig /flushdns
+
+Then:
+
+ipconfig /registerdns
+
+Then:
+
+ipconfig /renew
+STEP 3 — Test DNS
+
+Run:
+
+nslookup company.local
+
+Expected:
+
+Server: PrintServerMS
+Address: 10.0.0.4
+
+Then:
+
+ping 10.0.0.4
+
+Then:
+
+ping company.local
+STEP 4 — Verify Domain Controller Services
+
+Go to PrintServerMS.
+
+Open PowerShell:
+
+Get-Service DNS
+
+Expected:
+
+Running
+
+Now run:
+
+Get-ADDomain
+
+Expected:
+
+DNSRoot : company.local
+STEP 5 — Join Windows11 to Domain
+
+On Win11client:
+
+Open:
+
+Settings
+→ System
+→ About
+→ Advanced System Settings
+
+Open:
+
+Computer Name Tab
+→ Change
+
+Select:
+
+Domain
+
+Enter:
+
+company.local
+
+Click OK.
+
+STEP 6 — Enter Domain Credentials
+
+Use:
+
+Username:
+
+company\Administrator
+
+Password:
+
+<your admin password>
+
+Expected Message:
+
+Welcome to the company.local domain
+STEP 7 — Restart Client VM
+
+Restart:
+
+Win11client
+STEP 8 — Verify Domain Join
+
+After restart:
+
+Open CMD:
+
+systeminfo | findstr /B /C:"Domain"
+
+Expected:
+
+Domain: company.local
+STEP 9 — Login with Student User
+
+Now try:
+
+company\student1
+
+Password:
+
+Welcome@123
+IF DOMAIN JOIN FAILS
+
+Run these and send results:
+
+nslookup company.local
+ping 10.0.0.4
+ipconfig /all
+
+Especially:
+
+DNS Servers:
+
+You are very close — the infrastructure now looks correct. The next milestone is getting company.local resolving from the client.

@@ -1,0 +1,108 @@
+1. What is Shell Scripting?
+
+Answer:
+Shell scripting is writing multiple Linux commands inside a file so they can run automatically together.
+It helps automate tasks like backups, monitoring disk usage, and restarting services.
+
+2. What is a Shell?
+
+Answer:
+A shell is a command-line interpreter that accepts user commands and executes them in Linux.
+
+Example:
+
+Bash (Bourne Again Shell) is the default Linux shell.
+3. What is the purpose of #!/bin/bash?
+
+Answer:
+#!/bin/bash is called a shebang.
+It tells the Linux system to execute the script using the Bash shell.
+
+Example:
+
+#!/bin/bash
+echo "Hello"
+4. What is the use of echo command?
+
+Answer:
+echo prints output on the terminal.
+
+Example:
+
+echo "Welcome"
+
+Output:
+
+Welcome
+5. How do you create and run a shell script?
+
+Answer:
+
+Steps:
+
+Create file
+nano myscript.sh
+Write script
+#!/bin/bash
+echo "Hello"
+Save file
+Give execute permission
+chmod +x myscript.sh
+Run script
+./myscript.sh
+6. What are variables in shell scripting?
+
+Answer:
+Variables are used to store values.
+
+Example:
+
+a=10
+b=20
+7. How do you perform addition in shell scripting?
+
+Answer:
+
+Example:
+
+#!/bin/bash
+a=10
+b=20
+sum=$((a+b))
+echo $sum
+
+Output:
+
+30
+8. How do you check greater number using conditions?
+
+Answer:
+
+Example:
+
+#!/bin/bash
+a=20
+b=10
+
+if [ $a -gt $b ]
+then
+    echo "a is greater"
+fi
+9. What is the purpose of chmod +x?
+
+Answer:
+It gives execute permission to the script file.
+
+Example:
+
+chmod +x test.sh
+10. Why do we use shell scripting in real projects?
+
+Answer:
+Shell scripting is used to automate repetitive tasks like:
+
+Daily backups
+Disk monitoring
+Service restart
+File cleanup
+Scheduled jobs

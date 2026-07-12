@@ -1,0 +1,79 @@
+Part 1 - Create Database
+    Step 1: Open MySQL Workbench
+        Open MySQL Workbench.
+
+    Step 2: Create Database
+        Run:
+            CREATE DATABASE ecommerce_db;
+            Click ⚡ Execute.
+
+    Expected Output:
+        Query OK
+
+    Step 3: Use Database
+        Run:
+            USE ecommerce_db;
+
+        Output:
+            Database changed
+
+PART 2: Create Tables
+    Step 4: Create Customers Table
+        Run:
+            CREATE TABLE customers(
+                customer_id INT PRIMARY KEY,
+                name VARCHAR(50),
+                city VARCHAR(50)
+            );
+
+        Verify:
+            SHOW TABLES;
+
+        Output:
+            customers
+
+    Step 5: Create Orders Table
+        Run:
+            CREATE TABLE orders(
+                order_id INT PRIMARY KEY,
+                customer_id INT,
+                amount INT,
+                order_date DATE
+            );
+
+        Verify:
+            SHOW TABLES;
+
+        Output:
+            customers
+            orders
+
+    Step 6: Create Products Table
+        Run:
+            CREATE TABLE products(
+                product_id INT PRIMARY KEY,
+                product_name VARCHAR(50)
+            );
+
+        Verify:
+            SHOW TABLES;
+
+        Output:
+            customers
+            orders
+            products
+PART 3: Insert Sample Data
+    Step 7: Insert Customers
+
+    Run:
+
+        INSERT INTO customers VALUES
+        (101,'Rahul','Pune'),
+        (102,'Amit','Mumbai'),
+        (103,'Priya','Delhi'),
+        (104,'Sneha','Pune'),
+        (105,'Karan','Mumbai');
+
+    Verify:
+
+        SELECT * FROM customers;

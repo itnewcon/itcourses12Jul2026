@@ -1,0 +1,623 @@
+# 🧪 SESSION 41: END-TO-END OPTIMIZATION
+
+# Hands-On Practice with Solutions (Beginner Friendly)
+
+---
+
+# 🎯 LAB OVERVIEW
+
+We will optimize:
+
+✅ SQL Query
+
+✅ PySpark Job
+
+✅ Kafka Topic
+
+and understand:
+
+✅ Cost vs Performance
+
+---
+
+# LAB 1: SQL OPTIMIZATION
+
+---
+
+# Step 1: Create Database
+
+```sql
+CREATE DATABASE optimization_lab;
+USE optimization_lab;
+```
+
+---
+
+# Step 2: Create Table
+
+```sql
+CREATE TABLE sales(
+    sale_id INT PRIMARY KEY AUTO_INCREMENT,
+    customer_id INT,
+    product_name VARCHAR(50),
+    amount INT
+);
+```
+
+---
+
+# Step 3: Insert Sample Data
+
+```sql
+INSERT INTO sales(customer_id,product_name,amount)
+VALUES
+(1,'Laptop',50000),
+(2,'Mouse',800),
+(3,'Keyboard',1500),
+(1,'Monitor',12000),
+(2,'Laptop',55000),
+(4,'Printer',9000),
+(5,'Laptop',65000),
+(3,'Mouse',700);
+```
+
+---
+
+# Step 4: Slow Query
+
+```sql
+SELECT *
+FROM sales
+WHERE customer_id = 1;
+```
+
+---
+
+## Discussion
+
+Imagine:
+
+```text
+10 million rows
+```
+
+Database scans many rows.
+
+---
+
+# Step 5: Create Index
+
+```sql
+CREATE INDEX idx_customer
+ON sales(customer_id);
+```
+
+---
+
+# Verify Index
+
+MySQL
+
+```sql
+SHOW INDEX FROM sales;
+```
+
+---
+
+# Solution
+
+```text
+Before Index:
+Full table scan
+
+After Index:
+Direct lookup
+```
+
+---
+
+# Practice Task 1
+
+Find all Laptop sales.
+
+### Query
+
+```sql
+SELECT *
+FROM sales
+WHERE product_name='Laptop';
+```
+
+---
+
+# Optimization Solution
+
+Create index.
+
+```sql
+CREATE INDEX idx_product
+ON sales(product_name);
+```
+
+---
+
+# LAB 2: QUERY OPTIMIZATION
+
+---
+
+# Bad Query
+
+```sql
+SELECT *
+FROM sales;
+```
+
+---
+
+# Better Query
+
+```sql
+SELECT customer_id,amount
+FROM sales;
+```
+
+---
+
+## Why?
+
+```text
+Less columns
+Less memory
+Faster execution
+```
+
+---
+
+# Practice Task 2
+
+Return only:
+
+```text
+product_name
+amount
+```
+
+### Solution
+
+```sql
+SELECT product_name,amount
+FROM sales;
+```
+
+---
+
+# LAB 3: PYSPARK OPTIMIZATION
+
+---
+
+# Step 1: Create Project
+
+```text
+spark_optimization
+```
+
+---
+
+# Create File
+
+```text
+spark_opt.py
+```
+
+---
+
+# Complete Code
+
+```python
+from pyspark.sql import SparkSession
+
+spark = SparkSession.builder \
+    .appName("OptimizationDemo") \
+    .getOrCreate()
+
+data = [
+    (1,"Laptop",50000),
+    (2,"Mouse",800),
+    (3,"Keyboard",1500),
+    (4,"Monitor",12000)
+]
+
+df = spark.createDataFrame(
+    data,
+    ["id","product","amount"]
+)
+
+df.show()
+
+spark.stop()
+```
+
+---
+
+# Run
+
+```bash
+python spark_opt.py
+```
+
+---
+
+# Practice Task 3
+
+Display only products.
+
+### Solution
+
+```python
+df.select("product").show()
+```
+
+---
+
+# LAB 4: CACHE OPTIMIZATION
+
+---
+
+# Problem
+
+Spark reads data repeatedly.
+
+---
+
+# Code
+
+```python
+df.cache()
+
+df.count()
+df.show()
+df.describe().show()
+```
+
+---
+
+# Explanation
+
+Without cache:
+
+```text
+Read file
+Read file
+Read file
+```
+
+---
+
+With cache:
+
+```text
+Read once
+Store in memory
+Reuse
+```
+
+---
+
+# Practice Task 4
+
+Cache dataframe before count.
+
+### Solution
+
+```python
+df.cache()
+
+df.count()
+```
+
+---
+
+# LAB 5: REPARTITIONING
+
+---
+
+# Current
+
+```python
+print(df.rdd.getNumPartitions())
+```
+
+---
+
+# Repartition
+
+```python
+df = df.repartition(4)
+
+print(df.rdd.getNumPartitions())
+```
+
+---
+
+# Output
+
+```text
+4
+```
+
+---
+
+# Why?
+
+```text
+More partitions
+More parallel processing
+```
+
+---
+
+# Practice Task 5
+
+Create 3 partitions.
+
+### Solution
+
+```python
+df = df.repartition(3)
+```
+
+---
+
+# LAB 6: KAFKA OPTIMIZATION
+
+---
+
+# Step 1
+
+Check topic.
+
+```bash
+kafka-topics.bat --list --bootstrap-server localhost:9092
+```
+
+---
+
+# Step 2
+
+Create Topic
+
+```bash
+kafka-topics.bat --create ^
+--topic orders ^
+--partitions 1 ^
+--replication-factor 1 ^
+--bootstrap-server localhost:9092
+```
+
+---
+
+# Verify
+
+```bash
+kafka-topics.bat --describe ^
+--topic orders ^
+--bootstrap-server localhost:9092
+```
+
+---
+
+# Output
+
+```text
+Partitions: 1
+```
+
+---
+
+# Practice Task 6
+
+Create topic with 4 partitions.
+
+### Solution
+
+```bash
+kafka-topics.bat --create ^
+--topic sales ^
+--partitions 4 ^
+--replication-factor 1 ^
+--bootstrap-server localhost:9092
+```
+
+---
+
+# Verify
+
+```bash
+kafka-topics.bat --describe ^
+--topic sales ^
+--bootstrap-server localhost:9092
+```
+
+---
+
+Expected:
+
+```text
+Partitions: 4
+```
+
+---
+
+# LAB 7: RETENTION OPTIMIZATION
+
+---
+
+# Check Config
+
+```bash
+kafka-configs.bat --bootstrap-server localhost:9092 ^
+--entity-type topics ^
+--entity-name sales ^
+--describe
+```
+
+---
+
+# Set 7-Day Retention
+
+```bash
+kafka-configs.bat --bootstrap-server localhost:9092 ^
+--entity-type topics ^
+--entity-name sales ^
+--alter ^
+--add-config retention.ms=604800000
+```
+
+---
+
+# Verify
+
+```bash
+kafka-configs.bat --bootstrap-server localhost:9092 ^
+--entity-type topics ^
+--entity-name sales ^
+--describe
+```
+
+---
+
+Expected:
+
+```text
+retention.ms=604800000
+```
+
+---
+
+# LAB 8: COST vs PERFORMANCE
+
+---
+
+# Scenario A
+
+```text
+Warehouse Size:
+X-Small
+
+Cost:
+Low
+
+Speed:
+Slow
+```
+
+---
+
+# Scenario B
+
+```text
+Warehouse Size:
+Large
+
+Cost:
+High
+
+Speed:
+Fast
+```
+
+---
+
+# Practice Task 7
+
+Choose best option:
+
+```text
+Daily report
+100 MB data
+```
+
+### Solution
+
+```text
+X-Small Warehouse
+```
+
+---
+
+# Practice Task 8
+
+Choose best option:
+
+```text
+1 TB ETL Job
+```
+
+### Solution
+
+```text
+Large Warehouse
+```
+
+---
+
+# 🎯 MINI PROJECT
+
+Optimize an E-Commerce Pipeline
+
+---
+
+## SQL
+
+Create index.
+
+```sql
+CREATE INDEX idx_customer
+ON sales(customer_id);
+```
+
+---
+
+## Spark
+
+Cache data.
+
+```python
+df.cache()
+```
+
+---
+
+## Kafka
+
+Create topic.
+
+```bash
+kafka-topics.bat --create ^
+--topic ecommerce ^
+--partitions 4 ^
+--replication-factor 1 ^
+--bootstrap-server localhost:9092
+```
+
+---
+
+# 🎓 Learning Outcome
+
+After completing this lab, students can:
+
+✅ Optimize SQL queries
+
+✅ Create and use indexes
+
+✅ Improve Spark performance
+
+✅ Use cache and repartition
+
+✅ Tune Kafka partitions
+
+✅ Configure retention policy
+
+✅ Understand cost vs performance trade-offs
+
+These are exactly the kinds of practical optimization tasks performed by Data Engineers in production environments. 🚀

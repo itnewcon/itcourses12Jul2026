@@ -1,0 +1,696 @@
+Suman : Day 7 — SQL Fundamentals
+
+Complete Day-Wise PySpark + Databricks + Snowflake + AI Tools Syllabus
+Training Program Overview
+
+Duration:
+45 Days
+
+Mode:
+Theory + Hands-On + Real-Time Projects
+
+Technologies Covered:
+
+Python Basics
+SQL
+PySpark
+Databricks
+Snowflake
+Delta Lake
+AI Tools
+Generative AI Basics
+ETL Pipelines
+Cloud Concepts
+Real-Time Projects
+WEEK 1 — FOUNDATION + PYTHON + BIG DATA BASICS
+Day 1 — Course Introduction and Industry Overview
+
+Topics:
+
+Course roadmap
+Big Data industry overview
+What is Data Engineering?
+Role of PySpark
+Career opportunities
+Introduction to AI tools
+
+Learning Goal:
+Understand industry expectations and complete course structure.
+
+Hands-On:
+
+Install Python
+Install VS Code
+Create first Python program
+Day 2 — Python Basics for PySpark
+
+Topics:
+
+Variables
+Data types
+Operators
+Input/output
+Type casting
+
+Learning Goal:
+Build Python fundamentals required for PySpark.
+
+Hands-On:
+
+Calculator program
+Student marks program
+Day 3 — Python Control Statements
+
+Topics:
+
+if conditions
+loops
+nested loops
+break and continue
+
+Learning Goal:
+Understand programming logic.
+
+Hands-On:
+
+Number patterns
+Prime number checker
+Day 4 — Functions and Modules
+
+Topics:
+
+Functions
+Parameters
+Return values
+Python modules
+
+Learning Goal:
+Create reusable code structures.
+
+Hands-On:
+
+Employee salary calculator
+Custom utility functions
+Day 5 — Python Collections
+
+Topics:
+
+List
+Tuple
+Set
+Dictionary
+
+Learning Goal:
+Work with structured data collections.
+
+Hands-On:
+
+Student record management system
+Day 6 — File Handling
+
+Topics:
+
+Read files
+Write files
+CSV basics
+Exception handling
+
+Learning Goal:
+Work with external datasets.
+
+Hands-On:
+
+Read employee CSV file
+Error handling program
+Day 7 — SQL Fundamentals
+
+Topics:
+
+SELECT
+WHERE
+ORDER BY
+GROUP BY
+HAVING
+
+Learning Goal:
+Build SQL foundation for data engineering.
+
+Hands-On:
+
+Create student database
+Query operations
+WEEK 2 — ADVANCED SQL + BIG DATA FOUNDATION
+
+Day 8 — SQL Joins
+    Topics:
+        Inner join
+        Left join
+        Right join
+        Full join
+
+    Learning Goal:
+        Combine data from multiple tables.
+
+    Hands-On:
+        Customer and orders join project
+
+
+Day 9 — SQL Window Functions
+
+Topics:
+
+Rank
+Dense rank
+Row number
+Lead/Lag
+
+Learning Goal:
+Perform analytical SQL operations.
+
+Hands-On:
+
+Employee ranking analysis
+Day 10 — Big Data Fundamentals
+
+Topics:
+
+What is Big Data?
+Hadoop ecosystem
+Distributed computing
+Batch vs streaming
+
+Learning Goal:
+Understand Big Data architecture.
+
+Hands-On:
+
+Big Data architecture discussion
+Day 11 — Introduction to Apache Spark
+
+Topics:
+
+Spark architecture
+Driver and executors
+Cluster managers
+
+Learning Goal:
+Understand Spark internals.
+
+Hands-On:
+
+Spark architecture walkthrough
+
+Day 12 — Databricks Introduction
+
+Topics:
+
+Create Databricks account
+Workspace overview
+Cluster creation
+
+Learning Goal:
+Set up cloud-based Spark environment.
+
+Hands-On:
+
+Create Databricks cluster
+Create notebook
+
+Day 13 — First PySpark Program
+
+    Topics:
+
+    SparkSession
+    Create DataFrames
+    show()
+    printSchema()
+
+    Learning Goal:
+    Write first PySpark application.
+
+    Hands-On:
+
+    Student DataFrame project
+
+
+Day 14 — Reading Files in PySpark
+
+    Topics:
+        Read CSV
+        Read JSON
+        Infer schema
+        Header options
+
+    Learning Goal:
+        Load external datasets into Spark.
+
+    Hands-On:
+        Read sales dataset
+
+WEEK 3 — PYSPARK DATAFRAME OPERATIONS
+
+Day 15 — DataFrame Transformations
+    Topics:
+        select
+        filter
+        withColumn
+        drop
+
+    Learning Goal:
+        Transform distributed datasets.
+
+    Hands-On:
+        Customer transformation pipeline
+
+Day 16 — Data Cleaning
+
+Topics:
+
+NULL handling
+Drop duplicates
+Fill missing values
+
+Learning Goal:
+Prepare clean datasets.
+
+Hands-On:
+
+Retail data cleaning project
+Day 17 — PySpark SQL
+
+Topics:
+
+Temp views
+SQL queries
+Aggregations
+
+Learning Goal:
+Use SQL with Spark.
+
+Hands-On:
+
+Sales report generation
+Day 18 — Joins in PySpark
+
+Topics:
+
+Inner join
+Left join
+Multi-column joins
+
+Learning Goal:
+Merge distributed datasets.
+
+Hands-On:
+
+Orders and customers integration
+Day 19 — GroupBy and Aggregations
+
+Topics:
+
+sum
+avg
+count
+max/min
+
+Learning Goal:
+Perform large-scale aggregations.
+
+Hands-On:
+
+Revenue analytics project
+Day 20 — Window Functions in PySpark
+
+Topics:
+
+row_number
+rank
+dense_rank
+partitionBy
+
+Learning Goal:
+Perform advanced analytics.
+
+Hands-On:
+
+Employee salary ranking
+Day 21 — Mid-Level Mini Project
+
+Topics:
+
+ETL workflow
+
+Learning Goal:
+Combine all concepts learned so far.
+
+Hands-On:
+
+Build complete ETL pipeline
+WEEK 4 — ADVANCED PYSPARK + OPTIMIZATION
+Day 22 — RDD Fundamentals
+
+Topics:
+
+RDD creation
+map
+flatMap
+reduceByKey
+
+Learning Goal:
+Understand Spark core APIs.
+
+Hands-On:
+
+Word count project
+Day 23 — Spark Performance Tuning
+
+Topics:
+
+Partitioning
+Caching
+Persistence
+
+Learning Goal:
+Optimize Spark applications.
+
+Hands-On:
+
+Performance comparison exercise
+Day 24 — Broadcast and Optimization
+
+Topics:
+
+Broadcast joins
+Shuffle concepts
+Catalyst optimizer
+
+Learning Goal:
+Improve job efficiency.
+
+Hands-On:
+
+Optimized join pipeline
+Day 25 — Delta Lake Introduction
+
+Topics:
+
+Delta tables
+ACID transactions
+Time travel
+
+Learning Goal:
+Understand modern lakehouse architecture.
+
+Hands-On:
+
+Create Delta tables
+Day 26 — Databricks Utilities
+
+Topics:
+
+DBFS
+Notebook workflows
+Widgets
+
+Learning Goal:
+Work effectively in Databricks.
+
+Hands-On:
+
+File upload and notebook parameterization
+Day 27 — Structured Streaming Basics
+
+Topics:
+
+Streaming concepts
+Real-time processing
+
+Learning Goal:
+Understand streaming pipelines.
+
+Hands-On:
+
+Simulated streaming project
+Day 28 — Streaming Project
+
+Topics:
+
+End-to-end streaming
+
+Learning Goal:
+Build real-time Spark pipeline.
+
+Hands-On:
+
+Live sales streaming analytics
+WEEK 5 — SNOWFLAKE + CLOUD + AI TOOLS
+Day 29 — Snowflake Fundamentals
+
+Topics:
+
+Snowflake architecture
+Warehouses
+Databases
+
+Learning Goal:
+Understand cloud data warehousing.
+
+Hands-On:
+
+Create Snowflake account
+Day 30 — Snowflake SQL Operations
+
+Topics:
+
+Create tables
+Insert records
+Query execution
+
+Learning Goal:
+Work with Snowflake SQL.
+
+Hands-On:
+
+Sales warehouse creation
+Day 31 — Data Loading in Snowflake
+
+Topics:
+
+Stage
+COPY command
+CSV loading
+
+Learning Goal:
+Load cloud warehouse data.
+
+Hands-On:
+
+Upload CSV into Snowflake
+Day 32 — PySpark + Snowflake Integration
+
+Topics:
+
+Connectors
+Read/write operations
+
+Learning Goal:
+Integrate Spark with warehouse systems.
+
+Hands-On:
+
+ETL pipeline to Snowflake
+Day 33 — AI Tools for Data Engineers
+
+Topics:
+
+ChatGPT
+GitHub Copilot
+Databricks AI Assistant
+
+Learning Goal:
+Use AI-assisted engineering tools.
+
+Hands-On:
+
+AI-generated PySpark code
+Day 34 — Prompt Engineering Basics
+
+Topics:
+
+Prompt writing
+Context engineering
+AI query optimization
+
+Learning Goal:
+Interact effectively with LLMs.
+
+Hands-On:
+
+Build prompts for ETL automation
+Day 35 — Generative AI and LLM Basics
+
+Topics:
+
+LLMs
+Embeddings
+Vector databases
+RAG overview
+
+Learning Goal:
+Understand AI engineering foundations.
+
+Hands-On:
+
+Simple text summarization demo
+WEEK 6 — PROJECTS + INTERVIEW PREPARATION
+Day 36 — Project 1: Retail Analytics
+
+Learning Goal:
+Build complete analytics pipeline.
+
+Hands-On:
+
+Retail ETL project
+Day 37 — Project 2: Banking Analytics
+
+Learning Goal:
+Process large banking datasets.
+
+Hands-On:
+
+Fraud detection preparation pipeline
+Day 38 — Project 3: Log Analytics
+
+Learning Goal:
+Analyze application logs.
+
+Hands-On:
+
+Error trend analysis
+Day 39 — Project 4: Real-Time Streaming
+
+Learning Goal:
+Build streaming architecture.
+
+Hands-On:
+
+Streaming transaction analysis
+Day 40 — Project 5: Snowflake Warehouse Project
+
+Learning Goal:
+Build cloud warehouse reporting system.
+
+Hands-On:
+
+Complete Snowflake reporting pipeline
+Day 41 — Resume Building
+
+Topics:
+
+Data Engineer resume
+GitHub portfolio
+
+Learning Goal:
+Prepare job-ready profile.
+
+Hands-On:
+
+Build professional resume
+Day 42 — Interview Questions
+
+Topics:
+
+PySpark interview questions
+SQL interview questions
+Databricks questions
+
+Learning Goal:
+Prepare for technical interviews.
+
+Hands-On:
+
+Mock interview session
+Day 43 — Coding Assessment Practice
+
+Topics:
+
+Problem solving
+ETL coding scenarios
+
+Learning Goal:
+Improve coding confidence.
+
+Hands-On:
+
+Assessment challenges
+Day 44 — Industry Architecture Discussion
+
+Topics:
+
+Real enterprise architecture
+Cloud pipeline flow
+
+Learning Goal:
+Understand production systems.
+
+Hands-On:
+
+Architecture design activity
+Day 45 — Final Capstone Project + Course Conclusion
+
+Learning Goal:
+Demonstrate complete Data Engineering workflow.
+
+Hands-On:
+
+End-to-end industry project presentation
+Projects Included
+
+Projects:
+
+Sales Analytics
+Banking ETL Pipeline
+Retail Analytics
+Streaming Analytics
+Snowflake Reporting
+AI-assisted ETL Pipeline
+Log Analytics System
+Tools Covered
+
+Tools:
+
+Python
+SQL
+PySpark
+Apache Spark
+Databricks
+Snowflake
+Delta Lake
+GitHub
+VS Code
+ChatGPT
+GitHub Copilot
+Databricks AI Assistant
+Certifications Preparation Included
+
+Certifications:
+
+Databricks Certified Associate Developer
+SnowPro Core Certification
+Azure Data Engineer Associate
+AWS Data Analytics
+Final Outcome
+
+After completing this program, learners will be able to:
+
+Build PySpark applications
+Create ETL pipelines
+Work on Databricks
+Use Snowflake
+Process Big Data
+Work with AI-assisted tools
+Handle cloud-based workflows
+Attend Data Engineering interviews confidently
+Build real-world projects
+
+This training is designed completely for industry readiness and practical implementation.

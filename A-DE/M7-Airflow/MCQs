@@ -1,0 +1,381 @@
+50 MCQs — Workflow Orchestration & Apache Airflow
+Session 33: Orchestration Concepts
+1. What is orchestration in data engineering?
+
+A. Data deletion
+B. Managing workflow execution
+C. Database indexing
+D. UI design
+
+2. Why is orchestration important?
+
+A. To increase monitor size
+B. To manage dependencies and scheduling
+C. To create games
+D. To reduce RAM
+
+3. Which problem does orchestration solve?
+
+A. Manual workflow execution
+B. Screen brightness
+C. Browser rendering
+D. Audio issues
+
+4. DAG stands for:
+
+A. Data Access Gateway
+B. Directed Acyclic Graph
+C. Dynamic Array Generator
+D. Distributed API Grid
+
+5. In a DAG, tasks are represented as:
+
+A. Files
+B. Tables
+C. Nodes
+D. Images
+
+6. DAGs must NOT contain:
+
+A. Operators
+B. Dependencies
+C. Cycles
+D. Tasks
+
+7. What does acyclic mean?
+
+A. No loops
+B. Multiple servers
+C. Parallel processing
+D. Real-time streaming
+
+8. Which is an example of scheduling?
+
+A. Running DAG daily at 8 AM
+B. Deleting database
+C. Installing software
+D. Writing HTML
+
+9. Which scheduling strategy runs continuously?
+
+A. Batch
+B. Event-driven
+C. Manual
+D. Sequential
+
+10. Cron expressions are used for:
+
+A. UI styling
+B. Task scheduling
+C. Database normalization
+D. Encryption
+
+11. Which schedule runs every day?
+
+A. @hourly
+B. @daily
+C. @monthly
+D. @yearly
+
+12. Which schedule runs every hour?
+
+A. @weekly
+B. @daily
+C. @hourly
+D. @monthly
+
+13. Event-driven scheduling starts based on:
+
+A. Screen resolution
+B. External events
+C. CPU speed
+D. Browser cookies
+
+14. Batch processing usually handles:
+
+A. Continuous events
+B. Large chunks of data
+C. Audio streaming
+D. Image editing
+
+15. Streaming pipelines process data:
+
+A. Once per year
+B. In real time
+C. Monthly
+D. Offline only
+
+Session 34: Apache Airflow
+16. Apache Airflow is mainly used for:
+
+A. Graphic design
+B. Workflow orchestration
+C. Gaming
+D. Web hosting
+
+17. Airflow workflows are defined using:
+
+A. HTML
+B. CSS
+C. Python
+D. JavaScript
+
+18. The Airflow UI runs in:
+
+A. Scheduler
+B. Metadata DB
+C. Webserver
+D. Worker
+
+19. Which Airflow component schedules tasks?
+
+A. Worker
+B. Scheduler
+C. Trigger
+D. Plugin
+
+20. Metadata in Airflow is stored in:
+
+A. Excel
+B. Metadata database
+C. HTML files
+D. Browser cache
+
+21. A DAG file is usually stored in:
+
+A. plugins folder
+B. logs folder
+C. dags folder
+D. config folder
+
+22. Which operator runs Python functions?
+
+A. BashOperator
+B. PythonOperator
+C. EmailOperator
+D. SQLSensor
+
+23. BashOperator is used to:
+
+A. Run shell commands
+B. Create charts
+C. Send packets
+D. Monitor CPU
+
+24. Sensors are mainly used for:
+
+A. Styling UI
+B. Waiting for events/resources
+C. Compressing files
+D. Data encryption
+
+25. FileSensor waits for:
+
+A. API response
+B. Database table
+C. File availability
+D. Email alert
+
+26. Which dependency syntax is correct?
+
+A. task1 == task2
+B. task1 + task2
+C. task1 >> task2
+D. task1 <> task2
+
+27. Airflow DAGs are represented as:
+
+A. Tables
+B. Graphs
+C. Images
+D. Arrays
+
+28. Which Airflow command initializes database?
+
+A. airflow init
+B. airflow db init
+C. airflow start
+D. airflow scheduler init
+
+29. Airflow UI default port is:
+
+A. 3306
+B. 5000
+C. 8080
+D. 1521
+
+30. Which component executes tasks?
+
+A. Webserver
+B. Worker
+C. Scheduler
+D. DAG parser
+
+31. What is the purpose of the Scheduler?
+
+A. Execute browser scripts
+B. Trigger task execution
+C. Create dashboards
+D. Compile Python
+
+32. Which executor is commonly used for beginners?
+
+A. CeleryExecutor
+B. KubernetesExecutor
+C. SequentialExecutor
+D. LocalClusterExecutor
+
+33. Airflow supports workflow dependency management using:
+
+A. DAGs
+B. APIs
+C. HTML
+D. CSS
+
+34. What does catchup=False mean?
+
+A. Disable scheduler
+B. Skip past DAG runs
+C. Stop retries
+D. Disable logs
+
+Session 35: Airflow Advanced
+35. XCom stands for:
+
+A. External Communication
+B. Cross Communication
+C. XML Command
+D. Extra Compute
+
+36. XCom is used for:
+
+A. Large dataset transfer
+B. Task communication
+C. UI rendering
+D. Docker deployment
+
+37. Which method pushes data into XCom?
+
+A. xcom_insert()
+B. xcom_push()
+C. xcom_add()
+D. xcom_send()
+
+38. Which method retrieves XCom data?
+
+A. xcom_pull()
+B. xcom_get()
+C. xcom_fetch()
+D. xcom_read()
+
+39. XCom should ideally store:
+
+A. Huge CSV files
+B. Images
+C. Small metadata values
+D. Videos
+
+40. Backfilling is used for:
+
+A. Future scheduling
+B. Historical DAG runs
+C. UI customization
+D. Cloud storage
+
+41. Which command performs backfill?
+
+A. airflow dags run
+B. airflow dags backfill
+C. airflow task execute
+D. airflow scheduler backfill
+
+42. Retry handling helps recover from:
+
+A. Permanent hardware removal
+B. Temporary failures
+C. CSS errors
+D. DNS setup
+
+43. Which parameter controls retries?
+
+A. retry_count
+B. retry_limit
+C. retries
+D. max_retry
+
+44. retry_delay defines:
+
+A. DAG timeout
+B. Delay between retries
+C. Scheduler speed
+D. Database refresh time
+
+45. SLA stands for:
+
+A. Server Level Access
+B. Service Level Agreement
+C. Scheduled Load Automation
+D. Sequential Logic Access
+
+46. SLA monitoring checks whether:
+
+A. CPU is overloaded
+B. Tasks finish within expected time
+C. Database is deleted
+D. Docker is installed
+
+47. Which parameter sets SLA?
+
+A. timeout
+B. retries
+C. sla
+D. catchup
+
+48. execution_timeout is used to:
+
+A. Stop long-running tasks
+B. Schedule DAGs
+C. Push XCom data
+D. Create logs
+
+49. Which task state indicates successful execution?
+
+A. queued
+B. failed
+C. success
+D. retry
+
+50. Which task state indicates task is waiting for execution?
+
+A. running
+B. queued
+C. success
+D. failed
+
+Answers
+Q	Ans	Q	Ans
+1	B	26	C
+2	B	27	B
+3	A	28	B
+4	B	29	C
+5	C	30	B
+6	C	31	B
+7	A	32	C
+8	A	33	A
+9	B	34	B
+10	B	35	B
+11	B	36	B
+12	C	37	B
+13	B	38	A
+14	B	39	C
+15	B	40	B
+16	B	41	B
+17	C	42	B
+18	C	43	C
+19	B	44	B
+20	B	45	B
+21	C	46	B
+22	B	47	C
+23	A	48	A
+24	B	49	C
+25	C	50	B

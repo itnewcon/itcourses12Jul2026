@@ -1,0 +1,13 @@
+OOP - Object Oriented Programming
+
+Pure OOP
+
+Demo.java
+
+class Demo
+{
+    public static void main(String[] args)
+    {
+        System.out.println("Hello Java...");
+    }
+}

@@ -1,0 +1,326 @@
+PySpark Databricks Practice Assignments (with Solutions)
+
+These assignments are perfect for practicing in Databricks notebooks.
+
+Assignment 1 — Create DataFrame
+    Task
+
+        Create a DataFrame for employees:
+
+        id	name	salary
+        1	Amit	50000
+        2	Neha	65000
+        3	Ravi	45000
+
+        Show the DataFrame.
+
+    Solution
+        data = [
+            (1, "Amit", 50000),
+            (2, "Neha", 65000),
+            (3, "Ravi", 45000)
+        ]
+
+        columns = ["id", "name", "salary"]
+
+        df = spark.createDataFrame(data, columns)
+
+        df.show()
+
+Assignment 2 — Select Single Column
+    Task
+        Display only employee names.
+
+    Solution
+        df.select("name").show()
+
+Assignment 3 — Filter Records
+    Task
+        Show employees whose salary is greater than 50000.
+
+    Solution
+        df.filter(df.salary > 50000).show()
+        
+Assignment 4 — Add New Column
+    Task
+
+    Add a new column named bonus with value:
+
+    salary * 0.10
+    Solution
+    from pyspark.sql.functions import col
+
+    df_bonus = df.withColumn("bonus", col("salary") * 0.10)
+
+    df_bonus.show()
+Assignment 5 — Rename Column
+    Task
+
+    Rename column salary to monthly_salary.
+
+    Solution
+    df2 = df.withColumnRenamed("salary", "monthly_salary")
+
+    df2.show()
+Assignment 6 — Sort Data
+    Task
+
+    Sort employees by salary descending.
+
+    Solution
+    df.orderBy(df.salary.desc()).show()
+Assignment 7 — Count Records
+Task
+
+Count total employees.
+
+Solution
+df.count()
+Assignment 8 — Remove Duplicate Rows
+Task
+
+Create duplicate data and remove duplicates.
+
+Solution
+data = [
+    (1, "Amit"),
+    (1, "Amit"),
+    (2, "Neha")
+]
+
+columns = ["id", "name"]
+
+df = spark.createDataFrame(data, columns)
+
+df.dropDuplicates().show()
+Assignment 9 — Group By
+Task
+
+Find total salary department-wise.
+
+Input Data
+name	department	salary
+Amit	IT	50000
+Neha	HR	40000
+Ravi	IT	60000
+Solution
+from pyspark.sql.functions import sum
+
+data = [
+    ("Amit", "IT", 50000),
+    ("Neha", "HR", 40000),
+    ("Ravi", "IT", 60000)
+]
+
+columns = ["name", "department", "salary"]
+
+df = spark.createDataFrame(data, columns)
+
+df.groupBy("department").agg(sum("salary")).show()
+Assignment 10 — SQL Query
+Task
+
+Run SQL query to display employees with salary > 50000.
+
+Solution
+df.createOrReplaceTempView("employees")
+
+spark.sql("""
+SELECT *
+FROM employees
+WHERE salary > 50000
+""").show()
+Assignment 11 — Handle Null Values
+Task
+
+Replace null salaries with 0.
+
+Solution
+data = [
+    (1, "Amit", 50000),
+    (2, "Neha", None),
+    (3, "Ravi", 45000)
+]
+
+columns = ["id", "name", "salary"]
+
+df = spark.createDataFrame(data, columns)
+
+df.fillna(0).show()
+Assignment 12 — Read CSV File
+Task
+
+Read CSV file from Databricks FileStore.
+
+Solution
+df = spark.read.csv(
+    "/FileStore/employees.csv",
+    header=True,
+    inferSchema=True
+)
+
+df.show()
+Assignment 13 — Write CSV File
+Task
+
+Save DataFrame as CSV.
+
+Solution
+df.write.mode("overwrite").csv("/FileStore/output")
+Assignment 14 — Create Age Category
+Task
+
+Create new column:
+
+Adult if age >= 18
+Minor otherwise
+Solution
+from pyspark.sql.functions import when
+
+data = [
+    ("Amit", 20),
+    ("Rahul", 15)
+]
+
+columns = ["name", "age"]
+
+df = spark.createDataFrame(data, columns)
+
+df2 = df.withColumn(
+    "category",
+    when(df.age >= 18, "Adult").otherwise("Minor")
+)
+
+df2.show()
+Assignment 15 — Join Two DataFrames
+Task
+
+Join employee and department DataFrames using department_id.
+
+Solution
+emp_data = [
+    (1, "Amit", 101),
+    (2, "Neha", 102)
+]
+
+dept_data = [
+    (101, "IT"),
+    (102, "HR")
+]
+
+emp_df = spark.createDataFrame(
+    emp_data,
+    ["id", "name", "department_id"]
+)
+
+dept_df = spark.createDataFrame(
+    dept_data,
+    ["department_id", "department_name"]
+)
+
+joined_df = emp_df.join(
+    dept_df,
+    "department_id"
+)
+
+joined_df.show()
+Assignment 16 — Find Maximum Salary
+Task
+
+Find maximum salary.
+
+Solution
+from pyspark.sql.functions import max
+
+df.select(max("salary")).show()
+Assignment 17 — Convert DataFrame to Pandas
+Task
+
+Convert PySpark DataFrame to Pandas DataFrame.
+
+Solution
+pandas_df = df.toPandas()
+
+print(pandas_df)
+Assignment 18 — Cache DataFrame
+Task
+
+Cache DataFrame in memory.
+
+Solution
+df.cache()
+
+df.show()
+Assignment 19 — Create Temporary View
+Task
+
+Create temporary SQL view and run query.
+
+Solution
+df.createOrReplaceTempView("student_table")
+
+spark.sql("""
+SELECT *
+FROM student_table
+""").show()
+Assignment 20 — End-to-End Mini Project
+Task
+Create employee DataFrame
+Filter salary > 50000
+Add bonus column
+Sort by salary
+Save output CSV
+Solution
+from pyspark.sql.functions import col
+
+data = [
+    (1, "Amit", 50000),
+    (2, "Neha", 70000),
+    (3, "Ravi", 80000)
+]
+
+columns = ["id", "name", "salary"]
+
+df = spark.createDataFrame(data, columns)
+
+result = (
+    df.filter(col("salary") > 50000)
+      .withColumn("bonus", col("salary") * 0.10)
+      .orderBy(col("salary").desc())
+)
+
+result.show()
+
+result.write.mode("overwrite").csv("/FileStore/final_output")
+Recommended Learning Path
+
+Practice in this order:
+
+Create DataFrame
+select()
+filter()
+withColumn()
+groupBy()
+SQL
+joins
+file handling
+optimization
+mini projects
+Real Interview Questions to Try
+Difference between:
+select
+withColumn
+filter
+Difference between:
+groupBy
+orderBy
+Difference between:
+inner join
+left join
+What is lazy evaluation in PySpark?
+Difference between:
+cache
+persist
+What are transformations and actions?
+What is SparkSession?
+Why is PySpark faster than Pandas for big data?

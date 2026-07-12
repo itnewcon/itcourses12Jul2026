@@ -1,0 +1,449 @@
+Shilpa 16 June - Day 14
+17 June Topic: Day 15 – ETL Test Scenarios
+
+
+Module 1: ETL Testing Fundamentals (Days 1–5)
+Day 1 – Introduction to ETL Testing
+Theory
+What is ETL?
+What is ETL Testing?
+ETL Testing vs Manual Testing
+Data Lifecycle
+Role of ETL Tester
+Hands-on
+Understand ETL architecture
+Explore sample source and target databases
+Learning Goal
+
+Understand ETL concepts, architecture, and responsibilities of an ETL Tester.
+
+Day 2 – Data Warehouse Basics
+Theory
+Data Warehouse Concepts
+OLTP vs OLAP
+Fact Tables
+Dimension Tables
+Hands-on
+Create sample fact and dimension tables
+Learning Goal
+
+Understand data warehouse architecture and storage concepts.
+
+Day 3 – ETL Process Flow
+Theory
+Extract
+Transform
+Load
+Data Movement Process
+Hands-on
+Analyze ETL workflow diagrams
+Learning Goal
+
+Understand complete ETL data flow from source to target.
+
+Day 4 – ETL Testing Lifecycle
+Theory
+Requirement Analysis
+Test Planning
+Test Design
+Test Execution
+Hands-on
+Create ETL test scenarios
+Learning Goal
+
+Learn ETL Testing phases and deliverables.
+
+Day 5 – ETL Testing Types
+Theory
+Data Validation
+Completeness Testing
+Transformation Testing
+Regression Testing
+Hands-on
+Identify test cases for each type
+Learning Goal
+
+Differentiate various ETL testing methodologies.
+
+Module 2: SQL for ETL Testing (Days 6–12)
+Day 6 – SQL Fundamentals
+Theory
+SELECT
+WHERE
+ORDER BY
+DISTINCT
+Hands-on
+Query employee database
+Learning Goal
+
+Retrieve and filter data efficiently.
+
+Day 7 – Joins
+Theory
+Inner Join
+Left Join
+Right Join
+Full Join
+Hands-on
+Join multiple tables
+Learning Goal
+
+Validate relationships between source and target tables.
+
+Day 8 – Aggregate Functions
+Theory
+COUNT
+SUM
+AVG
+MAX
+MIN
+Hands-on
+Data reconciliation queries
+Learning Goal
+
+Validate record counts and totals.
+
+Day 9 – Grouping Data
+Theory
+GROUP BY
+HAVING
+Hands-on
+Validate grouped records
+Learning Goal
+
+Perform aggregation validations.
+
+Day 10 – Subqueries
+Theory
+Nested Queries
+Correlated Queries
+Hands-on
+Data comparison validation
+Learning Goal
+
+Create complex ETL validation queries.
+
+Day 11 – Set Operators
+Theory
+UNION
+UNION ALL
+INTERSECT
+MINUS
+Hands-on
+Source vs Target comparison
+Learning Goal
+
+Identify data mismatches.
+
+Day 12 – Advanced SQL
+Theory
+Window Functions
+Rank
+Dense Rank
+Row Number
+Hands-on
+Advanced reconciliation testing
+Learning Goal
+
+Validate complex business transformations.
+
+Module 3: ETL Test Case Design (Days 13–18)
+Day 13 – Requirement Analysis
+Theory
+BRD
+SRS
+Mapping Documents
+Hands-on
+Analyze ETL requirement document
+Learning Goal
+
+Understand business requirements.
+
+Day 14 – Source to Target Mapping
+Theory
+Mapping Documents
+Data Flow Analysis
+Hands-on
+Prepare mapping sheet
+Learning Goal
+
+Interpret source-target relationships.
+
+Day 15 – ETL Test Scenarios
+Theory
+Scenario Creation
+Hands-on
+
+Write 20 ETL scenarios
+Learning Goal
+
+Design ETL test coverage.
+
+Day 16 – ETL Test Cases
+Theory
+Positive Cases
+Negative Cases
+Hands-on
+Create detailed test cases
+Learning Goal
+
+Build effective ETL test cases.
+
+Day 17 – Test Data Preparation
+Theory
+Data Setup
+Boundary Data
+Hands-on
+Generate test datasets
+Learning Goal
+
+Prepare validation datasets.
+
+Day 18 – Traceability Matrix
+Theory
+RTM
+Hands-on
+Create ETL RTM
+Learning Goal
+
+Track requirements and testing coverage.
+
+Module 4: Data Validation Testing (Days 19–25)
+Day 19 – Source Data Validation
+Hands-on
+Validate source records
+Learning Goal
+
+Verify source system integrity.
+
+Day 20 – Target Data Validation
+Hands-on
+Validate loaded data
+Learning Goal
+
+Verify target database accuracy.
+
+Day 21 – Record Count Validation
+Hands-on
+Compare source-target counts
+Learning Goal
+
+Ensure completeness of data load.
+
+Day 22 – Duplicate Validation
+Hands-on
+Identify duplicate records
+Learning Goal
+
+Ensure uniqueness of data.
+
+Day 23 – Null Validation
+Hands-on
+Validate mandatory fields
+Learning Goal
+
+Identify missing data issues.
+
+Day 24 – Data Type Validation
+Hands-on
+Validate column datatypes
+Learning Goal
+
+Ensure schema correctness.
+
+Day 25 – Constraint Validation
+Hands-on
+Validate PK/FK constraints
+Learning Goal
+
+Verify database integrity.
+
+Module 5: Transformation Testing (Days 26–31)
+Day 26 – Transformation Rules
+Theory
+Business Rules
+Hands-on
+Validate transformation logic
+Learning Goal
+
+Verify business calculations.
+
+Day 27 – Data Conversion Testing
+Hands-on
+String to Numeric conversions
+Learning Goal
+
+Validate format conversions.
+
+Day 28 – Lookup Testing
+Hands-on
+Validate lookup mappings
+Learning Goal
+
+Verify reference data usage.
+
+Day 29 – Aggregation Testing
+Hands-on
+Validate summaries
+Learning Goal
+
+Verify aggregation logic.
+
+Day 30 – Calculated Field Testing
+Hands-on
+Validate formulas
+Learning Goal
+
+Ensure calculation accuracy.
+
+Day 31 – Business Rule Validation
+Hands-on
+End-to-end transformation testing
+Learning Goal
+
+Validate complete transformation workflow.
+
+Module 6: ETL Tools & Informatica Concepts (Days 32–36)
+Day 32 – Informatica Overview
+Theory
+ETL Tools Overview
+Informatica Architecture
+Hands-on
+Explore Informatica interface
+Learning Goal
+
+Understand ETL tool ecosystem.
+
+Day 33 – Informatica Mappings
+Hands-on
+Create mapping workflows
+Learning Goal
+
+Understand ETL implementation.
+
+Day 34 – Informatica Transformations
+Hands-on
+Lookup
+Aggregator
+Expression
+Learning Goal
+
+Understand transformation processing.
+
+Day 35 – Workflow Monitoring
+Hands-on
+Monitor ETL jobs
+Learning Goal
+
+Track ETL execution status.
+
+Day 36 – Error Handling
+Hands-on
+Analyze ETL failures
+Learning Goal
+
+Identify and troubleshoot ETL issues.
+
+Module 7: ETL Automation Testing (Days 37–40)
+Day 37 – Automation Basics
+Theory
+Why Automate ETL Testing
+Hands-on
+Setup automation environment
+Learning Goal
+
+Understand ETL automation framework.
+
+Day 38 – Python for ETL Testing
+Hands-on
+Database connectivity
+Query execution
+Learning Goal
+
+Automate database validations.
+
+Day 39 – PyTest Framework
+Hands-on
+ETL validation scripts
+Learning Goal
+
+Build automated ETL test suites.
+
+Day 40 – Reporting
+Hands-on
+Generate validation reports
+Learning Goal
+
+Create reusable automation reports.
+
+Module 8: Cloud ETL Testing (Days 41–43)
+Day 41 – Azure Data Factory Testing
+Theory
+ADF Pipelines
+ETL Validation
+Hands-on
+Test sample ADF pipeline
+Learning Goal
+
+Validate cloud ETL processes.
+
+Day 42 – AWS ETL Testing
+Theory
+AWS Glue
+Redshift
+Hands-on
+Validate cloud data loads
+Learning Goal
+
+Understand AWS-based ETL testing.
+
+Day 43 – Big Data ETL Testing
+Theory
+Hadoop
+Spark ETL
+Hands-on
+Validate large-scale datasets
+Learning Goal
+
+Learn ETL testing in Big Data environments.
+
+Module 9: Real-Time Project & Interview Preparation (Days 44–45)
+Day 44 – End-to-End ETL Testing Project
+Project
+
+Retail Sales Data Warehouse Testing
+
+Tasks
+Requirement Analysis
+Mapping Validation
+SQL Validation
+Transformation Testing
+Defect Reporting
+Learning Goal
+
+Execute a complete ETL testing project independently.
+
+Day 45 – ETL Interview Preparation
+Topics
+ETL Testing Interview Questions
+SQL Interview Questions
+Scenario-Based Questions
+Real-Time Challenges
+Mock Interview
+Learning Goal
+
+Become job-ready for ETL Tester, Data Quality Tester, Data Warehouse Tester, and ETL QA Engineer roles.
+
+Final Outcomes After 45 Days
+
+You will be able to:
+    Understand Data Warehouse Concepts
+    Write Advanced SQL Queries
+    Perform Source-to-Target Validation
+    Validate ETL Transformations
+    Test Informatica Workflows
+    Automate ETL Testing Using Python
+    Test Azure Data Factory Pipelines
+    Test AWS Glue Jobs
+    Work on Real-Time ETL Projects
+    Crack ETL Testing Interviews with Confidence

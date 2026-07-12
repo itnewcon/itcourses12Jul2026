@@ -1,0 +1,105 @@
+Day 15 – ETL Test Scenarios, Performance Validation, Error Validation & Incremental Load
+15 MCQs
+Q1. What is the primary purpose of an ETL Test Scenario?
+A. Execute SQL Queries
+B. Define high-level validations
+C. Load data into target
+D. Create tables
+
+Q2. Who typically creates ETL Test Scenarios?
+A. Business User
+B. Project Manager
+C. ETL Tester
+D. DBA
+
+Q3. Which comes first in the testing process?
+A. Test Cases
+B. Test Scenarios
+C. Defects
+D. ETL Execution
+
+Q4. Which document is mainly used to create ETL Test Scenarios?
+A. Salary Sheet
+B. Attendance Register
+C. BRD/SRS/Mapping Document
+D. Employee ID Card
+
+Q5. Which of the following is a valid ETL Test Scenario?
+A. Run SQL Query
+B. Verify source and target counts match
+C. Open SQL Server
+D. Restart ETL Server
+
+Q6. Performance Validation mainly verifies:
+A. Data color
+B. ETL execution time and SLA compliance
+C. Employee attendance
+D. User passwords
+
+Q7. SLA stands for:
+A. Service Level Agreement
+B. Source Load Analysis
+C. System Load Architecture
+D. Service Load Activity
+
+Q8. An ETL job processes 5 million records in 15 minutes. SLA is 20 minutes. Result?
+A. Fail
+B. Pass
+C. Rejected
+D. Cannot Determine
+
+Q9. Error Validation ensures:
+A. Invalid records are identified and handled properly
+B. Data is encrypted
+C. Server is restarted
+D. Reports are printed
+
+Q10. Which record should typically be rejected?
+EmpID	Salary
+101	50000
+102	-2000
+
+A. EmpID 101
+B. EmpID 102
+C. Both
+D. None
+
+Q11. What is Incremental Load?
+A. Load all records every day
+B. Delete all records
+C. Load only new or changed records
+D. Backup database
+
+Q12. Which load type is generally faster?
+A. Full Load
+B. Incremental Load
+C. Manual Load
+D. Static Load
+
+Q13. Which query helps identify duplicate records after an Incremental Load?
+A.
+SELECT * FROM Employee;
+
+B.
+SELECT COUNT(*) FROM Employee;
+
+C.
+SELECT EmpID, COUNT(*)
+FROM Employee
+GROUP BY EmpID
+HAVING COUNT(*) > 1;
+
+D.
+DELETE FROM Employee;
+
+Q14. During Incremental Load Testing, what should happen to unchanged records?
+A. Reloaded every time
+B. Deleted
+C. Not reloaded
+D. Converted to NULL
+
+Q15. Which validation checks that rejected records are stored in an error/reject table?
+A. Performance Validation
+B. Error Validation
+C. Regression Testing
+D. Smoke Testing

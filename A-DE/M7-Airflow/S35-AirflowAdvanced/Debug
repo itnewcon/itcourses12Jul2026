@@ -1,0 +1,70 @@
+COMPLETE DEBUGGING STEPS USED TO FIX AIRFLOW + DOCKER
+Problem 1 — Docker Desktop Not Opening
+Symptoms
+Clicking Docker Desktop does nothing
+Docker icon missing
+Docker UI not opening
+docker ps fails
+Fix Steps
+Step 1 — Close All Programs
+
+Close:
+
+VS Code
+PowerShell
+Docker Desktop
+Step 2 — Open PowerShell as Administrator
+
+Search:PowerShell
+Run as Administrator
+
+Step 3 — Shutdown WSL
+
+Run:
+
+wsl --shutdown
+
+Wait 10 seconds.
+
+Step 4 — Restart Docker Service
+
+Run:
+
+net stop com.docker.service
+
+Then:
+
+net start com.docker.service
+Step 5 — Start Docker Desktop Manually
+
+Run: Start-Process "C:\Program Files\Docker\Docker\Docker Desktop.exe"
+
+
+
+Problem 4 — Docker Compose Version Warning
+Warning
+the attribute `version` is obsolete
+Fix
+
+Remove:
+
+version: '3'
+
+from docker-compose.yaml.
+
+
+
+If You Want to Reset Password
+
+Easiest method:
+
+Create NEW user
+
+Run:
+
+docker exec -it airflowdocker-airflow-1 airflow users create --username myuser --password mypass --firstname Test --lastname User --role Admin --email test@example.com
+
+Then login with:
+
+Username: myuser
+Password: mypass

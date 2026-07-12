@@ -1,0 +1,253 @@
+Java I/O & Serialization
+
+Part 1: Tracing File Ending \n on Unix vs Windows
+
+    String s = "Hello \n";
+
+    s.getBytes().length
+
+    gives different results on Unix and Windows ?
+
+    \n means ?
+        New Line Character
+
+        OS store line endings differently
+
+    UNIX/Linux Line Ending
+        UNIX uses:
+            LF (Line Feed)
+            ASCII 10
+
+            \n
+
+    Windows uses :
+        CR + LF
+        Carriage Return + Line Feed
+        1310
+        \r\n
+
+        Symbol	Meaning	            ASCII
+        \r	    Carriage Return	    13
+        \n	    Line Feed	        10
+
+    Hands-On Example
+        public class FileEndingDemo{
+            public static void main(String[] args)
+            {
+                String s = "Hello \n";
+                System.out.println(s.getBytes().length);
+            }
+        }
+
+        On UNIX/Linux
+
+        Hello + \n
+        5 + 1 = 6 bytes
+
+        On Windows
+
+        Hello + \r\n
+        5 + 2 = 7 bytes
+
+    If you directly use:
+        "Hello\n"
+
+    Java internally stores only \n.
+    When writing through certain writers like:
+        PrintWriter.println()
+        BufferedWriter.newLine()
+
+        Java converts line endings according to OS.
+        Windows stores line endings using two characters (\r\n)
+        UNIX uses one (\n)
+
+Serialization Pitfall
+    Problem Statement
+
+    You serialize object m, change a field, then serialize it again to the same stream.
+    Model m = new Model();
+    m.name = "Java";
+
+    out.writeObject(m);
+
+    m.name = "Python";
+    out.writeObject(m);
+
+    You might expect:
+        Java
+        Python
+
+    Receiver gets:
+        Java
+        Java
+
+    Java Serialization keeps an internal object reference table.
+    When the same object is serialized again:
+        Java sends only a reference handle
+        NOT the updated object data
+
+    This prevents infinite loops and duplicate object transfer
+
+
+        import java.io.*;
+
+        class Model implements Serializable {
+            String name;
+        }
+
+        public class SerializationDemo {
+            public static void main(String[] args) throws Exception {
+
+                ByteArrayOutputStream bos = new ByteArrayOutputStream();
+                ObjectOutputStream out = new ObjectOutputStream(bos);
+
+                Model m = new Model();
+                m.name = "Java";
+
+                out.writeObject(m);
+
+                m.name = "Python";
+                out.writeObject(m);
+
+                ObjectInputStream in =
+                    new ObjectInputStream(
+                        new ByteArrayInputStream(bos.toByteArray())
+                    );
+
+                Model m1 = (Model) in.readObject();
+                Model m2 = (Model) in.readObject();
+
+                System.out.println(m1.name);
+                System.out.println(m2.name);
+            }
+        }
+
+    Output
+        Java
+        Java
+
+
+    out.reset();  before second serialization.
+
+    Fixed:
+
+        out.writeObject(m);
+
+        m.name = "Python";
+
+        out.reset();
+
+        out.writeObject(m);
+
+        Now receiver gets:
+            Java
+            Python
+
+
+    Why does Java serialization cache objects?
+    To preserve object identity and avoid duplicate serialization.
+
+
+
+
+
+3 - Decorator Pattern – Text Reading Framework
+    What is Decorator Pattern?
+
+    Decorator Pattern adds functionality dynamically without modifying original class.
+
+    UML Structure
+        Component Interface
+            ↑
+        Concrete Component
+            ↑
+        Decorator
+            ↑
+        Concrete Decorator
+
+        Java Reader Classes
+
+            Java already uses Decorator Pattern:
+
+                FileReader
+                BufferedReader
+                LineNumberReader
+
+        Goal:
+            Create:
+               Reader interface
+                Decorator abstract class
+                LineNumberReader decorator 
+
+            Step 1: Component Interface
+                interface Reader {
+                    String read();
+                }
+
+            Step 2: Concrete Component
+                class SimpleReader implements Reader {
+
+                    public String read() {
+                        return "Hello World";
+                    }
+                }
+
+            Step 3: Decorator Abstract Class
+                abstract class ReaderDecorator implements Reader {
+
+                    protected Reader reader;
+
+                    public ReaderDecorator(Reader reader) {
+                        this.reader = reader;
+                    }
+
+                    public String read() {
+                        return reader.read();
+                    }
+                }
+
+
+            Concrete Decorator
+                class LineNumberReader extends ReaderDecorator {
+
+                    public LineNumberReader(Reader reader) {
+                        super(reader);
+                    }
+
+                    public String read() {
+                        return "1: " + super.read();
+                    }
+                }
+
+            Step 5: Client Code
+                public class DecoratorDemo {
+
+                    public static void main(String[] args) {
+                        // Farmer me Apple
+                        Reader reader = new SimpleReader();
+
+                        //reader contains reader
+                        // Agent
+                        Reader lineReader =
+                            new LineNumberReader(reader);
+
+                        System.out.println(lineReader.read());
+                    }
+                }
+
+        1: Hello World
+
+
+Final Interview Questions
+Q1: Why does Windows use \r\n?
+
+Historical typewriter compatibility.
+
+Q2: Why does serialization cache objects?
+
+To preserve identity and optimize performance.
+
+Q3: Which Java I/O classes use Decorator Pattern?
+BufferedReader
+DataInputStream
+LineNumberReader

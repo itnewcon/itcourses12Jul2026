@@ -1,0 +1,99 @@
+Create Spring Boot Project
+    VSCode
+    Spring Boot
+    Spring Initializr
+
+PART 1 – Open VS Code
+PART 2 – Install Required Extensions
+         Install Java Extension Pack -> Install
+         Install Spring Boot Extension Pack - Install
+
+PART 3 – Create Spring Boot Project
+        Ctrl + Shift + P
+        Search: Spring Initializr: Create a Maven Project
+        Spring Boot Version: 4.0.6
+        Project Language: Java
+        Group Id: com.example
+        artifact id: demo
+        package name: default
+        packaging type: Jar
+        Java Version: 21
+
+        Spring Web
+        Spring Data JPA
+
+    Finish Dependency Selection
+    Choose Project Location
+
+    VS Code now:
+        Downloads project
+        Creates Maven structure
+        Downloads dependencies
+
+    Open Project
+        Open VSCode and Open your project folder
+
+        Left side Explorer should show:
+
+        demo
+        ├── src
+        ├── pom.xml
+        ├── mvnw
+        └── mvnw.cmd
+
+    Open Main Application File
+        DemoApplication.java
+            @SpringBootApplication
+            public class DemoApplication {
+
+                public static void main(String[] args) {
+                    SpringApplication.run(DemoApplication.class, args);
+                }
+
+            }
+
+    Run App
+        Right-click file:
+            Run Java
+
+            Wait until you see:
+            Started DemoApplication
+
+    Verify Application
+        Open Browser
+        Open:  http://localhost:8080
+        Possible Result
+            You may see:  Whitelabel Error Page
+            Spring Boot server started successfully
+            No API created yet
+
+Create First API
+    Create Controller Package
+       Inside this package: src/main/java/com/example/demo
+       RC->demo 
+       Create package: controller
+       RC controller -> HelloController.java
+        package com.example.demo.controller;
+
+            import org.springframework.web.bind.annotation.GetMapping;
+            import org.springframework.web.bind.annotation.RestController;
+
+            @RestController
+            public class HelloController {
+                @GetMapping("/")
+                public String home() {
+                    return "Spring Boot Running Successfully!";
+                }
+            }
+ 
+        Click Run button top right corner
+
+What you achieved
+    Created Spring Boot project
+    Added dependencies
+    Ran Spring Boot app
+    Created first REST API
+    Tested in browser
+
+
+Student CRUD APIs

@@ -1,0 +1,331 @@
+Apache Airflow & Workflow Orchestration — Interview Questions and Answers
+
+Topics Covered:
+Orchestration Concepts
+DAGs
+Scheduling
+Apache Airflow
+Operators & Sensors
+XCom
+Backfilling
+Error Handling
+SLA Monitoring
+1. What is workflow orchestration?
+
+Workflow orchestration is the process of managing, scheduling, and automating execution of tasks in a pipeline.
+
+It ensures:
+
+Correct execution order
+Dependency management
+Scheduling
+Monitoring
+Retry handling
+
+Example:
+
+Extract → Transform → Load
+
+2. Why is orchestration important in data engineering?
+
+Without orchestration:
+
+Tasks run manually
+Dependencies become difficult
+Failures are hard to monitor
+Scheduling becomes unreliable
+
+Orchestration automates the entire workflow lifecycle.
+
+3. What is a DAG?
+
+DAG stands for:
+
+Directed Acyclic Graph
+
+It represents workflow structure in Airflow.
+
+Directed → tasks follow direction
+Acyclic → no infinite loops
+
+4. Why must DAGs be acyclic?
+
+Cyclic workflows create infinite loops.
+
+Example of invalid DAG:
+
+Task A → Task B → Task A
+
+This causes endless execution.
+
+5. What is scheduling in Airflow?
+
+Scheduling determines when workflows run.
+
+Examples:
+
+Schedule	Meaning
+@daily	Daily
+@hourly	Hourly
+Cron	Custom timing
+
+6. What are cron expressions?
+
+Cron expressions define custom schedules.
+
+Example:
+
+0 8 * * *
+
+Meaning:
+
+Run daily at 8 AM
+
+7. What is Apache Airflow?
+
+Apache Airflow is an open-source workflow orchestration tool used to schedule and manage pipelines.
+
+It is widely used in:
+
+ETL pipelines
+Data engineering
+Machine learning workflows
+
+8. What are the main components of Airflow architecture?
+
+Main components:
+
+Component	Purpose
+Scheduler	Triggers tasks
+Webserver	UI
+Metadata DB	Stores DAG/task info
+Worker	Executes tasks
+
+9. What is the role of the Scheduler?
+
+Scheduler monitors DAGs and determines which tasks should run.
+
+It manages:
+
+Task dependencies
+Scheduling
+Queuing
+
+10. What is the role of the Webserver?
+
+The Webserver provides Airflow UI.
+
+Used for:
+
+Monitoring DAGs
+Viewing logs
+Triggering workflows
+
+
+
+
+
+11. How do you push data into XCom?
+
+Using:
+
+xcom_push()
+
+Example:
+
+ti.xcom_push(key='name', value='Yuvan')
+
+12. How do you retrieve XCom data?
+
+Using:
+
+xcom_pull()
+
+13. Can XCom store large datasets?
+
+No.
+
+XCom should store only small metadata values.
+
+Large datasets overload metadata DB.
+
+14. What is backfilling?
+
+Backfilling means running DAGs for historical dates that were missed.
+
+15. Why is backfilling important?
+
+Helps recover missing data caused by:
+
+Failures
+Downtime
+Late pipelines
+
+16. What is catchup in Airflow?
+
+Catchup determines whether missed schedules should run automatically.
+
+17. What does catchup=False do?
+
+Skips historical DAG runs.
+
+Only future schedules execute.
+
+18. What is retry handling?
+
+Retry handling automatically reruns failed tasks.
+
+Useful for temporary failures.
+
+19. Why are retries important?
+
+Temporary issues may resolve automatically.
+
+Examples:
+
+Network issues
+Database unavailable
+API timeout
+
+20. Which parameter controls retries?
+retries
+
+
+21. What does retry_delay mean?
+
+Defines waiting time between retries.
+
+Example:
+
+retry_delay=timedelta(minutes=2)
+22. What is SLA in Airflow?
+
+SLA stands for:
+
+Service Level Agreement
+
+Defines expected completion time.
+
+23. Why use SLA monitoring?
+
+To detect delayed workflows.
+
+Useful in production environments.
+
+24. What happens if SLA is missed?
+
+Airflow records SLA miss and may trigger alerts.
+
+25. Difference between SLA and execution_timeout?
+SLA	execution_timeout
+Monitoring	Force stop
+Detect delays	Terminate long tasks
+
+26. What is execution_timeout?
+
+Stops task if execution exceeds defined limit.
+
+27. What are task dependencies in Airflow?
+
+Dependencies define execution order.
+
+Example:
+
+task1 >> task2
+
+Meaning:
+
+task2 runs after task1
+
+28. What are task states in Airflow?
+
+Common states:
+
+State	Meaning
+success	Completed
+failed	Error
+running	In progress
+queued	Waiting
+retry	Retrying
+
+29. What happens if a task fails?
+
+Downstream tasks stop unless retries or special trigger rules are configured.
+
+30. How can Airflow handle failures?
+
+Using:
+
+Retries
+Alerts
+Error handling
+SLA monitoring
+
+40. What is orchestration vs scheduling?
+Scheduling	Orchestration
+Time-based execution	Full workflow management
+41. What is the purpose of DAG visualization?
+
+Helps understand:
+
+Workflow structure
+Dependencies
+Execution flow
+42. Why is Airflow popular?
+
+Because it provides:
+
+Python-based workflows
+Scalability
+Monitoring
+Scheduling
+Retry handling
+Extensibility
+43. What are some real-world Airflow use cases?
+ETL pipelines
+ML workflows
+Data migration
+Batch processing
+Streaming orchestration
+44. How does Airflow support batch pipelines?
+
+By scheduling workflows periodically.
+
+Example:
+
+Daily ETL job
+45. Can Airflow orchestrate streaming pipelines?
+
+Yes.
+
+Airflow orchestrates streaming jobs but usually does not process streams directly.
+
+It triggers tools like:
+
+Apache Kafka
+Apache Spark
+46. What is the difference between batch and streaming?
+Batch	Streaming
+Periodic	Continuous
+Large chunks	Real-time events
+47. What are best practices for Airflow?
+Keep tasks small
+Use retries
+Monitor SLAs
+Avoid large XCom data
+Use modular DAGs
+48. Why use Docker with Airflow on Windows?
+
+Native Windows Airflow often causes compatibility issues.
+
+Docker Desktop provides stable Linux-based execution.
+
+49. What is the dags folder?
+
+Folder where Airflow reads workflow definitions.
+
+50. Explain a simple Airflow workflow you created.
+
+Example Answer:
+
+I created a DAG using PythonOperator. The workflow generated sales data, processed it, simulated streaming events, and generated a report. I used task dependencies to orchestrate execution order.

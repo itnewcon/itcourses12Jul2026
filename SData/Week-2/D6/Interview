@@ -1,0 +1,49 @@
+1. What is TCP/IP Printing?
+Answer:
+
+TCP/IP printing is a method where printers communicate over a network using IP addresses and printing protocols like RAW, LPR, or IPP.
+
+2. What is a TCP/IP Port in printing?
+Answer:
+
+A TCP/IP port is a communication endpoint used by the print server or computer to send print jobs to a network printer.
+
+3. What is the default port number for RAW printing?
+Answer:
+
+Port 9100.
+
+4. What is LPR printing?
+Answer:
+
+LPR (Line Printer Remote) is an older printing protocol commonly used in UNIX/Linux environments for queue-based printing.
+
+5. What is IPP?
+Answer:
+
+IPP (Internet Printing Protocol) is a modern protocol used for secure internet and cloud-based printing.
+
+6. Which protocol is most commonly used in enterprises?
+Answer:
+
+RAW printing using port 9100.
+
+7. Why do enterprises use network printers?
+Answer:
+
+For centralized printer management, shared access, cost control, and easier maintenance.
+
+8. What happens if printer IP address is incorrect?
+Answer:
+
+The printer cannot be reached, and print jobs will fail.
+
+9. Which Windows tool is used to manage printers and ports?
+Answer:
+
+Print Management Console.
+
+10. What troubleshooting step is commonly used when print jobs are stuck?
+Answer:
+
+Restarting the Print Spooler service.

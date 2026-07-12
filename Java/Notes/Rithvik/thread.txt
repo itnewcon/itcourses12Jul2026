@@ -1,0 +1,230 @@
+Java Threads & Synchronization
+    1. Tracing Race Conditions
+        Problem Statement
+            Inside constructor:
+                serialNum = count++;
+
+        How can two threads both assign 0 to serialNum?                
+            Count++ is NOT atomic.
+                It actually performs 3 operations:
+                    1. Read count
+                    2. Increment value
+                    3. Write back
+
+            Multiple threads can interleave these steps.
+
+        Assume Initial Value
+            count = 0
+
+            Two threads:
+                Thread T1
+                Thread T2        
+
+        Thread T1
+            Step 1: Load count into register
+            R1 = count
+            R1 = 0
+
+
+        Context Switch Happens
+            CPU pauses T1 before increment/store.
+
+
+        Thread T2
+            Step 2: Load count into register
+                R2 = count
+                R2 = 0
+            
+            Step 3: Increment register
+                R2 = R2 + 1
+                R2 = 1
+
+            Step 4: Store back to memory
+                count = 1
+            
+            Step 5: Assign serialNum
+                serialNum = 0
+
+                (T2 got old value)
+
+
+    Context Switch Back to T1
+        T1 still has:
+            R1 = 0
+        
+        Step 6: Increment register
+            R1 = 1
+        
+        Step 7: Store to memory
+            count = 1                
+
+BankAccount
+    1100$
+
+Ritvik                  Brother
+
+Cashier=1000$           Cashier2 = 1000$  
+
+wait please             1200$
+
+                        Saving account balance
+
+1000$ + 100$                        
+
+update your main balance to 1100$
+
+
+100$
+200$ in your account
+
+1100$
+
+Visual Timeline
+Time	Thread 1	Thread 2
+1	    Read 0	
+2		            Read 0
+3		            Increment to 1
+4		            Store 1
+5		            serialNum=0
+6	    Increment to 1	
+7	    Store 1	
+8	    serialNum=0
+
+
+
+
+What volatile Actually Does
+volatile int count;
+
+Means:
+
+Threads always read latest value from memory
+Prevents CPU caching issues
+
+
+
+How AtomicInteger Solves It
+    AtomicInteger
+        AtomicInteger count = new AtomicInteger(0);
+
+        Provides atomic operations using:
+            CAS (Compare-And-Swap)
+            CPU-level atomic instructions    
+
+        Atomic Increment
+            count.getAndIncrement();
+
+            This entire operation happens atomically.
+            No thread interference.
+
+
+
+
+import java.util.concurrent.atomic.AtomicInteger;
+
+public class AtomicDemo {
+
+    static AtomicInteger count =   new AtomicInteger(0);
+
+    public static void main(String[] args) {
+
+        int serialNum = count.getAndIncrement();
+
+        System.out.println(serialNum);
+    }
+}
+
+
+CPU guarantees:
+    Read + Increment + Write
+    as one indivisible operation.
+
+
+
+    class Counter {
+
+        int count = 0;
+
+        public void increment() {
+            count++;
+        }
+    }
+
+    public class RaceConditionDemo {
+
+        public static void main(String[] args)
+            throws Exception {
+
+            Counter c = new Counter();
+
+            Thread t1 = new Thread(() -> {
+                for(int i=0; i<1000; i++) {
+                    c.increment();
+                }
+            });
+
+            Thread t2 = new Thread(() -> {
+                for(int i=0; i<1000; i++) {
+                    c.increment();
+                }
+            });
+
+            t1.start();
+            t2.start();
+
+            t1.join();
+            t2.join();
+
+            System.out.println(c.count);
+        }
+    }
+
+
+import java.util.concurrent.atomic.AtomicInteger;
+
+class Counter {
+
+    AtomicInteger count =
+        new AtomicInteger(0);
+
+    public void increment() {
+        count.incrementAndGet();
+    }
+}
+
+public class AtomicDemo {
+
+    public static void main(String[] args)
+        throws Exception {
+
+        Counter c = new Counter();
+
+        Thread t1 = new Thread(() -> {
+
+            for(int i = 1; i <= 1000; i++) {
+                c.increment();
+            }
+
+            System.out.println("Thread 1 Finished");
+        });
+
+        Thread t2 = new Thread(() -> {
+
+            for(int i = 1; i <= 1000; i++) {
+                c.increment();
+            }
+
+            System.out.println("Thread 2 Finished");
+        });
+
+        t1.start();
+        t2.start();
+
+        t1.join();
+        t2.join();
+
+        System.out.println(
+            "Final Count = " + c.count
+        );
+    }
+}

@@ -1,0 +1,8 @@
+Python Programming
+
+software requirements
+    VSCode download
+    Google: python download
+    VSCode extension: python
+
+    

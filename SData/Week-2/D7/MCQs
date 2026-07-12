@@ -1,0 +1,248 @@
+1. A print queue stores:
+A. Videos
+B. Pending print jobs
+C. Passwords
+D. Drivers
+
+2. A print job is:
+A. A printer cable
+B. A document waiting to print
+C. A firewall rule
+D. A server role
+
+3. Which service manages print jobs?
+A. DHCP
+B. DNS
+C. Print Spooler
+D. IIS
+
+4. Print queues are mainly used when:
+A. Multiple jobs exist
+B. Internet fails
+C. RAM is full
+D. Firewall is disabled
+
+5. Pause Printing means:
+A. Delete jobs
+B. Stop printing temporarily
+C. Restart Windows
+D. Remove printer
+
+6. Resume Printing means:
+A. Remove queue
+B. Continue paused printing
+C. Delete spooler
+D. Shutdown server
+
+7. Canceling a print job will:
+A. Restart Windows
+B. Remove the job
+C. Add driver
+D. Change IP
+
+8. Which tool manages enterprise printers?
+A. Paint
+B. Print Management
+C. Calculator
+D. Browser
+
+9. Print queue shows:
+A. User details
+B. Job status
+C. Document name
+D. All of the above
+
+10. Which service should be restarted if queue freezes?
+A. FTP
+B. DHCP
+C. Print Spooler
+D. SQL Server
+
+11. Print queues help:
+A. Organize print jobs
+B. Manage printing order
+C. Avoid conflicts
+D. All of the above
+
+12. Queue management is important because:
+A. Multiple users print simultaneously
+B. Printers never fail
+C. Drivers are not needed
+D. Networks are removed
+
+13. Which operation removes all queued jobs?
+A. Pause
+B. Resume
+C. Cancel All Documents
+D. Restart Server
+
+14. Queue status “Paused” means:
+A. Printing active
+B. Temporarily stopped
+C. Printer deleted
+D. Driver removed
+
+15. Queue status “Error” means:
+A. Printing successful
+B. Failure occurred
+C. Queue deleted
+D. Driver installed
+
+16. Print Spooler temporarily stores jobs in:
+A. Queue
+B. BIOS
+C. Registry only
+D. GPU memory
+
+17. Print queues are useful in:
+A. Enterprise printing
+B. Shared environments
+C. Multi-user systems
+D. All of the above
+
+18. A stuck print job may affect:
+A. One user only
+B. Entire queue
+C. BIOS
+D. Azure subscription
+
+19. Which menu opens queue operations?
+A. Printer menu
+B. Help menu
+C. Edit menu
+D. BIOS menu
+
+20. Restart option in queue is used to:
+A. Reprocess print job
+B. Delete printer
+C. Restart VM
+D. Install driver
+
+21. Queue management helps administrators:
+A. Monitor jobs
+B. Troubleshoot issues
+C. Control printing
+D. All of the above
+
+22. Print jobs are usually processed:
+A. Randomly
+B. Sequentially
+C. Never
+D. Alphabetically only
+
+23. Queue operations include:
+A. Pause
+B. Resume
+C. Cancel
+D. All of the above
+
+24. Print queues can become blocked because of:
+A. Large jobs
+B. Corrupted jobs
+C. Driver issues
+D. All of the above
+
+25. Which file type can become a print job?
+A. PDF
+B. Word document
+C. Excel file
+D. All of the above
+
+26. Enterprise print servers commonly manage:
+A. Multiple printers
+B. Multiple users
+C. Multiple queues
+D. All of the above
+
+27. Print queue management improves:
+A. Productivity
+B. Monitoring
+C. Troubleshooting
+D. All of the above
+
+28. Queue window can show:
+A. Job owner
+B. Status
+C. Pages
+D. All of the above
+
+29. Print Spooler failure can cause:
+A. Queue issues
+B. Printing failure
+C. Stuck jobs
+D. All of the above
+
+30. Queue monitoring is part of:
+A. Enterprise printer administration
+B. Gaming
+C. Video streaming
+D. BIOS management
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ANSWERS (ALL TOGETHER)
+B
+B
+C
+A
+B
+
+B
+B
+B
+D
+C
+
+D
+A
+C
+B
+B
+
+16
+A
+D
+B
+A
+A
+
+21
+D
+B
+D
+D
+D
+
+D
+D
+D
+D
+A

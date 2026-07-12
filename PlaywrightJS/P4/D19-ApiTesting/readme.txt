@@ -1,7 +1,6 @@
 API testing
 
 Learn how to write automated tests for APIs [ requesting server for data ]
-
 1. Till now we have learned UI testing using PW
 2. But in real companies, testing is not only about UI.
 3. We also test APIs (backend services)
@@ -159,8 +158,7 @@ HTML Sample File
                         });
 
 
-                     expect(response.status()).toBe(200);
-
+                    expect(response.status()).toBe(200);
 
                     const body = await response.json();
                     expect(body.title).toBe('Updated Title');

@@ -1,0 +1,140 @@
+How AI can save 2-3 hours every day in your current job
+    Create reports, emails, presentations, job descriptions, property descriptions,
+    customer communication, and analysis.
+
+What will we learn ?
+    How to use AI tools to:
+        Write professional emails
+        Create reports
+        Summarize meetings
+        Analyze information
+        Generate presentations
+        Create marketing content
+        Improve customer communication
+        Automate repetitive tasks
+
+    The best part is:
+        You do not need any technical background
+        You do not need programming skills
+        You do not need to be an AI expert
+
+    If you can type a message, you can start using AI
+
+    10 to 15 minutes writing it
+    revising it
+    checking grammar
+    improving wording
+
+    With AI, the same task can oftne be completed in less than a minute
+
+    2 hours approx saving.
+        15 mins on emails
+        30 minutes on reports
+        20 minutes on presentation
+        20 minutes on planning
+    every single day.
+
+    AI is not replacing your expertise
+    AI is helping you perform your expertise faster
+
+    The people who learn work effectively with AI will be more productive than those who do not
+
+
+    Think of AI as:
+        A smart assistant
+        A research assistant
+        A content writer
+        A data analyst
+        A presentation creator
+
+
+Who has used ChatGPT ?
+
+    Prompt: Write a professional leave request email for 2 days because of family function
+
+
+Real Estate AI Hands-On
+   You are working in real estate company
+   client has booked a flat
+   manager asks:
+        Prepare a basic quantity estimate for interiors:
+            Carpet area
+            Flooring tiles
+            Paint
+
+    So we will create our own sample flat first, then use ChatGPT like AI 
+    quantity surveyor
+
+Step 1: Sample flat layout (manual data)
+    flat type: 2 BHK Apartment
+    Room	    Length	Width	Height
+    Living Room	16 ft	12 ft	10 ft
+    Bedroom 1	12 ft	12 ft	10 ft
+    Bedroom 2	12 ft	10 ft	10 ft
+    Kitchen	    10 ft	8 ft	10 ft
+    Bathroom 1	8 ft	5 ft	10 ft
+    Bathroom 2	8 ft	5 ft	10 ft
+
+
+Step 2: Convert into problem for ChatGPT
+    Open ChatGPT:
+
+    Act as quantity surveyor for real estate construction
+    Here is a 2 BHK flat layout:
+    Living Room: 16x12 ft
+    Bedroom 1: 12x12 ft
+    Bedroom 2: 12x10 ft
+    Kitchen: 10x8 ft
+    Bathroom 1: 8x5 ft
+    Bathroom 2: 8x5 ft
+
+    Calculate:
+        Carpet area
+
+
+    Give me : Total flooring area (with 5% wastage)
+    Number of 2x2 ft tiles required
+    Paintable wall area (all rooms)
+    Paint required (assume 350 sq ft per liter per coat, 2 coats)
+
+
+
+
+Free AI tools
+    ChatGPT
+    Goolge Gemini
+    Claude AI
+
+    Sales Scripts
+    Email Drafting
+    Proposal writing
+
+Content Creation
+    Canva Free
+    Adobe Express
+
+Markting AI
+    Copy.ai
+    Rytr
+    Writesonic
+
+    LangChain
+
+
+PowerBI Free
+    Sales Reports
+    Profit tracking
+
+No-Code/ Free
+    ManyChat
+    Zapier
+
+    WhatsApp Bot
+    Website chatbot
+    Auto lead replies
+    CRM automation
+
+CapCut
+Canva Video
+
+

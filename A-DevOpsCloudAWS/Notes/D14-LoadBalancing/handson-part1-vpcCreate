@@ -1,0 +1,302 @@
+Part 1 - Build AWS Network Infrastructure from scratch before Load Balancer
+
+What We Need To Create
+Before Load Balancer can work, we need:
+
+AWS Account
+    |
+    +-- VPC ( devops-vpc-vatlb )
+    |
+    +-- Internet Gateway  (devops-igw-vatlb)
+    |
+    +-- Route Table 
+    |
+    +-- Public Subnet 1 (EC2 - web server 1)
+    |
+    +-- Public Subnet 2 (EC2 - web server 2)
+    |
+    +-- Key Pair (devops-key-ec1 and devops-key-ec2)
+
+After that we will create:
+    EC2 Servers
+    Target Group
+    Load Balancer
+    Auto Scaling
+
+
+Part 1:
+    STEP 1 — Login to AWS
+        Open browser.
+
+        Go to:
+            https://console.aws.amazon.com
+            Login using your AWS account.
+
+        After login you should see:
+            AWS Management Console
+            At the top there is a search box.
+
+    STEP 2 — Create VPC - Private Office Building
+        What is VPC?
+            Think of VPC as your own private network inside AWS.
+
+        Example:
+            Office Building
+
+        Inside building you create:
+            Rooms
+            Internet
+            Employees
+
+        Similarly:
+            VPC - private office building
+                  Virtual Private Cloud
+            Subnets - 2 floors - 1 floor - 1st server - 1st department HR : 10.0.1.0
+                                 2 floor - 2nd server - 2nd department IT : 10.0.2.0
+            Servers
+            Internet Access
+        Open VPC Dashboard
+            Search: VPC
+            Click: VPC
+        
+        Create VPC
+            Left Menu: Your VPCs
+            Click:  Create VPC
+
+        Choose:
+            VPC Only
+
+        Enter:
+            Name: devops-vpc-vatlb
+            IPv4 CIDR : 10.0.0.0/16
+            Leave everything else default.
+
+        Click:  Create VPC
+        Success.
+
+STEP 3 — Create Public Subnet 1 [ Smaller network inside VPC ]
+    Left Menu: Subnets
+
+    Click:  Create Subnet
+    Select VPC: devops-vpc-vatlb
+    Subnet Name:  public-subnet-1-hr
+
+    Availability Zone:
+        ap-south-1a
+        (Mumbai Region example)
+
+    CIDR:  10.0.1.0/24   [ 10.0.1 - for network HR ] [ 256 - devices can be connected]
+    Click:  Create Subnet
+    Success.
+
+STEP 4 — Create Public Subnet 2
+    Again click:  Create Subnet
+
+    Select:  devops-vpc-vatlb
+    Subnet Name: public-subnet-2
+
+    Availability Zone:  ap-south-1b
+    Important: Choose a different AZ.
+
+    CIDR:  10.0.2.0/24   [ 10.0.2 -> Address for IT department] [ .0 -> 256 devices can be connected ]
+
+    Click: Create Subnet
+    Success.
+
+    Now we have:
+        public-subnet-1
+        10.0.1.0/24   [ HR ]
+
+        public-subnet-2
+        10.0.2.0/24   [ IT ]
+    
+    Why Two Subnets?
+        Load Balancer requires at least two Availability Zones.
+
+    Example:
+        AZ-1 fails
+
+    Then:
+        AZ-2 still serves users
+
+    This is called:
+        High Availability
+
+STEP 5 — Create Internet Gateway - [ provides internet access to the VPC ]
+    Withtout it:
+        EC2 can not access internet
+        internet can not access EC2
+
+    Left Menu: Internet Gateways
+
+    Click:  Create Internet Gateway
+
+    Name: devops-igw-vatlb
+
+    Click: Create Internet Gateway
+    Success.
+
+STEP 6 — Attach Internet Gateway
+    Select: devops-igw-vatlb
+    Click: Actions
+    Choose: Attach to VPC
+
+    Select: devops-vpc-vatlb
+
+    Click: Attach
+        Done.
+
+    Verify Internet Gateway
+        Check:
+            State = Attached
+        Attached To: devops-vpc-vatlb
+
+STEP 7 — Configure Route Table - tells traffic where to go
+    Left Menu:  Route Tables
+    Click: Create Route Table
+    Name: devops-route-table-vatlb
+    Select VPC: devops-vpc-vatlb
+    Click: Create Route Table
+    
+Step 8 - Add Internet Route
+    Open: devops-route-table-vatlb
+    Click: Routes
+        Then: Edit Routes
+
+        Add Route:
+            Destination
+                0.0.0.0/0
+            Target
+                Internet Gateway
+                Choose: devops-igw-vatlb
+
+        Click: Save Changes
+        Done.
+
+STEP 9 — Associate Route Table With Subnets
+    This is the step most beginners miss.
+
+    Without this:
+        Internet will not work
+    
+    Inside Route Table
+
+    Click: Subnet Associations
+
+    Then: Edit Associations
+
+    Check:
+        public-subnet-1
+        public-subnet-2
+
+    Click:
+        Save Associations
+        Done.
+
+STEP 10 — Enable Auto Public IP
+    Go to: Subnets
+
+    Select: public-subnet-1
+
+    Click: Actions
+
+    Choose: Edit Subnet Settings
+
+    Enable: Auto Assign Public IPv4
+    Save.
+
+    Repeat for: public-subnet-2
+    Save.
+
+
+
+
+
+
+
+
+
+STEP 10 — Create Key Pair
+    This key is required for SSH login.
+
+    Search:EC2
+
+    Open:EC2 Dashboard
+
+    Left Menu:Key Pairs
+
+    Click:Create Key Pair
+
+    Name:devops-key
+
+    Type:RSA
+
+    Format:.pem
+
+    Click:Create Key Pair
+
+    Browser downloads:
+    devops-key.pem
+
+    Save it carefully.
+
+    Example:
+        Downloads
+        |
+        +-- devops-key.pem
+
+        Do NOT delete it.
+        AWS cannot give it back later.
+        Verification Checklist
+
+    Open AWS Console and verify:
+        VPC
+        devops-vpc
+
+    Status:
+
+    Available
+    Subnets
+    public-subnet-1
+    10.0.1.0/24
+
+    public-subnet-2
+    10.0.2.0/24
+    Internet Gateway
+    devops-igw
+
+    Attached to:
+
+        devops-vpc
+        Route Table
+
+    Contains:
+
+        10.0.0.0/16 -> Local
+
+        0.0.0.0/0 -> devops-igw
+        Key Pair
+        devops-key
+
+    and file exists:
+
+        devops-key.pem
+    Final Network Architecture
+    Internet
+        |
+        |
+    devops-igw
+        |
+        |
+    Route Table
+        |
+    -------------------------
+    |                       |
+    |                       |
+    public-subnet-1     public-subnet-2
+    10.0.1.0/24         10.0.2.0/24
+            |
+            |
+        devops-vpc
+
+Once these 5 items are created successfully, the next step is launching two EC2 instances (web-server-1 and web-server-2), installing Apache, and creating the Application Load Balancer.

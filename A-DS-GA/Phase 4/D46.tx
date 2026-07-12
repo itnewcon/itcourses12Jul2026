@@ -1,0 +1,118 @@
+What is Generative AI
+    Text Generation
+
+    Understand What Generative AI is
+    Differentiate AI, Machine Learning, Deep Learning, and Generative AI
+    Understand how Generative AI works
+    Learn the history and evolution of Generative AI
+    Understand LLM
+
+
+is this email spam ?
+will a customer leave the company ?
+
+
+GenAI goes one step further.
+
+It doesn't just recognise data-it create new content
+
+It can generate:
+    Text
+    Images
+    Music
+    Videos
+    Computer code
+    Presentations
+    Voice
+
+What is Generative AI?
+    Generative AI is a branch of Artificial Intelligence that creates new content based on patterns learned from existing data.
+
+AI Evolution
+    AI -> ML -> DL -> GenAI
+
+    
+AI vs ML vs DL vs Generative AI
+Technology	            Purpose	                        Example
+Artificial Intelligence	Simulate human intelligence	    Chatbots
+Machine Learning	    Learn from data	                House price prediction
+Deep Learning	        Learn complex patterns	        Image recognition
+Generative AI	        Generate new content	        ChatGPT, AI image generation
+
+
+
+How Does Generative AI Work?
+
+    Generative AI learns from massive amounts of data.
+
+    Example:
+
+        Books
+        ↓
+        Articles
+        ↓
+        Web Pages
+        ↓
+        Research Papers
+        ↓
+        Code
+        ↓
+        Conversations
+        ↓
+        Model Training
+        ↓
+        Generative AI Model
+        ↓
+        Generate New Content
+
+
+
+What are Large Language Models (LLMs)?
+    LLMs are Deep Learning models trained on billions or trillions of words.
+
+    They understand:
+        Grammar
+        Context
+        Meaning
+        Relationships between words
+
+    Examples include:
+        OpenAI GPT models
+        Google Gemini
+        Meta Llama
+
+What are Foundation Models?
+
+    Foundation Models are very large pretrained models 
+    that can perform many different tasks without being trained from scratch.
+
+    Examples:
+
+    Text generation
+    Translation
+    Summarization
+    Coding
+    Question answering
+
+
+Generative AI Workflow
+    User Prompt
+    ↓
+    AI Model
+    ↓
+    Understanding Context
+    ↓
+    Generate Response
+    ↓
+    Return Output
+
+
+
+
+
+
+
+
+
+
+    

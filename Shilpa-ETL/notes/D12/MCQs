@@ -1,0 +1,110 @@
+Q1. What is the primary purpose of a Mapping Document?
+A. Execute ETL jobs
+B. Store source data
+C. Define source-to-target relationships
+D. Generate reports
+
+Q2. Which document is most important for ETL data validation?
+A. BRD
+B. SRS
+C. Mapping Document
+D. Test Plan
+
+Q3. Who typically creates the Source-to-Target Mapping Document?
+A. Business User
+B. ETL Developer / Data Architect
+C. Tester
+D. Project Manager
+
+Q4. A Mapping Document contains:
+A. Source Columns
+B. Target Columns
+C. Transformations
+D. All of the Above
+
+Q5. Which transformation converts "amit" to "AMIT"?
+A. LOWER()
+B. CONCAT()
+C. UPPER()
+D. TRIM()
+
+Q6. Which transformation removes leading and trailing spaces?
+A. UPPER()
+B. CONCAT()
+C. TRIM()
+D. ROUND()
+
+Q7. Source:
+    First_Name = Amit
+    Last_Name = Sharma
+
+    Target: Full_Name = Amit Sharma
+
+    Which transformation is used?
+        A. UPPER()
+        B. CONCAT()
+        C. TRIM()
+        D. COUNT()
+
+Q8. Which of the following is an example of Direct Mapping?
+    A.
+    Cust_ID → Customer_ID
+
+    B.
+    Name → UPPER(Name)
+
+    C.
+    Salary → Salary * 12
+
+    D.
+    FirstName + LastName
+
+Q9. Data Flow Analysis helps understand:
+A. Data movement between systems
+B. Employee hierarchy
+C. Network topology only
+D. Server configuration
+
+Q10. In ETL projects, data usually flows from:
+A. Target → Source
+B. Report → Source
+C. Source → ETL → Target
+D. Target → ETL → Source
+
+Q11. Which of the following is NOT usually present in a Mapping Document?
+A. Source Column
+B. Target Column
+C. Transformation Rule
+D. Employee Attendance
+
+Q12. Source Salary = 50000
+Transformation: Salary * 12
+
+Expected Target Annual Salary?
+A. 50000
+B. 600000
+C. 120000
+D. 500000
+
+Q13. What should a tester validate using a Mapping Document?
+A. Column Mapping
+B. Transformation Logic
+C. Data Accuracy
+D. All of the Above
+
+Q14. If Source contains:
+    " amit@gmail.com "
+    and Target contains:
+    "amit@gmail.com"
+
+Which transformation was likely applied?
+A. UPPER()
+B. TRIM()
+C. CONCAT()
+D. AVG()
+
+Q15. Before creating test cases, an ETL Tester should first:
+A. Execute ETL Jobs
+B. Raise defects
+C. Study the Mapping Document
+D. Delete source records

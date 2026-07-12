@@ -1,0 +1,269 @@
+1. What is Shell Scripting?
+
+A. Database
+B. Linux GUI
+C. File containing Linux commands
+D. Browser
+
+2. Which shell is commonly used in Linux?
+
+A. CMD
+B. Bash
+C. PowerShell
+D. Explorer
+
+3. What does echo do?
+
+A. Deletes files
+B. Prints output
+C. Creates folder
+D. Changes password
+
+4. Which symbol is used for comments in shell script?
+
+A. //
+B. /* */
+C. #
+D. --
+
+5. What is the extension commonly used for shell scripts?
+
+A. .java
+B. .py
+C. .sh
+D. .txt
+
+6. Which command is used to edit a file in terminal?
+
+A. nano
+B. mkdir
+C. pwd
+D. ls
+
+7. What does chmod +x do?
+
+A. Deletes file
+B. Renames file
+C. Gives execute permission
+D. Compresses file
+
+8. Which line tells Linux to use Bash shell?
+
+A. # comment
+B. #!/bin/bash
+C. echo hello
+D. pwd
+
+9. Which command runs a shell script?
+
+A. ./file.sh
+B. run file.sh
+C. java file.sh
+D. execute.sh
+
+10. What is Bash?
+
+A. Database
+B. Programming language
+C. Linux shell
+D. Antivirus
+
+11. Which command displays file contents?
+
+A. cat
+B. rm
+C. mv
+D. pwd
+
+12. Which command creates a directory?
+
+A. touch
+B. mkdir
+C. pwd
+D. grep
+
+13. Which command shows current directory?
+
+A. ls
+B. pwd
+C. cd
+D. mkdir
+
+14. Variables store:
+
+A. Commands
+B. Files
+C. Values
+D. Directories
+
+15. Which symbol is used before variable value?
+
+A. &
+B. @
+C. $
+D. %
+
+16. Correct variable declaration:
+
+A. a = 10
+B. int a=10
+C. a=10
+D. value :=10
+
+17. Which operator performs addition?
+
+A. +
+B. add
+C. plus
+D. sum
+
+18. Which syntax performs arithmetic in Bash?
+
+A. (( ))
+B. {{ }}
+C. [[ ]]
+D. << >>
+
+19. Which keyword is used for condition checking?
+
+A. loop
+B. case
+C. if
+D. function
+
+20. Which operator means greater than?
+
+A. -lt
+B. -eq
+C. -gt
+D. -ne
+
+21. Which command removes files?
+
+A. cp
+B. rm
+C. touch
+D. pwd
+
+22. Which command copies files?
+
+A. cp
+B. mv
+C. rm
+D. pwd
+
+23. Which command moves/renames files?
+
+A. cat
+B. mv
+C. grep
+D. mkdir
+
+24. What does ls command do?
+
+A. Lists files
+B. Deletes files
+C. Creates files
+D. Opens editor
+
+25. Which command changes directory?
+
+A. pwd
+B. ls
+C. cd
+D. cat
+
+26. Which command creates empty file?
+
+A. touch
+B. mkdir
+C. pwd
+D. nano
+
+27. Shell scripting helps in:
+
+A. Automation
+B. Gaming
+C. Drawing
+D. Video editing
+
+28. Backup scripts are used to:
+
+A. Delete folders
+B. Save copies of data
+C. Format disk
+D. Install Linux
+
+29. Disk monitoring scripts help to:
+
+A. Play music
+B. Monitor storage usage
+C. Create users
+D. Shutdown keyboard
+
+30. Which command is used to save in nano editor?
+
+A. Ctrl + X
+B. Ctrl + O
+C. Ctrl + C
+D. Ctrl + Z
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+MCQ Answers
+C
+B
+B
+C
+C
+A
+C
+B
+A
+C
+A
+B
+B
+C
+C
+C
+A
+A
+C
+C
+B
+A
+B
+A
+C
+A
+A
+B
+B
+B

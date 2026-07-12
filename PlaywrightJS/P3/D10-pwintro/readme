@@ -8,17 +8,13 @@ First create a folder
 
 Open Terminal
     initialize project
-        npm init -y
+        RUN: npm init -y
         [ this creates package.json file ]
 
     Install Playwright
-        npm install -D @playwright/test
-    
-    Install Browsers
-        npx playwright install
+        RUN: npm init playwright@latest
     
     Create Project Folder - "tests"
-        mkdir tests
         mkdir html
 
     Inside html folder create file:

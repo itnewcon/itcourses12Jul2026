@@ -1,0 +1,310 @@
+AWS RDS
+
+Today, we are going to learn one of the most important AWS database services 
+called AWS RDS.
+
+Traditionally, organizations install databases on physical servers 
+or virtual machines.
+
+This requires database administrators to perform installation, backups, 
+patching, monitoring, scaling, and maintenance.
+
+These tasks are handled by DB administrators.
+
+In real-world projects, applications need databases.
+
+We will achieve today,
+    Create a MySQL database in AWS
+    Connect it from EC2 securely
+    Perform SQL operations like a real production system
+
+AWS simplifies this entire process through Amazon RDS.
+
+By the end of today's session, you will be able to launch 
+a MySQL database in AWS,
+connect it securely from an EC2 instance, and perform database operations 
+exactly like production environments
+
+This is a very common interview topic and is heavily used in industry.
+
+Learning Objectives
+    By the end of this session, you will:
+        Understand AWS RDS concept
+        Learn managed databases in AWS
+        Create MySQL RDS instance
+        Configure networking and security.
+        Connect EC2 -> RDS
+        Perform basic database operations
+        Understand how backups, scaling, and security work in RDS
+
+
+What is AWS RDS ?
+    RDS stands for Relational Database Service.
+    It allows you to run databses in the cloud without managing servers
+
+    It is a managed database service provided by AWS
+    Managed means AWS takes care of the infrastructure and operational tasks, 
+    while we focus only on using the database
+
+Traditional Database Approach
+    administrators must:
+        Install database software
+        Configure operating systems
+        Apply patches
+        Configure backups
+        Monitor health
+        Manage storage
+        Handle scaling
+        Configure security
+        Plan high availability        
+
+    Install database
+    configure backup
+    handle scaling
+    manage security
+
+In AWS RDS:
+    AWS manages everything
+        AWS manages:
+            ✓ Database installation
+            ✓ Operating system maintenance
+            ✓ Automatic backups
+            ✓ Software patching
+            ✓ Monitoring
+            ✓ High availability
+            ✓ Storage management
+            ✓ Scaling options
+
+    You just use the database:
+        You only:
+            ✓ Create databases
+            ✓ Store data
+            ✓ Run queries
+
+RDS Architecture
+    Users
+        │
+        ▼
+    Application
+    (EC2 Instance)
+        │
+        │ MySQL Connection
+        │ Endpoint + Port
+        ▼
+    Amazon RDS
+    (MySQL Database)
+
+
+
+
+Supported databases:
+    RDS supports:
+        MySQL - Most Popular open-source database
+        PostgreSQL - advanced open-source database
+        Oracle - Enterprise applications
+        SQL Server - Microsoft applications
+    
+Why use RDS ?
+    Imagine your database server crashes at midnight
+    If you manage it yourself, you have to recover it.
+    With RDS, AWS automates many recovery tasks.
+
+    Benefits:
+        Automatic Backups - AWS takes sheduled backups
+        High availability - Multi-AZ deployment for failover
+        Easy scaling - increase storage and compute reinstalling
+        Security - Integrated with VPC and Security Groups
+        Monitoring - integrated with CloudWatch
+
+    EC2 (App Server)
+        ↓
+    RDS (Database Server)
+
+    Note: EC2 connects to RDS using endpoint + port
+
+
+Hands-On Lab
+    Create EC2 Instance
+        ↓
+    Install MySQL Client
+        ↓
+    Create MySQL RDS
+        ↓
+    Configure Security Groups
+        ↓
+    Obtain RDS Endpoint
+        ↓
+    Connect EC2 → RDS
+        ↓
+    Create Database Objects
+        ↓
+    Run SQL Queries
+
+Prerequisites
+    Before starting,
+    AWS Account
+    AWS Console
+    One running EC2 instance
+    Key pair for SSH access
+
+
+Step 1 - Open RDS Dashboard
+    AWS Console -> Search: RDS
+    Click Create database
+
+Step 2 - Choose Database
+    Standard create
+    Engine: MySQL
+
+Step 3 - Configure DB
+    DB Instance Identifer
+        devops-db
+    
+    Master Username:
+        admin
+    Password: Admin@123
+
+Step 4 - Instance Type
+    Free Tier
+    Instance class: db.t3.micro
+
+Step 5 - Storage
+    default 20 GB
+
+Step 6 - Network Configuration
+    Select your VPC (same as EC2)
+    public access:
+        NO
+
+Step 7 - Security Group
+    Create or select security group
+    MySQL : 3306
+
+    ***Select EC2 security group
+    ***This allows EC2 to connect to RDS
+
+Step 8 - Create Database
+    create database
+
+Connect to EC2
+
+    Use browser OR SSH:
+    ssh -i your-key.pem ec2-user@PUBLIC-IP
+
+    STEP 10 – Install MySQL Client
+    sudo yum install mysql -y
+
+    STEP 11 – Connect to RDS
+    mysql -h RDS-ENDPOINT -u admin -p
+
+    Example:
+    mysql -h devops-db.xxxxxx.ap-south-2.rds.amazonaws.com -u admin -p
+
+    Enter password:
+    Admin@123
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Steps:
+
+Step 11 – Update
+    sudo apt update
+
+Step 12 – Install MySQL Client
+    sudo apt install mysql-client -y
+
+
+PART 4 – CREATE RDS DATABASE
+    Step 13 – Open RDS
+        Search: RDS
+        Click: Create database
+
+    Step 14 – Choose Settings
+        Standard create
+        Engine: MySQL
+
+    Step 15 – DB Details
+        DB name: devops-db
+        Username: admin
+        Password: Admin@123
+
+
+    Step 16 – Instance
+        db.t3.micro (Free tier)
+
+
+    Step 17 – Storage
+        Keep:   20 GB
+
+    Step 18 – NETWORK
+        VPC
+            Select same VPC as EC2
+
+        Public Access
+            NO
+
+        Security Group
+            Step:
+                Create new OR use existing
+                Add Rule:
+                    Type
+                    Port
+                    Source
+                    MySQL
+                    3306
+                    EC2 Security Group
+
+                Example:
+                    launch-wizard-1
+    Step 19 – Create DB
+        Click:
+            Create database
+            Wait 5–10 minutes
+
+PART 5 – GET RDS ENDPOINT
+    Step 20
+        Go to:
+            RDS → Databases → Click DB
+        Copy:
+            Endpoint
+
+        Example:
+            devops-db.xxxxxx.ap-south-2.rds.amazonaws.com
+
+
+PART 6 – CONNECT EC2 → RDS
+    Step 21 – From EC2
+        Run:
+            mysql -h RDS-ENDPOINT -u admin -p
+
+        Example:
+ mysql -h devops-db.xxxxxx.ap-south-2.rds.amazonaws.com -u admin -p
+
+
+    Step 22 – Enter Password
+        Admin@123
+
+
+    SUCCESS
+        You will see:
+        mysql>

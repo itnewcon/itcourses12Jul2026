@@ -56,7 +56,9 @@ Part 3 - JS language introduction
 
             > Node.js - interactive command line
                 Open CMD -> Type Node
-                        > console.log("");
+                > node
+                > console.log("Hello..");
+                    Hello..
             > Browser Dev Tools Console - testing scripts in real-time
 
             it has become popular in:
@@ -133,3 +135,62 @@ Part 3 - JS language introduction
     3.6 Summary:
         JS is versatile and powerful
         Works in browsers, on servers (Node.js) and in automation
+
+
+test() → defines test case
+page → browser page
+goto() → opens website
+expect() → validation
+
+prj/
+│
+├── tests/
+│     └── google.spec.js
+│
+├── playwright.config.js
+├── package.json
+
+Automation is NOT coding heavy — it’s logic based
+Focus on understanding flow, not memorizing syntax
+Every company needs automation testers today
+
+Today we:
+    Understood Playwright
+    Set up environment
+    Ran our first test
+    wrote aautomation scripts
+
+We go deeper into locators and real-world scenarios.    
+
+Key Features:
+    Works with Chrome, Firefox, Edge, WebKit
+    Supports JavaScript, TypeScript, Python, Java
+    Cross-browser testing
+    Cross-platform support
+    Mobile web testing
+
+Advanced Capabilities:
+Auto-wait (no need for manual waits)
+Parallel execution
+Built-in Trace Viewer
+Screenshot & video recording
+
+Playwright works directly with browser APIs —
+making it faster and more reliable than traditional tools
+
+
+Corporate Syllabus
+JavaScript basics for testers
+Playwright architecture
+Locators & selectors
+Assertions & waits
+Test runner & reporting
+Page Object Model (POM)
+API testing
+CI/CD integration
+Real-time project
+
+Automation Test Engineer
+Playwright Automation Tester
+QA Engineer
+SDET (Software Development Engineer in Test)

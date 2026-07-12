@@ -1,0 +1,126 @@
+Azure DB Administrator 
+
+Traditional Datacenter -> Cloud Infrastructure
+databases are the heart of every application
+
+Banking Systems
+Healthcare Systems
+ERP Systems
+Mobile Applications
+Government Applications
+
+All these applications need databases
+
+Organizations are migrating databases to Azure because:
+    Scalability
+    Security
+    High Availability
+    Disaster Recovery
+    Cost Optimization
+    Global Accessibility
+
+    As as a result Azure Database Administrator are highly demanded
+
+What is DP-300 ?
+    official certification for: Azure DB Administrator Associate
+
+    The certification validates your skills in:
+        Deploying Databases
+        Configuring Databases
+        Monitoring Databases
+        Performance Tuning
+        Backup and Recovery
+        Security Management
+        High Availability
+        Disaster Recovery
+
+Course Modules
+    Module 1: Azure Fundamentals
+    Module 2: Azure SQL Database
+    Module 3: Deploy and Configure Databases
+    Module 4: Security Management
+    Module 5: Monitoring and Optimization
+    Module 6: Backup and Recovery
+    Module 7: High Availability and Disaster Recovery
+    Module 8: Automation
+    Module 9: Migration
+    Module 10: Projects
+
+
+What Industry Expects From you
+
+    Technical Skills
+        SQL Queries
+        DB Administration
+        Azure SQL
+        Performance Tuning
+        Backup Recovery
+        Security
+        Monitoring
+
+    Practical Skills
+        Problem Solving
+        Troubleshooting
+        Migration
+        Production Support
+
+Software
+    SQL Server
+    SSMS
+    Azure Data Studio
+    Azure Portal
+    PowerShell
+    Azure CLI
+
+
+Objective:
+    Create Azure SQL Database
+
+    Login Azure Portal
+    Create Resource Group
+    Create Azure SQL Server
+    Create SQL Database
+        Name: EmployeeDB
+        Select: dp300server001
+        Compute Tier: Basic
+        Create
+    
+    Connect using SSMS
+    Server Name: dp300server001.database.windows.net
+    Authentication: SQL Authentication
+    Enter Credentials
+    Connect
+
+    Create Table
+    Insert Data
+    Verify Data
+
+    You have created your first Azure SQL Databse
+
+Career Opportunities
+    Azure Database Administrator
+    SQL Database Administrator
+    Cloud Database Engineer
+    Azure Cloud Engineer
+    Database Operations Engineer
+    Site Reliability Engineer
+    Azure Infrastructure Engineer
+    Data Platform Administrator
+    Cloud Support Engineer
+    Production Support Engineer
+
+
+Deploy Azure Databases
+Secure AD
+Monitor DB Performance
+Implement Backup and Recovery
+Configure High Availability
+Perform Database Migration
+Automate Administrative Tasks
+Handle Real Production Scenarios
+Crack DP-300 certification
+Become Job Ready
+
+
+
+

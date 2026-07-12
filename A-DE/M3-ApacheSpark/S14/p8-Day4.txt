@@ -1,0 +1,276 @@
+Sorting, Ranking and Window Functions
+    Sort data properly
+    Rank records within groups
+        pune  nishita  1
+        pune  akhila   2
+        pune  john     3
+        mumbai peter   1
+        mumbai sam     2
+    Use window Functions
+
+from pyspark.sql.functions
+    imports built-in PySpark functions.
+
+    col()
+        Used to access columns properly.
+
+        Example:
+            col("amount")
+
+    row_number()
+        Assigns unique sequential numbers.
+
+        Example:
+            1,2,3,4
+
+    rank()
+        Assigns ranking with gaps.
+            john  50   1
+            peter 50   1
+            joe   50   1
+            sam   40   4
+
+        Example:
+            1,2,2,4
+
+    dense_rank()
+        Assigns ranking without gaps.
+            john  50   1
+            peter 50   1
+            joe   50   1
+            sam   40   2
+        Example:
+            1,2,2,3
+
+Step 0:
+    activate venv
+
+    create file window_functions.py
+
+Step 1: Create spark session
+        from pyspark.sql import SparkSession
+        from pyspark.sql.functions import col, row_number, rank, dense_rank
+        from pyspark.sql.window import Window
+
+        spark = SparkSession.builder \
+            .appName("Day4 PySpark Window Functions") \
+            .getOrCreate()
+
+
+Step 2: Create Orders Dataset
+    data = [
+        (1, "Pune", "Rahul", 5000),
+        (2, "Pune", "Amit", 3000),
+        (3, "Pune", "Neha", 7000),
+        (4, "Mumbai", "Suresh", 8000),
+        (5, "Mumbai", "Anita", 4000),
+        (6, "Delhi", "Ravi", 6000),
+        (7, "Delhi", "Pooja", 6000)
+    ]
+
+    cols = ['order_id','city','customer','amount']
+    df = spark.createDataFrame(data,cols)
+    df.show()
+
+Step 3: Sorting Data
+    Sort by Amount ASC
+
+        df.orderBy("amount").show()
+        df.oderBy(col("amount").asc()).show()
+    Sort by Amount DESC
+        df.orderBy(col("amount").desc()).show()
+
+
+
+Real-Time Industry Usage
+    Sorting is used in:
+        Top sales reports
+        Highest salary reports
+        Latest transactions
+        Leaderboards
+        Dashboard analytics
+
+
+What is Windows Function
+    Window Functions perform calculations across a group of rows.
+
+    Unlike GROUP BY:
+
+        GROUP BY collapses rows
+        Window Functions keep original rows
+
+        This is very important.
+
+    Rank customers inside each city based on amount.
+
+Step 4: Define Window Function
+    Rank customers by amount within each city
+        windows_spec = Window.partitionBy("city").orderBy(col("amount").desc())  
+
+        partitionBy ? splits data into independent groups based on city  
+            Example:
+                Pune Group
+                    Rahul
+                    Amit
+                    Neha
+                Mumbai Group
+                    Suresh
+                    Anita
+                Delhi Group
+                    Ravi
+                    Pooja
+
+    Each city becomes an independent partition.                    
+
+
+    orderBy(col("amount").desc())
+        Inside every city:
+            Sort customers by highest amount first.
+
+
+            Example:
+                Pune Partition
+                customer	amount
+                Neha	7000
+                Rahul	5000
+                Amit	3000
+                
+                Mumbai Partition
+                customer	amount
+                Suresh	8000
+                Anita	4000
+
+Step 5: row_number()
+    What is row_number()?
+        Assigns sequential numbers.
+        No duplicates.
+        Always unique.
+
+    withColumn()
+        Creates new column. 
+
+    df.withColumn(
+        "row_number",
+        row_number().over(window_spec)
+        // will assign sequential integers 1,2,3
+        // rows are partitioned city, ordered by amount desc
+    ).show()
+
+# =========================================
+# PYSPARK WINDOW FUNCTIONS - DATABRICKS
+# =========================================
+
+# Import Required Libraries
+from pyspark.sql.functions import col, row_number, rank, dense_rank
+from pyspark.sql.window import Window
+
+# STEP 1: CREATE SAMPLE DATA
+
+data = [
+    (1, "Pune", "Rahul", 5000),
+    (2, "Pune", "Amit", 3000),
+    (3, "Pune", "Neha", 7000),
+    (4, "Mumbai", "Suresh", 8000),
+    (5, "Mumbai", "Anita", 4000),
+    (6, "Delhi", "Ravi", 6000),
+    (7, "Delhi", "Pooja", 6000)
+]
+
+# Column Names
+cols = ["order_id", "city", "customer", "amount"]
+
+# Create DataFrame
+df = spark.createDataFrame(data, cols)
+
+# STEP 2: SHOW ORIGINAL DATA
+
+print("===== ORIGINAL DATA =====")
+df.show()
+
+# STEP 3: SORTING DATA
+
+# Sort Amount ASCENDING
+print("===== SORT AMOUNT ASC =====")
+
+df.orderBy(col("amount").asc()).show()
+
+# Sort Amount DESCENDING
+print("===== SORT AMOUNT DESC =====")
+
+df.orderBy(col("amount").desc()).show()
+
+# STEP 4: CREATE WINDOW SPECIFICATION
+
+# Partition data by city
+# Then order by amount descending
+
+window_spec = Window.partitionBy("city") \
+                    .orderBy(col("amount").desc())
+
+
+# STEP 5: ROW_NUMBER()
+
+print("===== ROW NUMBER =====")
+
+row_num_df = df.withColumn(
+    "row_number",
+    row_number().over(window_spec)
+)
+
+row_num_df.show()
+
+# STEP 6: RANK()
+
+print("===== RANK =====")
+
+rank_df = df.withColumn(
+    "rank",
+    rank().over(window_spec)
+)
+
+rank_df.show()
+
+# STEP 7: DENSE_RANK()
+
+print("===== DENSE RANK =====")
+
+dense_rank_df = df.withColumn(
+    "dense_rank",
+    dense_rank().over(window_spec)
+)
+
+dense_rank_df.show()
+
+# STEP 8: TOP CUSTOMER PER CITY
+
+print("===== TOP CUSTOMER PER CITY =====")
+
+top_customer_df = df.withColumn(
+    "row_number",
+    row_number().over(window_spec)
+)
+
+top_customer_df.filter(
+    col("row_number") == 1
+).show()
+
+# STEP 9: MULTIPLE WINDOW FUNCTIONS TOGETHER
+print("===== ALL WINDOW FUNCTIONS TOGETHER =====")
+
+final_df = df.withColumn(
+    "row_number",
+    row_number().over(window_spec)
+).withColumn(
+    "rank",
+    rank().over(window_spec)
+).withColumn(
+    "dense_rank",
+    dense_rank().over(window_spec)
+)
+
+final_df.show()
+
+# STEP 10: DISPLAY FINAL DATAFRAME
+print("===== FINAL DATAFRAME =====")
+display(final_df)
+  

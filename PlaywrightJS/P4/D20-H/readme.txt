@@ -1,5 +1,5 @@
-Hybird UI + API testing - JWT Token-Based Authentication using Local Storage Injection
-    TOken based authentication
+Hybrid UI + API testing - JWT Token-Based Authentication using Local Storage Injection
+    Token based authentication
     Session management
     Using API login for UI testing
 

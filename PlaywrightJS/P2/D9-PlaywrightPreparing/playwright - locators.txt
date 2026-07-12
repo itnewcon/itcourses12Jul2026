@@ -6,16 +6,19 @@ Part 1 - Preparing for Playwright
         Open CMD or VSCode Terminal
         Example:
             PS C:\vat\StudentsWorkspace\courses\PlaywrightJS> node -v
-            v22.16.0
+                v22.16.0
+
             PS C:\vat\StudentsWorkspace\courses\PlaywrightJS> npm -v
-            10.9.2
+                10.9.2
             
     Set up a project 
         mkdir playwright-demo
         cd playwright-demo
 
-    Initialize project
-        npm init -y     [ creates a package.json ]
+    Open Project in VSCode
+    
+    1. Initialize project
+       RUN: npm init -y     [ creates a package.json ]
 
 
     NPM Concepts:
@@ -184,8 +187,11 @@ Difference between playwright vs @playwright/test
     2] @playwright/test (test runner + fixtures)
         Create Project Folder
             npm init -y
-            npm install -D @playwright/test
-            npx playwright install
+            npm init playwright@latest
+                javascript
+                tests
+                githhub no
+
 
         A full featured testing framework built on top of Playwright.
         It adds:
@@ -210,7 +216,7 @@ Difference between playwright vs @playwright/test
             );
         
         RUN:
-            npx playwright test tests/example.spec.js
+            npx playwright test tests/google.spec.js
 
 Installing Playwright
     npm init -y

@@ -1,0 +1,267 @@
+1. What is fleet monitoring?
+A. Monitoring one printer only
+B. Monitoring multiple devices centrally
+C. Installing drivers
+D. Configuring BIOS
+
+2. Which devices are commonly included in fleet monitoring?
+A. Printers
+B. Servers
+C. Routers
+D. All of the Above
+
+3. What is the primary goal of device monitoring?
+A. Gaming performance
+B. Early problem detection
+C. Increase RAM
+D. Change wallpaper
+
+4. Which monitoring metric shows if a device is available?
+A. Queue Jobs
+B. Online/Offline Status
+C. CPU Temperature
+D. Font Size
+
+5. Which tool can monitor printers using PowerShell?
+A. Paint
+B. PowerShell
+C. Notepad
+D. Calculator
+
+6. Which Windows tool stores logs for monitoring?
+A. Paint
+B. Event Viewer
+C. WordPad
+D. Taskbar
+
+7. Which technology is commonly used for Windows monitoring?
+A. FTP
+B. WMI
+C. SMTP
+D. HTML
+
+8. Which technology is commonly used for network device monitoring?
+A. CSS
+B. SNMP
+C. Java
+D. XML
+
+9. Which metric indicates waiting print jobs?
+A. Queue Size
+B. RAM Usage
+C. CPU Clock
+D. Disk Size
+
+10. Which metric helps identify printer utilization?
+A. Pages Printed
+B. BIOS Version
+C. Mouse DPI
+D. Battery Health
+
+11. Which PowerShell command lists installed printers?
+A.
+Get-Printer
+
+B.
+Show-Printer
+
+C.
+Get-Device
+
+D.
+List-Printer
+
+12. Which command displays print jobs?
+
+A.
+Get-PrintJob
+
+B.
+Show-Jobs
+
+C.
+Get-Jobs
+
+D.
+Print-Queue
+
+13. Which command imports CSV data?
+
+A.
+Import-Csv
+
+B.
+Open-Csv
+
+C.
+Read-Csv
+
+D.
+Load-Csv
+
+14. Which CSV field showed device status in the lab?
+A. QueueJobs
+B. Status
+C. Driver
+D. DNS
+
+15. Which status indicates device unavailability?
+A. Online
+B. Ready
+C. Offline
+D. Idle
+
+16. Which PowerShell cmdlet filters objects?
+A.
+Where-Object
+
+B.
+Select-Object
+
+C.
+Measure-Object
+
+D.
+Start-Object
+
+17. Which operator checks equality in PowerShell?
+A. !=
+B. =
+C. -eq
+D. ==
+
+18. Which command finds offline devices?
+A.
+Where-Object {$_.Status -eq "Offline"}
+
+B.
+Get-Offline
+
+C.
+Find-Device
+
+D.
+Get-Status
+
+19. Which command sorts queue jobs highest first?
+A.
+Sort-Object QueueJobs -Descending
+
+B.
+Queue-Sort
+
+C.
+Sort-Queue
+
+D.
+Get-Queue
+
+20. Which command exports reports?
+A.
+Export-Csv
+
+B.
+Save-File
+
+C.
+Create-Csv
+
+D.
+Store-Data
+
+21. Which parameter removes type information from exports?
+A.
+-NoTypeInformation
+
+B.
+-NoHeader
+
+C.
+-NoInfo
+
+D.
+-NoCSV
+
+22. Which service controls printing?
+A. DNS
+B. DHCP
+C. Spooler
+D. IIS
+
+23. Which command stops print service?
+A.
+Stop-Service Spooler
+
+B.
+Disable-Spooler
+
+C.
+Shutdown-Service
+
+D.
+Close-Spooler
+
+24. Which command starts print service?
+
+A.
+Start-Service Spooler
+
+B.
+Enable-Spooler
+
+C.
+Run-Spooler
+
+D.
+Open-Spooler
+
+25. Which folder was created for monitoring files?
+
+A.
+C:\FleetMonitoring
+
+B.
+C:\Monitoring
+
+C.
+C:\Reports
+
+D.
+C:\Devices
+
+26. Which file stored fleet simulation data?
+A.
+Devices.csv
+
+B.
+PrinterFleet.csv
+
+C.
+Monitor.csv
+
+D.
+FleetData.txt
+
+27. Monitoring simulation helps because:
+A. Physical devices may not exist
+B. It is cheaper
+C. Easy to practice
+D. All of the Above
+
+28. Event Viewer helps monitor:
+A. Logs and warnings
+B. Wallpapers
+C. Browser history
+D. Fonts
+
+29. Fleet monitoring provides:
+A. Centralized visibility
+B. Faster troubleshooting
+C. Scalability
+D. All of the Above
+
+30. Why do enterprises use monitoring tools?
+A. Reduce downtime
+B. Detect failures quickly
+C. Improve support efficiency
+D. All of the Above

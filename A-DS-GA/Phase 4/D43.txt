@@ -1,0 +1,160 @@
+CNN
+
+Learning Objectives
+    Understand why CNNs are used for image processing
+    Differentiate ANN and CNN
+    Understand the Convolution Layer
+    Learn Filters (Kernels) and Feature Maps
+    Understand Stride and Padding
+    Learn Pooling Layers
+    Build a CNN using TensorFlow and Keras
+    Train and evaluate a CNN on the MNIST dataset
+
+ANNs work well for tabular data such as student marks, salaries, or loan approval
+
+If we want to recognize:
+    A handwritten digit
+    A cat or dog in an image
+    Persons face
+    A medical X-ray
+
+    Can an ANN do this efficiently ? No
+
+    To solve this problem , we use CNN
+
+    CNNs are specially designed for image data.
+    learn important visual features like edges, corners, textures, shapes, and objects.
+
+    Today, we will Understand how CNNs work and build our first image classification models.
+
+What is a CNN ?
+    A Convolutional Neural Network (CNN) is a Deep Learning model specifically designed for processing image data.
+    it looks for patterns such as:
+    Edges
+    Corners
+    Curves
+    Shapes
+    Textures
+
+    These patterns help the model recognize objects in images.
+
+Why CNN instead of ANN ?
+    Suppose we have an image:
+        28 x 28 pixels
+    that means ? 784 pixels
+
+ANN:
+    784 inputs -> fully connected layers -> Prediction
+    Problem:
+
+    Too many parameters
+    Slower training
+    High memory usage
+    Ignores spatial relationships
+
+CNN:
+    Image
+        Convolution
+            Pooling
+                Dense Layers
+                    Prediction
+
+    Advantages:
+        Fewer parameters
+        Faster training
+        Better image recognition
+        Learns image features automatically
+
+CNN Architecture
+    Input Image
+    ↓
+    Convolution Layer
+    ↓
+    ReLU
+    ↓
+    Pooling Layer
+    ↓
+    Convolution Layer
+    ↓
+    Pooling Layer
+    ↓
+    Flatten
+    ↓
+    Dense Layer
+    ↓
+    Output Layer          
+
+
+Convolution Layer
+
+    The convolution layer is the heart of CNN.
+
+    It uses small matrices called filters (or kernels) to scan the image.
+
+    Example:
+
+    Image:
+    5 × 5
+
+    Filter:
+    3 × 3
+
+    The filter moves across the image and extracts useful information.
+
+What are Filters?
+
+    Filters detect image features.
+
+    Horizontal edges
+    Vertical edges
+    Curves
+    Shapes
+
+    Input Image
+        ↓
+    Edge Filter
+        ↓
+    Edge Image
+
+Feature Maps
+    After applying filters, CNN creates feature maps
+    Feature maps highlight important regions
+
+    Original image:
+        Digit 5
+    Feature map:
+        Shows only important edges
+
+Stride
+    Stride means:
+        How many pixels the filter moves at a time
+
+    Stride = 1
+     move one pixel
+
+Padding 
+    Padding means adding extra pixels around the image
+
+Pooling Layer
+    Pooling reduces image size while keeping important information
+
+    Max Pooling
+        2 4
+        8 1
+
+    max value 8 selected
+
+CNN Workflow
+    Input Image
+    ↓
+    Convolution
+    ↓
+    Activation (ReLU)
+    ↓
+    Pooling
+    ↓
+    Flatten
+    ↓
+    Dense Layer
+    ↓
+    Prediction

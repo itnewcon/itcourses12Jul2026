@@ -1,0 +1,40 @@
+Session 33: Orchestration Concepts
+    Why orchestration?
+    DAGs
+    Scheduling strategies
+
+Session 34: Apache Airflow
+    Airflow architecture
+    DAG creation
+    Operators & sensors
+
+Session 35: Airflow Advanced
+    XCom
+    Backfilling
+    Error handling
+    SLA monitoring
+
+Session 36: Airflow Case Study
+    Orchestrate batch + streaming pipelines
+
+
+http://localhost:8081/
+myuser
+mypass
+
+When docker doesnt open:
+    Fully Close Docker Processes
+
+        Open PowerShell as Administrator and run:
+
+        taskkill /F /IM "Docker Desktop.exe"
+        taskkill /F /IM "com.docker.backend.exe"
+        taskkill /F /IM "com.docker.build.exe"
+        taskkill /F /IM "vpnkit.exe"
+        taskkill /F /IM "wslservice.exe"
+
+
+
+
+
+ 

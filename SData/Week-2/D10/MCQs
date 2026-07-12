@@ -1,0 +1,262 @@
+1. Direct IP printing means:
+
+A. Printing through browser
+B. Client directly communicates with printer
+C. Printing through USB only
+D. Printing without network
+
+2. Serverless printing means:
+
+A. No clients
+B. No printer drivers
+C. No print server involved
+D. No operating system
+
+3. Which protocol commonly uses port 9100?
+
+A. RAW
+B. FTP
+C. SMTP
+D. DNS
+
+4. Which protocol commonly uses port 515?
+
+A. RAW
+B. LPR
+C. HTTPS
+D. SMB
+
+5. Which protocol commonly uses port 631?
+
+A. DNS
+B. DHCP
+C. IPP
+D. SNMP
+
+6. Which printer type was used in lab practical?
+
+A. USB printer
+B. Bluetooth printer
+C. TCP/IP printer
+D. Parallel printer
+
+7. Which driver is commonly used for demo printers?
+
+A. NVIDIA Driver
+B. Generic / Text Only
+C. Audio Driver
+D. BIOS Driver
+
+8. TCP/IP printing requires:
+
+A. Printer IP address
+B. USB cable only
+C. HDMI cable
+D. Webcam driver
+
+9. Which Windows feature helps add printers?
+
+A. Paint
+B. Devices and Printers
+C. Calculator
+D. Registry Editor
+
+10. A print queue stores:
+
+A. Videos
+B. Pending print jobs
+C. Passwords
+D. BIOS settings
+
+11. Which service manages print jobs?
+
+A. IIS
+B. DNS
+C. Print Spooler
+D. DHCP
+
+12. Which command restarts spooler service?
+
+A. Restart-Service Spooler
+B. Start-Printer
+C. Enable-Queue
+D. Restart-Printer
+
+13. Which PowerShell command displays print jobs?
+
+A. Get-PrintJob
+B. Get-PrinterPort
+C. Get-Service
+D. Get-NetIP
+
+14. Which PowerShell command removes stuck jobs?
+
+A. Delete-Queue
+B. Remove-PrintJob
+C. Remove-Printer
+D. Stop-Queue
+
+15. Dummy IP printers are useful for:
+
+A. Gaming
+B. Troubleshooting practice
+C. Music editing
+D. Database backup
+
+16. Which port is used for RAW printing?
+
+A. 80
+B. 443
+C. 9100
+D. 25
+
+17. Which protocol is best known for direct socket printing?
+
+A. RAW
+B. FTP
+C. SMTP
+D. POP3
+
+18. Direct IP printing is commonly used in:
+
+A. Small offices
+B. Branch offices
+C. Retail stores
+D. All of the above
+
+19. Which printer status commonly appears with fake IP printer?
+
+A. Ready
+B. Offline
+C. Updated
+D. Active Directory
+
+20. Which tool allows viewing printer ports?
+
+A. Printer Properties
+B. Paint
+C. Browser
+D. Registry only
+
+21. Which protocol uses Internet Printing Protocol?
+
+A. IPP
+B. RAW
+C. LPR
+D. SMB
+
+22. Which command checks network connectivity?
+
+A. ping
+B. mkdir
+C. cls
+D. copy
+
+23. A stuck queue may indicate:
+
+A. Network issue
+B. Fake printer IP
+C. Driver issue
+D. All of the above
+
+24. Which printing model avoids centralized print servers?
+
+A. Direct IP printing
+B. Client-server printing
+C. Shared queue printing
+D. Cluster printing
+
+25. Which Azure service hosts Windows 11 lab machines?
+
+A. Azure SQL
+B. Azure Blob Storage
+C. Azure Virtual Machine
+D. Azure CDN
+
+26. Which protocol communicates using IP addresses?
+
+A. TCP/IP
+B. HDMI
+C. VGA
+D. PS/2
+
+27. Which component temporarily stores print jobs?
+
+A. Queue
+B. BIOS
+C. GPU
+D. RAM only
+
+28. Which command checks installed printers?
+
+A. Get-Printer
+B. Get-NetAdapter
+C. Get-Service
+D. Get-Job
+
+29. Which issue is expected when using fake printer IP?
+
+A. Queue stuck
+B. Offline printer
+C. Print failure
+D. All of the above
+
+30. Direct IP printing reduces need for:
+
+A. Centralized print server
+B. Internet access
+C. Drivers completely
+D. TCP/IP communication
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ANSWERS (ALL TOGETHER)
+B
+C
+A
+B
+C
+
+
+C
+B
+A
+B
+B
+
+C
+A
+A
+B
+B
+
+C
+A
+D
+B
+A
+
+A
+A
+D
+A
+C
+
+A
+A
+A
+D
+A

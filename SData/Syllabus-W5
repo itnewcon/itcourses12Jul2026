@@ -1,0 +1,38 @@
+WEEK 5 — Monitoring & Security
+    Day 21 – SNMP Monitoring 
+        Theory
+            SNMP basics
+
+        Hands-on
+            Enable SNMP
+            Monitor printer
+
+    Day 22 – WMI Monitoring 
+        Theory
+            Windows monitoring
+
+        Hands-on
+            Monitor printer health
+
+    Day 23 – Device Monitoring Tools
+        Theory
+            Fleet monitoring
+
+        Hands-on
+            Monitoring simulation
+
+    Day 24 – Security & Compliance
+        Theory
+            Secure printing
+
+        Hands-on
+            Configure permissions
+            Secure RDP
+
+    Day 25 – Cost Optimization
+        Theory
+            Azure billing
+
+        Hands-on
+            Stop VM
+            Cost estimation

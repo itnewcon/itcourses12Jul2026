@@ -33,12 +33,9 @@ Role based locators
 
                     <br>
 
-
                     <input type="text" placeholder="Search" aria-label="Search field" />
 
-
                     <p id="message"></p>
-
 
                     <script>
                         function handleLogin(event) {
@@ -77,48 +74,52 @@ Role based locators
 
                 });
 
-Here’s a **complete version** of your exercise with a clear **problem statement + full working Playwright test** (perfect for VS Code).
+Here’s a complete version of your exercise with a clear problem statement + full working Playwright test (perfect for VS Code).
 
----
 
-# ✅ **Problem Statement**
 
-Create a **Login Page UI** with the following elements and automate it using Playwright:
 
-### 🎯 Requirements:
+
+
+
+
+
+
+Problem Statement
+
+Create a Login Page UI with the following elements and automate it using Playwright:
+
+Requirements:
 
 1. Build a simple HTML login page containing:
-
    * Email input field
    * Password input field
-   * Radio buttons for role selection (**User / Admin**)
-   * Checkbox (**Remember Me**)
+   * Radio buttons for role selection (User / Admin)
+   * Checkbox (Remember Me)
    * Submit button
    * Search input field (with placeholder)
    * Success message after login
 
 2. Write a Playwright test that:
-
    * Verifies the page heading
-   * Selects **Admin** radio button
-   * Checks **Remember Me** checkbox
+   * Selects Admin radio button
+   * Checks Remember Me checkbox
    * Clicks Login button
    * Verifies success message
    * Uses placeholder to enter text in search box
 
 3. Use Playwright locators:
-
    * `getByRole`
    * `getByLabel`
    * `getByPlaceholder`
 
----
 
-# 📄 **index.html (Your UI – small improvement added)**
 
-👉 Added `label association` (important for `getByLabel`)
+index.html (Your UI – small improvement added)
 
-```html
+Added `label association` (important for `getByLabel`)
+
+
 <!DOCTYPE html>
 <html>
 <head>
@@ -174,13 +175,13 @@ Create a **Login Page UI** with the following elements and automate it using Pla
 
 </body>
 </html>
-```
 
----
 
-# 🧪 **login-role.spec.js (Complete Playwright Test)**
 
-```javascript
+
+login-role.spec.js (Complete Playwright Test)
+
+javascript
 import { test, expect } from '@playwright/test';
 
 test('Role based login UI test', async ({ page }) => {
@@ -215,48 +216,35 @@ test('Role based login UI test', async ({ page }) => {
     await page.getByPlaceholder('Search').fill('Playwright');
 
 });
-```
 
----
 
-# 🚀 **How to Run in VS Code**
 
-### Step 1: Install Playwright
 
-```bash
+How to Run in VS Code
+
+Step 1: Install Playwright
 npm init -y
 npm install -D @playwright/test
 npx playwright install
-```
 
-### Step 2: Run Test
 
-```bash
-npx playwright test
-```
+Step 2: Run Test
+    npx playwright test
 
----
+Important Learning Points
+    * `getByRole()` → best for accessibility-based selection
+    * `getByLabel()` → works only if label is properly linked
+    * `getByPlaceholder()` → useful for search fields
+    * `check()` → used for checkbox & radio
+    * `expect()` → assertions
 
-# 💡 **Important Learning Points**
-
-* `getByRole()` → best for accessibility-based selection
-* `getByLabel()` → works only if label is properly linked
-* `getByPlaceholder()` → useful for search fields
-* `check()` → used for checkbox & radio
-* `expect()` → assertions
-
----
-
-# 🎯 **Bonus Practice (Try Yourself)**
-
-1. Validate **email is required**
-2. Select **User role instead of Admin**
-3. Uncheck checkbox and verify
-4. Assert entered value in search field
-
----
+Bonus Practice (Try Yourself)
+    1. Validate email is required
+    2. Select User role instead of Admin
+    3. Uncheck checkbox and verify
+    4. Assert entered value in search field
 
 If you want, I can also:
-✅ Add **validation logic (real login)**
-✅ Convert this into **automation interview questions**
-✅ Add **Playwright + AI version of this test**
+    Add validation logic (real login)
+    Convert this into automation interview questions
+    Add Playwright + AI version of this test

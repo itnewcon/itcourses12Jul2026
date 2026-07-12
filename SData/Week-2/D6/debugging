@@ -1,0 +1,121 @@
+1. PRINTER NOT REACHABLE
+    Problem
+        Printer shows:
+            Offline
+            Unreachable
+            Cannot connect
+
+    STEP 1 — Check IP Address
+        Open Command Prompt: cmd
+        Run: ping 192.168.1.100
+            SUCCESS OUTPUT
+                Reply from 192.168.1.100
+            FAILURE OUTPUT
+                Request timed out
+
+            SOLUTIONS
+                Wrong IP entered
+                Printer powered off
+                Network cable disconnected
+                Different subnet/VLAN
+                Firewall blocking ping                
+
+2. FIREWALL BLOCKING PRINTING
+    Symptoms
+        Printer reachable but printing fails
+
+    DEBUGGING
+        Temporarily disable firewall:
+
+        Windows Defender Firewall → Turn Off
+        TEST ONLY
+
+    PERMANENT FIX
+        Allow:
+            Port 9100
+            Port 515
+            Port 631
+
+3. PRINT JOB STUCK IN QUEUE
+    Symptoms
+        Queue shows:
+            Printing forever
+            Error
+            Pending
+    FIX METHOD
+        STEP 1 — Stop Spooler
+            net stop spooler
+        
+        STEP 2 — Delete Queue Files
+        Go to:
+            C:\Windows\System32\spool\PRINTERS
+
+            Delete files
+
+        STEP 3 — Start Spooler
+            net start spooler
+
+    Queue cleared
+
+4. PRINT SPOOLER CRASHING
+    Symptoms
+        Queue freezes
+        Printers disappear
+        Cannot print
+    
+    DEBUGGING
+        STEP 1 — Open Services
+            services.msc
+        STEP 2 — Find
+            Print Spooler
+        STEP 3 — Restart
+            Right-click → Restart
+
+        IF STILL FAILING
+            Possible issue:
+                Corrupted driver
+            FIX
+                Remove bad drivers:
+                    Print Management → Drivers  → Remove problematic driver    
+
+5. PORT 9100 BLOCKED
+    Problem
+        Printer added successfully but printing fails.
+
+    TEST PORT CONNECTIVITY
+        Open PowerShell:
+            Test-NetConnection 192.168.1.100 -Port 9100
+
+        SUCCESS
+            TcpTestSucceeded : True
+
+        FAILURE
+            TcpTestSucceeded : False
+
+        SOLUTIONS
+            Firewall blocking port
+            Printer service disabled
+            Wrong port selected
+            Network ACL issue                    
+
+
+I troubleshoot layer by layer:
+    Verify network connectivity
+    Ping printer IP
+    Test printing ports
+    Verify spooler service
+    Check drivers
+    Review firewall
+    Analyze Event Viewer log            
+
+Practice 1
+Stop spooler → observe printing failure
+
+Practice 2
+Enter wrong printer IP → debug
+
+Practice 3
+Block firewall port → test
+
+Practice 4
+Install wrong driver → troubleshoot

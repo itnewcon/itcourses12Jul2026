@@ -29,7 +29,7 @@ Step 4 : Install Appium Driver
     Appium needs a driver to control Android
 
     Run: 
-        appium driver install uiautomator2
+        $ appium driver install uiautomator2
 
     This driver helps appium talk to android devices
 
@@ -49,7 +49,7 @@ Step 5 : Install Android Studio
                     Open Android Studio
                     Click More Actions → Virtual Device Manager
                     Click Create Device
-                    Choose Pixel 6
+                    Choose Pixel 9a
                     Select Android version (ex: Android 13)
                     Click Finish
                     Click play to start emulator

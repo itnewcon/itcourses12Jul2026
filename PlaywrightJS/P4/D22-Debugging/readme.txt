@@ -17,7 +17,7 @@ Concept:
     So today: Code push → Tests run automatically → Report generated
 
 
-Projec structure:
+Project structure:
     Our project should look like this:
     your-project/
     ├── tests/

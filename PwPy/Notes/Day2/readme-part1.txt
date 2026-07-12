@@ -9,7 +9,7 @@ Learning Goals
 Part 1- Why python knowledge is required
     Automation is logic written in a programming language.
 
-    Playwright is the tool.
+    Playwright is the tool, core library, framework.
     python is the language that tells the tool what to do.
 
 
@@ -70,6 +70,21 @@ Part 3 : Python Basics Used in Automation
 
         Playwright scripts are nothing but functions calling browser actions.
 
+def welcome():
+    print("Hello")
+    print("Bye")
+
+welcome()
+welcome()
+
+
+def addition():
+    print(10+20)
+    print(5+2)
+
+addition()
+addition()
+
 Part 4: Python + Playwright Connection
     def test_open_website():
         pass
@@ -111,3 +126,25 @@ Assignment 3:
 
 Assignment 4 (Advanced):
     Call login function with correct & incorrect values.
+
+
+
+
+def add(x,y):
+    return x+y
+
+
+def sub(x,y):
+    return x-y
+
+
+a = int( input("Enter number1: "))
+b = int( input("Enter number2: "))
+
+ans = add(a,b)    
+print("Addition is ",ans)    
+
+ans = sub(a,b)    
+print("Subtraction is ",ans)    
+
+

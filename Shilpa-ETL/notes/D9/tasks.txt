@@ -1,0 +1,390 @@
+Day 11 – Set Operators
+Hands-On Practice Exercises with Solutions
+
+These exercises are designed exactly like ETL Testing interview and project scenarios.
+
+Step 1: Create Source Table
+CREATE TABLE Employee_Source
+(
+    EmpID INT,
+    Name VARCHAR(50)
+);
+
+Insert data:
+
+INSERT INTO Employee_Source VALUES
+(101,'Amit'),
+(102,'Priya'),
+(103,'Rahul'),
+(104,'Sneha'),
+(105,'Rohan');
+Step 2: Create Target Table
+CREATE TABLE Employee_Target
+(
+    EmpID INT,
+    Name VARCHAR(50)
+);
+
+Insert data:
+
+INSERT INTO Employee_Target VALUES
+(101,'Amit'),
+(102,'Priya'),
+(104,'Sneha'),
+(105,'Rohan'),
+(106,'Karan');
+Verify Data
+Source
+SELECT * FROM Employee_Source;
+EmpID	Name
+101	Amit
+102	Priya
+103	Rahul
+104	Sneha
+105	Rohan
+Target
+SELECT * FROM Employee_Target;
+EmpID	Name
+101	Amit
+102	Priya
+104	Sneha
+105	Rohan
+106	Karan
+Exercise 1
+Question
+
+Show all unique employee IDs from Source and Target.
+
+Try Yourself First
+Solution
+SELECT EmpID
+FROM Employee_Source
+
+UNION
+
+SELECT EmpID
+FROM Employee_Target;
+Output
+101
+102
+103
+104
+105
+106
+Exercise 2
+Question
+
+Show all employee IDs including duplicates.
+
+Solution
+SELECT EmpID
+FROM Employee_Source
+
+UNION ALL
+
+SELECT EmpID
+FROM Employee_Target;
+Output
+101
+102
+103
+104
+105
+101
+102
+104
+105
+106
+Exercise 3
+Question
+
+Find common employee IDs.
+
+Solution
+SELECT EmpID
+FROM Employee_Source
+
+INTERSECT
+
+SELECT EmpID
+FROM Employee_Target;
+Output
+101
+102
+104
+105
+Exercise 4
+Question
+
+Find employee IDs present in Source but missing in Target.
+
+Solution
+SELECT EmpID
+FROM Employee_Source
+
+EXCEPT
+
+SELECT EmpID
+FROM Employee_Target;
+Output
+103
+Exercise 5
+Question
+
+Find employee IDs present in Target but missing in Source.
+
+Solution
+SELECT EmpID
+FROM Employee_Target
+
+EXCEPT
+
+SELECT EmpID
+FROM Employee_Source;
+Output
+106
+Exercise 6
+Question
+
+Find complete records present in Source but not in Target.
+
+Solution
+SELECT *
+FROM Employee_Source
+
+EXCEPT
+
+SELECT *
+FROM Employee_Target;
+Output
+EmpID	Name
+103	Rahul
+Exercise 7
+Question
+
+Find complete records present in Target but not in Source.
+
+Solution
+SELECT *
+FROM Employee_Target
+
+EXCEPT
+
+SELECT *
+FROM Employee_Source;
+Output
+EmpID	Name
+106	Karan
+Exercise 8
+ETL Validation Scenario
+
+Requirement:
+
+Business says:
+
+All Source records must exist in Target.
+
+Validate it.
+
+Solution
+SELECT *
+FROM Employee_Source
+
+EXCEPT
+
+SELECT *
+FROM Employee_Target;
+Result
+103 Rahul
+
+Conclusion:
+
+❌ Validation Failed
+
+Record missing in Target.
+
+Exercise 9
+Question
+
+Count records in Source.
+
+Solution
+SELECT COUNT(*)
+FROM Employee_Source;
+
+Output:
+
+5
+Exercise 10
+Question
+
+Count records in Target.
+
+Solution
+SELECT COUNT(*)
+FROM Employee_Target;
+
+Output:
+
+5
+Important Discussion
+
+Question:
+
+Source Count = 5
+
+Target Count = 5
+
+Can we say ETL is successful?
+
+Answer:
+
+❌ No
+
+Because:
+
+Source has:
+
+103 Rahul
+
+Target has:
+
+106 Karan
+
+Counts match but data differs.
+
+This is a very common ETL interview question.
+
+Exercise 11
+Question
+
+Display all records from both tables without duplicates.
+
+Solution
+SELECT *
+FROM Employee_Source
+
+UNION
+
+SELECT *
+FROM Employee_Target;
+Output
+101 Amit
+102 Priya
+103 Rahul
+104 Sneha
+105 Rohan
+106 Karan
+Exercise 12
+Question
+
+Display all records including duplicates.
+
+Solution
+SELECT *
+FROM Employee_Source
+
+UNION ALL
+
+SELECT *
+FROM Employee_Target;
+Exercise 13
+Question
+
+Find records exactly matching in both tables.
+
+Solution
+SELECT *
+FROM Employee_Source
+
+INTERSECT
+
+SELECT *
+FROM Employee_Target;
+Output
+EmpID	Name
+101	Amit
+102	Priya
+104	Sneha
+105	Rohan
+Exercise 14
+ETL Tester Scenario
+
+Requirement:
+
+Find missing records and extra records.
+
+Missing Records
+SELECT *
+FROM Employee_Source
+
+EXCEPT
+
+SELECT *
+FROM Employee_Target;
+
+Output:
+
+103 Rahul
+Extra Records
+SELECT *
+FROM Employee_Target
+
+EXCEPT
+
+SELECT *
+FROM Employee_Source;
+
+Output:
+
+106 Karan
+Exercise 15 (Interview Level)
+Question
+
+How can you determine whether Source and Target contain exactly the same data?
+
+Solution
+
+Run both queries:
+
+SELECT *
+FROM Employee_Source
+
+EXCEPT
+
+SELECT *
+FROM Employee_Target;
+
+AND
+
+SELECT *
+FROM Employee_Target
+
+EXCEPT
+
+SELECT *
+FROM Employee_Source;
+
+If both return:
+
+No rows returned
+
+Then:
+
+Source and Target are identical
+
+ETL Validation Passed
+
+Mini Assignment
+
+Write queries for:
+
+Common records
+Missing records in Target
+Extra records in Target
+All unique records
+All records including duplicates
+Count comparison
+Complete data reconciliation
+
+These are among the most frequently used SQL validation queries in real ETL Testing projects.

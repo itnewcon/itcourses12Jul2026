@@ -1,0 +1,256 @@
+
+Flutter
+    Flutter is Google's Open-Source UI Toolkit used to build:
+        Android Applications
+        iOS Applications
+        Web Applications
+        Desktop Applications
+    using a single codebase
+
+    Flutter uses:
+        Dart Programming Language - 10 hours
+        Widget-based architecture - 
+            <html> 
+                <head> 
+                    <title></title>
+                </head> 
+                <body>
+                    ...
+                </body>
+            </html>
+
+            web pages
+                login page
+                signup page
+                dashboard page
+
+            return MaterialApp(
+                    Scaffold(
+                        appBar - title
+
+                        body:
+                            Text( style="" )
+                            Buttons
+                    )
+            )
+
+            screens
+                login screen
+                registeration screen
+                dashboard screen
+
+        Hot Reload Feature
+
+Why Learn Flutter ?
+    Many companies want applications for:
+        Android users
+        iOS users
+        Web users
+
+    Building separately is expensive
+    Flutter solves this problem
+
+    Benefits:
+        One code base
+        Faster Development
+        Beautiful UI
+        High Performance
+        Huge market demand
+        Good salary opportunities
+        Startup-friendly technology
+
+Course Learning Path
+    Module 1: Flutter Fundamentals
+        Learning Goal:
+            Understand Flutter ecosystem and build your first application.    
+
+    Module 2: Dart Programming
+        Learning Goal:
+            Master Dart Programming required for Flutter Development
+
+    Module 3: Flutter Widgets
+        Build responsive user interfaces.
+
+    Module 4: Layout Design
+        Create professional mobile screens
+
+    Module 5: Navigation
+        Create multi-screen applications.            
+
+    Module 6: Forms and Validation
+       Build registration and login systems.
+
+    Module 7: State Management
+        Manage application data efficiently
+
+    Module 8: API Integration
+        Connect applications with backend services.
+
+    Module 9: Firebase Integration
+        Build real-world cloud-connected applications
+
+    Module 10: Database
+        Store application data locally.
+
+    Module 11: Advanced Flutter
+        Build professional-grade applications.
+
+    Module 12: Deployment
+        APK Generation
+        Play Store Deployment
+        App Store Deployment                
+
+        Publish applications to production.
+
+Software Requirements:
+    16 GB RAM
+
+Tools Covered
+    Flutter SDK
+    Dart SDK
+    VS Code
+    Android Studio
+    Android Emulator
+    Git
+    GitHub
+    Firebase
+    Postman
+    Chrome Browser    
+
+Practical Exercises
+    Hello World App
+    Profile Card App
+    Calculator UI
+    Login Page
+    Registration Form
+    ToDo App
+    Notes App
+    Weather App
+    Currency Converter
+    News Application
+    E-Commerce UI
+    Chat Application
+    Expense Tracker
+    Food Delivery App
+    Employee Management App
+
+
+Major Projects
+
+Project 1
+    Student Management System
+
+    Features:
+        Login
+        CRUD
+        Search
+        Reports
+
+Project 2
+    E-Commerce Application
+
+    Features:
+        Product Listing
+        Cart
+        Payment
+        Orders
+
+Project 3
+    Food Delivery Application
+
+    Features:
+        Restaurant Listing
+        Menu
+        Order Tracking
+
+Project 4
+    Chat Application
+
+    Features:
+        Authentication
+        Real-time Messaging
+        Notifications
+
+Project 5
+    Enterprise Mobile Application
+
+    Features:
+        API Integration
+        Authentication
+        Dashboard
+        Reports
+
+
+Hands-On Demo
+    Step 1 - Install Flutter 
+        Flutter SDK
+        Set Env Path C:\flutter\bin
+
+    Run: flutter --version
+
+    Step 2: Download and Install VSCode
+        Install extensions:
+            Flutter
+            Dart
+            
+    Step 3: Verify Installation
+        Run: flutter doctor
+
+    
+    Step 4: flutter create my_frist_app
+
+    Step 5: switch to project directory
+
+    Step 6: Run Application
+            flutter run
+
+
+
+
+
+
+Industry expects:
+    Strong Dart Knowledge
+    Flutter Widget Understanding
+    API Integration Skills
+    Firebase Knowledge
+    State Management
+    Git and GitHub
+    UI Development Skills
+    Problem Solving
+    Clean Coding Practices
+    Application Deployment Knowledge
+
+Job Roles
+    Flutter Developer
+    Mobile App Developer
+    Android Developer
+    Cross Platform Developer
+    UI Developer
+    Software Engineer
+    Application Developer
+    Full Stack Mobile Developer
+    Firebase Developer
+
+Recommended Certifications
+    Flutter Development Certification
+    Google Associate Android Developer
+    Firebase Certifications
+    Git and GitHub Certifications
+    Cloud Certifications
+    AWS
+    Azure
+    GCP    
+
+Flutter is one of the fastest-growing technologies in mobile development.
+    By completing this course, you will learn:
+        Dart Programming
+        Flutter Development
+        API Integration
+        Firebase
+        State Management
+        Deployment
+        Real Industry Projects   
+
+Most importantly, you will gain practical experience 
+by building applications from scratch.         

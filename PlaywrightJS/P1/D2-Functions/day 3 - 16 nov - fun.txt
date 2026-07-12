@@ -16,6 +16,7 @@ Functions help us write clean, reusable and maintainable code.
 
         greet("Radha");
         greet("Sujeet");
+        greet("Tauret");
 
 
     Example 2:

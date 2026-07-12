@@ -1,0 +1,147 @@
+What is CSV Handling, Data Cleaning & Transformations in PySpark?
+    In real projects, data usually comes from CSV files, databases, APIs, Excel files, etc.
+    Most raw data contains:
+        Missing values (NULL)
+        Wrong data types
+        Duplicate rows
+        Unnecessary columns
+        Dirty or incomplete records
+
+    PySpark helps clean and transform this data before analysis or loading into a 
+    data warehouse.
+
+    project/
+    │
+    ├── data/
+    │   └── orders.csv
+    │
+    ├── output/
+    │
+    └── day2_cleaning.py
+
+CSV Handling, Data Cleaning & Transformations
+    Read large CSV files
+    Handle missing (NULL) values
+    Rename columns
+    Add new calculated columns
+
+
+Create CSV File
+    project create data folder
+        data/
+            orders.csv
+                order_id,customer,city,amount,status
+                1001,Rahul,Pune,2500,Completed
+                1002,Anita,Mumbai,,Completed
+                1003,Suresh,Bangalore,4500,
+                1004,Pooja,Pune,3000,Cancelled
+                1005,Neha,Mumbai,,
+
+Activate Virtual Environment
+    Open VS Code terminal:
+        > venv\Scripts\activate
+    
+    day2_cleaning.py
+        from pyspark.sql import SparkSession
+        from pyspark.sql.functions import col,expr
+
+        # Create Spark Session
+        spark = SparkSession.builder \
+            .appName("PySpark Cleaning") \
+            .getorCreate()
+
+        # Read CSV File, Header True ? first row is column names
+        # inferShecma ? automatically detect data types
+        df = spark.read \
+            .option("header", True) \
+            .option("inferSchema", True) \
+            .csv("data/orders.csv")
+
+        print("Original Data")
+        df.show()
+
+        print("Schema")
+        df.printSchema()
+        # Missing values appear as null
+
+
+        # Handle Missing Values
+        # Drop Rows with Null Values
+        df.dropna().show()
+
+        # Drop rows with NULL only specific columns
+        df.dropna(subset=["amount"]).show()
+
+        # Fill NULL values
+        df_filled = df.fillna({
+            "amount": 0,
+            "status":"Unknown"
+        })
+        print("After Filling NULL Values")
+        df_filled.show()
+
+        # Rename Columns
+        df_renamed = df_filled.withColumnRenamed("customer","customer_name")
+        print("After Renaming Column")
+        df_renamed.show()
+
+        # Add new calculated column
+
+
+        df_tax = df_renamed.withColumn(
+            "tax",
+            expr("amount * 0.10")
+        )
+        print("After Adding Tax Column")
+        df_tax.show()
+
+        # Change Data Types
+        df_cast = df_tax.withColumn(
+            "amount",
+            col("amount").cast("double")
+        )
+        print("Updated Schema")
+        df_cast.printSchema()
+
+        # Filtering
+        # orders above 3000
+        df_cast.filter(
+            (col("amount") > 3000)  &
+            (col("status") == "Completed")
+        ).show()
+
+        # Save Data
+        df_cast.write\
+            .mode("overwrite") \
+            .csv("output/clean_orders")
+
+        spark.stop()
+
+
+
+Q1. Difference Between Pandas and PySpark?
+Pandas	            PySpark
+Small data	        Big data
+Single machine	    Distributed
+RAM dependent	    Cluster processing
+
+Q2. What is Data Cleaning?
+    Process of:
+        Removing bad data
+        Handling nulls
+        Fixing formats
+        Standardizing values
+Q3. What is Transformation in PySpark?
+Operations that modify data:
+    Filter
+    Rename
+    Add columns
+    Cast types
+
+Common Real-World Cleaning Operations
+    Operation	        Example
+    Remove duplicates	dropDuplicates()
+    Trim spaces	        trim()
+    Convert uppercase	upper()
+    Date conversion	    to_date()
+    Replace values	    replace()

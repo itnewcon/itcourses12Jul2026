@@ -1,0 +1,250 @@
+Data Analytics
+
+Companies generate huge amounts of data.
+    customer purchases, mobile apps, websites, machines, sensors, social media and employee systems.
+
+Raw data is uselss unless we convert it into:
+    its coming different sources, it is scattered data
+    your data contains noise, outliers are present, NuLL, dates column is in different format
+
+    Insights
+    Pattern
+    Trends
+    Business Decisions
+
+Data Analytics ?
+    The process of collecting, cleaning, analyzing, and visualizing data to support 
+    decision making is called DA
+
+    Companies generate huge amounts of data every day.
+        Sales Data
+        Customer Data
+        Employee Data
+        Website Data
+        Banking Transactions
+        Healthcare Records
+
+        A Data Analyst converts this raw data into useful business insight.
+
+    Amazon recommended products
+    Netflix suggests movies
+    Companies decide salary hikes
+    Banks detect fraud
+    Hospitals predict patient risk
+
+    Clear understanding of DA
+    tools we use
+
+Learning Objectives
+    Understand what Data Analytics is and why it is important
+    Know the Data Analytics lifecycle
+    Identify tools used by Data Analysts
+    Perform a basic hands-on analysis
+    Understand career roles, salary trends, and growth
+
+Why Should Anyone Learn Data Analytics?
+    Today every company is becoming data-driven.
+        IT
+        Banking
+        Insurance
+        Retail
+        E-Commerce
+        Manufacturing
+        Healthcare
+        Education
+        Telecom
+        Logistics
+        Government
+
+    Benefits:
+        ✔ High demand
+        ✔ Good salary
+        ✔ Easy transition from non-IT
+        ✔ Less coding compared to software development
+        ✔ Multiple career paths
+        ✔ Global opportunities
+
+Data Analytics is the process of answering business questions using data
+    Data Collection
+    Data Cleaning
+    Data Analysis
+    Data Visualization
+    Decision Making
+
+    DA is thinking + logic + business understanding
+
+Tools Used in Data Analytics
+    Excel
+    SQL
+    Python
+    PowerBI
+
+    Supporting Skills
+    Statistics (basic)
+    Business logic
+    Data storytelling
+
+Course Contents Overview
+    Introduction to Data Analytics
+    Excel for Data Analysis
+    SQL for Data Analytics
+    Python for Data Analysis
+        Pandas
+        NumPy
+        Matplotlib
+
+    Data Cleaning & Preprocessing
+    Exploratory Data Analysis (EDA)
+    Power BI    
+    Real-world Case Studies
+    Mini Projects
+    Resume + Interview Preparation
+
+Industry Expectations
+    Companies expect Data Analysts to:
+
+    Technical Skills
+        Excel
+        SQL
+        Python
+        Power BI
+        Statistics
+
+    Business Skills
+        Problem Solving
+        Communication
+        Reporting
+
+    Professional Skills
+        Presentation
+        Stakeholder Management
+        Analytical Thinking
+
+Software Requirements
+    All software used in training are free or easily available.
+    Software	        Purpose
+    Microsoft Excel	    Data Analysis
+    MySQL	            Database
+    Python	            Analytics
+    Jupyter Notebook	Python Practice
+    Power BI Desktop	Dashboarding
+    VS Code	            Coding
+
+
+Tools Covered
+    Excel
+    MySQL
+    Python
+    NumPy
+    Pandas
+    Matplotlib
+    Seaborn
+    Power BI
+    Git Basics
+
+Sales Data
+
+| Product | Sales |
+| ------- | ----- |
+| Laptop  | 50000 |
+| Mobile  | 30000 |
+| Tablet  | 15000 |
+| Laptop  | 60000 |
+| Mobile  | 35000 |
+
+
+Which product sells more?  group by product  having total > 100000
+Total sales?    sum()
+Average sales?  avg()
+
+SUM
+AVERAGE
+Sorting
+Simple chart
+
+This is the foundation of Data Analytics
+
+
+import pandas as pd
+
+data = {
+        "Product": ["Laptop", "Mobile", "Tablet", "Laptop", "Mobile"],
+        "Sales": [50000, 30000, 15000, 60000, 35000]
+}
+
+#df = pd.read_csv("")
+df = pd.DataFrame(data)
+
+print(df)
+print("Total Sales:", df["Sales"].sum())
+print("Average Sales:",df["Sales"].mean())
+
+
+Use Cases:
+
+    Sales Analysis
+    Customer Behavior Analysis
+    HR Analytics
+    Financial Reporting
+    Healthcare Analytics
+    Marketing Campaign Analysis
+
+Job Roles After Course - Possible Career Path
+    Data Analyst
+    Business Analyst
+    MIS Executive
+    Reporting Analyst
+    Junior Data Scientist
+    SQL Developer
+    Junior Data Scientist
+    Analytics Consultant
+    BI Analyst
+    Operations Analyst
+
+Certifications
+    Microsoft Power BI Certification
+    Microsoft Data Analyst Associate
+    Google Data Analytics Professional Certificate
+    IBM Data Analyst Professional Certificate
+    Oracle SQL Certification
+    Microsoft Azure Data Fundamentals
+
+Career Opportunities
+    Current hiring sectors:
+        IT Services
+        Product Companies
+        Startups
+        Banking
+        Insurance
+        Healthcare
+        Retail
+        Manufacturing
+        E-Commerce
+
+    Experience Levels:
+        Fresher
+        Junior Analyst
+        Mid-Level Analyst
+        Senior Analyst
+        Analytics Lead
+        Analytics Manager
+
+DA is not about memorizing tools
+understanding how data tells a story.
+
+
+Course Outcome
+    Work with Excel professionally
+    Write SQL queries confidently
+    Analyze data using Python
+    Create Power BI dashboards
+    Clean and transform datasets
+    Build real-world projects
+    Prepare for interviews
+    Apply for Data Analytics jobs
+
+Conclusion
+    Data is the new oil, but raw data has no value 
+    unless someone can convert it into meaningful insights.
+    
+    That is exactly what a Data Analyst does.    

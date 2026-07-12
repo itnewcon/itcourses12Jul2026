@@ -131,21 +131,21 @@ STEP 5: Create Config File
     File: `playwright.config.js`
 
         const { defineConfig } = require('@playwright/test');
-
         module.exports = defineConfig({
         use: {
             headless: true,
-            screenshot: 'only-on-failure',
-            video: 'retain-on-failure',
+            screenshot: 'on',
+            video: 'on',
+            trace:'on'
         },
         reporter: [
             ['list'],
             ['junit', { outputFile: 'results.xml' }],
             ['html', { outputFolder: 'playwright-report', open: 'never' }],
-            ['allure-playwright']
+            ['allure-playwright', { outputFolder: 'allure-results' }]
         ],
         });
- 
+    
 
   STEP 6: RUN LOCALLY
         npx playwright test
@@ -154,11 +154,16 @@ STEP 5: Create Config File
         View Reports Locally
             npx playwright show-report
 
-    Allure Report
+    Allure Report - Tested
         npx allure generate ./allure-results --clean -o ./allure-report
         npx allure open ./allure-report
  
 
+    Try: if --clean is not supported
+        npx allure generate allure-results -o allure-report
+        
+        Then Open Report
+            npx allure open ./allure-report
     PS C:\vat\SW\CO\PlaywrightJS\P4\D22-Debugging\prj> npx playwright test
         Running 1 test using 1 worker
         ✓  1 tests\login.spec.js:4:1 › login success test (2.6s)
@@ -168,8 +173,33 @@ STEP 5: Create Config File
         npx playwright show-report
 `
 STEP 7: Push Code to GitHub
+
+    Part 1
+        git download for windows - google it
+        download installer and install with default options
+        select gitbash also if shown
+
+    Part 2
+        login to github.com with gmail - for online repositories
+        username - remember that username - it should be one word, no space
+        email - remember the one which you used for github.com
+
+        Configure git - VSCode Terminal
+            > git --version
+            > git config --list   
+            > git config --global user.name "Your Name"
+            > git config --global user.email "your@email.com"
+
+            Verify Username and Email ?
+                > git config --global user.name
+                > git config --global user.email
+
+
+
     Go to  GitHub 
-    Initialize Git        
+    Initialize Git  
+    
+
         git init
         git add .
         git commit -m "Initial Playwright CI setup"

@@ -1,0 +1,119 @@
+1. SQL stands for:
+A. Structured Query Language
+B. Simple Query Language
+C. Standard Question Language
+D. Structured Question Logic
+
+2. RDBMS stores data in:
+A. Images
+B. Tables
+C. Videos
+D. Files
+
+3. A table row is called:
+A. Column
+B. Attribute
+C. Record
+D. Field
+
+4. A table column is called:
+A. Record
+B. Attribute
+C. Row
+D. Tuple
+
+5. Which command creates a table?
+A. INSERT
+B. UPDATE
+C. CREATE TABLE
+D. SELECT
+
+6. Which SQL statement adds data?
+A. INSERT
+B. DELETE
+C. UPDATE
+D. SELECT
+
+7. Which command displays data?
+A. INSERT
+B. SELECT
+C. UPDATE
+D. CREATE
+
+8. Which command modifies existing records?
+A. UPDATE
+B. SELECT
+C. INSERT
+D. DROP
+
+9. Which command removes records?
+A. SELECT
+B. UPDATE
+C. DELETE
+D. CREATE
+
+10. Primary Key can contain:
+A. Duplicates
+B. NULL Values
+C. Unique Values Only
+D. Text Only
+
+11. Which constraint prevents duplicate values?
+A. NOT NULL
+B. UNIQUE
+C. CHECK
+D. FOREIGN KEY
+
+12. Which constraint prevents NULL values?
+A. UNIQUE
+B. CHECK
+C. PRIMARY KEY
+D. NOT NULL
+
+13. Foreign Key is used to:
+A. Delete Data
+B. Create Relationships
+C. Create Database
+D. Display Data
+
+14. AUTO_INCREMENT is used to:
+A. Delete Rows
+B. Increase Salary
+C. Generate Automatic IDs
+D. Create Tables
+
+15. Which is NOT an RDBMS?
+A. MySQL
+B. PostgreSQL
+C. SQL Server
+D. MS Paint
+
+16. Which CRUD operation represents Read?
+A. INSERT
+B. DELETE
+C. SELECT
+D. UPDATE
+
+17. Which SQL keyword updates data?
+A. MODIFY
+B. CHANGE
+C. ALTER
+D. UPDATE
+
+18. Which SQL keyword removes data permanently?
+A. DELETE
+B. UPDATE
+C. SELECT
+D. INSERT
+
+19. Which key uniquely identifies a record?
+A. Foreign Key
+B. Candidate Key
+C. Primary Key
+D. Alternate Key
+
+20. Constraints are used for:
+A. Data Validation
+B. Data Accuracy
+C. Data Integrity
+D. All of the Above
